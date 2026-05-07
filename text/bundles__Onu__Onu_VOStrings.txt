@@ -1,0 +1,146 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "57b2a140b22913f4c8595d39dcdc6dd6"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "507bf451216646198395cd27984b7354"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "6ab594fdc1f74143a9b2959f3ddd14c4"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "69ed1771c75f4462a869f2903e67e087"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "e3ead836ac564553972b293fcef5b405"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "29f5aaf2179a49bda9015cafc75d0475"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "a7f6be47e9cf43b6b03d3dd6f9b366f5"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "32f98b1e469341e98ced8d265c3fa9f7"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "1659a8e411e444ec965570342db2d9bb"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "2c9050e6f6d948a29e50880bd3621439"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "c495ecd0cee84ab1ba0d91a07e81cea9"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "f3868eb495884c3880ef76548b77fe45"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "25883513df064db7816cab2221af6a70"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "48e7abd12f8b4d048525f118a45c13f8"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Onu",
+      "Gender": "Male",
+      "AudioFileName": "DX_Onu_BossWin_01.wav",
+      "ObjectName": "Boss_Onu_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "06afd275e2d548b0a284dd6129cf54db"
+    },
+    {
+      "Speaker": "Onu",
+      "Gender": "Male",
+      "AudioFileName": "DX_Onu_BossCaptureTower_01.wav",
+      "ObjectName": "Boss_Onu_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "3baf8fcad5c34a718a6e32a5d3274ae0"
+    },
+    {
+      "Speaker": "Onu",
+      "Gender": "Male",
+      "AudioFileName": "DX_Onu_Ready_Enemy_01.wav",
+      "ObjectName": "Boss_Onu_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "3f030fd521dc49c9a804c717f8c6c087"
+    },
+    {
+      "Speaker": "Onu",
+      "Gender": "Male",
+      "AudioFileName": "DX_Onu_Ready_01.wav",
+      "ObjectName": "Boss_Onu_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "41d1887d109d486283828a9918cf2f84"
+    },
+    {
+      "Speaker": "Onu",
+      "Gender": "Male",
+      "AudioFileName": "DX_Onu_PlayerWin_01.wav",
+      "ObjectName": "Boss_Onu_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "5f6b7cf8e8d54ed1ad6a251538a065d5"
+    },
+    {
+      "Speaker": "Onu",
+      "Gender": "Male",
+      "AudioFileName": "DX_Onu_Intro_01.wav",
+      "ObjectName": "Boss_Onu_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "82effc5a5ec4480d941307c57121e460"
+    },
+    {
+      "Speaker": "Onu",
+      "Gender": "Male",
+      "AudioFileName": "DX_Onu_Ready_Enemy_01.wav",
+      "ObjectName": "Boss_Onu_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "8b2995b9b2db400db905d0ae99605a02"
+    },
+    {
+      "Speaker": "Onu",
+      "Gender": "Male",
+      "AudioFileName": "DX_Onu_Attack_01.wav",
+      "ObjectName": "Boss_Onu_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "f250d70c26c64960a3dd205eac807424"
+    }
+  ],
+  "guid": "9f4e94c478cd5144d98d0f5db9fb3961",
+  "name": "Onu_VOStrings"
+}

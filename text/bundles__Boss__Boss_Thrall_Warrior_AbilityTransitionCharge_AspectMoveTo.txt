@@ -1,0 +1,27 @@
+{
+  "$type": "Gryphon.Data.AspectMoveTo, Assembly-CSharp",
+  "m_range": "0",
+  "m_inRangeOperations": [
+    "087936cab0be0314fa77450bdb3ada47",
+    "a10e612682de2274c93ef239e96e9684",
+    "e236e60f2980a8b40a22e91e59ff5957",
+    "9f85bb2a064b8e2449361581b24f5f8a"
+  ],
+  "m_destinationProjectionData": {},
+  "m_retarget": {
+    "m_favorTarget": "Furthest",
+    "m_rings": [
+      {
+        "m_range": "5",
+        "m_locationExcluded": "Caster",
+        "m_worldLayer": "Unit,SpecialPrototype"
+      }
+    ]
+  },
+  "m_movementPriority": "20",
+  "m_interruptChecks": [
+    "f5ad7be8b2ab36d47ada47a6d6a7f3f7"
+  ],
+  "guid": "fec971f4f84230044b1cd0ca256917bd",
+  "name": "Boss_Thrall_Warrior_AbilityTransitionCharge_AspectMoveTo"
+}

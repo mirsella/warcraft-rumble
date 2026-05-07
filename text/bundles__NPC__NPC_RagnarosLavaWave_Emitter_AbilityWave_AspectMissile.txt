@@ -1,0 +1,19 @@
+{
+  "$type": "Gryphon.Data.AspectMissile, Assembly-CSharp",
+  "m_impactProjectionData": {
+    "m_start": "CasterTerrain",
+    "m_fallbackStart": "CasterTerrain",
+    "m_end": "TargetTerrain",
+    "m_fixedDistance": "45"
+  },
+  "m_pitchArc": "0",
+  "m_fixedTravelTime": true,
+  "m_range": "0.5",
+  "m_speedMax": "10",
+  "m_fixedTravelTimeDuration": "6.0",
+  "m_bounce": {},
+  "m_retarget": {},
+  "m_addIncomingDamageToTarget": false,
+  "guid": "022e3b0e2d4197b44b654c19120e7f6f",
+  "name": "NPC_RagnarosLavaWave_Emitter_AbilityWave_AspectMissile"
+}

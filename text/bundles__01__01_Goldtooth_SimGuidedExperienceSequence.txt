@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_keyToTrackProgress": "ee337435b9d9a407080bcb44e793746a",
+  "m_abortOnGameEnd": true,
+  "m_gameEndSaveBehaviour": "MarkCompleteOnlyOnVictory",
+  "m_subExperiences": [
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "671e3b1a31ed14575b334b0abb4afd46"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "b644e16cb0f5341ab98ab0e96b329a6f"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "2242412f77cf63443a6acd1de1095b8e"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "b5a9cf198150b4fbda345aa068fdeda5"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "GameplayStarted"
+  },
+  "guid": "b0331ead68ba94628b77d576adef2855",
+  "name": "01_Goldtooth_SimGuidedExperienceSequence"
+}

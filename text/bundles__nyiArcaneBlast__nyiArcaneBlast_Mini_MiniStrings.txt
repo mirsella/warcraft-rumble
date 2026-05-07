@@ -1,0 +1,458 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "d0029a8ab41cf3a40a6e8959ebfba469"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "305be713867c49c4aa4fbebff54a4647"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "2156e14a006e4accbde1b1bc3eb00813"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "161377cf2cd142bf91324eaafa35d79e"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "41f5674eac4a433796588a15b0cbc7d0"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "417b36c009ad415da05d5a2a0773ac16"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "5f2b207235f346599ca6c17b8441ce7a"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "ddac51b88fe0435dab7b8eefeecbf1af"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "7e80f88014fc4d0191fbe6569271f166"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "f74a2b8dac14428da198f86a9f22d5e9"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "e334e5dcbaf940c3884ba436ee837566"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "90a69cce514247289ca4b7b0f4d75c37"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "9d0b6236c6104745b189c512e4d378a2"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "89f134bc96a14100ab1d6361aab260f4"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower2_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "1a7603049b0e4d2791de58034c21bd6b"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower3_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "2306c59dfb2d4848afa62a22edeb0adc"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification4_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "233fbedd57074992b8655435a1fbd946"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification2_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "2e7078578c124992a3a44b96b86b7630"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "339868c9df4647119a02d9dda8a0785e"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification2_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "34f2e8e4b7684f49869e6f270849ab2d"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower3_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "390026de848c4d7dae7fb9355353dd20"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower3_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "423c22c95c99402ab640ed48d4db5fef"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower4_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "606e671ebafe44efbb69d4ee7afb35cc"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification2_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "6d9e36a4966b4cb18b07161c6c7d5179"
+    },
+    {
+      "ObjectName": "ArcaneBlast_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "7db5d7141314464698f4f573f668dc46"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification3_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "8001e13c62a4475ead6afda828df83b0"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "83f84b9603544fc29cd9044a5cf9b195"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification3_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "8607e6c4fec740dd87426b0610db235f"
+    },
+    {
+      "ObjectName": "ArcaneBlast_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "b55c1d97cafa4fc1ab4bfa4afa9d001e"
+    },
+    {
+      "ObjectName": "ArcaneBlast_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "5dbcbb19b9664b48a4ca44faae76f4a8"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "86046247371c480e8a35fdd7b7a98fcb"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower2_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "88ba95a0d2494e09bf673dec0c4576a7"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification3_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "9b45fc30f3994f2698c8b1672a89e381"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification4_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "9c382358b5f54518897eccbae98956cb"
+    },
+    {
+      "ObjectName": "ArcaneBlast_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "9f0f26530e5c4f9aa4432066662ba002"
+    },
+    {
+      "ObjectName": "ArcaneBlast3_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "c84f7f56a2ab4e2388ad1731bed01734"
+    },
+    {
+      "ObjectName": "ArcaneBlast3_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c36042b3699e48fea2dca804bee79de9"
+    },
+    {
+      "ObjectName": "ArcaneBlast3_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "189d02722efd49be879f1be26cc3cbfb"
+    },
+    {
+      "ObjectName": "ArcaneBlast3_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "04e3abe23b23472d884365a3caac02f0"
+    },
+    {
+      "ObjectName": "ArcaneBlast3_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "055ab40d10594005bf76775065ca6b9c"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower4_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "254a1b8440cb48b88b5e860cd714ac81"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "b2ced8b7100f4b8f90ae0cebb705dd73"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification4_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "e98ab878b4e14f879de6d24c379bdfc7"
+    },
+    {
+      "ObjectName": "ArcaneBlast2_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "fb21e607c77e41b798394c289ea724ab"
+    },
+    {
+      "ObjectName": "ArcaneBlast2_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "e4992f89802b4d889147316f78b580eb"
+    },
+    {
+      "ObjectName": "ArcaneBlast2_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "1a0692ecc9d840bea307eaabacce648d"
+    },
+    {
+      "ObjectName": "ArcaneBlast2_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "1f967dc783eb4138884a6cb56e1a2d91"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification3_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "310e6368550d4e18923b1d94389096cc"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower3_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "47c8f5a9e1464fbea2018aa015ad650b"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower2_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "5e6f2cac817c4a04beea99291959996e"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower4_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "5e8fc781239949c2a8d072fe1614e04a"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification2_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "7eef4d69579649f5ad0e3cb57d7923e7"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower4_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "8bb8d42eb1444b02b3e07ceca3404d99"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "8bffc780d4d54925af027846419d6f53"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower2_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "8c58487c9d184bf0b9b25b2b6c8e22c6"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification4_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "a3ed9363d7044171ae17f4621085eee1"
+    },
+    {
+      "ObjectName": "ArcaneBlast2_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "e3399d9e34374fa1b95657662850dab4"
+    },
+    {
+      "ObjectName": "ArcaneBlast4_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "e85ad3558ead4099b805ddc5a106fd85"
+    },
+    {
+      "ObjectName": "ArcaneBlast4_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "17148c6e83dc49e5baf58b80ea065df9"
+    },
+    {
+      "ObjectName": "ArcaneBlast4_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "ecfc4b55a826427f9054d5ab3c3571f2"
+    },
+    {
+      "ObjectName": "ArcaneBlast4_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "318b15e7be604462a5a92f5993bce49a"
+    },
+    {
+      "ObjectName": "ArcaneBlast4_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "65e81cf7e9644b3795d9457725c98360"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification2_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "a5e05f0d37614a9e81fedffc8b657575"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "ce5325b9e6814202a3590af4f5800f44"
+    },
+    {
+      "ObjectName": "ArcaneBlast_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "cfe427bec4cb424daf9882ef0df26409"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower4_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "d172b580da7e430893413db92f691445"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification3_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "d46e809518cd48c584b726f5f718c5fe"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower3_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "d65b51611bec43c28a7e8dcf8b8f587e"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentArcanePower2_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "f8946904a6914da2be0ffa7a50daac19"
+    },
+    {
+      "ObjectName": "ArcaneBlast_TalentAmplification4_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "fdf233e54ed74946b45a08c739b815cb"
+    }
+  ],
+  "guid": "2e2c3b1061351af47af2d306b7e8402a",
+  "name": "nyiArcaneBlast_Mini_MiniStrings"
+}

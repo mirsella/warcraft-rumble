@@ -1,0 +1,28 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "2.5",
+  "m_minimumAcquireHeight": "-2.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.633",
+      "m_operations": [
+        "d2f2a192265723a4b815a1b3bbc479dd"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.7",
+  "m_totalAbilityTime": "1.8",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.800049",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "TalentPiercingBlows",
+  "guid": "8dbeec7ee3a6d7a44b2c85e636bf070e",
+  "name": "DrakkisathLeader_TalentPiercingBlows_AspectAbility"
+}

@@ -1,0 +1,97 @@
+{
+  "asset_file": "CAB-a8fb3199aa738618c2d008b428f77568",
+  "container_paths": [
+    "03c0b546d4a276a4ab859283218b61a4"
+  ],
+  "name": "GuildInfoDataInjector",
+  "object_type": "MonoBehaviour",
+  "path_id": 9098353625229041663,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "GuildInfoDataInjector",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 9005495491275652263
+    },
+    "m_injectedGuildInfo": {
+      "Description": "Test Guild Description",
+      "Id": 0,
+      "Locale": 8,
+      "MyRole": 2,
+      "Name": "Test Guild Name",
+      "NotInGuild": 0,
+      "PrivacyLevel": 1,
+      "VisibilityLevel": 1
+    },
+    "m_injectedGuildMemberList": [
+      {
+        "BattleNetAccountID": 0,
+        "EventMissionQueuedData": {
+          "GameplayConfigIndex": 0,
+          "IsInQueue": 0
+        },
+        "Muted": 0,
+        "Name": "Test Player 1",
+        "Online": 1,
+        "PlayerHonor": 10,
+        "PlayerLevel": 20,
+        "RaidMissionQueuedData": {
+          "IsEligibleForMissionReward": 1,
+          "IsInQueue": 1,
+          "MissionIndex": 0,
+          "RaidDifficultyGuid": "2037cc7ca9b98c041b9a5822a076320b",
+          "WingIndex": 0
+        },
+        "Role": 2,
+        "SkullCount": 5
+      },
+      {
+        "BattleNetAccountID": 0,
+        "EventMissionQueuedData": {
+          "GameplayConfigIndex": 0,
+          "IsInQueue": 0
+        },
+        "Muted": 0,
+        "Name": "Test Player 2",
+        "Online": 1,
+        "PlayerHonor": 10,
+        "PlayerLevel": 5,
+        "RaidMissionQueuedData": {
+          "IsEligibleForMissionReward": 0,
+          "IsInQueue": 1,
+          "MissionIndex": 1,
+          "RaidDifficultyGuid": "2037cc7ca9b98c041b9a5822a076320b",
+          "WingIndex": 0
+        },
+        "Role": 4,
+        "SkullCount": 15
+      },
+      {
+        "BattleNetAccountID": 0,
+        "EventMissionQueuedData": {
+          "GameplayConfigIndex": 0,
+          "IsInQueue": 0
+        },
+        "Muted": 0,
+        "Name": "Test Player 3",
+        "Online": 1,
+        "PlayerHonor": 100,
+        "PlayerLevel": 10,
+        "RaidMissionQueuedData": {
+          "IsEligibleForMissionReward": 0,
+          "IsInQueue": 0,
+          "MissionIndex": 0,
+          "RaidDifficultyGuid": "2037cc7ca9b98c041b9a5822a076320b",
+          "WingIndex": 0
+        },
+        "Role": 1,
+        "SkullCount": 25
+      }
+    ],
+    "m_overrideServer": 0
+  }
+}

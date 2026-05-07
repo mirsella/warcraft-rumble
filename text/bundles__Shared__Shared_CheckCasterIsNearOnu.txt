@@ -1,0 +1,19 @@
+{
+  "$type": "Gryphon.Data.CheckSearch, Assembly-CSharp",
+  "m_locationSearch": "Caster",
+  "m_rings": [
+    {
+      "m_checks": [
+        "937450dd2f96ad24eae768eec3b924fe"
+      ],
+      "m_worldLayerMask": "Unit",
+      "m_relativeHeight": "5",
+      "m_relativeRadius": "5",
+      "m_teamAlignment": "Ally"
+    }
+  ],
+  "m_value": 1,
+  "m_compare": "GreaterThanOrEqualTo",
+  "guid": "0585d6cacfca1404095590bfa93688ea",
+  "name": "Shared_CheckCasterIsNearOnu"
+}

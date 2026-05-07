@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "0f75cc124ac2dd74191c43a25475883c"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "8b47406c5a844cbead8c95a3fce820cf"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "de77fb1e1fd44e43bdbc6e8ff0f5e91c"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "e9fb9b0549994056b3b8e06e91285109"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "398970dcfc7a42bf9cdd3576f2d612e2"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "cc7aef90776e49b681f52b8f62d4fe95"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "e955705b4a0b429e89adb397879d22c8"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "1926d133edac431e987483f02bf07288"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "c5f9c3c1d96b45db8299a8808cbdef56"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "ace6775b9bcd43ac836061b3003e0995"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "d71d113731f348bba4afd4c463afbacc"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "2f7c8659f6e54ebe92c9bf97c5503ebb"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "26a0df595c9849fa92144155f0e8bc38"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "d8f0943144a947ff9251d8d6be45d9b4"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "MoltenGiant_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "21f68c7cd8de40cf92a96f59000ee4b4"
+    },
+    {
+      "ObjectName": "MoltenGiant_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "b5fc828d67df40edbba5ba45a122f6ca"
+    },
+    {
+      "ObjectName": "MoltenGiant_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "0b63d5541d4d4a2185202531b9883a63"
+    },
+    {
+      "ObjectName": "MoltenGiant_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "649c8984407b42e2a35a428cb8ac4f35"
+    },
+    {
+      "ObjectName": "MoltenGiant_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "e5accb18eb904b8a9f8284cbacf7ac94"
+    },
+    {
+      "ObjectName": "MoltenGiant_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "6682e3a5e6f24d129b78e4783cb7cac2"
+    },
+    {
+      "ObjectName": "MoltenGiant_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": null,
+      "Id": "c11c4efe4f2347258e865b3361a126d9"
+    }
+  ],
+  "guid": "e1cef1e3a9643a848956f94987800c28",
+  "name": "MoltenGiant_Mini_MiniStrings"
+}

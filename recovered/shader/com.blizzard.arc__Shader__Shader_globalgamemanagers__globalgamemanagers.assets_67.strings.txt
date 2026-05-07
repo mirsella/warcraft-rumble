@@ -1,0 +1,179 @@
+LensFlareAdditive
+<noninit>
+unity_FogStart
+unity_FogEnd
+unity_FogDensity
+unity_FogColor
+Transparent
+RenderPipeline
+UniversalPipeline
+RenderType
+LensFlareScreen
+LensFlarePremultiply
+LensFlareLerp
+LensFlareOcclusion
+STEREO_INSTANCING_ON
+UNITY_SINGLE_PASS_STEREO
+STEREO_MULTIVIEW_ON
+STEREO_CUBEMAP_RENDER_ON
+FLARE_OPENGL3_OR_OPENGLCORE
+FLARE_HAS_OCCLUSION
+FLARE_INVERSE_SDF
+Hidden/Universal Render Pipeline/LensFlareDataDriven
+Globals
+MipBias
+_FlareColorValue,
+_Data0T
+RadialTintT
+OcclusionM
+CameraDepthTexture$
+TRemapz
+#ifdef VERTEX
+% 300 es
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+TUNITY
+ uniform
+#endif%
+SUPPORTSh
+LOCATION
+(x) layout(locat
+K= x)/
+wBINDING.
+pbinding-
+, std140)
+vec4 _ScaledScreenParams;#
+out highp vec2 vs_TEXCOORD0
+u_xlat0;
+void main()
+ = int(u
+gl_VertexID) & 1u));2
+u0.y = 0
+>> (1u & 
+Z0x1F)?
+ti4 = (-~
+a) + (-L
+_4 + 1q
+q2.0, 2./
+Edot(e
+pgl_Posi
+return;
+FRAGMENT
+GL_EXT_shader_tV
+#exten3
+ : enablev
+preci5
+Oint;)
+ mediump sampler2D 
+4 SV_Target>
+Yzw), 
+Xclamp
+xmin(abs
+0.0208350997/
+0.0851330012C
++ 0.18014100?
+-0.330299497
+999866009~
+1.570796379
+b8 ? -3.14159274
+Sfloor
+S? 0xF
+]6_4)<
+872929022
+01894993
+^2.y>=t
+Ytrunc
+140845068, 
+X.yyww
+0105137471, 
+?2.0O)
+(/x)>)
+0.15915493
+FLARE_INVERSE_SD
+-0.938722849_
+HAS_OCCLUSION
+_ViewId1
+nArray "
+I2.xz$
+lessThan({
+L?0u))
+texelFetch(i
+1, iGA
+OPENGL3_OR
+~ZBufferjF
+CameraDepthT<
+_Remap
+~?*25?
+int_bitfieldInsert(
+bbase, !
+Soffse
+Dbits9
+Dmask,H!~(
+R0) <<
+0asecH
+2MJ-16NJ
+t_loop_1z
+[0u) ;
+](1 & 
+5) ^ 2747636419uF
+* 2654435769u;
+32830644e-Y0
+o, 31))`
+1.46291812e-
+pgreater
+gEqual(^
+5+9. :C
+_IndexC
+5>\ArrayG
+~ZBuffer
+CameraDepthT
+-?*25?
+32830644e-
+ >Z'(i
+4 phase0_Output0_1;
+a?0.x2
+-27.a/7)
+/12F^=
+t].10t]
+K<<0.0
+UnityDisplayOrientationPreTransform,
+Globals2345884134
+_FlareColorValue
+oData0
+vMipBias
+ScaledScreenParams0
+RadialTint4
+001792078
+3732802885
+OcclusionIndex
+oViewId
+179816466
+412008660
+wZBufferO
+CameraDepthTexture
+TRemap
+51258427
+GLSL.std.45
+vs_TEXCOORD+
+6:R*@3
+)[,R*B3
+OCOREt
+F#/$2&
+UnityDisplayOrientationPreTransform
+PGlobals1718729004
+A_Tim=
+_ScaledScreenParams0
+3381954099
+26742848
+_ViewId
+00823054
+524175731
+05028260
+` ~/<x\
+"/$2v}
+t\&&64$
+UnityDisplayOrientationPreTransform04
+VGlobals3257245435
+_FlareData1|
+_ZBufferO
+_CameraDepthTexture+
+OcclusionRemapTexp

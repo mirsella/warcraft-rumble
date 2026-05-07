@@ -1,0 +1,26 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "Schedule",
+  "m_fixedDuration": {},
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {},
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleTimeZone": "Local",
+  "m_scheduleType": "Recurring",
+  "m_scheduleOffsetAmount": {
+    "m_days": 6
+  },
+  "m_scheduleOfferDuration": {
+    "m_days": 1
+  },
+  "m_scheduleWindowDuration": {},
+  "m_scheduleMinimumRemainingTime": {
+    "m_hours": 1
+  },
+  "m_recurringSchedule": "a347417d9dcacae498098cd1ffd0eebe",
+  "guid": "c3d01eed6567c594a9fa7fe8902bcb6c",
+  "name": "MiniBuys_D7_StartTiming_V2"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "AfterClaim",
+  "m_fixedDuration": {},
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {},
+  "m_delayAfterClaim": {
+    "m_hours": 4
+  },
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {
+    "m_minutes": 10
+  },
+  "m_initialUnlockActiveOffset": {
+    "m_hours": 4
+  },
+  "m_scheduleOffsetAmount": {},
+  "m_scheduleOfferDuration": {},
+  "m_scheduleWindowDuration": {},
+  "m_scheduleMinimumRemainingTime": {},
+  "guid": "3d27749b59c18413dbd9dd060f217db9",
+  "name": "FreeGiftTiming"
+}

@@ -1,0 +1,17 @@
+{
+  "$type": "Gryphon.Data.AspectModifier, Assembly-CSharp",
+  "m_modifierList": [
+    {
+      "m_additiveMultiplier": "0.23999",
+      "m_modType": "DamageDealt"
+    },
+    {
+      "m_additiveMultiplier": "0.23999",
+      "m_modType": "MaxHealth"
+    }
+  ],
+  "m_flags": "KeepOnMorph",
+  "m_maxStacks": 9,
+  "guid": "07a8c4ded89a7984d822c008b414d1db",
+  "name": "AncientOfWar_DeployCostBonus_AspectModifier"
+}

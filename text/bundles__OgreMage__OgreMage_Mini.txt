@@ -1,0 +1,82 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "727260b5f787afd498bf845042e52686",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.1916462,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "1f14cd9f2bcaffd43abae227328ae7be"
+    }
+  ],
+  "m_gold": "5",
+  "m_spawns": [
+    {
+      "m_assetReference": "f054e8b4347db426da32085d7601a8e0",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "6363a4379e20042fc930e58c68a2c54d",
+  "m_portraitImage": "d1c3299f2a8a4e340a95ecf63d622b6b,Indicator_OgreMage_Pose",
+  "m_collectionNameRef": "05e70a3e2c204086af0dd2b9f3b61db0",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "m_descriptionRef": "ef208486bcab40bfb8027f43a605f6e4",
+  "m_shortSummaryRef": "41ebef9ac02d4789b16b81f658a4b308",
+  "m_rewardStringRef": "6bd3106489d8431585c647ce42de58e8",
+  "m_stats": "a1586eadf1ec948fbb89bd2fac1b95e2",
+  "m_traits": [
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "24bff9bc8d84569418e3025ff9a8412a"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_OgreMage",
+  "m_equipPermission": "cb067c6167fc549ea8f556f36211669d",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchasePermission": "15c70d0ce1016564b9e73eae4610386f",
+  "m_purchaseEvent": "3aad0ce8ab9224c16acd8426eb1b23d1",
+  "m_deployMethod": "Back",
+  "m_availableTalents": [
+    "8881a14e445c32142b463fc60024dd03",
+    "55b8018abbf58a141a3cfbfbdcd83997",
+    "08fdb8917e4e62b44869d83b9049d71a"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "8881a14e445c32142b463fc60024dd03",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "24bff9bc8d84569418e3025ff9a8412a",
+        "21b862f819a45e24c88bf6b6916d2a03"
+      ]
+    },
+    {
+      "m_talent": "55b8018abbf58a141a3cfbfbdcd83997",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "24bff9bc8d84569418e3025ff9a8412a",
+        "4d379d78eaf808d46b0363677c35c8bd"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_OgreMage_Celebration",
+    "m_bankName": "DX_Unit_OgreMage"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "83db76e840bca4c72ba0bf4a50898770",
+  "name": "OgreMage_Mini"
+}

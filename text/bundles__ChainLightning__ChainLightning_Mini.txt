@@ -1,0 +1,77 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "c50c3d6daa5d6b540a53239301870fe3",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.3961419,
+    "m_maximum": 1
+  },
+  "m_flags": "Spell",
+  "m_deploys": [
+    {
+      "m_assetReference": "a8d10ef5db42d4046bf78423082750d2"
+    }
+  ],
+  "m_gold": "2",
+  "m_placementRange": "1024",
+  "m_spawns": [
+    {
+      "m_assetReference": "f703a5a48ff9f5248a2ff082a3e673be"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "6363a4379e20042fc930e58c68a2c54d",
+  "m_portraitImage": "936ebb05f62e6ec4dafbdb3c6365af1a,Indicator_ChainLightning_Pose",
+  "m_defaultSkin": "53501ae22874c4a4781eb89fcae3e0ba",
+  "m_collectionNameRef": "92d917bf5e024ebab8d06bea6329d05a",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "3e51512565ace461b8dbfb63df319f5f"
+  ],
+  "m_descriptionRef": "6f2d1b31bfdf426895e748557c83c3cb",
+  "m_shortSummaryRef": "ad2ed4dfc2564053bdb48ad1f6f0a8ca",
+  "m_rewardStringRef": "c30b66379dba4ab48e8eb1ce09c5e7cf",
+  "m_stats": "dd33e5d2eccb2154087182cbad0c59a2",
+  "m_traits": [
+    "d8498d1bca67fc1408bcd0bd9beee6bb",
+    "d9069f90feff79d4b9db4604b4a88dcf"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_ChainLightening",
+  "m_equipPermission": "f6d1dbcaffc094e00b4f9b8ceb6948ec",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchaseEvent": "3f2e0449aa7394b98a387743891cee65",
+  "m_availableTalents": [
+    "fc3cadcbcc75ed64b97dd52b7461cf76",
+    "1480a6cf66abba841b8ec2b578429926",
+    "61e31e17ea89fb74c89f21b8b84ec5c8"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "61e31e17ea89fb74c89f21b8b84ec5c8",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideMultiplay": true,
+      "m_multiPlayCount": 2,
+      "m_nextMultiPlayMini": "8c2726f49cdf50843a71cd842e1abe96"
+    },
+    {
+      "m_talent": "fc3cadcbcc75ed64b97dd52b7461cf76",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "d8498d1bca67fc1408bcd0bd9beee6bb",
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "21b9e401a040db14e9206760d350821a"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_Spell_ChainLightning_Celebration",
+    "m_bankName": "Spell_ChainLightning"
+  },
+  "m_initialExpPriority": 100,
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "8c2726f49cdf50843a71cd842e1abe96",
+  "name": "ChainLightning_Mini"
+}

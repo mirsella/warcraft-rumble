@@ -1,0 +1,24 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_keyToTrackProgress": "3078cef05c477404a9b20bc46109558d",
+  "m_gameEndSaveBehaviour": "MarkCompleteOnlyOnVictory",
+  "m_subExperiences": [
+    {
+      "m_saveBehaviour": "SaveOnStarted",
+      "m_subExperienceReference": "3d60a775b8d444528a2c3778edc7bc6f"
+    },
+    {
+      "m_saveBehaviour": "SaveOnStarted",
+      "m_subExperienceReference": "c1c3a867dedc64b51ad22cd5afee665d"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "GameplayEndedWithResult",
+    "m_supportedEogResults": [
+      "Victory"
+    ]
+  },
+  "guid": "3b95f545586244173b4839fddfb4e03c",
+  "name": "00_Padfoot_ShowVictory_SimGuidedExperienceSequence"
+}

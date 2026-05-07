@@ -1,0 +1,17 @@
+{
+  "$type": "Gryphon.Data.AspectTrigger, Assembly-CSharp",
+  "m_height": "20",
+  "m_radius": "500",
+  "m_teamAlignment": "Ally",
+  "m_acquireCaster": true,
+  "m_layerMask": "Unit",
+  "m_onEntrance": [
+    "6ecee57dedad8cf4bbd7a7f92891aa21"
+  ],
+  "m_onExit": [
+    "f9cbdfd9c0a8fd640ad1db5fe6020631"
+  ],
+  "m_resetOnCapture": true,
+  "guid": "281241256d929cd43a4cc54b801f831f",
+  "name": "ThrallLeader_TalentTotemicMastery_Healing_AspectTrigger"
+}

@@ -1,0 +1,33 @@
+{
+  "asset_file": "CAB-240f610790e11879d4673e53ad6934c6",
+  "container_paths": [
+    "96e5ad82875664f458ad7147bc2e6486"
+  ],
+  "name": "Dungeon_TooltipsSoundRegistry",
+  "object_type": "MonoBehaviour",
+  "path_id": 734324538518545333,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Dungeon_TooltipsSoundRegistry",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -6649077126522831197
+    },
+    "m_onButtonClicked": {
+      "m_bankName": "UI_Glue",
+      "m_eventName": "Play_UI_GenericClick_Small"
+    },
+    "m_onHideEvent": {
+      "m_bankName": "UI_Glue",
+      "m_eventName": "Play_UI_Dungeon_Info_Hide"
+    },
+    "m_onShowEvent": {
+      "m_bankName": "UI_Glue",
+      "m_eventName": "Play_UI_Dungeon_Info_Show"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "Schedule",
+  "m_fixedDuration": {},
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {},
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleOffsetAmount": {},
+  "m_scheduleOfferDuration": {
+    "m_days": 7
+  },
+  "m_scheduleWindowDuration": {},
+  "m_scheduleMinimumRemainingTime": {
+    "m_hours": 1
+  },
+  "m_fixedSchedule": "14b00303858334e1bb9e50fe9ebf42d5",
+  "m_recurringSchedule": "c3616863d7bb74ba8ada101f5cc7259c",
+  "guid": "a46ac3c99424f4a548d7f2fd36cfc6b7",
+  "name": "PvpSeason_002_StartTiming"
+}

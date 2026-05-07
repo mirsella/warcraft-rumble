@@ -1,0 +1,30 @@
+{
+  "asset_file": "CAB-10596abe3f0ceb1b6a2d071440dcc24a",
+  "container_paths": [
+    "530b81b714d7b9143b3e66248053fc3f"
+  ],
+  "name": "State",
+  "object_type": "MonoBehaviour",
+  "path_id": 7039741846145619802,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "State",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -299489672469837870
+    },
+    "m_isAnyState": 0,
+    "m_onEnterSequenceKey": "NextState",
+    "m_onExitSequenceKey": "",
+    "m_parentController": {
+      "m_FileID": 0,
+      "m_PathID": -9048988250788180505
+    },
+    "m_stateName": "Next State",
+    "m_transitions": []
+  }
+}

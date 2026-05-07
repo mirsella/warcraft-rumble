@@ -1,0 +1,15 @@
+{
+  "$type": "Gryphon.Data.ReactorUnit, Assembly-CSharp",
+  "m_onPlayedOverrideEvent": {
+    "m_eventName": "Play_DX_Unit_Sylvanas_Ready",
+    "m_bankName": "DX_Unit_Sylvanas"
+  },
+  "m_requireTeamAlignment": true,
+  "m_alignmentRelativeToLocalArmy": "Enemy",
+  "m_wwiseEvent": {
+    "m_eventName": "Play_DX_Unit_Sylvanas_Ready",
+    "m_bankName": "DX_Unit_Sylvanas"
+  },
+  "guid": "2e580528066f2d741b3d7c930afe5be2",
+  "name": "SylvanasLeader_ReadyReactorUnit_Enemy"
+}

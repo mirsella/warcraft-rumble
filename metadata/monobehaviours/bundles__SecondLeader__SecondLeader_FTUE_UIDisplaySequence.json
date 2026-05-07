@@ -1,0 +1,111 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "7af689ae64f28e6499a65c4b9fe02f30"
+  ],
+  "name": "SecondLeader_FTUE_UIDisplaySequence",
+  "object_type": "MonoBehaviour",
+  "path_id": -8083617151058673267,
+  "typetree": {
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "SecondLeader_FTUE_UIDisplaySequence",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -5245919444507963373
+    },
+    "m_autoCompleteConditions": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": []
+    },
+    "m_background": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_bypassQueue": 0,
+    "m_clientProgressionTrackingModule": {
+      "<HasBeenCompleted>k__BackingField": 0,
+      "<PlayerProfileKey>k__BackingField": {
+        "assetReference": {
+          "m_FileID": 22,
+          "m_PathID": -7054530252120138945
+        },
+        "m_assetGuid": "97ff25ab2500ed746aaa8177a53b6497",
+        "m_dataType": 1,
+        "m_serializedVersion": 1
+      },
+      "<ShouldSavePartialProgress>k__BackingField": 1
+    },
+    "m_keysToMarkCompleted": [],
+    "m_localPrefKey": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_optionalModules": [
+      {
+        "rid": 0
+      }
+    ],
+    "m_trackedQueueables": [
+      {
+        "m_millisecondTimeout": 45000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 4817355983198788287
+        },
+        "m_saveBehavior": 0
+      },
+      {
+        "m_millisecondTimeout": 45000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": -549163958762457709
+        },
+        "m_saveBehavior": 1
+      }
+    ],
+    "references": {
+      "RefIds": [
+        {
+          "data": {
+            "m_errorCodesToHandle": [
+              "{'m_FileID': 0, 'm_PathID': -53057261073852373}"
+            ],
+            "m_errorCodesToIgnore": [],
+            "m_errorDisplaySequence": {
+              "m_FileID": "0",
+              "m_PathID": "-3668210855959671043"
+            },
+            "m_handleAllRpcErrors": 0,
+            "m_onAfterErrorDisplay": {
+              "m_PersistentCalls": "{'m_Calls': []}"
+            },
+            "m_onBeforeErrorDisplay": {
+              "m_PersistentCalls": "{'m_Calls': []}"
+            }
+          },
+          "rid": 0,
+          "type": {
+            "asm": "Assembly-CSharp",
+            "class": "TutorialErrorHandlerModule",
+            "ns": "Gryphon.Client.UI"
+          }
+        }
+      ],
+      "version": 2
+    }
+  }
+}

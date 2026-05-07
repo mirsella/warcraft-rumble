@@ -1,0 +1,96 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "c86e8986cce4e5f4f8c367a10f27c61e"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "1ebc794852584ea7bf5add8fab3d7b23"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "56e760d50d2e464f99d0f4bf932645be"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "68d6ae3640584dcba3ec457fda524ed2"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "d6102c4f102449b3bfe3c0299154e47b"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "cd035cc6083f4e108c0d8abbf58a27c9"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "23f99f22ff5e4122b17e506c706f233d"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "5c3ce9a45fca44f1982f49a68b6edb63"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "00ec53e1273547ec8ed76b4144850110"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "0e03b101678241839568e17fa07ea860"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "18072a73175842368117e5d4ed48c03c"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "f6679a15253c463e851be1b5b20f8f96"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "2189d70a443549b7ba0757b7ceb5fb9b"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "982bc5bf084b4ea4aa44d71a66e68247"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Ogre Magi",
+      "Gender": "Male",
+      "AudioFileName": "DX_OgreMagiA_Ready_02.wav",
+      "ObjectName": "OgreMage_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "two distinct voices - no pause in the delivery",
+      "Id": "4edbb16b59714a5092c1aca408568321"
+    },
+    {
+      "Speaker": "Ogre Magi",
+      "Gender": "Male",
+      "AudioFileName": "DX_OgreMagi_Ready_02.wav",
+      "ObjectName": "OgreMage_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "922fbf821d84481db31f30ba15a82cac"
+    },
+    {
+      "Speaker": "Ogre Magi",
+      "Gender": "Male",
+      "AudioFileName": "DX_OgreMagiA_Ready_01.wav",
+      "ObjectName": "OgreMage_ReadyReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "cfe9388723da44f6988fe973d1a640dc"
+    }
+  ],
+  "guid": "cd81f6d5cb863a54891ed034d2f28433",
+  "name": "OgreMage_Mini_VoiceOverStrings"
+}

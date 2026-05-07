@@ -1,0 +1,50 @@
+{
+  "asset_file": "CAB-aebb6f0da5c1982beb00c5af4f736739",
+  "container_paths": [
+    "3a01da8bec6f81843893d61680d1cc7e"
+  ],
+  "name": "StarPointTome_RaSequence_Popup_NewChoice",
+  "object_type": "MonoBehaviour",
+  "path_id": 7986183693176155496,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "StarPointTome_RaSequence_Popup_NewChoice",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 1705585135973706271
+    },
+    "m_sequencePairs": [
+      {
+        "m_baseReactiveAnimatorSequenceElement": {
+          "m_FileID": 0,
+          "m_PathID": -3880560715737533972
+        },
+        "m_delayInSeconds": {
+          "m_milliseconds": 0
+        }
+      },
+      {
+        "m_baseReactiveAnimatorSequenceElement": {
+          "m_FileID": 0,
+          "m_PathID": 2045864809129409161
+        },
+        "m_delayInSeconds": {
+          "m_milliseconds": 180
+        }
+      },
+      {
+        "m_baseReactiveAnimatorSequenceElement": {
+          "m_FileID": 0,
+          "m_PathID": 566466489996909778
+        },
+        "m_delayInSeconds": {
+          "m_milliseconds": 0
+        }
+      }
+    ]
+  }
+}

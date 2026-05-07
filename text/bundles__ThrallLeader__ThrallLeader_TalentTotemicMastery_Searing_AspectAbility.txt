@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "6",
+  "m_minimumAcquireHeight": "-6",
+  "m_acquireStealthed": true,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "6",
+  "m_phases": [
+    {
+      "m_phasePeriodSeconds": "1.0",
+      "m_operations": [
+        "8241d59a3ae27ec4391b3ac080192638"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_rotateTowardsTarget": false,
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "6",
+  "m_ignorePathing": true,
+  "m_animParamName": "RangedAttack",
+  "guid": "293893cd331496f42b82a7341a6a8b09",
+  "name": "ThrallLeader_TalentTotemicMastery_Searing_AspectAbility"
+}

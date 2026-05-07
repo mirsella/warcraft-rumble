@@ -1,0 +1,196 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "9648a6635c15a824b9c6be5b3f5398f9"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "c2c31efe025b4e19b88cadfe624404bf"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "8f16c96c60454ddea8a014632d860b1e"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "cb2f6f3d3fba42a398380b0084791f34"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "5cf7649c8a53458199d1a128b26b2b74"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "837b6d1dcd5c4f3cbed0a82305097667"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "aace4ee56c7e4709807db73678ef2241"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "85eef6f88a794d049160083890f168e1"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "da3a223c23624d079447a993862cee5a"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "dff272cbae044e7da89b3f9bd0c2b738"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "781f209afc154ddc834e6c5c5b1d6cd6"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "1dd528225f4948b2922776d1c910bed7"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "8e4a4a2846a24ad0aa1fc23cf19f78f4"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "2634e25147c14d2ea5bc4b03673ff383"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Jaina Proudmoore",
+      "Gender": "Female",
+      "AudioFileName": "DX_JainaProudmoore_Ready_02.wav",
+      "ObjectName": "Boss_Jaina_SeaDaughter_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "4f2f7cd84ffd42a2ae3c6db154caaf9a"
+    },
+    {
+      "Speaker": "Jaina Proudmoore",
+      "Gender": "Female",
+      "AudioFileName": "DX_JainaProudmoore_BossCaptureTower_01.wav",
+      "ObjectName": "Boss_Jaina_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Confident",
+      "Id": "6259020f2c3d4c2792cc322099e9bda1"
+    },
+    {
+      "Speaker": "Jaina Proudmoore",
+      "Gender": "Female",
+      "AudioFileName": "DX_JainaProudmoore_Intro_01.wav",
+      "ObjectName": "Boss_Jaina_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "This enemy is also a playable character, with existing VO work",
+      "Id": "6648cef6a0aa478c8644674aa1c5659e"
+    },
+    {
+      "Speaker": "Jaina Proudmoore",
+      "Gender": "Female",
+      "AudioFileName": "DX_JainaProudmoore_PlayerWin_01.wav",
+      "ObjectName": "Boss_Jaina_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "6e819be53a8048a18b84ce20de153a12"
+    },
+    {
+      "Speaker": "Jaina Proudmoore",
+      "Gender": "Female",
+      "AudioFileName": "DX_JainaProudmoore_Ready_01.wav",
+      "ObjectName": "JainaLeader_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "Like a commando getting dropped on the battlefield assessing the situation",
+      "Id": "6fb75165dd174b3e961bceecfc5d059c"
+    },
+    {
+      "Speaker": "Jaina Proudmoore",
+      "Gender": "Female",
+      "AudioFileName": "DX_JainaProudmoore_PlayerWin_01.wav",
+      "ObjectName": "Boss_Jaina_SeaDaughter_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "74ec84fec402456ea2db7242e6d01174"
+    },
+    {
+      "Speaker": "Jaina Proudmoore",
+      "Gender": "Female",
+      "AudioFileName": "DX_JainaProudmoore_Intro_01.wav",
+      "ObjectName": "Boss_Jaina_SeaDaughter_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "This enemy is also a playable character, with existing VO work",
+      "Id": "8184af6e86244340b61cb49e12441402"
+    },
+    {
+      "Speaker": "Jaina Proudmoore",
+      "Gender": "Female",
+      "AudioFileName": "DX_JainaProudmoore_BossWin_01.wav",
+      "ObjectName": "Boss_Jaina_SeaDaughter_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Snarky",
+      "Id": "82b49b3df78949aca14b11cc7001cd60"
+    },
+    {
+      "Speaker": "Jaina Proudmoore",
+      "Gender": "Female",
+      "AudioFileName": "DX_JainaProudmoore_Ready_03.wav",
+      "ObjectName": "Boss_Jaina_SeaDaughter_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "911b5595455c4149a7fd0e4a224a9b3c"
+    },
+    {
+      "Speaker": "Jaina Proudmoore",
+      "Gender": "Female",
+      "AudioFileName": "DX_JainaProudmoore_BossWin_01.wav",
+      "ObjectName": "Boss_Jaina_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Snarky",
+      "Id": "9bd688fe38de45d5a16b8659e018d76a"
+    },
+    {
+      "Speaker": "Jaina Proudmoore",
+      "Gender": "Female",
+      "AudioFileName": "DX_JainaProudmoore_BossCaptureTower_01.wav",
+      "ObjectName": "Boss_Jaina_SeaDaughter_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Confident",
+      "Id": "9dce0599ea1844cb8ffda6d601f9607e"
+    },
+    {
+      "Speaker": "Jaina Proudmoore",
+      "Gender": "Female",
+      "AudioFileName": "DX_JainaProudmoore_Ready_03.wav",
+      "ObjectName": "Boss_Jaina_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "e0d966be7fb941349864bb4b4e5993a1"
+    },
+    {
+      "Speaker": "Jaina Proudmoore",
+      "Gender": "Female",
+      "AudioFileName": "DX_JainaProudmoore_Ready_02.wav",
+      "ObjectName": "Boss_Jaina_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "f1197a24f79b426d9a2d0d223af663fc"
+    }
+  ],
+  "guid": "c92e2b5992642bd4eb8c1b10853d07bd",
+  "name": "Jaina_Mini_VoiceOverStrings"
+}

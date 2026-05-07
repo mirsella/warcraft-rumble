@@ -1,0 +1,95 @@
+ScalingSetup
+<noninit>
+unity_FogStart
+unity_FogEnd
+unity_FogDensity
+unity_FogColor
+RenderPipeline
+UniversalPipeline
+RenderType
+Opaque
+STEREO_INSTANCING_ON
+UNITY_SINGLE_PASS_STEREO
+STEREO_MULTIVIEW_ON
+STEREO_CUBEMAP_RENDER_ON
+_GAMMA_20
+_GAMMA_20_AND_HDR_INPUT
+_ENABLE_ALPHA_OUTPUT
+Hidden/Universal Render Pipeline/Scaling Setup
+$Globals
+rMipBias,
+BlitTexture 
+SourceSize(
+#ifdef VERTEX
+#version 300 es
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+TUNITY
+ uniform
+#endif%
+SUPPORTSh
+LOCATION
+(x) layout(locat
+K= x)/
+wBINDING.
+pbinding-
+, std140)
+PScalei
+out highp vec2 vs_TEXCOORD0;
+u_xlat0;
+int int_bitfieldInsert(
+bbase, !
+Soffse
+bits) {
+amask =
+R0) <<
+`returnW
+ase) & ~U
+void main()
+c.x =  K
+0, gl_VertexID, 1 &
+0x1F), 1)
+a0.xy =
+pgl_Posi~
+2.0, 2.0) +
+Hzw =q
+FRAGMENT]
+Qpreci
+mfloat;
+ mediump sampler2D 
+SV_Targe
+_16_0;
+AMMA_20
+aZsqrt(i
+GL_EXT_shader_]
+#exten3
+ : enablev
+Rop_no
+value) {\
+s - 1; }
+a.x); a.y
+\ = do
+p(0.2989
+5, 0.587000012
+R.zwzw1
+Dmax(;
+1 * -2.03
+Fabs(d
+H)) ?!
+Uclamp$
+G2.xwi
+S? 0xF
+greaterThanEquald
+Xi21),
+A0.645
+UnityDisplayOrientationPreTransform,
+PGlobals3372034995
+vMipBias
+BlitScalex
+sTexture
+1077277653
+2731766057
+o77604
+GLSL.std.45
+vs_TEXCOORD0
+(ff&?>`
+D"84O-

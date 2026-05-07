@@ -1,0 +1,129 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "ba3c5472083f985488b33a78fc1700e2"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "3a0a044f65934faa8f97eb4ebb9893d6"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "350d48f710a3438a814a61a99daf7582"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "67445417102a48f48095c738caf5de97"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "ceebb8d5168643cbb646e64b250f531d"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "78c2dc86b1444545b4be913b957f303a"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "7c487475981b498cb4a1e711ceab5c84"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "0c0f923e5449475f8927df430f41dbd2"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "c460663c39e043e38e35fb233968a888"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "00cd6d03ee1b43a4837551fd4fd8bbe7"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "7bee5e5b9ec44e339006523d7620cfcf"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "8657cfa75cdf434db59c9ea427333909"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "00cf6c8cc40a4785be5f72b20f1e7f5f"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "d5846a1291a24db6b32c2827fab502d9"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Drake_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "003cd5a7c02343809e4c40367a2da251"
+    },
+    {
+      "ObjectName": "Drake_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "a0fe748c754c4338bcd709b7a991f615"
+    },
+    {
+      "ObjectName": "Drake_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "4cfef70bff47417ea849e68be2c4d206"
+    },
+    {
+      "ObjectName": "Drake_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "279d35f38664448e96d77aa647e58f5f"
+    },
+    {
+      "ObjectName": "Drake_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "5ceb06aec6c9450f8ff7e4f5ecec4e21"
+    },
+    {
+      "ObjectName": "Drake_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "ed07c060c36e479dab06ea34e8836d14"
+    },
+    {
+      "ObjectName": "Drake_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "9d99fa578f26490fa1d651da8c4e347f"
+    },
+    {
+      "ObjectName": "Drake_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "86d8c63b2e1b44aab1f5990c868fbb2d"
+    },
+    {
+      "ObjectName": "Drake_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "c59c0087c02f42b0bcf2d638ae4978e2"
+    }
+  ],
+  "guid": "ee780c261e9a86b4890340de3be29880",
+  "name": "Drake_Mini_MiniStrings"
+}

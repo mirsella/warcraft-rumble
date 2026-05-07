@@ -1,0 +1,207 @@
+{
+  "asset_file": "CAB-9cf97755c089fb4234e320319dd7ca5b",
+  "container_paths": [
+    "65ec72cfb08e44f6f8af7c6866c22ea8"
+  ],
+  "name": "MineCart_Godrays",
+  "object_type": "AnimatorController",
+  "path_id": -9130906562629823526,
+  "typetree": {
+    "m_AnimationClips": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 9193487667745918738
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 8132553583217900980
+      }
+    ],
+    "m_Controller": {
+      "m_DefaultValues": {
+        "data": {
+          "m_BoolValues": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "m_FloatValues": [],
+          "m_IntValues": [],
+          "m_PositionValues": [],
+          "m_QuaternionValues": [],
+          "m_ScaleValues": []
+        }
+      },
+      "m_LayerArray": [
+        {
+          "data": {
+            "(int&)m_LayerBlendingMode": 0,
+            "m_Binding": 756556552,
+            "m_BodyMask": {
+              "word0": "4294967295",
+              "word1": "4294967295",
+              "word2": "524287"
+            },
+            "m_DefaultWeight": 0.0,
+            "m_IKPass": false,
+            "m_SkeletonMask": {
+              "data": "{'m_Data': []}"
+            },
+            "m_StateMachineIndex": 0,
+            "m_StateMachineSynchronizedLayerIndex": 0,
+            "m_SyncedLayerAffectsTiming": false
+          }
+        }
+      ],
+      "m_StateMachineArray": [
+        {
+          "data": {
+            "m_AnyStateTransitionConstantArray": [],
+            "m_DefaultState": 0,
+            "m_SelectorStateConstantArray": [
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_Destination': 0, 'm_ConditionConstantArray': []}}], 'm_FullPathID': 756556552, 'm_IsEntry': True}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_Destination': 30000, 'm_ConditionConstantArray': []}}], 'm_FullPathID': 756556552, 'm_IsEntry': False}}"
+            ],
+            "m_StateConstantArray": [
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 2, 'm_EventID': 1929417870, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 1, 'm_FullPathID': 3827549039, 'm_ID': 497723815, 'm_UserID': 0, 'm_TransitionDuration': 0.25, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.75, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}, {'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 1, 'm_EventID': 1929417870, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 2, 'm_FullPathID': 4267276980, 'm_ID': 3471629608, 'm_UserID': 0, 'm_TransitionDuration': 0.25, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.75, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [-1], 'm_BlendTreeConstantArray': [], 'm_NameID': 2081823275, 'm_PathID': 1432961145, 'm_FullPathID': 1432961145, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 0, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': True, 'm_Mirror': False}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 1, 'm_EventID': 1929417870, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 2, 'm_FullPathID': 684442040, 'm_ID': 1253093986, 'm_UserID': 0, 'm_TransitionDuration': 0.25, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.0, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [0], 'm_BlendTreeConstantArray': [{'data': {'m_NodeArray': [{'data': {'m_BlendType': 0, 'm_BlendEventID': 4294967295, 'm_BlendEventYID': 4294967295, 'm_ChildIndices': [], 'm_Blend1dData': {'data': {'m_ChildThresholdArray': []}}, 'm_Blend2dData': {'data': {'m_ChildPositionArray': [], 'm_ChildMagnitudeArray': [], 'm_ChildPairVectorArray': [], 'm_ChildPairAvgMagInvArray': [], 'm_ChildNeighborListArray': []}}, 'm_BlendDirectData': {'data': {'m_ChildBlendEventIDArray': [], 'm_NormalizedBlendValues': False}}, 'm_ClipID': 1, 'm_Duration': 1.0, 'm_CycleOffset': 0.0, 'm_Mirror': False}}]}}], 'm_NameID': 3144858486, 'm_PathID': 1363683948, 'm_FullPathID': 1363683948, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 0, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': False, 'm_Mirror': False}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 2, 'm_EventID': 1929417870, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 1, 'm_FullPathID': 102943364, 'm_ID': 2905464171, 'm_UserID': 0, 'm_TransitionDuration': 0.25, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.0, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [0], 'm_BlendTreeConstantArray': [{'data': {'m_NodeArray': [{'data': {'m_BlendType': 0, 'm_BlendEventID': 4294967295, 'm_BlendEventYID': 4294967295, 'm_ChildIndices': [], 'm_Blend1dData': {'data': {'m_ChildThresholdArray': []}}, 'm_Blend2dData': {'data': {'m_ChildPositionArray': [], 'm_ChildMagnitudeArray': [], 'm_ChildPairVectorArray': [], 'm_ChildPairAvgMagInvArray': [], 'm_ChildNeighborListArray': []}}, 'm_BlendDirectData': {'data': {'m_ChildBlendEventIDArray': [], 'm_NormalizedBlendValues': False}}, 'm_ClipID': 0, 'm_Duration': 1.0, 'm_CycleOffset': 0.0, 'm_Mirror': False}}]}}], 'm_NameID': 2863229837, 'm_PathID': 1165969417, 'm_FullPathID': 1165969417, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 0, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': False, 'm_Mirror': False}}"
+            ],
+            "m_SynchronizedLayerCount": 1
+          }
+        }
+      ],
+      "m_Values": {
+        "data": {
+          "m_ValueArray": [
+            {
+              "m_ID": "1929417870",
+              "m_Index": "0",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "141251962",
+              "m_Index": "1",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "3750671240",
+              "m_Index": "2",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "869204141",
+              "m_Index": "3",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "4003495347",
+              "m_Index": "4",
+              "m_Type": "9"
+            }
+          ]
+        }
+      }
+    },
+    "m_ControllerSize": 1845,
+    "m_MultiThreadedStateMachine": true,
+    "m_Name": "MineCart_Godrays",
+    "m_StateMachineBehaviourVectorDescription": {
+      "m_StateMachineBehaviourIndices": [],
+      "m_StateMachineBehaviourRanges": []
+    },
+    "m_StateMachineBehaviours": [],
+    "m_TOS": [
+      [
+        497723815,
+        "Idle -> Fade Out"
+      ],
+      [
+        1253093986,
+        "Fade Out -> Fade In"
+      ],
+      [
+        2905464171,
+        "Fade In -> Fade Out"
+      ],
+      [
+        684442040,
+        "Base Layer.Fade Out -> Base Layer.Fade In"
+      ],
+      [
+        1363683948,
+        "Base Layer.Fade Out"
+      ],
+      [
+        2105523844,
+        "GravityWeight"
+      ],
+      [
+        1432961145,
+        "Base Layer.Idle"
+      ],
+      [
+        2863229837,
+        "Fade In"
+      ],
+      [
+        1929417870,
+        "IsActive"
+      ],
+      [
+        3750671240,
+        "Orphaned"
+      ],
+      [
+        4267276980,
+        "Base Layer.Idle -> Base Layer.Fade In"
+      ],
+      [
+        3827549039,
+        "Base Layer.Idle -> Base Layer.Fade Out"
+      ],
+      [
+        756556552,
+        "Base Layer"
+      ],
+      [
+        3471629608,
+        "Idle -> Fade In"
+      ],
+      [
+        0,
+        ""
+      ],
+      [
+        869204141,
+        "OnScreenDeploy"
+      ],
+      [
+        141251962,
+        "IsPlacing"
+      ],
+      [
+        102943364,
+        "Base Layer.Fade In -> Base Layer.Fade Out"
+      ],
+      [
+        4003495347,
+        "PlayCompleted"
+      ],
+      [
+        1165969417,
+        "Base Layer.Fade In"
+      ],
+      [
+        2081823275,
+        "Idle"
+      ],
+      [
+        3144858486,
+        "Fade Out"
+      ]
+    ]
+  }
+}

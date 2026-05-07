@@ -1,0 +1,66 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "52bdae946c30863419ca79a4d610a9e1",
+    "bfe1fdb00b458401281b62d6b7bb7ec5",
+    "504bfa6b3eca8475a93bcfb9af850aa0",
+    "cdc897413caa31d459af537d9106e7ae",
+    "5a7fca50545ee4bb5a7f5a026d89360e",
+    "1b6758dfccf8441a2a72b768d60b88bd",
+    "93f7b31dea9394b3592379f16e23bf02",
+    "a8cd1f4738b2c7d4e9971af410c10314",
+    "42cc9c7e30fd9dd4c985969706c3b09c"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "2c811b5fe3460449fab5d2d708d4a56e",
+    "24fecdf85f8314f39bc44d1e05d53a53",
+    "2435eea746077284cbe0b6751c0e7e0e",
+    "8f248a668a236ca4fadb88c93ebd6d87"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_talent": "a7562a08ec021cb4eb8367c83a3b885a",
+      "m_aspects": [
+        "c8a22ca8d5d743b4581152bec53d931f",
+        "6e1549789d8eb214f9e98f16a82fb428",
+        "41061fec3033146a39d251ca5343fac9",
+        "5db44a21235d39740b9004d430110bde"
+      ]
+    },
+    {
+      "m_talent": "2bc03d6410ea74e4cb9b6166a90e5190",
+      "m_aspects": [
+        "0d7479bc91588084899e54ccdc6a5d19",
+        "41061fec3033146a39d251ca5343fac9",
+        "5db44a21235d39740b9004d430110bde"
+      ]
+    },
+    {
+      "m_talent": "906bf0f651033fe4e89f7c4d0a80c7fe",
+      "m_aspects": [
+        "723419b39656d474188ffbccdbf1335b",
+        "23b72e7a39f6d804b9c5f1d014dcc657"
+      ],
+      "m_reactors": [
+        "748a3c55ed2685a49943de7f5de8bd71",
+        "2218dc7d18330294daa6740e3b99cfdd"
+      ]
+    },
+    {
+      "m_aspects": [
+        "41061fec3033146a39d251ca5343fac9",
+        "5db44a21235d39740b9004d430110bde"
+      ]
+    }
+  ],
+  "guid": "3956b7efe7c6e488899ff8b014d44b17",
+  "name": "Prowler_Unit"
+}

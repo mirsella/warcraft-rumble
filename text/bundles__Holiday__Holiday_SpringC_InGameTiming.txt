@@ -1,0 +1,24 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "Schedule",
+  "m_fixedDuration": {},
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {},
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleOffsetAmount": {
+    "m_days": 6
+  },
+  "m_scheduleOfferDuration": {
+    "m_days": 3
+  },
+  "m_scheduleWindowDuration": {},
+  "m_scheduleMinimumRemainingTime": {
+    "m_hours": 1
+  },
+  "m_fixedSchedule": "5be5785e55bc3874aa5ad177ec05d103",
+  "guid": "491a1a1894ba3ae45885c27baa5753e8",
+  "name": "Holiday_SpringC_InGameTiming"
+}

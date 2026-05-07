@@ -1,0 +1,96 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "f007f2ea8095a67408fbf48a0053533d"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "fd7cefb7a4404592a5d05541fe65f8bd"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "ccbe8f00202e4a06b7efb7402eddcee9"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "daa0fc3286a44cccbcaf5b7990f1febe"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "5a78cbd9fc8e43a9b028134530749358"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "bce3859880834cacb29f26c6538235db"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "96f60305f97943e3b9f528c3744ef2b0"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "086a0303710e49218a0fc47cecfc77e9"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "9dedd82f65a24874b769ef04536df675"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "39776e3b0fc641498382a1db7caa45d5"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "1ba597eac2244581a6a4ed2c24637651"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "9770cd68d9c24eaf994fa238daa01dde"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "46286d7a5b8a40d080028cbab7551ae0"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "7e7ff99601f44ae08cc7f2ccad4bf3cd"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Stonehoof Tauren",
+      "Gender": "Female",
+      "AudioFileName": "DX_StonehoofTauren_Ready_03.wav",
+      "ObjectName": "StonehoofTauren_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "22687edbf53a4e7da1b964a45d9ba0cc"
+    },
+    {
+      "Speaker": "Stonehoof Tauren",
+      "Gender": "Female",
+      "AudioFileName": "DX_StonehoofTauren_Ready_01.wav",
+      "ObjectName": "StonehoofTauren_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Atheltic/buff",
+      "Id": "3400da6941da49c5b38315432cba2d5b"
+    },
+    {
+      "Speaker": "Stonehoof Tauren",
+      "Gender": "Female",
+      "AudioFileName": "DX_StonehoofTauren_Ready_02.wav",
+      "ObjectName": "StonehoofTauren_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Exuberant. Like lifting something in the gym",
+      "Id": "5ab555c5eb3641549c34503925ec8c60"
+    }
+  ],
+  "guid": "3cafcaa702a9b9449975dc46fe7815f3",
+  "name": "StonehoofTauren_Mini_VoiceOverStrings"
+}

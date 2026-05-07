@@ -1,0 +1,255 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Ysera_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "d58d1b9070638a0499184bf07a70ec80"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "b3eff84a68174ae499c9295b086f40b4"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "52e159fe6e794c2bbf0d083cb18dc1e4"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "b12970fbfa3544b89c29acbe29518bf5"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "d392ee7aa2424efc8a5ea51b5aa1458c"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "58f6ee8a12e9405b89dd54e68835979a"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "80ef3065d32c45cf98ecadd8a0781997"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "33535b7e830e46d8a9a31af886916d7d"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "3bef98b3a8e9453a8ee9034a18fafa87"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "2274683b02584e2a9e9b9f2effc0225c"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "5bceab0bdbdd4cb29effe1cf6c9baf3d"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "23d93bca07a9468ab7df6d3cf1921d19"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "89676e9b31bd4bec8b329e37d386b784"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "742bec6d9ce24f20abfab58fb4efcf55"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "YseraLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": null,
+      "Id": "03f203e58a164f9a97a0e577ad9113d0"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream_TalentRecurringDream_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": null,
+      "Id": "06405efd77d94a648f39bac2babe2bcc"
+    },
+    {
+      "ObjectName": "YseraLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": null,
+      "Id": "083e0585e4cc4621869d77e9d2f9503a"
+    },
+    {
+      "ObjectName": "Ysera_Drake_Health_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "0964d31040604bcc9433bb28f4c45ee5"
+    },
+    {
+      "ObjectName": "YseraLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "0e511b89a8f541a6a195d16eff589461"
+    },
+    {
+      "ObjectName": "Ysera_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "1061a177fa75418d8d703e84c31b8134"
+    },
+    {
+      "ObjectName": "Ysera_Whelps_Damage_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "1d6cfe1e7d0d4cd38af6c932f687a83f"
+    },
+    {
+      "ObjectName": "YseraLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "31bf03303cc04fdcada48135ace264a0"
+    },
+    {
+      "ObjectName": "YseraLeader_Stat_Innervate_GoldBonus_UserFacingStringDataSource.data",
+      "KeyFilter": "UserFacingStringDataSource",
+      "Context": "Data",
+      "ContentCreatorComment": null,
+      "Id": "331a70a065424018be86ec26f6baca77"
+    },
+    {
+      "ObjectName": "Ysera_Whelps_DPS_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "37a19fd3dd504a3d89b50734155a0d6d"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream_TalentRecurringDream_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "41a5f08ef8844a84953f92cf20a013eb"
+    },
+    {
+      "ObjectName": "Player_Ysera_ArmyBoard.data",
+      "KeyFilter": "ArmyBoard/BoardName",
+      "Context": "The name of the army board",
+      "ContentCreatorComment": null,
+      "Id": "45c0db1125d54583b10668f4780243ee"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream_TalentRecurringDream_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "5761fd0aaa694ef299a3b724a21a5c46"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream_TalentRecurringDream_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display in areas like the Grid.",
+      "ContentCreatorComment": null,
+      "Id": "7feff96d071d41138b3e4b5a4283359b"
+    },
+    {
+      "ObjectName": "YseraLeader_Stat_Hibernate_Duration_UserFacingStringDataSource.data",
+      "KeyFilter": "UserFacingStringDataSource",
+      "Context": "Data",
+      "ContentCreatorComment": null,
+      "Id": "812835144cc2485c94fd0eeae6c329b7"
+    },
+    {
+      "ObjectName": "Ysera_Hibernate_Duration_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "952962a85a0949bab8280be04440902d"
+    },
+    {
+      "ObjectName": "Ysera_Innervate_Bonus_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "979805fe3d0d46469dcb13f1a5bd38a2"
+    },
+    {
+      "ObjectName": "Ysera_Drake_DPS_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "9a4930ccfe624554aca160635d5a7f60"
+    },
+    {
+      "ObjectName": "YseraLeader_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "9e752a8365024ac29e4b53cc25de49ac"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream_TalentRecurringDream_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": null,
+      "Id": "9ea9560b9eef4838ab97aeb28c50cd3b"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream_TalentRecurringDream_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": null,
+      "Id": "a7be13f5b865437a877a1c274b922a48"
+    },
+    {
+      "ObjectName": "Ysera_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "accc0b7aa31f456399715c7796762600"
+    },
+    {
+      "ObjectName": "YseraLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": null,
+      "Id": "c8d24642aefe4c728982e8957725054a"
+    },
+    {
+      "ObjectName": "Ysera_Whelps_Health_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "c972919e355a45cd8f0b703c9607a9dc"
+    },
+    {
+      "ObjectName": "YseraLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "e2b79658efda46489c9560725f6acd33"
+    },
+    {
+      "ObjectName": "Ysera_Drake_Damage_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "ef00dc69da974f17a09c6e5e518f59e8"
+    },
+    {
+      "ObjectName": "YseraLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display in areas like the Grid.",
+      "ContentCreatorComment": null,
+      "Id": "f858f548ee824415bf8a7519590c3234"
+    }
+  ],
+  "guid": "20908761df0bd1a43ae9ffb3bd05330f",
+  "name": "Ysera_Strings"
+}

@@ -1,0 +1,40 @@
+{
+  "$type": "Gryphon.Data.AspectTokenCounter, Assembly-CSharp",
+  "m_tokenThresholds": [
+    {
+      "m_tokenOpList": [
+        "4743f0544b1e6774a858475a77241d29"
+      ],
+      "m_tokenThreshold": 1
+    },
+    {
+      "m_tokenOpList": [
+        "bb4e11268ae852e4a8c669eae95da71b"
+      ],
+      "m_tokenThreshold": 2
+    },
+    {
+      "m_tokenOpList": [
+        "c898b52814b7ad64b8e7ff3da2277b75",
+        "eaaec324538f5f34fa13472a08e91a88"
+      ],
+      "m_tokenThreshold": 3
+    }
+  ],
+  "m_tokenChangeEvents": [
+    {
+      "m_tokenChange": 1,
+      "m_operation": "8ff963f3d69edbd4fafe6485fbbc47e5",
+      "m_onlyConsiderOperationsCastByMe": true
+    },
+    {
+      "m_tokenChange": 1,
+      "m_operation": "b2752a39e620b404da885df9eecfe81f",
+      "m_checks": [
+        "832007aaa194144f9b2aa9b5bb366424"
+      ]
+    }
+  ],
+  "guid": "c817ddfbc36859542a6d2ac750b7464d",
+  "name": "MalfurionLeader_AbilitySeedsOfProtection_Protected_AspectTokenCounter"
+}

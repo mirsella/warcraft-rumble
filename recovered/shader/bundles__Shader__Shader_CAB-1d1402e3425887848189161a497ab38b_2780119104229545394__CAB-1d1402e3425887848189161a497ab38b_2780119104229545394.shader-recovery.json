@@ -1,0 +1,73 @@
+{
+  "chunk_count": 4,
+  "chunks": [
+    {
+      "actual_compressed_size": 1129,
+      "actual_decompressed_size": 1684,
+      "chunk_index": 0,
+      "compressed_size": 1129,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 1684,
+      "offset": 0,
+      "platform": 9,
+      "platform_index": 0,
+      "platform_label": "gles3",
+      "program_parse_error": "error: unpack_from requires a buffer of at least 1944 bytes for unpacking 4 bytes at offset 1940 (actual buffer size is 1940)"
+    },
+    {
+      "actual_compressed_size": 38401,
+      "actual_decompressed_size": 1044004,
+      "chunk_index": 1,
+      "compressed_size": 38401,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 1044004,
+      "offset": 1129,
+      "platform": 9,
+      "platform_index": 0,
+      "platform_label": "gles3",
+      "program_parse_error": "error: unpack_from requires a buffer of at least 1869367080 bytes for unpacking 4 bytes at offset 1869367076 (actual buffer size is 1044260)"
+    },
+    {
+      "actual_compressed_size": 11524,
+      "actual_decompressed_size": 196160,
+      "chunk_index": 2,
+      "compressed_size": 11524,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 196160,
+      "offset": 39530,
+      "platform": 9,
+      "platform_index": 0,
+      "platform_label": "gles3",
+      "program_parse_error": "ValueError: 458752 is not a valid ShaderGpuProgramType"
+    },
+    {
+      "actual_compressed_size": 132140,
+      "actual_decompressed_size": 768016,
+      "chunk_index": 0,
+      "compressed_size": 132140,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 768016,
+      "offset": 51054,
+      "parsed_subprogram_count": 196,
+      "platform": 18,
+      "platform_index": 1,
+      "platform_label": "vulkan",
+      "program_parser_padding_bytes": 0,
+      "program_text": "recovered/shader/bundles__Shader__Shader_CAB-1d1402e3425887848189161a497ab38b_2780119104229545394__CAB-1d1402e3425887848189161a497ab38b_2780119104229545394.recovered_chunks/platform1_vulkan_chunk0000.programs.txt"
+    }
+  ],
+  "compressed_blob_size": 183194,
+  "decoded_string_count": 2197,
+  "decoded_strings": "recovered/shader/bundles__Shader__Shader_CAB-1d1402e3425887848189161a497ab38b_2780119104229545394__CAB-1d1402e3425887848189161a497ab38b_2780119104229545394.decoded-strings.txt",
+  "decompressed_total_size": 2009864,
+  "original_error": "error: unpack_from requires a buffer of at least 1688 bytes for unpacking 4 bytes at offset 1684 (actual buffer size is 1684)",
+  "program_text_chunk_count": 1,
+  "raw_omission_reason": "shader binary payload omitted from public dump",
+  "raw_omitted": true,
+  "raw_size": 199328,
+  "shader_binary_omission_reason": "raw and decompressed compiled shader binaries are intentionally omitted from the public dump",
+  "shader_binary_omitted": true,
+  "string_count": 613,
+  "strings": "recovered/shader/bundles__Shader__Shader_CAB-1d1402e3425887848189161a497ab38b_2780119104229545394__CAB-1d1402e3425887848189161a497ab38b_2780119104229545394.strings.txt",
+  "typetree": "recovered/shader/bundles__Shader__Shader_CAB-1d1402e3425887848189161a497ab38b_2780119104229545394__CAB-1d1402e3425887848189161a497ab38b_2780119104229545394.typetree.json"
+}

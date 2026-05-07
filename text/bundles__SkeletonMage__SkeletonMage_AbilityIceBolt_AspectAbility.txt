@@ -1,0 +1,27 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "7",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.6",
+      "m_operations": [
+        "33503f7f334e09a46adea32b6e874d97"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.4",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "7",
+  "m_animParamName": "AbilityIcebolt",
+  "guid": "e00be629636499a4a87e61f260af8460",
+  "name": "SkeletonMage_AbilityIceBolt_AspectAbility"
+}

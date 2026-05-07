@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.7",
+      "m_phasePeriodSeconds": "1.3",
+      "m_operations": [
+        "1d1d7f8f4aaee5a4593a8b5ae5a459e7"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.8",
+  "m_totalAbilityTime": "1.8",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityMeleeAttack",
+  "m_priority": 1,
+  "guid": "3fbb1cc1dcb5649a6b3163d80194e413",
+  "name": "StonehoofTauren_AbilityMeleeAttack_AspectAbility"
+}

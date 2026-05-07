@@ -1,0 +1,122 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "715c7f4970f751640be444da55468e29"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "1a9c7a13a0254b0eaf12d32925ba3577"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "dd28bbcb0e79444daec2bf95db97588e"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "7db75fcfcc8644f0b42a9893eab65347"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "e54f435a021d4c7495714d8339770ba8"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "78df34c30835480d93070f3e756b239f"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "7c012ffc3b8048729c56652d03fa8d9b"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "df19aab801884230b2c4f143f7f57707"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "74d1f483ee474656b04481745a296591"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "3b4c156f603d40f2ae64dca7a8dfbe31"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "632a553d691547b18cd559f19e7ef4c4"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "91bdb68f35ee4a438fee337e9aadcda7"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "7894883a3ede435bae3178cc67b228a6"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "0ac0db4a24de485eb88c8baf16a0956b"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Innervate_RecurringDream_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "1b781247f7d04009ba5cc97e412588b3"
+    },
+    {
+      "ObjectName": "Innervate_RecurringDream_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "432ec320b8bd422f8b3c6e8e11f32d33"
+    },
+    {
+      "ObjectName": "Innervate_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "6312c99f4ba74a889eea66c7bc3d9077"
+    },
+    {
+      "ObjectName": "Innervate_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "92978cb8679644e2875285995f85edb0"
+    },
+    {
+      "ObjectName": "Innervate_RecurringDream_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "a483729777ef4581bf769aee9ab63648"
+    },
+    {
+      "ObjectName": "Innervate_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "b8338ba6c804498d83d051739bf7b56b"
+    },
+    {
+      "ObjectName": "Innervate_RecurringDream_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "f767f61ee6944e20980ea18fa80f09eb"
+    },
+    {
+      "ObjectName": "Innervate_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "f931935b0cae4187bbe31404e4a45c61"
+    }
+  ],
+  "guid": "e2dd56ca32c61d44db13ad15e428bab1",
+  "name": "Strings"
+}

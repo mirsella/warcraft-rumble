@@ -1,0 +1,18 @@
+{
+  "$type": "Gryphon.Data.AspectPeriodic, Assembly-CSharp",
+  "m_periodSeconds": "0.5",
+  "m_operations": [
+    "92189365a50f62c48b9adcf335738132",
+    "00c3b80f89c7b9d479e058133af72fa0"
+  ],
+  "m_forwardSource": true,
+  "m_hasDuration": true,
+  "m_flags": "RemoveOnDeath,KeepOnMorph",
+  "m_statusEffectFlags": "Poison",
+  "m_initialDuration": "5.0",
+  "m_refreshEntireStackDuration": true,
+  "m_maxStacks": 99,
+  "m_maxStackRule": "ReplaceLowestDuration",
+  "guid": "bfcbb0566b502de4f9dccfcfac7e57f2",
+  "name": "Shared_AbilityPoisonAttack_AspectPeriodic"
+}

@@ -1,0 +1,29 @@
+{
+  "asset_file": "CAB-fde54bccfecb74993d7b0089644f6e81",
+  "container_paths": [
+    "ca622cf33242b854f85ac31cea199738"
+  ],
+  "name": "Army_UpgradePanel_SoundRegistry",
+  "object_type": "MonoBehaviour",
+  "path_id": -1157663665083823934,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Army_UpgradePanel_SoundRegistry",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 9185612702868168194
+    },
+    "m_onHideEvent": {
+      "m_bankName": "UI_Glue",
+      "m_eventName": "UI_Inventory_Unit_Tap_Menu_Close"
+    },
+    "m_onShowEvent": {
+      "m_bankName": "UI_Glue",
+      "m_eventName": "Play_UI_GRY_ArmySelectPanel_Show"
+    }
+  }
+}

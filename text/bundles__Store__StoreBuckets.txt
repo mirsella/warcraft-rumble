@@ -1,0 +1,938 @@
+{
+  "$type": "Gryphon.Data.StoreBuckets, Assembly-CSharp",
+  "m_priorityMiniBuckets": [
+    {
+      "m_devComment": "Leaders until 7, because it'll guarantee 3 families or a full suite plus a few",
+      "m_minis": [
+        "04320a384d8cbf648b5fd5eb2f061208",
+        "2dd18b5452eba554db7594cd2b7e074d",
+        "40d4a23bf629004429d702bc0f1d7cde",
+        "98cbe865dcc94074f940cd168fda1435",
+        "83b3562b80fcc684d83dfdfa188250e2",
+        "6f5550cc788df4d12aa1b4abd1224cbb",
+        "38b48cc014562a64e81f807c966dc595",
+        "5354b42f7eb3f4f40a0550fda35cdf10",
+        "61df20ddc31aff04dbc5393d831fbba5",
+        "9793ad29bc7416f4396456af39009d38",
+        "d7879bad32a57449fb1b3265bc12f821"
+      ],
+      "m_ownedCountDesired": 4
+    },
+    {
+      "m_devComment": "Guaranteed Ranged Range Splash",
+      "m_minis": [
+        "4d60f72627b7c36468f3107e40109845",
+        "f7692d689d3b17547af9fbe9afd832ff",
+        "38852e1895cd540b79b4b3d1bdd06d23",
+        "83db76e840bca4c72ba0bf4a50898770",
+        "7f41c5daef0edd340bd22484b707587d"
+      ],
+      "m_ownedCountDesired": 1
+    },
+    {
+      "m_devComment": "Tank Bucket, but you should own at least two to have options",
+      "m_minis": [
+        "a1b157c1b64d4446f987596e5cda8777",
+        "4662e633273a0d149b61d23732a5ed53",
+        "4affac52400e3493d99aabe48b34873c",
+        "37ffb76b1af1c49eca1b33dd5d36698d",
+        "003e94d581e55c64b9a32c62de5646bc",
+        "f6379dec39f4447b483eb7b6a672597e",
+        "aefd32eb6d8243047a104a9cf4f3204b",
+        "73a4c9f7c9005416eb474261a5ee1d6b"
+      ],
+      "m_ownedCountDesired": 2
+    },
+    {
+      "m_devComment": "Starting explicit leader buckets here, starting with Jaina",
+      "m_minis": [
+        "d8382e21b7209419192aa9de55d95a08",
+        "94935a651322443599aadc0ae5300e9b",
+        "ef683be6878582a46943728b337d1bd5"
+      ],
+      "m_ownedCountDesired": 1,
+      "m_permissionRequired": "676e3f21e2f484273bc3e994845bce4b"
+    },
+    {
+      "m_devComment": "Maiev - Ideal Unbound Pairings",
+      "m_minis": [
+        "5709c8989210cdd41943f35f5ffd8b6b",
+        "778362939e64ec04ab77644756c93815",
+        "8f4961fc47d4e1242abfe7a6d69331a0"
+      ],
+      "m_ownedCountDesired": 1,
+      "m_permissionRequired": "10b3f3f7b89d842e2b8a7bf78142cc02"
+    },
+    {
+      "m_devComment": "Tirion - Footmen are absolutely ideal, but any push leading with an armored tank is also great",
+      "m_minis": [
+        "a1b157c1b64d4446f987596e5cda8777",
+        "a2e0890e71d27864a91788f7d64972dd",
+        "ee3f41404e84e49938a7b61acc42d304"
+      ],
+      "m_ownedCountDesired": 1,
+      "m_permissionRequired": "f7c2f9dcbc6774d188fca94975d0cace"
+    },
+    {
+      "m_devComment": "Grom - Squad focus",
+      "m_minis": [
+        "4affac52400e3493d99aabe48b34873c",
+        "4c0efa74c3c3f6a499f7002f921b8ec3",
+        "af242a8c5fe2242dabfaab2a6e2174c2"
+      ],
+      "m_ownedCountDesired": 1,
+      "m_permissionRequired": "60f1b04a5e3e64efb8bde3334d605c19"
+    },
+    {
+      "m_devComment": "Cairne - needs support",
+      "m_minis": [
+        "83db76e840bca4c72ba0bf4a50898770",
+        "2a4aeea519031944e8816479912b7a71",
+        "37ffb76b1af1c49eca1b33dd5d36698d"
+      ],
+      "m_ownedCountDesired": 1,
+      "m_permissionRequired": "09adf59e252c5490f84fe774921e7c16"
+    },
+    {
+      "m_devComment": "Sneed - all the siege",
+      "m_minis": [
+        "3ab9188a7e18a406e92482956562a84e",
+        "a0c557d62d9b14debb29becc6d156ee8",
+        "076113c80ce43e64b918d85410683849"
+      ],
+      "m_ownedCountDesired": 1,
+      "m_permissionRequired": "1da03f3c1c7774f16b217bfd39e4cf92"
+    },
+    {
+      "m_devComment": "Hogger - cycling units",
+      "m_minis": [
+        "7b8e2425177bf46efb482030fc693d76",
+        "af242a8c5fe2242dabfaab2a6e2174c2",
+        "20772be4121664be59876a8d41ed2696"
+      ],
+      "m_ownedCountDesired": 1,
+      "m_permissionRequired": "073dd796c0a314e02b60fe693c386de0"
+    },
+    {
+      "m_devComment": "Charlga - pretty unique, but these are v good with her",
+      "m_minis": [
+        "7b8e2425177bf46efb482030fc693d76",
+        "adb619f981176e444bd759d85e80cbfc",
+        "4c0efa74c3c3f6a499f7002f921b8ec3"
+      ],
+      "m_ownedCountDesired": 1,
+      "m_permissionRequired": "b8faff164783c4098a14090eb201c1bb"
+    },
+    {
+      "m_devComment": "Murkeye - fast beasts",
+      "m_minis": [
+        "f6379dec39f4447b483eb7b6a672597e",
+        "0493ccf1342a68443a3ed4f6d69896b3",
+        "4c0efa74c3c3f6a499f7002f921b8ec3"
+      ],
+      "m_ownedCountDesired": 1,
+      "m_permissionRequired": "b8faff164783c4098a14090eb201c1bb"
+    },
+    {
+      "m_devComment": "Baron Rivendare - skeletons",
+      "m_minis": [
+        "8f4961fc47d4e1242abfe7a6d69331a0",
+        "269cab6b5161cb74ea62ae739010410e",
+        "8e4de308ad10b4b4d8774653a0243691"
+      ],
+      "m_ownedCountDesired": 1,
+      "m_permissionRequired": "f8b47b3ea0b25479aaeb4196f1a8d1e8"
+    },
+    {
+      "m_devComment": "Thalnos - 3 best pieces",
+      "m_minis": [
+        "ef683be6878582a46943728b337d1bd5",
+        "aefd32eb6d8243047a104a9cf4f3204b",
+        "3b01f7017ded1ec409460bc09346d431"
+      ],
+      "m_ownedCountDesired": 1,
+      "m_permissionRequired": "2dab7615c50e0461cbcb1caf71ffec6a"
+    },
+    {
+      "m_devComment": "Sylvanas - Protection",
+      "m_minis": [
+        "aefd32eb6d8243047a104a9cf4f3204b",
+        "4662e633273a0d149b61d23732a5ed53",
+        "8784b095b97819f42a7e7e8c388007ad"
+      ],
+      "m_ownedCountDesired": 1,
+      "m_permissionRequired": "a5cf0d836be13794e91a6337ad8506dd"
+    },
+    {
+      "m_devComment": "Rend - Fliers",
+      "m_minis": [
+        "4c0efa74c3c3f6a499f7002f921b8ec3",
+        "230300999cc564b189eeb6b3a4fc743f",
+        "a2e0890e71d27864a91788f7d64972dd"
+      ],
+      "m_ownedCountDesired": 1,
+      "m_permissionRequired": "283a20711c8984090ad80d2267c5219f"
+    },
+    {
+      "m_devComment": "Drakkisath - Elementals",
+      "m_minis": [
+        "7a13f5402e23bed4a97d17ffc9192b55",
+        "4d60f72627b7c36468f3107e40109845",
+        "f7692d689d3b17547af9fbe9afd832ff"
+      ],
+      "m_ownedCountDesired": 1,
+      "m_permissionRequired": "9d816df3adb84465a990c76343456a9d"
+    },
+    {
+      "m_devComment": "Ranged AOE",
+      "m_minis": [
+        "83db76e840bca4c72ba0bf4a50898770",
+        "38852e1895cd540b79b4b3d1bdd06d23",
+        "4530dab8a336c4d03b952fd00f11779e",
+        "f7692d689d3b17547af9fbe9afd832ff",
+        "59f90a951cf6a484fb7a25e717fdf8fd",
+        "0f4f335e20c88284eaaa0979acbceb61",
+        "4d60f72627b7c36468f3107e40109845",
+        "076113c80ce43e64b918d85410683849",
+        "7f41c5daef0edd340bd22484b707587d"
+      ],
+      "m_ownedCountDesired": 3
+    },
+    {
+      "m_devComment": "Leader Bias - Alliance",
+      "m_minis": [
+        "ef683be6878582a46943728b337d1bd5",
+        "d8382e21b7209419192aa9de55d95a08",
+        "ddd9c76766fce4940afe7512cf2d8ced",
+        "a1b157c1b64d4446f987596e5cda8777",
+        "724ebbab65fd2477db54c91707f4a6d8",
+        "003e94d581e55c64b9a32c62de5646bc",
+        "31e3de7f91bd5b24c85f9a9297a6acbf",
+        "38852e1895cd540b79b4b3d1bdd06d23",
+        "a85ce4fda55994aa6ad89b2ecdb2f554",
+        "ff6780adbb31c4546bef2b035b67eeed",
+        "778362939e64ec04ab77644756c93815"
+      ],
+      "m_ownedCountDesired": 3,
+      "m_permissionRequired": "676e3f21e2f484273bc3e994845bce4b"
+    },
+    {
+      "m_devComment": "Leader Bias - Alliance",
+      "m_minis": [
+        "ef683be6878582a46943728b337d1bd5",
+        "d8382e21b7209419192aa9de55d95a08",
+        "ddd9c76766fce4940afe7512cf2d8ced",
+        "a1b157c1b64d4446f987596e5cda8777",
+        "724ebbab65fd2477db54c91707f4a6d8",
+        "003e94d581e55c64b9a32c62de5646bc",
+        "31e3de7f91bd5b24c85f9a9297a6acbf",
+        "38852e1895cd540b79b4b3d1bdd06d23",
+        "a85ce4fda55994aa6ad89b2ecdb2f554",
+        "ff6780adbb31c4546bef2b035b67eeed",
+        "778362939e64ec04ab77644756c93815"
+      ],
+      "m_ownedCountDesired": 3,
+      "m_permissionRequired": "10b3f3f7b89d842e2b8a7bf78142cc02"
+    },
+    {
+      "m_devComment": "Leader Bias - Alliance",
+      "m_minis": [
+        "ef683be6878582a46943728b337d1bd5",
+        "d8382e21b7209419192aa9de55d95a08",
+        "ddd9c76766fce4940afe7512cf2d8ced",
+        "a1b157c1b64d4446f987596e5cda8777",
+        "724ebbab65fd2477db54c91707f4a6d8",
+        "003e94d581e55c64b9a32c62de5646bc",
+        "31e3de7f91bd5b24c85f9a9297a6acbf",
+        "38852e1895cd540b79b4b3d1bdd06d23",
+        "a85ce4fda55994aa6ad89b2ecdb2f554",
+        "ff6780adbb31c4546bef2b035b67eeed",
+        "778362939e64ec04ab77644756c93815"
+      ],
+      "m_ownedCountDesired": 3,
+      "m_permissionRequired": "f7c2f9dcbc6774d188fca94975d0cace"
+    },
+    {
+      "m_devComment": "Leader Bias - Beast",
+      "m_minis": [
+        "af242a8c5fe2242dabfaab2a6e2174c2",
+        "9085cfafc6ced4d97b590458dc179c62",
+        "4c0efa74c3c3f6a499f7002f921b8ec3",
+        "7b8e2425177bf46efb482030fc693d76",
+        "94935a651322443599aadc0ae5300e9b",
+        "f6379dec39f4447b483eb7b6a672597e",
+        "adb619f981176e444bd759d85e80cbfc",
+        "0493ccf1342a68443a3ed4f6d69896b3",
+        "7a069e4063a9d574688dc0afe06e5b85",
+        "20772be4121664be59876a8d41ed2696",
+        "7f41c5daef0edd340bd22484b707587d"
+      ],
+      "m_ownedCountDesired": 3,
+      "m_permissionRequired": "b8faff164783c4098a14090eb201c1bb"
+    },
+    {
+      "m_devComment": "Leader Bias - Beast",
+      "m_minis": [
+        "af242a8c5fe2242dabfaab2a6e2174c2",
+        "9085cfafc6ced4d97b590458dc179c62",
+        "4c0efa74c3c3f6a499f7002f921b8ec3",
+        "7b8e2425177bf46efb482030fc693d76",
+        "94935a651322443599aadc0ae5300e9b",
+        "f6379dec39f4447b483eb7b6a672597e",
+        "adb619f981176e444bd759d85e80cbfc",
+        "0493ccf1342a68443a3ed4f6d69896b3",
+        "7a069e4063a9d574688dc0afe06e5b85",
+        "20772be4121664be59876a8d41ed2696",
+        "7f41c5daef0edd340bd22484b707587d"
+      ],
+      "m_ownedCountDesired": 3,
+      "m_permissionRequired": "073dd796c0a314e02b60fe693c386de0"
+    },
+    {
+      "m_devComment": "Leader Bias - Beast",
+      "m_minis": [
+        "af242a8c5fe2242dabfaab2a6e2174c2",
+        "9085cfafc6ced4d97b590458dc179c62",
+        "4c0efa74c3c3f6a499f7002f921b8ec3",
+        "7b8e2425177bf46efb482030fc693d76",
+        "37ffb76b1af1c49eca1b33dd5d36698d",
+        "f6379dec39f4447b483eb7b6a672597e",
+        "adb619f981176e444bd759d85e80cbfc",
+        "0493ccf1342a68443a3ed4f6d69896b3",
+        "7a069e4063a9d574688dc0afe06e5b85",
+        "20772be4121664be59876a8d41ed2696",
+        "7f41c5daef0edd340bd22484b707587d"
+      ],
+      "m_ownedCountDesired": 3,
+      "m_permissionRequired": "0441cacc3df84c2479eb798570703367"
+    },
+    {
+      "m_devComment": "Leader Bias - Blackrock",
+      "m_minis": [
+        "dd2745483ee0845cb88f7827619c7cca",
+        "5709c8989210cdd41943f35f5ffd8b6b",
+        "f7692d689d3b17547af9fbe9afd832ff",
+        "d6df87a31e7c2ae44aafe5d70fda7322",
+        "73a4c9f7c9005416eb474261a5ee1d6b",
+        "7a13f5402e23bed4a97d17ffc9192b55",
+        "4530dab8a336c4d03b952fd00f11779e",
+        "7e7f019717956fb4dbd6d0c7ce396576",
+        "ee3f41404e84e49938a7b61acc42d304",
+        "4d60f72627b7c36468f3107e40109845",
+        "6472f189d306c424ea0ac46f1489afa1",
+        "230300999cc564b189eeb6b3a4fc743f"
+      ],
+      "m_ownedCountDesired": 3,
+      "m_permissionRequired": "9d816df3adb84465a990c76343456a9d"
+    },
+    {
+      "m_devComment": "Leader Bias - Blackrock",
+      "m_minis": [
+        "dd2745483ee0845cb88f7827619c7cca",
+        "5709c8989210cdd41943f35f5ffd8b6b",
+        "f7692d689d3b17547af9fbe9afd832ff",
+        "d6df87a31e7c2ae44aafe5d70fda7322",
+        "73a4c9f7c9005416eb474261a5ee1d6b",
+        "7a13f5402e23bed4a97d17ffc9192b55",
+        "4530dab8a336c4d03b952fd00f11779e",
+        "7e7f019717956fb4dbd6d0c7ce396576",
+        "ee3f41404e84e49938a7b61acc42d304",
+        "4d60f72627b7c36468f3107e40109845",
+        "6472f189d306c424ea0ac46f1489afa1",
+        "230300999cc564b189eeb6b3a4fc743f"
+      ],
+      "m_ownedCountDesired": 3,
+      "m_permissionRequired": "283a20711c8984090ad80d2267c5219f"
+    },
+    {
+      "m_devComment": "Leader Bias - Horde",
+      "m_minis": [
+        "59f90a951cf6a484fb7a25e717fdf8fd",
+        "8c2726f49cdf50843a71cd842e1abe96",
+        "e63c9fb8027924c40a4dc3ea251ae368",
+        "010159552421635498f7b2a538788b09",
+        "3ab9188a7e18a406e92482956562a84e",
+        "83db76e840bca4c72ba0bf4a50898770",
+        "2a4aeea519031944e8816479912b7a71",
+        "37ffb76b1af1c49eca1b33dd5d36698d",
+        "4affac52400e3493d99aabe48b34873c",
+        "a0c557d62d9b14debb29becc6d156ee8"
+      ],
+      "m_ownedCountDesired": 3,
+      "m_permissionRequired": "09adf59e252c5490f84fe774921e7c16"
+    },
+    {
+      "m_devComment": "Leader Bias - Horde",
+      "m_minis": [
+        "59f90a951cf6a484fb7a25e717fdf8fd",
+        "8c2726f49cdf50843a71cd842e1abe96",
+        "e63c9fb8027924c40a4dc3ea251ae368",
+        "010159552421635498f7b2a538788b09",
+        "3ab9188a7e18a406e92482956562a84e",
+        "83db76e840bca4c72ba0bf4a50898770",
+        "2a4aeea519031944e8816479912b7a71",
+        "37ffb76b1af1c49eca1b33dd5d36698d",
+        "4affac52400e3493d99aabe48b34873c",
+        "a0c557d62d9b14debb29becc6d156ee8"
+      ],
+      "m_ownedCountDesired": 3,
+      "m_permissionRequired": "60f1b04a5e3e64efb8bde3334d605c19"
+    },
+    {
+      "m_devComment": "Leader Bias - Horde",
+      "m_minis": [
+        "59f90a951cf6a484fb7a25e717fdf8fd",
+        "8c2726f49cdf50843a71cd842e1abe96",
+        "e63c9fb8027924c40a4dc3ea251ae368",
+        "010159552421635498f7b2a538788b09",
+        "3ab9188a7e18a406e92482956562a84e",
+        "83db76e840bca4c72ba0bf4a50898770",
+        "2a4aeea519031944e8816479912b7a71",
+        "37ffb76b1af1c49eca1b33dd5d36698d",
+        "4affac52400e3493d99aabe48b34873c",
+        "a0c557d62d9b14debb29becc6d156ee8"
+      ],
+      "m_ownedCountDesired": 3,
+      "m_permissionRequired": "1da03f3c1c7774f16b217bfd39e4cf92"
+    },
+    {
+      "m_devComment": "Leader Bias - Undead",
+      "m_minis": [
+        "4662e633273a0d149b61d23732a5ed53",
+        "8784b095b97819f42a7e7e8c388007ad",
+        "3b01f7017ded1ec409460bc09346d431",
+        "a2e0890e71d27864a91788f7d64972dd",
+        "aefd32eb6d8243047a104a9cf4f3204b",
+        "076113c80ce43e64b918d85410683849",
+        "8e4de308ad10b4b4d8774653a0243691",
+        "0f4f335e20c88284eaaa0979acbceb61",
+        "8f4961fc47d4e1242abfe7a6d69331a0",
+        "269cab6b5161cb74ea62ae739010410e"
+      ],
+      "m_ownedCountDesired": 3,
+      "m_permissionRequired": "2dab7615c50e0461cbcb1caf71ffec6a"
+    },
+    {
+      "m_devComment": "Leader Bias - Undead",
+      "m_minis": [
+        "4662e633273a0d149b61d23732a5ed53",
+        "8784b095b97819f42a7e7e8c388007ad",
+        "3b01f7017ded1ec409460bc09346d431",
+        "a2e0890e71d27864a91788f7d64972dd",
+        "aefd32eb6d8243047a104a9cf4f3204b",
+        "076113c80ce43e64b918d85410683849",
+        "8e4de308ad10b4b4d8774653a0243691",
+        "0f4f335e20c88284eaaa0979acbceb61",
+        "8f4961fc47d4e1242abfe7a6d69331a0",
+        "269cab6b5161cb74ea62ae739010410e"
+      ],
+      "m_ownedCountDesired": 3,
+      "m_permissionRequired": "f8b47b3ea0b25479aaeb4196f1a8d1e8"
+    },
+    {
+      "m_devComment": "Leader Bias - Undead",
+      "m_minis": [
+        "4662e633273a0d149b61d23732a5ed53",
+        "8784b095b97819f42a7e7e8c388007ad",
+        "3b01f7017ded1ec409460bc09346d431",
+        "a2e0890e71d27864a91788f7d64972dd",
+        "aefd32eb6d8243047a104a9cf4f3204b",
+        "076113c80ce43e64b918d85410683849",
+        "8e4de308ad10b4b4d8774653a0243691",
+        "0f4f335e20c88284eaaa0979acbceb61",
+        "8f4961fc47d4e1242abfe7a6d69331a0",
+        "269cab6b5161cb74ea62ae739010410e"
+      ],
+      "m_ownedCountDesired": 3,
+      "m_permissionRequired": "a5cf0d836be13794e91a6337ad8506dd"
+    },
+    {
+      "m_devComment": "Squads will be picked naturally, but guarantee at least 2",
+      "m_minis": [
+        "af242a8c5fe2242dabfaab2a6e2174c2",
+        "0493ccf1342a68443a3ed4f6d69896b3",
+        "20772be4121664be59876a8d41ed2696",
+        "7a069e4063a9d574688dc0afe06e5b85",
+        "a1b157c1b64d4446f987596e5cda8777",
+        "8f4961fc47d4e1242abfe7a6d69331a0",
+        "4c0efa74c3c3f6a499f7002f921b8ec3",
+        "269cab6b5161cb74ea62ae739010410e",
+        "7b8e2425177bf46efb482030fc693d76",
+        "dd2745483ee0845cb88f7827619c7cca"
+      ],
+      "m_ownedCountDesired": 2
+    },
+    {
+      "m_devComment": "Cycle unit bucket ",
+      "m_minis": [
+        "af242a8c5fe2242dabfaab2a6e2174c2",
+        "7b8e2425177bf46efb482030fc693d76",
+        "20772be4121664be59876a8d41ed2696",
+        "ddd9c76766fce4940afe7512cf2d8ced",
+        "269cab6b5161cb74ea62ae739010410e",
+        "aefd32eb6d8243047a104a9cf4f3204b",
+        "59f90a951cf6a484fb7a25e717fdf8fd",
+        "3ab9188a7e18a406e92482956562a84e"
+      ],
+      "m_ownedCountDesired": 2
+    },
+    {
+      "m_devComment": "Unbound, 2 to force their exposure and consideration, at 1 they can be forgotten",
+      "m_minis": [
+        "269cab6b5161cb74ea62ae739010410e",
+        "8f4961fc47d4e1242abfe7a6d69331a0",
+        "d6df87a31e7c2ae44aafe5d70fda7322",
+        "adb619f981176e444bd759d85e80cbfc",
+        "778362939e64ec04ab77644756c93815",
+        "230300999cc564b189eeb6b3a4fc743f",
+        "5709c8989210cdd41943f35f5ffd8b6b"
+      ],
+      "m_ownedCountDesired": 2
+    },
+    {
+      "m_devComment": "Guarantee 2 flying units (in addition to Gryphon Rider)",
+      "m_minis": [
+        "4c0efa74c3c3f6a499f7002f921b8ec3",
+        "20772be4121664be59876a8d41ed2696",
+        "59f90a951cf6a484fb7a25e717fdf8fd",
+        "f7692d689d3b17547af9fbe9afd832ff",
+        "a2e0890e71d27864a91788f7d64972dd",
+        "230300999cc564b189eeb6b3a4fc743f",
+        "7f41c5daef0edd340bd22484b707587d"
+      ],
+      "m_ownedCountDesired": 2
+    },
+    {
+      "m_devComment": "Guaranteed Seige",
+      "m_minis": [
+        "3ab9188a7e18a406e92482956562a84e",
+        "076113c80ce43e64b918d85410683849",
+        "a0c557d62d9b14debb29becc6d156ee8",
+        "d6df87a31e7c2ae44aafe5d70fda7322",
+        "ee3f41404e84e49938a7b61acc42d304",
+        "a2e0890e71d27864a91788f7d64972dd"
+      ],
+      "m_ownedCountDesired": 1
+    },
+    {
+      "m_devComment": "Second Spell",
+      "m_minis": [
+        "d8382e21b7209419192aa9de55d95a08",
+        "31e3de7f91bd5b24c85f9a9297a6acbf",
+        "7e7f019717956fb4dbd6d0c7ce396576",
+        "94935a651322443599aadc0ae5300e9b",
+        "010159552421635498f7b2a538788b09",
+        "6472f189d306c424ea0ac46f1489afa1",
+        "ef683be6878582a46943728b337d1bd5",
+        "3b01f7017ded1ec409460bc09346d431"
+      ],
+      "m_ownedCountDesired": 2
+    },
+    {
+      "m_devComment": "Own at least 1 Niche tank",
+      "m_minis": [
+        "ee3f41404e84e49938a7b61acc42d304",
+        "dd2745483ee0845cb88f7827619c7cca",
+        "a2e0890e71d27864a91788f7d64972dd",
+        "adb619f981176e444bd759d85e80cbfc",
+        "d6df87a31e7c2ae44aafe5d70fda7322"
+      ],
+      "m_ownedCountDesired": 1
+    },
+    {
+      "m_devComment": "Guarantee Alliance Leader",
+      "m_minis": [
+        "04320a384d8cbf648b5fd5eb2f061208",
+        "2dd18b5452eba554db7594cd2b7e074d",
+        "6e131d81c46039f4fae131f37fd5cb00"
+      ],
+      "m_ownedCountDesired": 1
+    },
+    {
+      "m_devComment": "Guarantee Horde Leader",
+      "m_minis": [
+        "83b3562b80fcc684d83dfdfa188250e2",
+        "98cbe865dcc94074f940cd168fda1435",
+        "40d4a23bf629004429d702bc0f1d7cde"
+      ],
+      "m_ownedCountDesired": 1
+    },
+    {
+      "m_devComment": "Guarantee Beast Leader",
+      "m_minis": [
+        "cd2137bffb5084548a4b1a81f47c725f",
+        "6f5550cc788df4d12aa1b4abd1224cbb",
+        "38b48cc014562a64e81f807c966dc595"
+      ],
+      "m_ownedCountDesired": 1
+    },
+    {
+      "m_devComment": "Guarantee Undead Leader",
+      "m_minis": [
+        "61df20ddc31aff04dbc5393d831fbba5",
+        "9793ad29bc7416f4396456af39009d38",
+        "f6cdbc808a5205645af6155741a1cf12"
+      ],
+      "m_ownedCountDesired": 1
+    },
+    {
+      "m_devComment": "Guarantee Blackrock Leader",
+      "m_minis": [
+        "5354b42f7eb3f4f40a0550fda35cdf10",
+        "d7879bad32a57449fb1b3265bc12f821"
+      ],
+      "m_ownedCountDesired": 1
+    },
+    {
+      "m_devComment": "Continually offer some utility",
+      "m_minis": [
+        "010159552421635498f7b2a538788b09",
+        "31e3de7f91bd5b24c85f9a9297a6acbf",
+        "6472f189d306c424ea0ac46f1489afa1",
+        "2a4aeea519031944e8816479912b7a71",
+        "8784b095b97819f42a7e7e8c388007ad",
+        "5709c8989210cdd41943f35f5ffd8b6b",
+        "3b01f7017ded1ec409460bc09346d431",
+        "83db76e840bca4c72ba0bf4a50898770"
+      ],
+      "m_ownedCountDesired": 3
+    },
+    {
+      "m_devComment": "2 Single Target Ranged",
+      "m_minis": [
+        "7a13f5402e23bed4a97d17ffc9192b55",
+        "8e4de308ad10b4b4d8774653a0243691",
+        "2a4aeea519031944e8816479912b7a71",
+        "a85ce4fda55994aa6ad89b2ecdb2f554",
+        "8f4961fc47d4e1242abfe7a6d69331a0",
+        "7b8e2425177bf46efb482030fc693d76"
+      ],
+      "m_ownedCountDesired": 2
+    },
+    {
+      "m_devComment": "At least 2 Undead Troops",
+      "m_minis": [
+        "a2e0890e71d27864a91788f7d64972dd",
+        "4662e633273a0d149b61d23732a5ed53",
+        "076113c80ce43e64b918d85410683849",
+        "aefd32eb6d8243047a104a9cf4f3204b",
+        "8e4de308ad10b4b4d8774653a0243691",
+        "269cab6b5161cb74ea62ae739010410e",
+        "0f4f335e20c88284eaaa0979acbceb61"
+      ],
+      "m_ownedCountDesired": 2
+    },
+    {
+      "m_devComment": "At least 2 Blackrock Troops",
+      "m_minis": [
+        "d6df87a31e7c2ae44aafe5d70fda7322",
+        "73a4c9f7c9005416eb474261a5ee1d6b",
+        "4530dab8a336c4d03b952fd00f11779e",
+        "f7692d689d3b17547af9fbe9afd832ff",
+        "4d60f72627b7c36468f3107e40109845",
+        "dd2745483ee0845cb88f7827619c7cca",
+        "ee3f41404e84e49938a7b61acc42d304",
+        "7a13f5402e23bed4a97d17ffc9192b55"
+      ],
+      "m_ownedCountDesired": 2
+    },
+    {
+      "m_devComment": "Enter final collection stage - Horde",
+      "m_minis": [
+        "a0c557d62d9b14debb29becc6d156ee8",
+        "e63c9fb8027924c40a4dc3ea251ae368",
+        "59f90a951cf6a484fb7a25e717fdf8fd",
+        "3ab9188a7e18a406e92482956562a84e",
+        "37ffb76b1af1c49eca1b33dd5d36698d",
+        "4affac52400e3493d99aabe48b34873c",
+        "2a4aeea519031944e8816479912b7a71",
+        "83db76e840bca4c72ba0bf4a50898770",
+        "8c2726f49cdf50843a71cd842e1abe96",
+        "010159552421635498f7b2a538788b09"
+      ],
+      "m_ownedCountDesired": 3
+    },
+    {
+      "m_devComment": "Alliance",
+      "m_minis": [
+        "724ebbab65fd2477db54c91707f4a6d8",
+        "ddd9c76766fce4940afe7512cf2d8ced",
+        "38852e1895cd540b79b4b3d1bdd06d23",
+        "a85ce4fda55994aa6ad89b2ecdb2f554",
+        "a1b157c1b64d4446f987596e5cda8777",
+        "003e94d581e55c64b9a32c62de5646bc",
+        "d8382e21b7209419192aa9de55d95a08",
+        "31e3de7f91bd5b24c85f9a9297a6acbf",
+        "ef683be6878582a46943728b337d1bd5",
+        "ff6780adbb31c4546bef2b035b67eeed"
+      ],
+      "m_ownedCountDesired": 3
+    },
+    {
+      "m_devComment": "Beast",
+      "m_minis": [
+        "9085cfafc6ced4d97b590458dc179c62",
+        "af242a8c5fe2242dabfaab2a6e2174c2",
+        "20772be4121664be59876a8d41ed2696",
+        "f6379dec39f4447b483eb7b6a672597e",
+        "7b8e2425177bf46efb482030fc693d76",
+        "4c0efa74c3c3f6a499f7002f921b8ec3",
+        "adb619f981176e444bd759d85e80cbfc",
+        "7a069e4063a9d574688dc0afe06e5b85",
+        "0493ccf1342a68443a3ed4f6d69896b3",
+        "94935a651322443599aadc0ae5300e9b",
+        "778362939e64ec04ab77644756c93815",
+        "7f41c5daef0edd340bd22484b707587d"
+      ],
+      "m_ownedCountDesired": 3
+    },
+    {
+      "m_devComment": "Undead",
+      "m_minis": [
+        "a2e0890e71d27864a91788f7d64972dd",
+        "4662e633273a0d149b61d23732a5ed53",
+        "076113c80ce43e64b918d85410683849",
+        "aefd32eb6d8243047a104a9cf4f3204b",
+        "8e4de308ad10b4b4d8774653a0243691",
+        "8784b095b97819f42a7e7e8c388007ad",
+        "269cab6b5161cb74ea62ae739010410e",
+        "0f4f335e20c88284eaaa0979acbceb61",
+        "3b01f7017ded1ec409460bc09346d431",
+        "8f4961fc47d4e1242abfe7a6d69331a0"
+      ],
+      "m_ownedCountDesired": 3
+    },
+    {
+      "m_devComment": "Blackrock",
+      "m_minis": [
+        "d6df87a31e7c2ae44aafe5d70fda7322",
+        "73a4c9f7c9005416eb474261a5ee1d6b",
+        "4530dab8a336c4d03b952fd00f11779e",
+        "f7692d689d3b17547af9fbe9afd832ff",
+        "4d60f72627b7c36468f3107e40109845",
+        "dd2745483ee0845cb88f7827619c7cca",
+        "ee3f41404e84e49938a7b61acc42d304",
+        "6472f189d306c424ea0ac46f1489afa1",
+        "7e7f019717956fb4dbd6d0c7ce396576",
+        "6472f189d306c424ea0ac46f1489afa1",
+        "7a13f5402e23bed4a97d17ffc9192b55",
+        "5709c8989210cdd41943f35f5ffd8b6b"
+      ],
+      "m_ownedCountDesired": 3
+    },
+    {
+      "m_devComment": "And now wheel on Blackrock",
+      "m_minis": [
+        "d6df87a31e7c2ae44aafe5d70fda7322",
+        "73a4c9f7c9005416eb474261a5ee1d6b",
+        "4530dab8a336c4d03b952fd00f11779e",
+        "f7692d689d3b17547af9fbe9afd832ff",
+        "4d60f72627b7c36468f3107e40109845",
+        "dd2745483ee0845cb88f7827619c7cca",
+        "ee3f41404e84e49938a7b61acc42d304",
+        "230300999cc564b189eeb6b3a4fc743f",
+        "7e7f019717956fb4dbd6d0c7ce396576",
+        "6472f189d306c424ea0ac46f1489afa1",
+        "7a13f5402e23bed4a97d17ffc9192b55",
+        "5709c8989210cdd41943f35f5ffd8b6b"
+      ],
+      "m_ownedCountDesired": 4
+    },
+    {
+      "m_devComment": "Undead",
+      "m_minis": [
+        "a2e0890e71d27864a91788f7d64972dd",
+        "4662e633273a0d149b61d23732a5ed53",
+        "076113c80ce43e64b918d85410683849",
+        "aefd32eb6d8243047a104a9cf4f3204b",
+        "8e4de308ad10b4b4d8774653a0243691",
+        "269cab6b5161cb74ea62ae739010410e",
+        "8f4961fc47d4e1242abfe7a6d69331a0",
+        "0f4f335e20c88284eaaa0979acbceb61",
+        "3b01f7017ded1ec409460bc09346d431",
+        "8784b095b97819f42a7e7e8c388007ad"
+      ],
+      "m_ownedCountDesired": 4
+    },
+    {
+      "m_devComment": "Beast",
+      "m_minis": [
+        "9085cfafc6ced4d97b590458dc179c62",
+        "af242a8c5fe2242dabfaab2a6e2174c2",
+        "20772be4121664be59876a8d41ed2696",
+        "f6379dec39f4447b483eb7b6a672597e",
+        "7b8e2425177bf46efb482030fc693d76",
+        "4c0efa74c3c3f6a499f7002f921b8ec3",
+        "adb619f981176e444bd759d85e80cbfc",
+        "7a069e4063a9d574688dc0afe06e5b85",
+        "0493ccf1342a68443a3ed4f6d69896b3",
+        "94935a651322443599aadc0ae5300e9b",
+        "778362939e64ec04ab77644756c93815",
+        "7f41c5daef0edd340bd22484b707587d"
+      ],
+      "m_ownedCountDesired": 4
+    },
+    {
+      "m_devComment": "Alliance",
+      "m_minis": [
+        "724ebbab65fd2477db54c91707f4a6d8",
+        "ddd9c76766fce4940afe7512cf2d8ced",
+        "38852e1895cd540b79b4b3d1bdd06d23",
+        "a85ce4fda55994aa6ad89b2ecdb2f554",
+        "a1b157c1b64d4446f987596e5cda8777",
+        "003e94d581e55c64b9a32c62de5646bc",
+        "d8382e21b7209419192aa9de55d95a08",
+        "31e3de7f91bd5b24c85f9a9297a6acbf",
+        "ef683be6878582a46943728b337d1bd5",
+        "ff6780adbb31c4546bef2b035b67eeed"
+      ],
+      "m_ownedCountDesired": 4
+    },
+    {
+      "m_devComment": "Horde",
+      "m_minis": [
+        "a0c557d62d9b14debb29becc6d156ee8",
+        "e63c9fb8027924c40a4dc3ea251ae368",
+        "59f90a951cf6a484fb7a25e717fdf8fd",
+        "3ab9188a7e18a406e92482956562a84e",
+        "37ffb76b1af1c49eca1b33dd5d36698d",
+        "4affac52400e3493d99aabe48b34873c",
+        "2a4aeea519031944e8816479912b7a71",
+        "83db76e840bca4c72ba0bf4a50898770",
+        "8c2726f49cdf50843a71cd842e1abe96",
+        "010159552421635498f7b2a538788b09"
+      ],
+      "m_ownedCountDesired": 4
+    },
+    {
+      "m_devComment": "7 Leaders before wheel",
+      "m_minis": [
+        "9793ad29bc7416f4396456af39009d38",
+        "61df20ddc31aff04dbc5393d831fbba5",
+        "83b3562b80fcc684d83dfdfa188250e2",
+        "cd2137bffb5084548a4b1a81f47c725f",
+        "d7879bad32a57449fb1b3265bc12f821",
+        "40d4a23bf629004429d702bc0f1d7cde",
+        "6f5550cc788df4d12aa1b4abd1224cbb",
+        "04320a384d8cbf648b5fd5eb2f061208",
+        "6e131d81c46039f4fae131f37fd5cb00",
+        "38b48cc014562a64e81f807c966dc595",
+        "5354b42f7eb3f4f40a0550fda35cdf10",
+        "98cbe865dcc94074f940cd168fda1435",
+        "2dd18b5452eba554db7594cd2b7e074d",
+        "f6cdbc808a5205645af6155741a1cf12"
+      ],
+      "m_ownedCountDesired": 7
+    },
+    {
+      "m_devComment": "Final Wheel on Horde",
+      "m_minis": [
+        "a0c557d62d9b14debb29becc6d156ee8",
+        "e63c9fb8027924c40a4dc3ea251ae368",
+        "59f90a951cf6a484fb7a25e717fdf8fd",
+        "3ab9188a7e18a406e92482956562a84e",
+        "37ffb76b1af1c49eca1b33dd5d36698d",
+        "4affac52400e3493d99aabe48b34873c",
+        "2a4aeea519031944e8816479912b7a71",
+        "83db76e840bca4c72ba0bf4a50898770",
+        "8c2726f49cdf50843a71cd842e1abe96",
+        "010159552421635498f7b2a538788b09"
+      ],
+      "m_ownedCountDesired": 5
+    },
+    {
+      "m_devComment": "Alliance",
+      "m_minis": [
+        "724ebbab65fd2477db54c91707f4a6d8",
+        "ddd9c76766fce4940afe7512cf2d8ced",
+        "38852e1895cd540b79b4b3d1bdd06d23",
+        "a85ce4fda55994aa6ad89b2ecdb2f554",
+        "a1b157c1b64d4446f987596e5cda8777",
+        "003e94d581e55c64b9a32c62de5646bc",
+        "d8382e21b7209419192aa9de55d95a08",
+        "31e3de7f91bd5b24c85f9a9297a6acbf",
+        "ef683be6878582a46943728b337d1bd5",
+        "ff6780adbb31c4546bef2b035b67eeed"
+      ],
+      "m_ownedCountDesired": 5
+    },
+    {
+      "m_devComment": "Beast",
+      "m_minis": [
+        "9085cfafc6ced4d97b590458dc179c62",
+        "af242a8c5fe2242dabfaab2a6e2174c2",
+        "20772be4121664be59876a8d41ed2696",
+        "f6379dec39f4447b483eb7b6a672597e",
+        "7b8e2425177bf46efb482030fc693d76",
+        "4c0efa74c3c3f6a499f7002f921b8ec3",
+        "adb619f981176e444bd759d85e80cbfc",
+        "7a069e4063a9d574688dc0afe06e5b85",
+        "0493ccf1342a68443a3ed4f6d69896b3",
+        "94935a651322443599aadc0ae5300e9b",
+        "778362939e64ec04ab77644756c93815",
+        "7f41c5daef0edd340bd22484b707587d"
+      ],
+      "m_ownedCountDesired": 5
+    },
+    {
+      "m_devComment": "Undead",
+      "m_minis": [
+        "a2e0890e71d27864a91788f7d64972dd",
+        "4662e633273a0d149b61d23732a5ed53",
+        "076113c80ce43e64b918d85410683849",
+        "aefd32eb6d8243047a104a9cf4f3204b",
+        "8e4de308ad10b4b4d8774653a0243691",
+        "8784b095b97819f42a7e7e8c388007ad",
+        "269cab6b5161cb74ea62ae739010410e",
+        "0f4f335e20c88284eaaa0979acbceb61",
+        "3b01f7017ded1ec409460bc09346d431",
+        "8f4961fc47d4e1242abfe7a6d69331a0"
+      ],
+      "m_ownedCountDesired": 5
+    },
+    {
+      "m_devComment": "Blackrock",
+      "m_minis": [
+        "d6df87a31e7c2ae44aafe5d70fda7322",
+        "73a4c9f7c9005416eb474261a5ee1d6b",
+        "4530dab8a336c4d03b952fd00f11779e",
+        "f7692d689d3b17547af9fbe9afd832ff",
+        "4d60f72627b7c36468f3107e40109845",
+        "dd2745483ee0845cb88f7827619c7cca",
+        "ee3f41404e84e49938a7b61acc42d304",
+        "6472f189d306c424ea0ac46f1489afa1",
+        "7e7f019717956fb4dbd6d0c7ce396576",
+        "6472f189d306c424ea0ac46f1489afa1",
+        "7a13f5402e23bed4a97d17ffc9192b55",
+        "5709c8989210cdd41943f35f5ffd8b6b"
+      ],
+      "m_ownedCountDesired": 5
+    },
+    {
+      "m_devComment": "And in case you missed it, a bunch of cycle options",
+      "m_minis": [
+        "7b8e2425177bf46efb482030fc693d76",
+        "af242a8c5fe2242dabfaab2a6e2174c2",
+        "8f4961fc47d4e1242abfe7a6d69331a0",
+        "269cab6b5161cb74ea62ae739010410e",
+        "8c2726f49cdf50843a71cd842e1abe96",
+        "ef683be6878582a46943728b337d1bd5",
+        "31e3de7f91bd5b24c85f9a9297a6acbf",
+        "20772be4121664be59876a8d41ed2696",
+        "724ebbab65fd2477db54c91707f4a6d8",
+        "ddd9c76766fce4940afe7512cf2d8ced",
+        "6472f189d306c424ea0ac46f1489afa1"
+      ],
+      "m_ownedCountDesired": 5
+    },
+    {
+      "m_devComment": "From here on, the store is completely random",
+      "m_minis": [
+        "724ebbab65fd2477db54c91707f4a6d8"
+      ],
+      "m_ownedCountDesired": 1
+    }
+  ],
+  "guid": "76d48ac875114894d99f8b41feeabfea",
+  "name": "StoreBuckets"
+}

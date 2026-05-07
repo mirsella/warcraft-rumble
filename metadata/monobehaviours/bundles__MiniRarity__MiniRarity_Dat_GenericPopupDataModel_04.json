@@ -1,0 +1,114 @@
+{
+  "asset_file": "CAB-999dfa6f7a6f8b9196ee7cc5d8dff7ab",
+  "container_paths": [
+    "e8f6413a5a08d9341a51907b35086818"
+  ],
+  "name": "MiniRarity_Dat_GenericPopupDataModel_04",
+  "object_type": "MonoBehaviour",
+  "path_id": -6296786167600982524,
+  "typetree": {
+    "<BypassQueue>k__BackingField": 0,
+    "<PermanentUIElement>k__BackingField": 0,
+    "<PopupParentLocation>k__BackingField": {
+      "m_FileID": 8,
+      "m_PathID": -8258227911061490503
+    },
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 8,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "OnHideEvent": {
+      "m_eventName": "OnHideEvent",
+      "m_id": "35c647be-5846-4f45-9a41-a05c83f55acd",
+      "m_requiredEvent": 1
+    },
+    "OnRequestShowEvent": {
+      "m_eventName": "OnRequestShowEvent",
+      "m_id": "4e9c68cc-eb9e-4470-b101-9038312ee4d9",
+      "m_requiredEvent": 1
+    },
+    "OnShowEvent": {
+      "m_eventName": "OnShowEvent",
+      "m_id": "e3038b3e-ed08-44e0-9d38-d07e98e6e1a6",
+      "m_requiredEvent": 1
+    },
+    "Preload": 0,
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "MiniRarity_Dat_GenericPopupDataModel_04",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -8836714259958833312
+    },
+    "m_allowEarlyClose": 0,
+    "m_blockForceClose": 1,
+    "m_completeOnce": 0,
+    "m_deprecatedPopupPrefab": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_disableDismissPopupOnTap": 1,
+    "m_disableFullScreenInputBlocker": 1,
+    "m_disableGlueScreenSelectorToggleFunctionality": 0,
+    "m_enforceUIStateModel": {
+      "m_FileID": 9,
+      "m_PathID": 9144154433112878143
+    },
+    "m_eventRegistry": {
+      "m_events": [],
+      "m_popupContext": {
+        "m_FileID": 0,
+        "m_PathID": -6296786167600982524
+      }
+    },
+    "m_hideOverlaySocialBarVisibility": 0,
+    "m_isFullscreen": 0,
+    "m_isModal": 0,
+    "m_lockOverlaidSocialBar": 0,
+    "m_optOutOfRealtimeBlur": 1,
+    "m_optionalModules": [],
+    "m_overlayGlueScreenSelector": 0,
+    "m_overlaySocialBar": 0,
+    "m_popupPrefabReference": "e87e7da2adf972a48a621f481d5da585",
+    "m_requiredConditionsToClose": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [],
+      "m_shouldCloseImmediatelyOnAllConditionsMet": 0
+    },
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": 7563164658555945096
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "m_textRefs": [
+      {
+        "m_userFacingStringRef": {
+          "assetReference": {
+            "m_FileID": 10,
+            "m_PathID": 6777320605276495864
+          },
+          "m_assetGuid": "00a9044e0fe2445588b8359cb5a15dd2",
+          "m_dataType": 0,
+          "m_serializedVersion": 1
+        }
+      }
+    ],
+    "m_usesStaticLocalizedText": 1,
+    "m_usesTextInjection": 0,
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

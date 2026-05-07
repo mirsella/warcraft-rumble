@@ -1,0 +1,308 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "ProfileStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "fb2efc36e594e6648bd93e01ac9e739a"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "63f3ddebecac44658a2c54617fc36543"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "706a65253b234b30bd616d7090314369"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "d2e9a661e42246748a52eec040141bc1"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "879b057eed204cab84897ea0cb270ef1"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "21ecc859604740f1b1a785a6ea266f7d"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "ebaf21ccfd4e41ce897c2e5905253e7f"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "b772b205390d43e98c5e05d0f2fd5767"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "80a690d6917f4f3ca46ad104af5c4168"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "c98df4d624b44b7f8d205c6754c5699c"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "72579bbb1e1e4dea95bb8350dee56c1d"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "9d794fa1627f4d418d6c52192ead0f30"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "39e6a6d1bd5a45249cb4dff2c94f89ab"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "50a408562d664c8a93588a9a53e174f1"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "JoinedGuildProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "00e487d8d5054a308741ab401c5bfa6c"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfile/DialogAnchor/DialogGroup/TabsAnchor/TabsAnchorContents/TabsGroup/ProfileTabAnchor/TabGroup/ProfileButtonGroup",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "For screen reader accessibility",
+      "Id": "0271f9f1fefc4bfeaa080e35e676c6ed"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfile/DialogAnchor/Global_Fab_ExitButton_Var/ExitButtonGroup/ButtonGroup",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "For screen reader accessibility",
+      "Id": "14d11269477d47718a9e48957c535424"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfile/DialogAnchor/Global_Fab_ExitButton_Var/ExitButtonGroup/ButtonGroup",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "for screen reader accessibility",
+      "Id": "19adfcdffc734a4aa876719cf6f30f0d"
+    },
+    {
+      "ObjectName": "NotificationSettingSurge.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "",
+      "Id": "1ebe850460da43439430b983794dca20"
+    },
+    {
+      "ObjectName": "JoinedPvPProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Not a player-facing strimg, no translations required",
+      "Id": "3360bff936704252906a07345975d46e"
+    },
+    {
+      "ObjectName": "NotificationAccountSetting.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "3e565f61397c471abaa73eac4c70a57b"
+    },
+    {
+      "ObjectName": "NotificationAccountSettingPushNotifications.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "4a738930098c47b7ab6bb50e7cd09504"
+    },
+    {
+      "ObjectName": "PvpStatsProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "",
+      "Id": "50a010cb197749d28924b31545080b4e"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfile/DialogAnchor/DialogGroup/TabsAnchor/TabsAnchorContents/TabsGroup/ProfileTabAnchor/TabGroup/ProfileButtonGroup",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "For screen reader accessibility",
+      "Id": "580b77e797a94d89b2e2d1007e2009a1"
+    },
+    {
+      "ObjectName": "NotificationPromptSeen.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "6251d2128a0241b48b00ab822038c134"
+    },
+    {
+      "ObjectName": "Canvas (Environment)/PlayerProfileDialogWidget/DialogAnchor/DialogGroup/ContentAnchor/ContentGroup/IdentityAnchor/IdentityGroup/NoGuildGroup/GuildAutoJoinGroup/GuildAutoJoinButton/ButtonLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "String on the auto-join button.",
+      "Id": "98c466ae8fa44d61830d38ac02a79c9f"
+    },
+    {
+      "ObjectName": "Player_Avatar.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Strings for profile fields",
+      "Id": "9e78082d2d494d9790609d26745e735d"
+    },
+    {
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "",
+      "Id": "0655fc011ea4453f81b6ca2f824774f8"
+    },
+    {
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "",
+      "Id": "38c7efa0a50a40c0a73e696056486e1f"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfile/DialogAnchor/DialogGroup/TabsAnchor/TabsAnchorContents/TabsGroup/SettingsTabAnchor/TabGroup/SettingsToggleGroup",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "Screen reader accessibility",
+      "Id": "47caf61153e048e384c7853b334c0ad9"
+    },
+    {
+      "ObjectName": "NotificationSettingLegQuest.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "6bfc5efb43a3451aae800a1cc892a56e"
+    },
+    {
+      "ObjectName": "NotificationSettingPvp.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "",
+      "Id": "6d22268617d64a569118e766d1bebc12"
+    },
+    {
+      "ObjectName": "NotificationSettingSeason.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "73bfaf8cab734e1e86154fecd75a3879"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfile/DialogAnchor/Global_Fab_ExitButton_Var/ExitButtonGroup/ButtonGroup",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "For screen reader accessibility",
+      "Id": "7f15cb66f0964b4986ef1836f95eb167"
+    },
+    {
+      "ObjectName": "NotificationSettingFreeGold.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "85bfbb2a66314a9fb1226fdf9885a2f8"
+    },
+    {
+      "ObjectName": "JoinedSessionsCountProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Not a player-facing strimg, no translations required",
+      "Id": "86e5bc50ad7e427488841b869e3e76a7"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfile/DialogAnchor/DialogGroup/TabsAnchor/TabsAnchorContents/TabsGroup/ProfileTabAnchor/TabGroup/ProfileButtonGroup",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "For screen reader accessibility",
+      "Id": "900d9bc9d3a34ba88671a648debddc00"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfile/DialogAnchor/DialogGroup/TabsAnchor/TabsAnchorContents/TabsGroup/SettingsTabAnchor/TabGroup/SettingsToggleGroup",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "For screen reader accessibility",
+      "Id": "98ec03ba33c0487db2ebb4937ad31a39"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfile/DialogAnchor/Global_Fab_ExitButton_Var/ExitButtonGroup/ButtonGroup",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "for screen reader accessibility",
+      "Id": "9a0f7fceeb2042c5b66fed11f9632ab5"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfileInformationSubview/Scroll View/Viewport/ProfileGroupList/PlayerLevelAnchor/PlayerLevelGroup/CollectionLevelAnchor/CollectionLevelMeterGroup/CompletedExperienceLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Player Profile Max Player Level",
+      "Id": "9c18dc9afa3047c5aef8d3f4112e1192"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfile/DialogAnchor/DialogGroup/TabsAnchor/TabsAnchorContents/TabsGroup/SettingsTabAnchor/TabGroup/SettingsToggleGroup",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "for screen reader accessibility",
+      "Id": "9daf3e96a2564dc8a8b04a71cb841658"
+    },
+    {
+      "ObjectName": "Player_EquippedArmy.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "",
+      "Id": "a13ca36faf9c4b1f924dc0565c9020aa"
+    },
+    {
+      "ObjectName": "AppFirstInstallDateProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Not a player-facing strimg, no translations required",
+      "Id": "a8b3bfe355f34d4a975c227584d5ea94"
+    },
+    {
+      "ObjectName": "NotificationAccountSettingNighttime.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "",
+      "Id": "c8551d6a3fb24aca9e485e368e7dd581"
+    },
+    {
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "",
+      "Id": "d1756b0cbe6b4d9f9ec3a12a10defd94"
+    },
+    {
+      "ObjectName": "AdaptiveDifficulty.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "",
+      "Id": "2d8d199eede64582ba9522d2a823c9b1"
+    },
+    {
+      "ObjectName": "Player_RankData.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Strings for profile fields",
+      "Id": "ce4387b7f64846b5a0af46c0298d6041"
+    },
+    {
+      "ObjectName": "NotificationSettingDungeonExp.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "e0c1d75cfa5a45e5ade9dccbfc242d05"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfileInformationSubview",
+      "KeyFilter": "UI/PlayerProfile",
+      "Context": "Confirmation to promote a player to a leader",
+      "ContentCreatorComment": "Confirmation to promote to leader",
+      "Id": "f57cf18209334cd988c436c1eca97727"
+    }
+  ],
+  "guid": "f5a127b219a42f24d878896df3ced49f",
+  "name": "Profile_Strings"
+}

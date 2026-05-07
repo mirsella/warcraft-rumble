@@ -1,0 +1,25 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "Schedule",
+  "m_fixedDuration": {},
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {},
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleOffsetAmount": {
+    "m_days": 21
+  },
+  "m_scheduleOfferDuration": {
+    "m_days": 7
+  },
+  "m_scheduleWindowDuration": {},
+  "m_scheduleMinimumRemainingTime": {
+    "m_hours": 1
+  },
+  "m_fixedSchedule": "8373bee1a8a16314ba1d327c4806f325",
+  "m_recurringSchedule": "c3616863d7bb74ba8ada101f5cc7259c",
+  "guid": "1d2f27c70a62fbc469334ec4e323ea7c",
+  "name": "PvpSeason_11_DruidClawVCTiming"
+}

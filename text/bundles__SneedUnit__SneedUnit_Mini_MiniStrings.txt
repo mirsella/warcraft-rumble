@@ -1,0 +1,108 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "a919272ac45f0da44a7dd7ce81fd6994"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "b7380adf13694bf0b0f12165c73dcf5a"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "b022f6d2133a49b1868910672179cefa"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "4714a5aaad664162b01180281c0766ca"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "17c1bf7c56cf403dbf063918bc203faa"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "d5b20428493f49239d5b44fe30e6f354"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "8a29ee89cc83410486e6bf1c3b93f40a"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "63f51f56bd8f40ae9432a4c1624de87f"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "989663409aa94a158212265f95eb4334"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "abb9e22dbae14e91a71a8123c6f0d290"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "ddd23942521643f79d707a8ee9e3d0f8"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "e6b503a451794a41a016649c044c487a"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "3b673f5b55ab47f68e70a0e0e81e16bc"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "573faa6e89e24a71abf094b06712550e"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "SneedLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "f8172ddfebbb4f9cacd168b108a545ec"
+    },
+    {
+      "ObjectName": "SneedLeader_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "cfa75d6a123043cab429caa26ae5418b"
+    },
+    {
+      "ObjectName": "SneedLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "627b58f034f542f080a7accfec3f7a91"
+    },
+    {
+      "ObjectName": "SneedLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "02ff6e1db6564d509f8628c02fdc1f1f"
+    },
+    {
+      "ObjectName": "SneedLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "d3b28e6db0d141049c32a0fb3da9a021"
+    },
+    {
+      "ObjectName": "SneedLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": "",
+      "Id": "60cfcdde14a74277ac134b5240893c96"
+    }
+  ],
+  "guid": "618e5ae75c429454c93800891852136c",
+  "name": "SneedUnit_Mini_MiniStrings"
+}

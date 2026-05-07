@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8.5",
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.6",
+      "m_phasePeriodSeconds": "2.2",
+      "m_operations": [
+        "70ff6ff771de0a24d84be269af99aa76",
+        "65a97a0e6d269af488137c5cc3134673"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon"
+  ],
+  "m_periodSeconds": "2.2",
+  "m_totalAbilityTime": "2.4",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8.5",
+  "m_animParamName": "Ability0",
+  "guid": "597e376b75bca46f9a5c6af7e0f119b0",
+  "name": "S.A.F.E.Pilot_AbilityRangedAttack_AspectAbility"
+}

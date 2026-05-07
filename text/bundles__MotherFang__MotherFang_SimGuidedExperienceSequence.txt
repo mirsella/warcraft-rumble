@@ -1,0 +1,63 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_keyToTrackProgress": "5b2388ff8a91b4a6680bc877aac38775",
+  "m_abortOnGameEnd": true,
+  "m_gameEndSaveBehaviour": "MarkCompleteOnlyOnVictory",
+  "m_subExperiences": [
+    {
+      "m_subExperienceReference": "d138ac29f2d2a4cf7bbaecc09b54cd7e"
+    },
+    {
+      "m_subExperienceReference": "af868f75fead4473dbcb0455352eb920"
+    },
+    {
+      "m_subExperienceReference": "69aefec3446114e0c8e40998f2ad7cf6"
+    },
+    {
+      "m_subExperienceReference": "af88e72de8ba64a6cbcaa32450d4c08e"
+    },
+    {
+      "m_subExperienceReference": "8dbbef1e33d604219a3cb5df8c664a4a"
+    },
+    {
+      "m_subExperienceReference": "32c73f750377741fb87c6aacf06b4e33"
+    },
+    {
+      "m_subExperienceReference": "76dbf41135e184f9693ba070484fe80a"
+    },
+    {
+      "m_subExperienceReference": "85e1aefb7c2db4b6291b3095c11a5405"
+    },
+    {
+      "m_subExperienceReference": "9e6ee8228dc5441e18af3dc371798e66"
+    },
+    {
+      "m_subExperienceReference": "a20758a42ca834820a00c421ff25d6c4"
+    },
+    {
+      "m_subExperienceReference": "cbbda7ff2d7c740ac81daf0381630857"
+    },
+    {
+      "m_subExperienceReference": "a47c1e6618f7c4c0ebbbe048aaa84772"
+    },
+    {
+      "m_subExperienceReference": "d5b8585752e7b48bc9cda0c90f943516"
+    },
+    {
+      "m_subExperienceReference": "8915d786fe2d040009d68dd48fb96105"
+    },
+    {
+      "m_subExperienceReference": "f71632876740b47fa9a80ef7f11e9e51"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "b5a9cf198150b4fbda345aa068fdeda5"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "GameplayStarted"
+  },
+  "guid": "d45a4372b966f452f8bc9f4ee6293772",
+  "name": "MotherFang_SimGuidedExperienceSequence"
+}

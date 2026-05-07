@@ -1,0 +1,136 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "259f11d219fceed4ebbe0836e54cb747"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "6e5995456adb4b2e8c48675206384018"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "c2fd3c6b12c34054a34955c406eccd5c"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "73d12105fe2a4a538616e257e07e4d2e"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "769f11672a2941c898fb50074ac416b5"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "60e70afd9b514692b64a52935ae82f5d"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "cc28a48a2f2d499c9fa185247b9fc3a0"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "38f0c408e1624ecca60701043bb9aaef"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "d7b3b4309cf2422eb083f1a5ee109b95"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "9e16c5949dba4d26b96624c5c01b878d"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "2fb7481261d147498033f3ef97e6d1d4"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "13539c9ba34a4391b8c35628dd582b81"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "27ffc08fe4fa42e09f607769d1871552"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "16ab27880cac48e0b66d8b0f5be0bb8b"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Cenarius",
+      "Gender": "Male",
+      "AudioFileName": "DX_Cenarius_Ready_01.wav",
+      "ObjectName": "Boss_Cenarius_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "2d4630cb4a8749819b103a2c5b311982"
+    },
+    {
+      "Speaker": "Cenarius",
+      "Gender": "Male",
+      "AudioFileName": "DX_Cenarius_PlayerWin_01.wav",
+      "ObjectName": "Boss_Cenarius_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "4877112fc8c64626a562527ad0203aff"
+    },
+    {
+      "Speaker": "Cenarius",
+      "Gender": "Male",
+      "AudioFileName": "DX_Cenarius_Intro_01.wav",
+      "ObjectName": "Boss_Cenarius_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "703acdca28744989ac3142c1852388c1"
+    },
+    {
+      "Speaker": "Cenarius",
+      "Gender": "Male",
+      "AudioFileName": "DX_Cenarius_Ready_Enemy_01.wav",
+      "ObjectName": "Boss_Cenarius_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "933a83571be44d7988c193b237a033fd"
+    },
+    {
+      "Speaker": "Cenarius",
+      "Gender": "Male",
+      "AudioFileName": "DX_Cenarius_BossWin_01.wav",
+      "ObjectName": "Boss_Cenarius_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "bff41bff72e1464ebecf5afad5fadb6c"
+    },
+    {
+      "Speaker": "Cenarius",
+      "Gender": "Male",
+      "AudioFileName": "DX_Cenarius_Emotes_02_ALT05.wav",
+      "ObjectName": "Boss_Cenarius_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "dea6da3edf674bb58666ef4c54a20d0f"
+    },
+    {
+      "Speaker": "Cenarius",
+      "Gender": "Male",
+      "AudioFileName": "DX_Cenarius_BossCaptureTower_02.wav",
+      "ObjectName": "Boss_Cenarius_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "e4fe9c72653d4a70b9e7a29a9ddea93a"
+    }
+  ],
+  "guid": "63049b98fc3abaf459d21034fb8d50ee",
+  "name": "Cenarius_VOStrings"
+}

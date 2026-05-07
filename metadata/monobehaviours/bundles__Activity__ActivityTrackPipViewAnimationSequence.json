@@ -1,0 +1,51 @@
+{
+  "asset_file": "CAB-138b2d9055e87485f800c6073b3b21d8",
+  "container_paths": [
+    "141bcfc1ab2fc4e138e8def85fad0eab"
+  ],
+  "name": "ActivityTrackPipViewAnimationSequence",
+  "object_type": "MonoBehaviour",
+  "path_id": 5909003673859271534,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "ActivityTrackPipViewAnimationSequence",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -7251664395922954045
+    },
+    "m_animations": [
+      {
+        "m_animationStateName": "Unearned",
+        "m_animationType": 0,
+        "m_delaySeconds": 0.0,
+        "m_durationSeconds": 0.20000000298023224,
+        "m_name": "Unearned"
+      },
+      {
+        "m_animationStateName": "Earned",
+        "m_animationType": 0,
+        "m_delaySeconds": 0.0,
+        "m_durationSeconds": 0.20000000298023224,
+        "m_name": "Earned"
+      },
+      {
+        "m_animationStateName": "Earned_Tutorial",
+        "m_animationType": 0,
+        "m_delaySeconds": 0.0,
+        "m_durationSeconds": 0.20000000298023224,
+        "m_name": "Earned_Tutorial"
+      },
+      {
+        "m_animationStateName": "Earned_Last",
+        "m_animationType": 0,
+        "m_delaySeconds": 0.0,
+        "m_durationSeconds": 0.20000000298023224,
+        "m_name": "Earned_Last"
+      }
+    ]
+  }
+}

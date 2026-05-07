@@ -1,0 +1,3355 @@
+$Globals
+_WorldSpaceCameraPos
+_WorldSpaceLightPos0
+unity_SpecCube0_HDR
+_LightColor0
+_Control_TexelSize
+_Splat0_ST
+_Splat1_ST
+_Splat2_ST
+_Splat3_ST
+_Metallic0
+_Metallic1
+_Metallic2
+_Metallic3
+_Smoothness0
+_Smoothness1
+_Smoothness2
+_Smoothness3
+_Control
+_Splat0
+_Splat1
+_Splat2
+_Splat3
+unity_NHxRoughness
+unity_SpecCube0
+unity_SHAr
+unity_SHAg
+unity_SHAb
+unity_Lightmap_HDR
+unity_Lightmap
+$Globals0
+unity_SHBr
+unity_SHBg
+unity_SHBb
+unity_SHC
+_LightShadowData
+unity_ShadowFadeCenterAndType
+unity_WorldToShadow
+unity_MatrixVP
+unity_MatrixV
+_ShadowMapTexture
+$Globals@
+$Globals 
+unity_LightmapST
+unity_ShadowColor
+unity_ObjectToWorld
+_TerrainHolesTexture
+_NormalScale0
+_NormalScale1
+_NormalScale2
+_NormalScale3
+_Normal0
+_Normal1
+_Normal2
+_Normal3
+unity_WorldTransformParams
+$GlobalsP
+unity_FogParams
+DIRECTIONAL
+#ifdef VERTEX
+#version 300 es
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+#if HLSLCC_ENABLE_UNIFORM_BUFFERS
+#define UNITY_UNIFORM
+#define UNITY_UNIFORM uniform
+#endif
+#define UNITY_SUPPORTS_UNIFORM_LOCATION 1
+#if UNITY_SUPPORTS_UNIFORM_LOCATION
+#define UNITY_LOCATION(x) layout(location = x)
+#define UNITY_BINDING(x) layout(binding = x, std140)
+#define UNITY_LOCATION(x)
+#define UNITY_BINDING(x) layout(std140)
+uniform 
+vec4 hlslcc_mtx4x4unity_ObjectToWorld[4];
+vec4 hlslcc_mtx4x4unity_MatrixVP[4];
+in highp vec4 in_POSITION0;
+in highp vec3 in_NORMAL0;
+in highp vec4 in_TEXCOORD0;
+out highp vec3 vs_TEXCOORD0;
+out highp vec3 vs_TEXCOORD1;
+out highp vec4 vs_TEXCOORD2;
+highp vec4 vs_TEXCOORD4;
+highp vec4 vs_TEXCOORD5;
+vec4 u_xlat0;
+vec4 u_xlat1;
+float u_xlat6;
+void main()
+    u_xlat0 = in_POSITION0.yyyy * hlslcc_mtx4x4unity_ObjectToWorld[1];
+    u_xlat0 = hlslcc_mtx4x4unity_ObjectToWorld[0] * in_POSITION0.xxxx + u_xlat0;
+    u_xlat0 = hlslcc_mtx4x4unity_ObjectToWorld[2] * in_POSITION0.zzzz + u_xlat0;
+    u_xlat1 = u_xlat0 + hlslcc_mtx4x4unity_ObjectToWorld[3];
+    vs_TEXCOORD1.xyz = hlslcc_mtx4x4unity_ObjectToWorld[3].xyz * in_POSITION0.www + u_xlat0.xyz;
+    u_xlat0 = u_xlat1.yyyy * hlslcc_mtx4x4unity_MatrixVP[1];
+    u_xlat0 = hlslcc_mtx4x4unity_MatrixVP[0] * u_xlat1.xxxx + u_xlat0;
+    u_xlat0 = hlslcc_mtx4x4unity_MatrixVP[2] * u_xlat1.zzzz + u_xlat0;
+    gl_Position = hlslcc_mtx4x4unity_MatrixVP[3] * u_xlat1.wwww + u_xlat0;
+    u_xlat0.xyz = in_NORMAL0.yyy * hlslcc_mtx4x4unity_ObjectToWorld[1].xyz;
+    u_xlat0.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].xyz * in_NORMAL0.xxx + u_xlat0.xyz;
+    u_xlat0.xyz = hlslcc_mtx4x4unity_ObjectToWorld[2].xyz * in_NORMAL0.zzz + u_xlat0.xyz;
+    u_xlat6 = dot(u_xlat0.xyz, u_xlat0.xyz);
+    u_xlat6 = inversesqrt(u_xlat6);
+    vs_TEXCOORD0.xyz = vec3(u_xlat6) * u_xlat0.xyz;
+    vs_TEXCOORD2.xy = in_TEXCOORD0.xy;
+    vs_TEXCOORD2.zw = vec2(0.0, 0.0);
+    vs_TEXCOORD4 = vec4(0.0, 0.0, 0.0, 0.0);
+    vs_TEXCOORD5 = vec4(0.0, 0.0, 0.0, 0.0);
+    return;
+#ifdef FRAGMENT
+#ifdef GL_EXT_shader_texture_lod
+#extension GL_EXT_shader_texture_lod : enable
+precision highp float;
+precision highp int;
+vec3 _WorldSpaceCameraPos;
+mediump vec4 _WorldSpaceLightPos0;
+mediump vec4 unity_SpecCube0_HDR;
+mediump vec4 _LightColor0;
+vec4 _Control_TexelSize;
+vec4 _Splat0_ST;
+vec4 _Splat1_ST;
+vec4 _Splat2_ST;
+vec4 _Splat3_ST;
+mediump float _Metallic0;
+mediump float _Metallic1;
+mediump float _Metallic2;
+mediump float _Metallic3;
+mediump float _Smoothness0;
+mediump float _Smoothness1;
+mediump float _Smoothness2;
+mediump float _Smoothness3;
+UNITY_LOCATION(0) uniform mediump sampler2D _Control;
+UNITY_LOCATION(1) uniform mediump sampler2D _Splat0;
+UNITY_LOCATION(2) uniform mediump sampler2D _Splat1;
+UNITY_LOCATION(3) uniform mediump sampler2D _Splat2;
+UNITY_LOCATION(4) uniform mediump sampler2D _Splat3;
+UNITY_LOCATION(5) uniform highp sampler2D unity_NHxRoughness;
+UNITY_LOCATION(6) uniform mediump samplerCube unity_SpecCube0;
+in highp  vec3 vs_TEXCOORD0;
+in highp  vec3 vs_TEXCOORD1;
+in highp  vec4 vs_TEXCOORD2;
+layout(location = 0) out mediump vec4 SV_Target0;
+mediump vec4 u_xlat16_0;
+mediump vec4 u_xlat16_1;
+mediump float u_xlat16_2;
+vec4 u_xlat3;
+mediump vec4 u_xlat10_3;
+mediump vec4 u_xlat16_4;
+mediump vec3 u_xlat16_5;
+mediump vec3 u_xlat16_6;
+mediump vec3 u_xlat16_7;
+vec3 u_xlat8;
+mediump vec3 u_xlat16_9;
+mediump vec3 u_xlat16_10;
+float u_xlat12;
+mediump vec3 u_xlat16_13;
+mediump float u_xlat16_24;
+float u_xlat33;
+mediump float u_xlat16_35;
+mediump float u_xlat16_38;
+    u_xlat0.xy = vs_TEXCOORD2.xy * _Splat0_ST.xy + _Splat0_ST.zw;
+    u_xlat16_0 = texture(_Splat0, u_xlat0.xy);
+    u_xlat1.xy = _Control_TexelSize.zw + vec2(-1.0, -1.0);
+    u_xlat1.xy = vs_TEXCOORD2.xy * u_xlat1.xy + vec2(0.5, 0.5);
+    u_xlat1.xy = u_xlat1.xy * _Control_TexelSize.xy;
+    u_xlat16_1 = texture(_Control, u_xlat1.xy);
+    u_xlat16_2 = dot(u_xlat16_1, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat3.x = u_xlat16_2 + 0.00100000005;
+    u_xlat1 = u_xlat16_1 / u_xlat3.xxxx;
+    u_xlat0 = u_xlat16_0 * u_xlat1.xxxx;
+    u_xlat0.w = u_xlat0.w * _Smoothness0;
+    u_xlat3.xy = vs_TEXCOORD2.xy * _Splat1_ST.xy + _Splat1_ST.zw;
+    u_xlat10_3 = texture(_Splat1, u_xlat3.xy);
+    u_xlat3 = u_xlat1.yyyy * u_xlat10_3;
+    u_xlat3.w = u_xlat3.w * _Smoothness1;
+    u_xlat0 = u_xlat0 + u_xlat3;
+    u_xlat3.xy = vs_TEXCOORD2.xy * _Splat2_ST.xy + _Splat2_ST.zw;
+    u_xlat10_3 = texture(_Splat2, u_xlat3.xy);
+    u_xlat3 = u_xlat1.zzzz * u_xlat10_3;
+    u_xlat3.w = u_xlat3.w * _Smoothness2;
+    u_xlat3.xy = vs_TEXCOORD2.xy * _Splat3_ST.xy + _Splat3_ST.zw;
+    u_xlat10_3 = texture(_Splat3, u_xlat3.xy);
+    u_xlat3 = u_xlat1.wwww * u_xlat10_3;
+    u_xlat16_13.x = dot(u_xlat1, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat3.w = u_xlat3.w * _Smoothness3;
+    u_xlat1.z = (-u_xlat0.w) + 1.0;
+    u_xlat16_24 = (-u_xlat1.z) * 0.699999988 + 1.70000005;
+    u_xlat16_24 = u_xlat1.z * u_xlat16_24;
+    u_xlat16_24 = u_xlat16_24 * 6.0;
+    u_xlat3.xyz = (-vs_TEXCOORD1.xyz) + _WorldSpaceCameraPos.xyz;
+    u_xlat12 = dot(u_xlat3.xyz, u_xlat3.xyz);
+    u_xlat12 = inversesqrt(u_xlat12);
+    u_xlat3.xyz = vec3(u_xlat12) * u_xlat3.xyz;
+    u_xlat16_35 = dot((-u_xlat3.xyz), vs_TEXCOORD0.xyz);
+    u_xlat16_35 = u_xlat16_35 + u_xlat16_35;
+    u_xlat16_4.xyz = vs_TEXCOORD0.xyz * (-vec3(u_xlat16_35)) + (-u_xlat3.xyz);
+    u_xlat16_4 = textureLod(unity_SpecCube0, u_xlat16_4.xyz, u_xlat16_24);
+    u_xlat16_24 = u_xlat16_4.w + -1.0;
+    u_xlat16_24 = unity_SpecCube0_HDR.w * u_xlat16_24 + 1.0;
+    u_xlat16_24 = log2(u_xlat16_24);
+    u_xlat16_24 = u_xlat16_24 * unity_SpecCube0_HDR.y;
+    u_xlat16_24 = exp2(u_xlat16_24);
+    u_xlat16_24 = u_xlat16_24 * unity_SpecCube0_HDR.x;
+    u_xlat16_5.xyz = u_xlat16_4.xyz * vec3(u_xlat16_24);
+    u_xlat16_24 = (-u_xlat16_13.x) * 0.959999979 + 0.959999979;
+    u_xlat16_35 = (-u_xlat16_24) + 1.0;
+    u_xlat16_35 = u_xlat0.w + u_xlat16_35;
+    u_xlat16_35 = clamp(u_xlat16_35, 0.0, 1.0);
+    u_xlat16_6.xyz = u_xlat0.xyz + vec3(-0.0399999991, -0.0399999991, -0.0399999991);
+    u_xlat16_6.xyz = u_xlat16_13.xxx * u_xlat16_6.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_7.xyz = vec3(u_xlat16_35) + (-u_xlat16_6.xyz);
+    u_xlat33 = dot(vs_TEXCOORD0.xyz, vs_TEXCOORD0.xyz);
+    u_xlat33 = inversesqrt(u_xlat33);
+    u_xlat8.xyz = vec3(u_xlat33) * vs_TEXCOORD0.xyz;
+    u_xlat33 = dot(u_xlat3.xyz, u_xlat8.xyz);
+    u_xlat12 = u_xlat33;
+    u_xlat12 = clamp(u_xlat12, 0.0, 1.0);
+    u_xlat33 = u_xlat33 + u_xlat33;
+    u_xlat3.xyz = u_xlat8.xyz * (-vec3(u_xlat33)) + u_xlat3.xyz;
+    u_xlat33 = dot(u_xlat8.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat33 = clamp(u_xlat33, 0.0, 1.0);
+    u_xlat16_9.xyz = vec3(u_xlat33) * _LightColor0.xyz;
+    u_xlat33 = dot(u_xlat3.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat33 = u_xlat33 * u_xlat33;
+    u_xlat1.x = u_xlat33 * u_xlat33;
+    u_xlat33 = texture(unity_NHxRoughness, u_xlat1.xz).x;
+    u_xlat33 = u_xlat33 * 16.0;
+    u_xlat16_10.xyz = u_xlat16_6.xyz * vec3(u_xlat33);
+    u_xlat16_13.xyz = u_xlat0.xyz * vec3(u_xlat16_24) + u_xlat16_10.xyz;
+    u_xlat16_38 = (-u_xlat12) + 1.0;
+    u_xlat0.x = u_xlat16_38 * u_xlat16_38;
+    u_xlat0.x = u_xlat16_38 * u_xlat0.x;
+    u_xlat16_6.xyz = u_xlat0.xxx * u_xlat16_7.xyz + u_xlat16_6.xyz;
+    u_xlat16_5.xyz = u_xlat16_5.xyz * u_xlat16_6.xyz;
+    u_xlat16_13.xyz = u_xlat16_13.xyz * u_xlat16_9.xyz + u_xlat16_5.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_2) * u_xlat16_13.xyz;
+    SV_Target0.w = 1.0;
+LIGHTPROBE_SH
+mediump vec4 unity_SHBr;
+mediump vec4 unity_SHBg;
+mediump vec4 unity_SHBb;
+mediump vec4 unity_SHC;
+out mediump vec3 vs_TEXCOORD3;
+mediump vec3 u_xlat16_3;
+    u_xlat12 = dot(u_xlat0.xyz, u_xlat0.xyz);
+    u_xlat0.xyz = vec3(u_xlat12) * u_xlat0.xyz;
+    vs_TEXCOORD0.xyz = u_xlat0.xyz;
+    u_xlat16_2 = u_xlat0.y * u_xlat0.y;
+    u_xlat16_2 = u_xlat0.x * u_xlat0.x + (-u_xlat16_2);
+    u_xlat16_0 = u_xlat0.yzzx * u_xlat0.xyzz;
+    u_xlat16_3.x = dot(unity_SHBr, u_xlat16_0);
+    u_xlat16_3.y = dot(unity_SHBg, u_xlat16_0);
+    u_xlat16_3.z = dot(unity_SHBb, u_xlat16_0);
+    vs_TEXCOORD3.xyz = unity_SHC.xyz * vec3(u_xlat16_2) + u_xlat16_3.xyz;
+mediump vec4 unity_SHAr;
+mediump vec4 unity_SHAg;
+mediump vec4 unity_SHAb;
+in mediump  vec3 vs_TEXCOORD3;
+mediump vec3 u_xlat16_1;
+vec4 u_xlat2;
+mediump vec4 u_xlat16_2;
+mediump vec3 u_xlat16_4;
+mediump vec4 u_xlat16_5;
+mediump vec4 u_xlat16_6;
+mediump vec3 u_xlat16_8;
+float u_xlat13;
+mediump vec3 u_xlat16_15;
+mediump float u_xlat16_17;
+mediump float u_xlat16_26;
+mediump float u_xlat16_34;
+    u_xlat0.xyz = vs_TEXCOORD0.xyz;
+    u_xlat0.w = 1.0;
+    u_xlat16_1.x = dot(unity_SHAr, u_xlat0);
+    u_xlat16_1.y = dot(unity_SHAg, u_xlat0);
+    u_xlat16_1.z = dot(unity_SHAb, u_xlat0);
+    u_xlat16_1.xyz = u_xlat16_1.xyz + vs_TEXCOORD3.xyz;
+    u_xlat16_1.xyz = max(u_xlat16_1.xyz, vec3(0.0, 0.0, 0.0));
+    u_xlat2.xy = _Control_TexelSize.zw + vec2(-1.0, -1.0);
+    u_xlat2.xy = vs_TEXCOORD2.xy * u_xlat2.xy + vec2(0.5, 0.5);
+    u_xlat2.xy = u_xlat2.xy * _Control_TexelSize.xy;
+    u_xlat16_2 = texture(_Control, u_xlat2.xy);
+    u_xlat16_34 = dot(u_xlat16_2, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat3.x = u_xlat16_34 + 0.00100000005;
+    u_xlat2 = u_xlat16_2 / u_xlat3.xxxx;
+    u_xlat0 = u_xlat16_0 * u_xlat2.xxxx;
+    u_xlat3 = u_xlat2.yyyy * u_xlat10_3;
+    u_xlat3 = u_xlat2.zzzz * u_xlat10_3;
+    u_xlat3 = u_xlat2.wwww * u_xlat10_3;
+    u_xlat16_4.x = dot(u_xlat2, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat2.z = (-u_xlat0.w) + 1.0;
+    u_xlat16_15.x = (-u_xlat2.z) * 0.699999988 + 1.70000005;
+    u_xlat16_15.x = u_xlat2.z * u_xlat16_15.x;
+    u_xlat16_15.x = u_xlat16_15.x * 6.0;
+    u_xlat13 = dot(u_xlat3.xyz, u_xlat3.xyz);
+    u_xlat13 = inversesqrt(u_xlat13);
+    u_xlat3.xyz = vec3(u_xlat13) * u_xlat3.xyz;
+    u_xlat16_26 = dot((-u_xlat3.xyz), vs_TEXCOORD0.xyz);
+    u_xlat16_26 = u_xlat16_26 + u_xlat16_26;
+    u_xlat16_5.xyz = vs_TEXCOORD0.xyz * (-vec3(u_xlat16_26)) + (-u_xlat3.xyz);
+    u_xlat16_5 = textureLod(unity_SpecCube0, u_xlat16_5.xyz, u_xlat16_15.x);
+    u_xlat16_15.x = u_xlat16_5.w + -1.0;
+    u_xlat16_15.x = unity_SpecCube0_HDR.w * u_xlat16_15.x + 1.0;
+    u_xlat16_15.x = log2(u_xlat16_15.x);
+    u_xlat16_15.x = u_xlat16_15.x * unity_SpecCube0_HDR.y;
+    u_xlat16_15.x = exp2(u_xlat16_15.x);
+    u_xlat16_15.x = u_xlat16_15.x * unity_SpecCube0_HDR.x;
+    u_xlat16_15.xyz = u_xlat16_5.xyz * u_xlat16_15.xxx;
+    u_xlat16_6.x = (-u_xlat16_4.x) * 0.959999979 + 0.959999979;
+    u_xlat16_17 = (-u_xlat16_6.x) + 1.0;
+    u_xlat16_6.xzw = u_xlat0.xyz * u_xlat16_6.xxx;
+    u_xlat16_17 = u_xlat0.w + u_xlat16_17;
+    u_xlat16_17 = clamp(u_xlat16_17, 0.0, 1.0);
+    u_xlat16_7.xyz = u_xlat0.xyz + vec3(-0.0399999991, -0.0399999991, -0.0399999991);
+    u_xlat16_7.xyz = u_xlat16_4.xxx * u_xlat16_7.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_8.xyz = vec3(u_xlat16_17) + (-u_xlat16_7.xyz);
+    u_xlat0.x = dot(vs_TEXCOORD0.xyz, vs_TEXCOORD0.xyz);
+    u_xlat0.x = inversesqrt(u_xlat0.x);
+    u_xlat0.xyz = u_xlat0.xxx * vs_TEXCOORD0.xyz;
+    u_xlat33 = dot(u_xlat3.xyz, u_xlat0.xyz);
+    u_xlat13 = u_xlat33;
+    u_xlat13 = clamp(u_xlat13, 0.0, 1.0);
+    u_xlat3.xyz = u_xlat0.xyz * (-vec3(u_xlat33)) + u_xlat3.xyz;
+    u_xlat0.x = dot(u_xlat0.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat0.x = clamp(u_xlat0.x, 0.0, 1.0);
+    u_xlat16_9.xyz = u_xlat0.xxx * _LightColor0.xyz;
+    u_xlat0.x = dot(u_xlat3.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat0.x = u_xlat0.x * u_xlat0.x;
+    u_xlat2.x = u_xlat0.x * u_xlat0.x;
+    u_xlat0.x = texture(unity_NHxRoughness, u_xlat2.xz).x;
+    u_xlat0.x = u_xlat0.x * 16.0;
+    u_xlat16_10.xyz = u_xlat0.xxx * u_xlat16_7.xyz + u_xlat16_6.xzw;
+    u_xlat16_4.x = (-u_xlat13) + 1.0;
+    u_xlat0.x = u_xlat16_4.x * u_xlat16_4.x;
+    u_xlat0.x = u_xlat16_4.x * u_xlat0.x;
+    u_xlat16_7.xyz = u_xlat0.xxx * u_xlat16_8.xyz + u_xlat16_7.xyz;
+    u_xlat16_4.xyz = u_xlat16_15.xyz * u_xlat16_7.xyz;
+    u_xlat16_1.xyz = u_xlat16_1.xyz * u_xlat16_6.xzw + u_xlat16_4.xyz;
+    u_xlat16_1.xyz = u_xlat16_10.xyz * u_xlat16_9.xyz + u_xlat16_1.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_34) * u_xlat16_1.xyz;
+LIGHTMAP_ON
+vec4 unity_LightmapST;
+in highp vec4 in_TEXCOORD1;
+out highp vec4 vs_TEXCOORD3;
+    vs_TEXCOORD3.xy = in_TEXCOORD1.xy * unity_LightmapST.xy + unity_LightmapST.zw;
+    vs_TEXCOORD3.zw = vec2(0.0, 0.0);
+mediump vec4 unity_Lightmap_HDR;
+UNITY_LOCATION(6) uniform mediump sampler2D unity_Lightmap;
+UNITY_LOCATION(7) uniform mediump samplerCube unity_SpecCube0;
+in highp  vec4 vs_TEXCOORD3;
+mediump float u_xlat16_33;
+float u_xlat34;
+    u_xlat16_0 = texture(unity_Lightmap, vs_TEXCOORD3.xy);
+    u_xlat16_33 = log2(u_xlat16_0.w);
+    u_xlat16_33 = u_xlat16_33 * unity_Lightmap_HDR.y;
+    u_xlat16_33 = exp2(u_xlat16_33);
+    u_xlat16_33 = u_xlat16_33 * unity_Lightmap_HDR.x;
+    u_xlat16_0.xyz = u_xlat16_0.xyz * vec3(u_xlat16_33);
+    u_xlat1.xy = vs_TEXCOORD2.xy * _Splat0_ST.xy + _Splat0_ST.zw;
+    u_xlat16_1 = texture(_Splat0, u_xlat1.xy);
+    u_xlat16_33 = dot(u_xlat16_2, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat3.x = u_xlat16_33 + 0.00100000005;
+    u_xlat1 = u_xlat16_1 * u_xlat2.xxxx;
+    u_xlat1.w = u_xlat1.w * _Smoothness0;
+    u_xlat1 = u_xlat1 + u_xlat3;
+    u_xlat2.z = (-u_xlat1.w) + 1.0;
+    u_xlat16_6.xzw = u_xlat1.xyz * u_xlat16_6.xxx;
+    u_xlat16_17 = u_xlat1.w + u_xlat16_17;
+    u_xlat16_7.xyz = u_xlat1.xyz + vec3(-0.0399999991, -0.0399999991, -0.0399999991);
+    u_xlat1.x = dot(vs_TEXCOORD0.xyz, vs_TEXCOORD0.xyz);
+    u_xlat1.x = inversesqrt(u_xlat1.x);
+    u_xlat1.xyz = u_xlat1.xxx * vs_TEXCOORD0.xyz;
+    u_xlat34 = dot(u_xlat3.xyz, u_xlat1.xyz);
+    u_xlat13 = u_xlat34;
+    u_xlat34 = u_xlat34 + u_xlat34;
+    u_xlat3.xyz = u_xlat1.xyz * (-vec3(u_xlat34)) + u_xlat3.xyz;
+    u_xlat1.x = dot(u_xlat1.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat1.x = clamp(u_xlat1.x, 0.0, 1.0);
+    u_xlat16_9.xyz = u_xlat1.xxx * _LightColor0.xyz;
+    u_xlat1.x = dot(u_xlat3.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat1.x = u_xlat1.x * u_xlat1.x;
+    u_xlat2.x = u_xlat1.x * u_xlat1.x;
+    u_xlat1.x = texture(unity_NHxRoughness, u_xlat2.xz).x;
+    u_xlat1.x = u_xlat1.x * 16.0;
+    u_xlat16_10.xyz = u_xlat1.xxx * u_xlat16_7.xyz + u_xlat16_6.xzw;
+    u_xlat1.x = u_xlat16_4.x * u_xlat16_4.x;
+    u_xlat1.x = u_xlat16_4.x * u_xlat1.x;
+    u_xlat16_7.xyz = u_xlat1.xxx * u_xlat16_8.xyz + u_xlat16_7.xyz;
+    u_xlat16_0.xyz = u_xlat16_0.xyz * u_xlat16_6.xzw + u_xlat16_4.xyz;
+    u_xlat16_0.xyz = u_xlat16_10.xyz * u_xlat16_9.xyz + u_xlat16_0.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_33) * u_xlat16_0.xyz;
+mediump vec3 u_xlat16_0;
+vec3 u_xlat5;
+vec3 u_xlat9;
+mediump vec3 u_xlat16_11;
+float u_xlat15;
+mediump vec3 u_xlat16_16;
+mediump float u_xlat16_18;
+mediump float u_xlat16_28;
+mediump float u_xlat16_36;
+float u_xlat39;
+    u_xlat16_0.x = vs_TEXCOORD0.y * vs_TEXCOORD0.y;
+    u_xlat16_0.x = vs_TEXCOORD0.x * vs_TEXCOORD0.x + (-u_xlat16_0.x);
+    u_xlat16_1 = vs_TEXCOORD0.yzzx * vs_TEXCOORD0.xyzz;
+    u_xlat16_2.x = dot(unity_SHBr, u_xlat16_1);
+    u_xlat16_2.y = dot(unity_SHBg, u_xlat16_1);
+    u_xlat16_2.z = dot(unity_SHBb, u_xlat16_1);
+    u_xlat16_0.xyz = unity_SHC.xyz * u_xlat16_0.xxx + u_xlat16_2.xyz;
+    u_xlat1.xyz = vs_TEXCOORD0.xyz;
+    u_xlat1.w = 1.0;
+    u_xlat16_2.x = dot(unity_SHAr, u_xlat1);
+    u_xlat16_2.y = dot(unity_SHAg, u_xlat1);
+    u_xlat16_2.z = dot(unity_SHAb, u_xlat1);
+    u_xlat16_0.xyz = u_xlat16_0.xyz + u_xlat16_2.xyz;
+    u_xlat16_0.xyz = max(u_xlat16_0.xyz, vec3(0.0, 0.0, 0.0));
+    u_xlat16_1 = texture(unity_Lightmap, vs_TEXCOORD3.xy);
+    u_xlat16_36 = log2(u_xlat16_1.w);
+    u_xlat16_36 = u_xlat16_36 * unity_Lightmap_HDR.y;
+    u_xlat16_36 = exp2(u_xlat16_36);
+    u_xlat16_36 = u_xlat16_36 * unity_Lightmap_HDR.x;
+    u_xlat16_0.xyz = vec3(u_xlat16_36) * u_xlat16_1.xyz + u_xlat16_0.xyz;
+    u_xlat3.xy = vs_TEXCOORD2.xy * _Splat0_ST.xy + _Splat0_ST.zw;
+    u_xlat16_1 = texture(_Splat0, u_xlat3.xy);
+    u_xlat3.xy = _Control_TexelSize.zw + vec2(-1.0, -1.0);
+    u_xlat3.xy = vs_TEXCOORD2.xy * u_xlat3.xy + vec2(0.5, 0.5);
+    u_xlat3.xy = u_xlat3.xy * _Control_TexelSize.xy;
+    u_xlat16_2 = texture(_Control, u_xlat3.xy);
+    u_xlat16_36 = dot(u_xlat16_2, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat3.x = u_xlat16_36 + 0.00100000005;
+    u_xlat3.z = (-u_xlat1.w) + 1.0;
+    u_xlat16_16.x = (-u_xlat3.z) * 0.699999988 + 1.70000005;
+    u_xlat16_16.x = u_xlat3.z * u_xlat16_16.x;
+    u_xlat16_16.x = u_xlat16_16.x * 6.0;
+    u_xlat5.xyz = (-vs_TEXCOORD1.xyz) + _WorldSpaceCameraPos.xyz;
+    u_xlat15 = dot(u_xlat5.xyz, u_xlat5.xyz);
+    u_xlat15 = inversesqrt(u_xlat15);
+    u_xlat5.xyz = vec3(u_xlat15) * u_xlat5.xyz;
+    u_xlat16_28 = dot((-u_xlat5.xyz), vs_TEXCOORD0.xyz);
+    u_xlat16_28 = u_xlat16_28 + u_xlat16_28;
+    u_xlat16_6.xyz = vs_TEXCOORD0.xyz * (-vec3(u_xlat16_28)) + (-u_xlat5.xyz);
+    u_xlat16_2 = textureLod(unity_SpecCube0, u_xlat16_6.xyz, u_xlat16_16.x);
+    u_xlat16_16.x = u_xlat16_2.w + -1.0;
+    u_xlat16_16.x = unity_SpecCube0_HDR.w * u_xlat16_16.x + 1.0;
+    u_xlat16_16.x = log2(u_xlat16_16.x);
+    u_xlat16_16.x = u_xlat16_16.x * unity_SpecCube0_HDR.y;
+    u_xlat16_16.x = exp2(u_xlat16_16.x);
+    u_xlat16_16.x = u_xlat16_16.x * unity_SpecCube0_HDR.x;
+    u_xlat16_16.xyz = u_xlat16_2.xyz * u_xlat16_16.xxx;
+    u_xlat16_18 = (-u_xlat16_6.x) + 1.0;
+    u_xlat16_18 = u_xlat1.w + u_xlat16_18;
+    u_xlat16_18 = clamp(u_xlat16_18, 0.0, 1.0);
+    u_xlat16_8.xyz = vec3(u_xlat16_18) + (-u_xlat16_7.xyz);
+    u_xlat15 = dot(vs_TEXCOORD0.xyz, vs_TEXCOORD0.xyz);
+    u_xlat9.xyz = vec3(u_xlat15) * vs_TEXCOORD0.xyz;
+    u_xlat15 = dot(u_xlat5.xyz, u_xlat9.xyz);
+    u_xlat39 = u_xlat15;
+    u_xlat39 = clamp(u_xlat39, 0.0, 1.0);
+    u_xlat15 = u_xlat15 + u_xlat15;
+    u_xlat5.xyz = u_xlat9.xyz * (-vec3(u_xlat15)) + u_xlat5.xyz;
+    u_xlat15 = dot(u_xlat9.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat15 = clamp(u_xlat15, 0.0, 1.0);
+    u_xlat16_10.xyz = vec3(u_xlat15) * _LightColor0.xyz;
+    u_xlat15 = dot(u_xlat5.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat15 = u_xlat15 * u_xlat15;
+    u_xlat3.x = u_xlat15 * u_xlat15;
+    u_xlat3.x = texture(unity_NHxRoughness, u_xlat3.xz).x;
+    u_xlat3.x = u_xlat3.x * 16.0;
+    u_xlat16_11.xyz = u_xlat3.xxx * u_xlat16_7.xyz + u_xlat16_6.xzw;
+    u_xlat16_4.x = (-u_xlat39) + 1.0;
+    u_xlat3.x = u_xlat16_4.x * u_xlat16_4.x;
+    u_xlat3.x = u_xlat16_4.x * u_xlat3.x;
+    u_xlat16_7.xyz = u_xlat3.xxx * u_xlat16_8.xyz + u_xlat16_7.xyz;
+    u_xlat16_4.xyz = u_xlat16_16.xyz * u_xlat16_7.xyz;
+    u_xlat16_0.xyz = u_xlat16_11.xyz * u_xlat16_10.xyz + u_xlat16_0.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_36) * u_xlat16_0.xyz;
+LIGHTMAP_SHADOW_MIXING
+UNITY_LOCATION(5) uniform mediump sampler2D unity_Lightmap;
+vec3 u_xlat6;
+mediump float u_xlat16_14;
+float u_xlat19;
+mediump float u_xlat16_20;
+mediump float u_xlat16_22;
+    u_xlat16_8.x = dot(u_xlat1, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat16_14 = (-u_xlat16_8.x) * 0.959999979 + 0.959999979;
+    u_xlat16_20 = (-u_xlat16_14) + 1.0;
+    u_xlat16_4.xyz = u_xlat0.xyz * vec3(u_xlat16_14);
+    u_xlat16_14 = u_xlat0.w + u_xlat16_20;
+    u_xlat16_14 = clamp(u_xlat16_14, 0.0, 1.0);
+    u_xlat16_5.xyz = u_xlat0.xyz + vec3(-0.0399999991, -0.0399999991, -0.0399999991);
+    u_xlat0.x = (-u_xlat0.w) + 1.0;
+    u_xlat16_5.xyz = u_xlat16_8.xxx * u_xlat16_5.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_8.xyz = vec3(u_xlat16_14) + (-u_xlat16_5.xyz);
+    u_xlat6.x = dot(vs_TEXCOORD0.xyz, vs_TEXCOORD0.xyz);
+    u_xlat6.x = inversesqrt(u_xlat6.x);
+    u_xlat6.xyz = u_xlat6.xxx * vs_TEXCOORD0.xyz;
+    u_xlat1.xyz = (-vs_TEXCOORD1.xyz) + _WorldSpaceCameraPos.xyz;
+    u_xlat19 = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat19 = inversesqrt(u_xlat19);
+    u_xlat1.xyz = vec3(u_xlat19) * u_xlat1.xyz;
+    u_xlat6.x = dot(u_xlat6.xyz, u_xlat1.xyz);
+    u_xlat6.x = clamp(u_xlat6.x, 0.0, 1.0);
+    u_xlat16_22 = (-u_xlat6.x) + 1.0;
+    u_xlat6.x = u_xlat16_22 * u_xlat16_22;
+    u_xlat6.x = u_xlat16_22 * u_xlat6.x;
+    u_xlat16_8.xyz = u_xlat6.xxx * u_xlat16_8.xyz + u_xlat16_5.xyz;
+    u_xlat16_22 = dot((-u_xlat1.xyz), vs_TEXCOORD0.xyz);
+    u_xlat16_22 = u_xlat16_22 + u_xlat16_22;
+    u_xlat16_5.xyz = vs_TEXCOORD0.xyz * (-vec3(u_xlat16_22)) + (-u_xlat1.xyz);
+    u_xlat16_22 = (-u_xlat0.x) * 0.699999988 + 1.70000005;
+    u_xlat16_22 = u_xlat0.x * u_xlat16_22;
+    u_xlat16_22 = u_xlat16_22 * 6.0;
+    u_xlat16_0 = textureLod(unity_SpecCube0, u_xlat16_5.xyz, u_xlat16_22);
+    u_xlat16_22 = u_xlat16_0.w + -1.0;
+    u_xlat16_22 = unity_SpecCube0_HDR.w * u_xlat16_22 + 1.0;
+    u_xlat16_22 = log2(u_xlat16_22);
+    u_xlat16_22 = u_xlat16_22 * unity_SpecCube0_HDR.y;
+    u_xlat16_22 = exp2(u_xlat16_22);
+    u_xlat16_22 = u_xlat16_22 * unity_SpecCube0_HDR.x;
+    u_xlat16_5.xyz = u_xlat16_0.xyz * vec3(u_xlat16_22);
+    u_xlat16_8.xyz = u_xlat16_8.xyz * u_xlat16_5.xyz;
+    u_xlat16_22 = log2(u_xlat16_0.w);
+    u_xlat16_22 = u_xlat16_22 * unity_Lightmap_HDR.y;
+    u_xlat16_22 = u_xlat16_22 * unity_Lightmap_HDR.x;
+    u_xlat16_8.xyz = u_xlat16_5.xyz * u_xlat16_4.xyz + u_xlat16_8.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_2) * u_xlat16_8.xyz;
+vec3 u_xlat7;
+vec3 u_xlat11;
+mediump float u_xlat16_12;
+float u_xlat31;
+    u_xlat16_24 = log2(u_xlat16_1.w);
+    u_xlat16_24 = u_xlat16_24 * unity_Lightmap_HDR.y;
+    u_xlat16_24 = u_xlat16_24 * unity_Lightmap_HDR.x;
+    u_xlat16_0.xyz = vec3(u_xlat16_24) * u_xlat16_1.xyz + u_xlat16_0.xyz;
+    u_xlat16_24 = dot(u_xlat16_2, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat3.x = u_xlat16_24 + 0.00100000005;
+    u_xlat16_12 = (-u_xlat16_4.x) * 0.959999979 + 0.959999979;
+    u_xlat16_20 = (-u_xlat16_12) + 1.0;
+    u_xlat16_5.xyz = u_xlat1.xyz * vec3(u_xlat16_12);
+    u_xlat16_12 = u_xlat1.w + u_xlat16_20;
+    u_xlat16_12 = clamp(u_xlat16_12, 0.0, 1.0);
+    u_xlat16_6.xyz = u_xlat1.xyz + vec3(-0.0399999991, -0.0399999991, -0.0399999991);
+    u_xlat3.x = (-u_xlat1.w) + 1.0;
+    u_xlat16_4.xzw = u_xlat16_4.xxx * u_xlat16_6.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_6.xyz = (-u_xlat16_4.xzw) + vec3(u_xlat16_12);
+    u_xlat11.x = dot(vs_TEXCOORD0.xyz, vs_TEXCOORD0.xyz);
+    u_xlat11.x = inversesqrt(u_xlat11.x);
+    u_xlat11.xyz = u_xlat11.xxx * vs_TEXCOORD0.xyz;
+    u_xlat7.xyz = (-vs_TEXCOORD1.xyz) + _WorldSpaceCameraPos.xyz;
+    u_xlat31 = dot(u_xlat7.xyz, u_xlat7.xyz);
+    u_xlat31 = inversesqrt(u_xlat31);
+    u_xlat7.xyz = vec3(u_xlat31) * u_xlat7.xyz;
+    u_xlat11.x = dot(u_xlat11.xyz, u_xlat7.xyz);
+    u_xlat11.x = clamp(u_xlat11.x, 0.0, 1.0);
+    u_xlat16_12 = (-u_xlat11.x) + 1.0;
+    u_xlat11.x = u_xlat16_12 * u_xlat16_12;
+    u_xlat11.x = u_xlat16_12 * u_xlat11.x;
+    u_xlat16_4.xyz = u_xlat11.xxx * u_xlat16_6.xyz + u_xlat16_4.xzw;
+    u_xlat16_28 = dot((-u_xlat7.xyz), vs_TEXCOORD0.xyz);
+    u_xlat16_6.xyz = vs_TEXCOORD0.xyz * (-vec3(u_xlat16_28)) + (-u_xlat7.xyz);
+    u_xlat16_28 = (-u_xlat3.x) * 0.699999988 + 1.70000005;
+    u_xlat16_28 = u_xlat3.x * u_xlat16_28;
+    u_xlat16_28 = u_xlat16_28 * 6.0;
+    u_xlat16_1 = textureLod(unity_SpecCube0, u_xlat16_6.xyz, u_xlat16_28);
+    u_xlat16_28 = u_xlat16_1.w + -1.0;
+    u_xlat16_28 = unity_SpecCube0_HDR.w * u_xlat16_28 + 1.0;
+    u_xlat16_28 = log2(u_xlat16_28);
+    u_xlat16_28 = u_xlat16_28 * unity_SpecCube0_HDR.y;
+    u_xlat16_28 = exp2(u_xlat16_28);
+    u_xlat16_28 = u_xlat16_28 * unity_SpecCube0_HDR.x;
+    u_xlat16_6.xyz = u_xlat16_1.xyz * vec3(u_xlat16_28);
+    u_xlat16_4.xyz = u_xlat16_4.xyz * u_xlat16_6.xyz;
+    u_xlat16_0.xyz = u_xlat16_0.xyz * u_xlat16_5.xyz + u_xlat16_4.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_24) * u_xlat16_0.xyz;
+SHADOWS_SCREEN
+vec4 hlslcc_mtx4x4unity_WorldToShadow[16];
+vec4 _LightShadowData;
+vec4 unity_ShadowFadeCenterAndType;
+vec4 hlslcc_mtx4x4unity_MatrixV[4];
+UNITY_LOCATION(7) uniform highp sampler2D _ShadowMapTexture;
+UNITY_LOCATION(8) uniform highp sampler2DShadow hlslcc_zcmp_ShadowMapTexture;
+vec3 u_xlat4;
+float u_xlat11;
+float u_xlat22;
+mediump float u_xlat16_39;
+    u_xlat4.xyz = vec3(u_xlat12) * u_xlat3.xyz;
+    u_xlat16_35 = dot((-u_xlat4.xyz), vs_TEXCOORD0.xyz);
+    u_xlat16_5.xyz = vs_TEXCOORD0.xyz * (-vec3(u_xlat16_35)) + (-u_xlat4.xyz);
+    u_xlat16_5 = textureLod(unity_SpecCube0, u_xlat16_5.xyz, u_xlat16_24);
+    u_xlat16_24 = u_xlat16_5.w + -1.0;
+    u_xlat16_6.xyz = u_xlat16_5.xyz * vec3(u_xlat16_24);
+    u_xlat16_7.xyz = u_xlat16_13.xxx * u_xlat16_7.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_8.xyz = vec3(u_xlat16_35) + (-u_xlat16_7.xyz);
+    u_xlat9.xyz = vec3(u_xlat33) * vs_TEXCOORD0.xyz;
+    u_xlat33 = dot(u_xlat4.xyz, u_xlat9.xyz);
+    u_xlat4.xyz = u_xlat9.xyz * (-vec3(u_xlat33)) + u_xlat4.xyz;
+    u_xlat33 = dot(u_xlat9.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat34 = dot(u_xlat4.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat34 = u_xlat34 * u_xlat34;
+    u_xlat1.x = u_xlat34 * u_xlat34;
+    u_xlat1.x = texture(unity_NHxRoughness, u_xlat1.xz).x;
+    u_xlat16_10.xyz = u_xlat16_7.xyz * u_xlat1.xxx;
+    u_xlat16_39 = (-u_xlat12) + 1.0;
+    u_xlat0.x = u_xlat16_39 * u_xlat16_39;
+    u_xlat0.x = u_xlat16_39 * u_xlat0.x;
+    u_xlat16_6.xyz = u_xlat16_6.xyz * u_xlat16_7.xyz;
+    u_xlat0.x = hlslcc_mtx4x4unity_MatrixV[0].z;
+    u_xlat0.y = hlslcc_mtx4x4unity_MatrixV[1].z;
+    u_xlat0.z = hlslcc_mtx4x4unity_MatrixV[2].z;
+    u_xlat0.x = dot(u_xlat3.xyz, u_xlat0.xyz);
+    u_xlat1.xyz = vs_TEXCOORD1.xyz + (-unity_ShadowFadeCenterAndType.xyz);
+    u_xlat11 = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat11 = sqrt(u_xlat11);
+    u_xlat11 = (-u_xlat0.x) + u_xlat11;
+    u_xlat0.x = unity_ShadowFadeCenterAndType.w * u_xlat11 + u_xlat0.x;
+    u_xlat0.x = u_xlat0.x * _LightShadowData.z + _LightShadowData.w;
+    u_xlat1.xyz = vs_TEXCOORD1.yyy * hlslcc_mtx4x4unity_WorldToShadow[1].xyz;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_WorldToShadow[0].xyz * vs_TEXCOORD1.xxx + u_xlat1.xyz;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_WorldToShadow[2].xyz * vs_TEXCOORD1.zzz + u_xlat1.xyz;
+    u_xlat1.xyz = u_xlat1.xyz + hlslcc_mtx4x4unity_WorldToShadow[3].xyz;
+    vec3 txVec0 = vec3(u_xlat1.xy,u_xlat1.z);
+    u_xlat11 = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec0, 0.0);
+    u_xlat22 = (-_LightShadowData.x) + 1.0;
+    u_xlat11 = u_xlat11 * u_xlat22 + _LightShadowData.x;
+    u_xlat16_39 = (-u_xlat11) + 1.0;
+    u_xlat16_39 = u_xlat0.x * u_xlat16_39 + u_xlat11;
+    u_xlat16_7.xyz = vec3(u_xlat16_39) * _LightColor0.xyz;
+    u_xlat16_7.xyz = vec3(u_xlat33) * u_xlat16_7.xyz;
+    u_xlat16_13.xyz = u_xlat16_13.xyz * u_xlat16_7.xyz + u_xlat16_6.xyz;
+mediump vec4 u_xlat16_7;
+    u_xlat5.xyz = vec3(u_xlat13) * u_xlat3.xyz;
+    u_xlat16_26 = dot((-u_xlat5.xyz), vs_TEXCOORD0.xyz);
+    u_xlat16_6.xyz = vs_TEXCOORD0.xyz * (-vec3(u_xlat16_26)) + (-u_xlat5.xyz);
+    u_xlat16_6 = textureLod(unity_SpecCube0, u_xlat16_6.xyz, u_xlat16_15.x);
+    u_xlat16_15.x = u_xlat16_6.w + -1.0;
+    u_xlat16_15.xyz = u_xlat16_6.xyz * u_xlat16_15.xxx;
+    u_xlat16_7.x = (-u_xlat16_4.x) * 0.959999979 + 0.959999979;
+    u_xlat16_18 = (-u_xlat16_7.x) + 1.0;
+    u_xlat16_7.xzw = u_xlat0.xyz * u_xlat16_7.xxx;
+    u_xlat16_18 = u_xlat0.w + u_xlat16_18;
+    u_xlat16_8.xyz = u_xlat0.xyz + vec3(-0.0399999991, -0.0399999991, -0.0399999991);
+    u_xlat16_8.xyz = u_xlat16_4.xxx * u_xlat16_8.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_9.xyz = vec3(u_xlat16_18) + (-u_xlat16_8.xyz);
+    u_xlat33 = dot(u_xlat5.xyz, u_xlat0.xyz);
+    u_xlat5.xyz = u_xlat0.xyz * (-vec3(u_xlat33)) + u_xlat5.xyz;
+    u_xlat11 = dot(u_xlat5.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat11 = u_xlat11 * u_xlat11;
+    u_xlat2.x = u_xlat11 * u_xlat11;
+    u_xlat11 = texture(unity_NHxRoughness, u_xlat2.xz).x;
+    u_xlat11 = u_xlat11 * 16.0;
+    u_xlat16_10.xyz = vec3(u_xlat11) * u_xlat16_8.xyz + u_xlat16_7.xzw;
+    u_xlat11 = u_xlat16_4.x * u_xlat16_4.x;
+    u_xlat11 = u_xlat16_4.x * u_xlat11;
+    u_xlat16_8.xyz = vec3(u_xlat11) * u_xlat16_9.xyz + u_xlat16_8.xyz;
+    u_xlat16_4.xyz = u_xlat16_15.xyz * u_xlat16_8.xyz;
+    u_xlat16_1.xyz = u_xlat16_1.xyz * u_xlat16_7.xzw + u_xlat16_4.xyz;
+    u_xlat2.x = hlslcc_mtx4x4unity_MatrixV[0].z;
+    u_xlat2.y = hlslcc_mtx4x4unity_MatrixV[1].z;
+    u_xlat2.z = hlslcc_mtx4x4unity_MatrixV[2].z;
+    u_xlat11 = dot(u_xlat3.xyz, u_xlat2.xyz);
+    u_xlat2.xyz = vs_TEXCOORD1.xyz + (-unity_ShadowFadeCenterAndType.xyz);
+    u_xlat22 = dot(u_xlat2.xyz, u_xlat2.xyz);
+    u_xlat22 = sqrt(u_xlat22);
+    u_xlat22 = (-u_xlat11) + u_xlat22;
+    u_xlat11 = unity_ShadowFadeCenterAndType.w * u_xlat22 + u_xlat11;
+    u_xlat11 = u_xlat11 * _LightShadowData.z + _LightShadowData.w;
+    u_xlat11 = clamp(u_xlat11, 0.0, 1.0);
+    u_xlat2.xyz = vs_TEXCOORD1.yyy * hlslcc_mtx4x4unity_WorldToShadow[1].xyz;
+    u_xlat2.xyz = hlslcc_mtx4x4unity_WorldToShadow[0].xyz * vs_TEXCOORD1.xxx + u_xlat2.xyz;
+    u_xlat2.xyz = hlslcc_mtx4x4unity_WorldToShadow[2].xyz * vs_TEXCOORD1.zzz + u_xlat2.xyz;
+    u_xlat2.xyz = u_xlat2.xyz + hlslcc_mtx4x4unity_WorldToShadow[3].xyz;
+    vec3 txVec0 = vec3(u_xlat2.xy,u_xlat2.z);
+    u_xlat22 = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec0, 0.0);
+    u_xlat33 = (-_LightShadowData.x) + 1.0;
+    u_xlat22 = u_xlat22 * u_xlat33 + _LightShadowData.x;
+    u_xlat16_4.x = (-u_xlat22) + 1.0;
+    u_xlat16_4.x = u_xlat11 * u_xlat16_4.x + u_xlat22;
+    u_xlat16_4.xyz = u_xlat16_4.xxx * _LightColor0.xyz;
+    u_xlat16_4.xyz = u_xlat0.xxx * u_xlat16_4.xyz;
+    u_xlat16_1.xyz = u_xlat16_10.xyz * u_xlat16_4.xyz + u_xlat16_1.xyz;
+    u_xlat16_4.x = u_xlat11 + u_xlat22;
+    u_xlat16_4.x = clamp(u_xlat16_4.x, 0.0, 1.0);
+out highp vec4 vs_TEXCOORD4;
+float u_xlat10;
+    u_xlat2 = u_xlat1.yyyy * hlslcc_mtx4x4unity_MatrixVP[1];
+    u_xlat2 = hlslcc_mtx4x4unity_MatrixVP[0] * u_xlat1.xxxx + u_xlat2;
+    u_xlat2 = hlslcc_mtx4x4unity_MatrixVP[2] * u_xlat1.zzzz + u_xlat2;
+    gl_Position = hlslcc_mtx4x4unity_MatrixVP[3] * u_xlat1.wwww + u_xlat2;
+    u_xlat1.xyz = in_NORMAL0.yyy * hlslcc_mtx4x4unity_ObjectToWorld[1].xyz;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].xyz * in_NORMAL0.xxx + u_xlat1.xyz;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_ObjectToWorld[2].xyz * in_NORMAL0.zzz + u_xlat1.xyz;
+    u_xlat10 = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat10 = inversesqrt(u_xlat10);
+    vs_TEXCOORD0.xyz = vec3(u_xlat10) * u_xlat1.xyz;
+    u_xlat0 = hlslcc_mtx4x4unity_ObjectToWorld[3] * in_POSITION0.wwww + u_xlat0;
+    u_xlat1 = u_xlat0.yyyy * hlslcc_mtx4x4unity_WorldToShadow[1];
+    u_xlat1 = hlslcc_mtx4x4unity_WorldToShadow[0] * u_xlat0.xxxx + u_xlat1;
+    u_xlat1 = hlslcc_mtx4x4unity_WorldToShadow[2] * u_xlat0.zzzz + u_xlat1;
+    vs_TEXCOORD4 = hlslcc_mtx4x4unity_WorldToShadow[3] * u_xlat0.wwww + u_xlat1;
+UNITY_LOCATION(8) uniform highp sampler2D _ShadowMapTexture;
+UNITY_LOCATION(9) uniform highp sampler2DShadow hlslcc_zcmp_ShadowMapTexture;
+in highp  vec4 vs_TEXCOORD4;
+float u_xlat23;
+    u_xlat16_7.xzw = u_xlat1.xyz * u_xlat16_7.xxx;
+    u_xlat16_8.xyz = u_xlat1.xyz + vec3(-0.0399999991, -0.0399999991, -0.0399999991);
+    u_xlat34 = dot(u_xlat5.xyz, u_xlat1.xyz);
+    u_xlat5.xyz = u_xlat1.xyz * (-vec3(u_xlat34)) + u_xlat5.xyz;
+    u_xlat12 = dot(u_xlat5.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat12 = u_xlat12 * u_xlat12;
+    u_xlat2.x = u_xlat12 * u_xlat12;
+    u_xlat12 = texture(unity_NHxRoughness, u_xlat2.xz).x;
+    u_xlat12 = u_xlat12 * 16.0;
+    u_xlat16_10.xyz = vec3(u_xlat12) * u_xlat16_8.xyz + u_xlat16_7.xzw;
+    u_xlat12 = u_xlat16_4.x * u_xlat16_4.x;
+    u_xlat12 = u_xlat16_4.x * u_xlat12;
+    u_xlat16_8.xyz = vec3(u_xlat12) * u_xlat16_9.xyz + u_xlat16_8.xyz;
+    u_xlat16_0.xyz = u_xlat16_0.xyz * u_xlat16_7.xzw + u_xlat16_4.xyz;
+    u_xlat12 = dot(u_xlat3.xyz, u_xlat2.xyz);
+    u_xlat23 = dot(u_xlat2.xyz, u_xlat2.xyz);
+    u_xlat23 = sqrt(u_xlat23);
+    u_xlat23 = (-u_xlat12) + u_xlat23;
+    u_xlat12 = unity_ShadowFadeCenterAndType.w * u_xlat23 + u_xlat12;
+    u_xlat12 = u_xlat12 * _LightShadowData.z + _LightShadowData.w;
+    vec3 txVec0 = vec3(vs_TEXCOORD4.xy,vs_TEXCOORD4.z);
+    u_xlat23 = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec0, 0.0);
+    u_xlat34 = (-_LightShadowData.x) + 1.0;
+    u_xlat23 = u_xlat23 * u_xlat34 + _LightShadowData.x;
+    u_xlat16_4.x = (-u_xlat23) + 1.0;
+    u_xlat16_4.x = u_xlat12 * u_xlat16_4.x + u_xlat23;
+    u_xlat16_4.xyz = u_xlat1.xxx * u_xlat16_4.xyz;
+    u_xlat16_0.xyz = u_xlat16_10.xyz * u_xlat16_4.xyz + u_xlat16_0.xyz;
+vec3 u_xlat10;
+mediump float u_xlat16_19;
+float u_xlat27;
+float u_xlat41;
+    u_xlat6.xyz = vec3(u_xlat15) * u_xlat5.xyz;
+    u_xlat16_28 = dot((-u_xlat6.xyz), vs_TEXCOORD0.xyz);
+    u_xlat16_7.xyz = vs_TEXCOORD0.xyz * (-vec3(u_xlat16_28)) + (-u_xlat6.xyz);
+    u_xlat16_2 = textureLod(unity_SpecCube0, u_xlat16_7.xyz, u_xlat16_16.x);
+    u_xlat16_19 = (-u_xlat16_7.x) + 1.0;
+    u_xlat16_19 = u_xlat1.w + u_xlat16_19;
+    u_xlat16_19 = clamp(u_xlat16_19, 0.0, 1.0);
+    u_xlat16_9.xyz = vec3(u_xlat16_19) + (-u_xlat16_8.xyz);
+    u_xlat10.xyz = vec3(u_xlat15) * vs_TEXCOORD0.xyz;
+    u_xlat15 = dot(u_xlat6.xyz, u_xlat10.xyz);
+    u_xlat6.xyz = u_xlat10.xyz * (-vec3(u_xlat15)) + u_xlat6.xyz;
+    u_xlat15 = dot(u_xlat10.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat41 = dot(u_xlat6.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat41 = u_xlat41 * u_xlat41;
+    u_xlat3.x = u_xlat41 * u_xlat41;
+    u_xlat16_11.xyz = u_xlat3.xxx * u_xlat16_8.xyz + u_xlat16_7.xzw;
+    u_xlat16_8.xyz = u_xlat3.xxx * u_xlat16_9.xyz + u_xlat16_8.xyz;
+    u_xlat16_4.xyz = u_xlat16_16.xyz * u_xlat16_8.xyz;
+    u_xlat6.x = hlslcc_mtx4x4unity_MatrixV[0].z;
+    u_xlat6.y = hlslcc_mtx4x4unity_MatrixV[1].z;
+    u_xlat6.z = hlslcc_mtx4x4unity_MatrixV[2].z;
+    u_xlat3.x = dot(u_xlat5.xyz, u_xlat6.xyz);
+    u_xlat5.xyz = vs_TEXCOORD1.xyz + (-unity_ShadowFadeCenterAndType.xyz);
+    u_xlat27 = dot(u_xlat5.xyz, u_xlat5.xyz);
+    u_xlat27 = sqrt(u_xlat27);
+    u_xlat27 = (-u_xlat3.x) + u_xlat27;
+    u_xlat3.x = unity_ShadowFadeCenterAndType.w * u_xlat27 + u_xlat3.x;
+    u_xlat3.x = u_xlat3.x * _LightShadowData.z + _LightShadowData.w;
+    u_xlat3.x = clamp(u_xlat3.x, 0.0, 1.0);
+    u_xlat27 = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec0, 0.0);
+    u_xlat39 = (-_LightShadowData.x) + 1.0;
+    u_xlat27 = u_xlat27 * u_xlat39 + _LightShadowData.x;
+    u_xlat16_4.x = (-u_xlat27) + 1.0;
+    u_xlat16_4.x = u_xlat3.x * u_xlat16_4.x + u_xlat27;
+    u_xlat16_4.xyz = vec3(u_xlat15) * u_xlat16_4.xyz;
+    u_xlat16_0.xyz = u_xlat16_11.xyz * u_xlat16_4.xyz + u_xlat16_0.xyz;
+mediump vec4 unity_ShadowColor;
+float u_xlat16;
+float u_xlat25;
+    u_xlat16_10.x = dot(u_xlat1, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat16_18 = (-u_xlat16_10.x) * 0.959999979 + 0.959999979;
+    u_xlat16_26 = (-u_xlat16_18) + 1.0;
+    u_xlat16_4.xyz = u_xlat0.xyz * vec3(u_xlat16_18);
+    u_xlat16_18 = u_xlat0.w + u_xlat16_26;
+    u_xlat16_5.xyz = u_xlat16_10.xxx * u_xlat16_5.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_10.xyz = vec3(u_xlat16_18) + (-u_xlat16_5.xyz);
+    u_xlat8.x = dot(vs_TEXCOORD0.xyz, vs_TEXCOORD0.xyz);
+    u_xlat8.x = inversesqrt(u_xlat8.x);
+    u_xlat8.xyz = u_xlat8.xxx * vs_TEXCOORD0.xyz;
+    u_xlat25 = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat25 = inversesqrt(u_xlat25);
+    u_xlat3.xyz = vec3(u_xlat25) * u_xlat1.xyz;
+    u_xlat8.x = dot(u_xlat8.xyz, u_xlat3.xyz);
+    u_xlat8.x = clamp(u_xlat8.x, 0.0, 1.0);
+    u_xlat16_28 = (-u_xlat8.x) + 1.0;
+    u_xlat8.x = u_xlat16_28 * u_xlat16_28;
+    u_xlat8.x = u_xlat16_28 * u_xlat8.x;
+    u_xlat16_10.xyz = u_xlat8.xxx * u_xlat16_10.xyz + u_xlat16_5.xyz;
+    u_xlat16_28 = dot((-u_xlat3.xyz), vs_TEXCOORD0.xyz);
+    u_xlat16_5.xyz = vs_TEXCOORD0.xyz * (-vec3(u_xlat16_28)) + (-u_xlat3.xyz);
+    u_xlat16_28 = (-u_xlat0.x) * 0.699999988 + 1.70000005;
+    u_xlat16_28 = u_xlat0.x * u_xlat16_28;
+    u_xlat16_0 = textureLod(unity_SpecCube0, u_xlat16_5.xyz, u_xlat16_28);
+    u_xlat16_28 = u_xlat16_0.w + -1.0;
+    u_xlat16_5.xyz = u_xlat16_0.xyz * vec3(u_xlat16_28);
+    u_xlat16_10.xyz = u_xlat16_10.xyz * u_xlat16_5.xyz;
+    u_xlat0.x = dot(u_xlat1.xyz, u_xlat0.xyz);
+    u_xlat8.xyz = vs_TEXCOORD1.xyz + (-unity_ShadowFadeCenterAndType.xyz);
+    u_xlat8.x = dot(u_xlat8.xyz, u_xlat8.xyz);
+    u_xlat8.x = sqrt(u_xlat8.x);
+    u_xlat8.x = (-u_xlat0.x) + u_xlat8.x;
+    u_xlat0.x = unity_ShadowFadeCenterAndType.w * u_xlat8.x + u_xlat0.x;
+    u_xlat8.x = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec0, 0.0);
+    u_xlat16 = (-_LightShadowData.x) + 1.0;
+    u_xlat8.x = u_xlat8.x * u_xlat16 + _LightShadowData.x;
+    u_xlat16_28 = u_xlat0.x + u_xlat8.x;
+    u_xlat16_28 = clamp(u_xlat16_28, 0.0, 1.0);
+    u_xlat16_28 = (-u_xlat16_28) + 1.0;
+    u_xlat16_5.x = dot(vs_TEXCOORD0.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat0.x = max(u_xlat16_5.x, 0.0);
+    u_xlat16_28 = u_xlat16_28 * u_xlat0.x;
+    u_xlat16_5.x = log2(u_xlat16_0.w);
+    u_xlat16_5.x = u_xlat16_5.x * unity_Lightmap_HDR.y;
+    u_xlat16_5.x = exp2(u_xlat16_5.x);
+    u_xlat16_5.x = u_xlat16_5.x * unity_Lightmap_HDR.x;
+    u_xlat16_13.xyz = u_xlat16_0.xyz * u_xlat16_5.xxx;
+    u_xlat16_6.xyz = (-vec3(u_xlat16_28)) * _LightColor0.xyz + u_xlat16_13.xyz;
+    u_xlat16_6.xyz = max(u_xlat16_6.xyz, unity_ShadowColor.xyz);
+    u_xlat16_7.xyz = u_xlat16_5.xxx * u_xlat16_0.xyz + (-u_xlat16_6.xyz);
+    u_xlat16_6.xyz = _LightShadowData.xxx * u_xlat16_7.xyz + u_xlat16_6.xyz;
+    u_xlat16_5.xyz = min(u_xlat16_13.xyz, u_xlat16_6.xyz);
+    u_xlat16_10.xyz = u_xlat16_5.xyz * u_xlat16_4.xyz + u_xlat16_10.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_2) * u_xlat16_10.xyz;
+vec3 u_xlat3;
+vec4 u_xlat4;
+mediump vec4 u_xlat10_4;
+vec3 u_xlat12;
+mediump float u_xlat16_15;
+float u_xlat21;
+mediump float u_xlat16_27;
+float u_xlat30;
+    u_xlat16_27 = log2(u_xlat16_1.w);
+    u_xlat16_27 = u_xlat16_27 * unity_Lightmap_HDR.y;
+    u_xlat16_27 = exp2(u_xlat16_27);
+    u_xlat16_27 = u_xlat16_27 * unity_Lightmap_HDR.x;
+    u_xlat16_0.xyz = vec3(u_xlat16_27) * u_xlat16_1.xyz + u_xlat16_0.xyz;
+    u_xlat3.x = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec0, 0.0);
+    u_xlat12.x = (-_LightShadowData.x) + 1.0;
+    u_xlat3.x = u_xlat3.x * u_xlat12.x + _LightShadowData.x;
+    u_xlat12.xyz = vs_TEXCOORD1.xyz + (-unity_ShadowFadeCenterAndType.xyz);
+    u_xlat12.x = dot(u_xlat12.xyz, u_xlat12.xyz);
+    u_xlat12.x = sqrt(u_xlat12.x);
+    u_xlat4.x = hlslcc_mtx4x4unity_MatrixV[0].z;
+    u_xlat4.y = hlslcc_mtx4x4unity_MatrixV[1].z;
+    u_xlat4.z = hlslcc_mtx4x4unity_MatrixV[2].z;
+    u_xlat21 = dot(u_xlat5.xyz, u_xlat4.xyz);
+    u_xlat12.x = (-u_xlat21) + u_xlat12.x;
+    u_xlat12.x = unity_ShadowFadeCenterAndType.w * u_xlat12.x + u_xlat21;
+    u_xlat12.x = u_xlat12.x * _LightShadowData.z + _LightShadowData.w;
+    u_xlat12.x = clamp(u_xlat12.x, 0.0, 1.0);
+    u_xlat16_27 = u_xlat12.x + u_xlat3.x;
+    u_xlat16_27 = clamp(u_xlat16_27, 0.0, 1.0);
+    u_xlat16_27 = (-u_xlat16_27) + 1.0;
+    u_xlat16_2.x = dot(vs_TEXCOORD0.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat3.x = max(u_xlat16_2.x, 0.0);
+    u_xlat16_27 = u_xlat16_27 * u_xlat3.x;
+    u_xlat16_2.xyz = (-vec3(u_xlat16_27)) * _LightColor0.xyz + u_xlat16_0.xyz;
+    u_xlat16_2.xyz = max(u_xlat16_2.xyz, unity_ShadowColor.xyz);
+    u_xlat16_6.xyz = u_xlat16_0.xyz + (-u_xlat16_2.xyz);
+    u_xlat16_2.xyz = _LightShadowData.xxx * u_xlat16_6.xyz + u_xlat16_2.xyz;
+    u_xlat16_0.xyz = min(u_xlat16_0.xyz, u_xlat16_2.xyz);
+    u_xlat3.x = dot(u_xlat5.xyz, u_xlat5.xyz);
+    u_xlat3.x = inversesqrt(u_xlat3.x);
+    u_xlat3.xyz = u_xlat3.xxx * u_xlat5.xyz;
+    u_xlat30 = dot(vs_TEXCOORD0.xyz, vs_TEXCOORD0.xyz);
+    u_xlat30 = inversesqrt(u_xlat30);
+    u_xlat4.xyz = vec3(u_xlat30) * vs_TEXCOORD0.xyz;
+    u_xlat30 = dot(u_xlat4.xyz, u_xlat3.xyz);
+    u_xlat30 = clamp(u_xlat30, 0.0, 1.0);
+    u_xlat16_27 = (-u_xlat30) + 1.0;
+    u_xlat30 = u_xlat16_27 * u_xlat16_27;
+    u_xlat30 = u_xlat16_27 * u_xlat30;
+    u_xlat4.xy = vs_TEXCOORD2.xy * _Splat0_ST.xy + _Splat0_ST.zw;
+    u_xlat16_1 = texture(_Splat0, u_xlat4.xy);
+    u_xlat4.xy = _Control_TexelSize.zw + vec2(-1.0, -1.0);
+    u_xlat4.xy = vs_TEXCOORD2.xy * u_xlat4.xy + vec2(0.5, 0.5);
+    u_xlat4.xy = u_xlat4.xy * _Control_TexelSize.xy;
+    u_xlat16_2 = texture(_Control, u_xlat4.xy);
+    u_xlat16_27 = dot(u_xlat16_2, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat4.x = u_xlat16_27 + 0.00100000005;
+    u_xlat2 = u_xlat16_2 / u_xlat4.xxxx;
+    u_xlat4.xy = vs_TEXCOORD2.xy * _Splat1_ST.xy + _Splat1_ST.zw;
+    u_xlat10_4 = texture(_Splat1, u_xlat4.xy);
+    u_xlat4 = u_xlat2.yyyy * u_xlat10_4;
+    u_xlat4.w = u_xlat4.w * _Smoothness1;
+    u_xlat1 = u_xlat1 + u_xlat4;
+    u_xlat4.xy = vs_TEXCOORD2.xy * _Splat2_ST.xy + _Splat2_ST.zw;
+    u_xlat10_4 = texture(_Splat2, u_xlat4.xy);
+    u_xlat4 = u_xlat2.zzzz * u_xlat10_4;
+    u_xlat4.w = u_xlat4.w * _Smoothness2;
+    u_xlat4.xy = vs_TEXCOORD2.xy * _Splat3_ST.xy + _Splat3_ST.zw;
+    u_xlat10_4 = texture(_Splat3, u_xlat4.xy);
+    u_xlat4 = u_xlat2.wwww * u_xlat10_4;
+    u_xlat16_6.x = dot(u_xlat2, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat4.w = u_xlat4.w * _Smoothness3;
+    u_xlat16_15 = (-u_xlat16_6.x) * 0.959999979 + 0.959999979;
+    u_xlat16_24 = (-u_xlat16_15) + 1.0;
+    u_xlat16_7.xyz = u_xlat1.xyz * vec3(u_xlat16_15);
+    u_xlat16_15 = u_xlat1.w + u_xlat16_24;
+    u_xlat16_15 = clamp(u_xlat16_15, 0.0, 1.0);
+    u_xlat4.x = (-u_xlat1.w) + 1.0;
+    u_xlat16_6.xzw = u_xlat16_6.xxx * u_xlat16_8.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_8.xyz = (-u_xlat16_6.xzw) + vec3(u_xlat16_15);
+    u_xlat16_6.xyz = vec3(u_xlat30) * u_xlat16_8.xyz + u_xlat16_6.xzw;
+    u_xlat16_33 = dot((-u_xlat3.xyz), vs_TEXCOORD0.xyz);
+    u_xlat16_33 = u_xlat16_33 + u_xlat16_33;
+    u_xlat16_8.xyz = vs_TEXCOORD0.xyz * (-vec3(u_xlat16_33)) + (-u_xlat3.xyz);
+    u_xlat16_33 = (-u_xlat4.x) * 0.699999988 + 1.70000005;
+    u_xlat16_33 = u_xlat4.x * u_xlat16_33;
+    u_xlat16_33 = u_xlat16_33 * 6.0;
+    u_xlat16_1 = textureLod(unity_SpecCube0, u_xlat16_8.xyz, u_xlat16_33);
+    u_xlat16_33 = u_xlat16_1.w + -1.0;
+    u_xlat16_33 = unity_SpecCube0_HDR.w * u_xlat16_33 + 1.0;
+    u_xlat16_33 = log2(u_xlat16_33);
+    u_xlat16_33 = u_xlat16_33 * unity_SpecCube0_HDR.y;
+    u_xlat16_33 = u_xlat16_33 * unity_SpecCube0_HDR.x;
+    u_xlat16_8.xyz = u_xlat16_1.xyz * vec3(u_xlat16_33);
+    u_xlat16_6.xyz = u_xlat16_6.xyz * u_xlat16_8.xyz;
+    u_xlat16_0.xyz = u_xlat16_0.xyz * u_xlat16_7.xyz + u_xlat16_6.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_27) * u_xlat16_0.xyz;
+VERTEXLIGHT_ON
+vec4 unity_4LightPosX0;
+vec4 unity_4LightPosY0;
+vec4 unity_4LightPosZ0;
+mediump vec4 unity_4LightAtten0;
+mediump vec4 unity_LightColor[8];
+    u_xlat0.xyz = hlslcc_mtx4x4unity_ObjectToWorld[3].xyz * in_POSITION0.www + u_xlat0.xyz;
+    u_xlat21 = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat21 = inversesqrt(u_xlat21);
+    u_xlat1.xyz = vec3(u_xlat21) * u_xlat1.xyz;
+    vs_TEXCOORD0.xyz = u_xlat1.xyz;
+    vs_TEXCOORD1.xyz = u_xlat0.xyz;
+    u_xlat2 = (-u_xlat0.xxxx) + unity_4LightPosX0;
+    u_xlat3 = (-u_xlat0.yyyy) + unity_4LightPosY0;
+    u_xlat0 = (-u_xlat0.zzzz) + unity_4LightPosZ0;
+    u_xlat4 = u_xlat1.yyyy * u_xlat3;
+    u_xlat3 = u_xlat3 * u_xlat3;
+    u_xlat3 = u_xlat2 * u_xlat2 + u_xlat3;
+    u_xlat2 = u_xlat2 * u_xlat1.xxxx + u_xlat4;
+    u_xlat2 = u_xlat0 * u_xlat1.zzzz + u_xlat2;
+    u_xlat0 = u_xlat0 * u_xlat0 + u_xlat3;
+    u_xlat0 = max(u_xlat0, vec4(9.99999997e-07, 9.99999997e-07, 9.99999997e-07, 9.99999997e-07));
+    u_xlat3 = inversesqrt(u_xlat0);
+    u_xlat0 = u_xlat0 * unity_4LightAtten0 + vec4(1.0, 1.0, 1.0, 1.0);
+    u_xlat0 = vec4(1.0, 1.0, 1.0, 1.0) / u_xlat0;
+    u_xlat2 = u_xlat2 * u_xlat3;
+    u_xlat2 = max(u_xlat2, vec4(0.0, 0.0, 0.0, 0.0));
+    u_xlat0 = u_xlat0 * u_xlat2;
+    u_xlat2.xyz = u_xlat0.yyy * unity_LightColor[1].xyz;
+    u_xlat2.xyz = unity_LightColor[0].xyz * u_xlat0.xxx + u_xlat2.xyz;
+    u_xlat0.xyz = unity_LightColor[2].xyz * u_xlat0.zzz + u_xlat2.xyz;
+    u_xlat0.xyz = unity_LightColor[3].xyz * u_xlat0.www + u_xlat0.xyz;
+    u_xlat16_5.x = u_xlat1.y * u_xlat1.y;
+    u_xlat16_5.x = u_xlat1.x * u_xlat1.x + (-u_xlat16_5.x);
+    u_xlat16_1 = u_xlat1.yzzx * u_xlat1.xyzz;
+    u_xlat16_6.x = dot(unity_SHBr, u_xlat16_1);
+    u_xlat16_6.y = dot(unity_SHBg, u_xlat16_1);
+    u_xlat16_6.z = dot(unity_SHBb, u_xlat16_1);
+    u_xlat16_5.xyz = unity_SHC.xyz * u_xlat16_5.xxx + u_xlat16_6.xyz;
+    vs_TEXCOORD3.xyz = u_xlat0.xyz + u_xlat16_5.xyz;
+    u_xlat16_39 = u_xlat0.x + u_xlat11;
+    u_xlat16_39 = clamp(u_xlat16_39, 0.0, 1.0);
+_ALPHATEST_ON
+UNITY_LOCATION(0) uniform mediump sampler2D _TerrainHolesTexture;
+UNITY_LOCATION(1) uniform mediump sampler2D _Control;
+UNITY_LOCATION(2) uniform mediump sampler2D _Splat0;
+UNITY_LOCATION(3) uniform mediump sampler2D _Splat1;
+UNITY_LOCATION(4) uniform mediump sampler2D _Splat2;
+UNITY_LOCATION(5) uniform mediump sampler2D _Splat3;
+UNITY_LOCATION(6) uniform highp sampler2D unity_NHxRoughness;
+bool u_xlatb0;
+    u_xlat0.x = texture(_TerrainHolesTexture, vs_TEXCOORD2.xy).x;
+    u_xlatb0 = u_xlat0.x<0.000500000024;
+    if(u_xlatb0){discard;}
+UNITY_LOCATION(7) uniform mediump sampler2D unity_Lightmap;
+UNITY_LOCATION(8) uniform mediump samplerCube unity_SpecCube0;
+float u_xlat14;
+mediump float u_xlat16_37;
+float u_xlat38;
+    u_xlat16_1.x = log2(u_xlat16_0.w);
+    u_xlat16_1.x = u_xlat16_1.x * unity_Lightmap_HDR.y;
+    u_xlat16_1.x = exp2(u_xlat16_1.x);
+    u_xlat16_1.x = u_xlat16_1.x * unity_Lightmap_HDR.x;
+    u_xlat16_1.xyz = u_xlat16_0.xyz * u_xlat16_1.xxx;
+    u_xlat2.xy = vs_TEXCOORD2.xy * _Splat0_ST.xy + _Splat0_ST.zw;
+    u_xlat16_0 = texture(_Splat0, u_xlat2.xy);
+    u_xlat16_37 = dot(u_xlat16_2, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat3.x = u_xlat16_37 + 0.00100000005;
+    u_xlat16_16.x = (-u_xlat2.z) * 0.699999988 + 1.70000005;
+    u_xlat16_16.x = u_xlat2.z * u_xlat16_16.x;
+    u_xlat14 = dot(u_xlat3.xyz, u_xlat3.xyz);
+    u_xlat14 = inversesqrt(u_xlat14);
+    u_xlat3.xyz = vec3(u_xlat14) * u_xlat3.xyz;
+    u_xlat16_5 = textureLod(unity_SpecCube0, u_xlat16_5.xyz, u_xlat16_16.x);
+    u_xlat16_16.x = u_xlat16_5.w + -1.0;
+    u_xlat16_16.xyz = u_xlat16_5.xyz * u_xlat16_16.xxx;
+    u_xlat14 = dot(vs_TEXCOORD0.xyz, vs_TEXCOORD0.xyz);
+    u_xlat9.xyz = vec3(u_xlat14) * vs_TEXCOORD0.xyz;
+    u_xlat14 = dot(u_xlat3.xyz, u_xlat9.xyz);
+    u_xlat38 = u_xlat14;
+    u_xlat38 = clamp(u_xlat38, 0.0, 1.0);
+    u_xlat14 = u_xlat14 + u_xlat14;
+    u_xlat3.xyz = u_xlat9.xyz * (-vec3(u_xlat14)) + u_xlat3.xyz;
+    u_xlat14 = dot(u_xlat9.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat14 = clamp(u_xlat14, 0.0, 1.0);
+    u_xlat16_10.xyz = vec3(u_xlat14) * _LightColor0.xyz;
+    u_xlat14 = dot(u_xlat3.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat14 = u_xlat14 * u_xlat14;
+    u_xlat2.x = u_xlat14 * u_xlat14;
+    u_xlat2.x = texture(unity_NHxRoughness, u_xlat2.xz).x;
+    u_xlat2.x = u_xlat2.x * 16.0;
+    u_xlat16_11.xyz = u_xlat2.xxx * u_xlat16_7.xyz + u_xlat16_6.xzw;
+    u_xlat16_4.x = (-u_xlat38) + 1.0;
+    u_xlat2.x = u_xlat16_4.x * u_xlat16_4.x;
+    u_xlat2.x = u_xlat16_4.x * u_xlat2.x;
+    u_xlat16_7.xyz = u_xlat2.xxx * u_xlat16_8.xyz + u_xlat16_7.xyz;
+    u_xlat16_1.xyz = u_xlat16_11.xyz * u_xlat16_10.xyz + u_xlat16_1.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_37) * u_xlat16_1.xyz;
+    u_xlat16_1.x = vs_TEXCOORD0.y * vs_TEXCOORD0.y;
+    u_xlat16_1.x = vs_TEXCOORD0.x * vs_TEXCOORD0.x + (-u_xlat16_1.x);
+    u_xlat16_0 = vs_TEXCOORD0.yzzx * vs_TEXCOORD0.xyzz;
+    u_xlat16_2.x = dot(unity_SHBr, u_xlat16_0);
+    u_xlat16_2.y = dot(unity_SHBg, u_xlat16_0);
+    u_xlat16_2.z = dot(unity_SHBb, u_xlat16_0);
+    u_xlat16_1.xyz = unity_SHC.xyz * u_xlat16_1.xxx + u_xlat16_2.xyz;
+    u_xlat16_2.x = dot(unity_SHAr, u_xlat0);
+    u_xlat16_2.y = dot(unity_SHAg, u_xlat0);
+    u_xlat16_2.z = dot(unity_SHAb, u_xlat0);
+    u_xlat16_1.xyz = u_xlat16_1.xyz + u_xlat16_2.xyz;
+    u_xlat16_37 = log2(u_xlat16_0.w);
+    u_xlat16_37 = u_xlat16_37 * unity_Lightmap_HDR.y;
+    u_xlat16_37 = exp2(u_xlat16_37);
+    u_xlat16_37 = u_xlat16_37 * unity_Lightmap_HDR.x;
+    u_xlat16_1.xyz = vec3(u_xlat16_37) * u_xlat16_0.xyz + u_xlat16_1.xyz;
+    u_xlat16_0 = texture(_Splat0, u_xlat3.xy);
+    u_xlat3.z = (-u_xlat0.w) + 1.0;
+mediump float u_xlat16_25;
+    u_xlat16_25 = log2(u_xlat16_0.w);
+    u_xlat16_25 = u_xlat16_25 * unity_Lightmap_HDR.y;
+    u_xlat16_25 = exp2(u_xlat16_25);
+    u_xlat16_25 = u_xlat16_25 * unity_Lightmap_HDR.x;
+    u_xlat16_1.xyz = vec3(u_xlat16_25) * u_xlat16_0.xyz + u_xlat16_1.xyz;
+    u_xlat16_25 = dot(u_xlat16_2, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat3.x = u_xlat16_25 + 0.00100000005;
+    u_xlat16_5.xyz = u_xlat0.xyz * vec3(u_xlat16_12);
+    u_xlat16_12 = u_xlat0.w + u_xlat16_20;
+    u_xlat3.x = (-u_xlat0.w) + 1.0;
+    u_xlat16_0 = textureLod(unity_SpecCube0, u_xlat16_6.xyz, u_xlat16_28);
+    u_xlat16_6.xyz = u_xlat16_0.xyz * vec3(u_xlat16_28);
+    u_xlat16_1.xyz = u_xlat16_1.xyz * u_xlat16_5.xyz + u_xlat16_4.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_25) * u_xlat16_1.xyz;
+UNITY_LOCATION(9) uniform highp sampler2D _ShadowMapTexture;
+UNITY_LOCATION(10) uniform highp sampler2DShadow hlslcc_zcmp_ShadowMapTexture;
+float u_xlat26;
+    u_xlat5.xyz = vec3(u_xlat14) * u_xlat3.xyz;
+    u_xlat16_6 = textureLod(unity_SpecCube0, u_xlat16_6.xyz, u_xlat16_16.x);
+    u_xlat16_16.x = u_xlat16_6.w + -1.0;
+    u_xlat16_16.xyz = u_xlat16_6.xyz * u_xlat16_16.xxx;
+    u_xlat16_19 = u_xlat0.w + u_xlat16_19;
+    u_xlat10.xyz = vec3(u_xlat14) * vs_TEXCOORD0.xyz;
+    u_xlat14 = dot(u_xlat5.xyz, u_xlat10.xyz);
+    u_xlat5.xyz = u_xlat10.xyz * (-vec3(u_xlat14)) + u_xlat5.xyz;
+    u_xlat14 = dot(u_xlat10.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat39 = dot(u_xlat5.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat39 = u_xlat39 * u_xlat39;
+    u_xlat2.x = u_xlat39 * u_xlat39;
+    u_xlat16_11.xyz = u_xlat2.xxx * u_xlat16_8.xyz + u_xlat16_7.xzw;
+    u_xlat16_8.xyz = u_xlat2.xxx * u_xlat16_9.xyz + u_xlat16_8.xyz;
+    u_xlat5.x = hlslcc_mtx4x4unity_MatrixV[0].z;
+    u_xlat5.y = hlslcc_mtx4x4unity_MatrixV[1].z;
+    u_xlat5.z = hlslcc_mtx4x4unity_MatrixV[2].z;
+    u_xlat2.x = dot(u_xlat3.xyz, u_xlat5.xyz);
+    u_xlat3.xyz = vs_TEXCOORD1.xyz + (-unity_ShadowFadeCenterAndType.xyz);
+    u_xlat26 = dot(u_xlat3.xyz, u_xlat3.xyz);
+    u_xlat26 = sqrt(u_xlat26);
+    u_xlat26 = (-u_xlat2.x) + u_xlat26;
+    u_xlat2.x = unity_ShadowFadeCenterAndType.w * u_xlat26 + u_xlat2.x;
+    u_xlat2.x = u_xlat2.x * _LightShadowData.z + _LightShadowData.w;
+    u_xlat2.x = clamp(u_xlat2.x, 0.0, 1.0);
+    u_xlat26 = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec0, 0.0);
+    u_xlat38 = (-_LightShadowData.x) + 1.0;
+    u_xlat26 = u_xlat26 * u_xlat38 + _LightShadowData.x;
+    u_xlat16_4.x = (-u_xlat26) + 1.0;
+    u_xlat16_4.x = u_xlat2.x * u_xlat16_4.x + u_xlat26;
+    u_xlat16_4.xyz = vec3(u_xlat14) * u_xlat16_4.xyz;
+    u_xlat16_1.xyz = u_xlat16_11.xyz * u_xlat16_4.xyz + u_xlat16_1.xyz;
+    u_xlat16_28 = log2(u_xlat16_0.w);
+    u_xlat16_28 = u_xlat16_28 * unity_Lightmap_HDR.y;
+    u_xlat16_28 = u_xlat16_28 * unity_Lightmap_HDR.x;
+    u_xlat16_1.xyz = vec3(u_xlat16_28) * u_xlat16_0.xyz + u_xlat16_1.xyz;
+    u_xlat16_28 = u_xlat12.x + u_xlat3.x;
+    u_xlat16_28 = u_xlat16_28 * u_xlat3.x;
+    u_xlat16_2.xyz = (-vec3(u_xlat16_28)) * _LightColor0.xyz + u_xlat16_1.xyz;
+    u_xlat16_6.xyz = u_xlat16_1.xyz + (-u_xlat16_2.xyz);
+    u_xlat16_1.xyz = min(u_xlat16_1.xyz, u_xlat16_2.xyz);
+    u_xlat16_28 = (-u_xlat30) + 1.0;
+    u_xlat30 = u_xlat16_28 * u_xlat16_28;
+    u_xlat30 = u_xlat16_28 * u_xlat30;
+    u_xlat16_0 = texture(_Splat0, u_xlat4.xy);
+    u_xlat16_28 = dot(u_xlat16_2, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat4.x = u_xlat16_28 + 0.00100000005;
+    u_xlat0 = u_xlat0 + u_xlat4;
+    u_xlat16_7.xyz = u_xlat0.xyz * vec3(u_xlat16_15);
+    u_xlat16_15 = u_xlat0.w + u_xlat16_24;
+    u_xlat4.x = (-u_xlat0.w) + 1.0;
+    u_xlat16_0 = textureLod(unity_SpecCube0, u_xlat16_8.xyz, u_xlat16_33);
+    u_xlat16_33 = u_xlat16_0.w + -1.0;
+    u_xlat16_8.xyz = u_xlat16_0.xyz * vec3(u_xlat16_33);
+    u_xlat16_1.xyz = u_xlat16_1.xyz * u_xlat16_7.xyz + u_xlat16_6.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_28) * u_xlat16_1.xyz;
+_NORMALMAP
+vec4 unity_WorldTransformParams;
+out highp vec4 vs_TEXCOORD0;
+out highp vec4 vs_TEXCOORD1;
+highp vec4 vs_TEXCOORD6;
+    vs_TEXCOORD0.w = u_xlat0.x;
+    u_xlat0.xw = in_NORMAL0.zx * vec2(0.0, 1.0);
+    u_xlat0.xw = in_NORMAL0.yz * vec2(1.0, 0.0) + (-u_xlat0.xw);
+    u_xlat1.xyz = u_xlat0.www * hlslcc_mtx4x4unity_ObjectToWorld[1].yzx;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].yzx * u_xlat0.xxx + u_xlat1.xyz;
+    u_xlat0.x = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat1.xyz = u_xlat0.xxx * u_xlat1.xyz;
+    u_xlat2.xyz = in_NORMAL0.yyy * hlslcc_mtx4x4unity_ObjectToWorld[1].zxy;
+    u_xlat2.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].zxy * in_NORMAL0.xxx + u_xlat2.xyz;
+    u_xlat2.xyz = hlslcc_mtx4x4unity_ObjectToWorld[2].zxy * in_NORMAL0.zzz + u_xlat2.xyz;
+    u_xlat0.x = dot(u_xlat2.xyz, u_xlat2.xyz);
+    u_xlat2.xyz = u_xlat0.xxx * u_xlat2.xyz;
+    u_xlat3.xyz = u_xlat1.xyz * u_xlat2.xyz;
+    u_xlat3.xyz = u_xlat2.zxy * u_xlat1.yzx + (-u_xlat3.xyz);
+    u_xlat3.xyz = u_xlat3.xyz * (-unity_WorldTransformParams.www);
+    vs_TEXCOORD0.y = u_xlat3.x;
+    vs_TEXCOORD0.x = u_xlat1.z;
+    vs_TEXCOORD0.z = u_xlat2.y;
+    vs_TEXCOORD1.x = u_xlat1.x;
+    vs_TEXCOORD2.x = u_xlat1.y;
+    vs_TEXCOORD1.z = u_xlat2.z;
+    vs_TEXCOORD2.z = u_xlat2.x;
+    vs_TEXCOORD1.w = u_xlat0.y;
+    vs_TEXCOORD2.w = u_xlat0.z;
+    vs_TEXCOORD1.y = u_xlat3.y;
+    vs_TEXCOORD2.y = u_xlat3.z;
+    vs_TEXCOORD3.xy = in_TEXCOORD0.xy;
+    vs_TEXCOORD6 = vec4(0.0, 0.0, 0.0, 0.0);
+float _NormalScale0;
+float _NormalScale1;
+float _NormalScale2;
+float _NormalScale3;
+UNITY_LOCATION(5) uniform mediump sampler2D _Normal0;
+UNITY_LOCATION(6) uniform mediump sampler2D _Normal1;
+UNITY_LOCATION(7) uniform mediump sampler2D _Normal2;
+UNITY_LOCATION(8) uniform mediump sampler2D _Normal3;
+UNITY_LOCATION(9) uniform highp sampler2D unity_NHxRoughness;
+UNITY_LOCATION(10) uniform mediump samplerCube unity_SpecCube0;
+in highp  vec4 vs_TEXCOORD0;
+in highp  vec4 vs_TEXCOORD1;
+vec3 u_xlat0;
+mediump vec4 u_xlat16_3;
+vec4 u_xlat5;
+mediump vec4 u_xlat10_5;
+vec4 u_xlat6;
+mediump vec4 u_xlat10_6;
+mediump vec3 u_xlat16_19;
+mediump vec3 u_xlat16_20;
+vec2 u_xlat24;
+mediump vec2 u_xlat16_24;
+mediump vec2 u_xlat10_24;
+float u_xlat36;
+    u_xlat0.xy = vs_TEXCOORD3.xy * _Splat0_ST.xy + _Splat0_ST.zw;
+    u_xlat16_24.xy = texture(_Normal0, u_xlat0.xy).xy;
+    u_xlat16_1 = texture(_Splat0, u_xlat0.xy);
+    u_xlat16_2.xy = u_xlat16_24.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat0.xy = u_xlat16_2.xy * vec2(_NormalScale0);
+    u_xlat16_2.x = dot(u_xlat0.xy, u_xlat0.xy);
+    u_xlat16_2.x = min(u_xlat16_2.x, 1.0);
+    u_xlat16_2.x = (-u_xlat16_2.x) + 1.0;
+    u_xlat16_2.x = sqrt(u_xlat16_2.x);
+    u_xlat24.xy = _Control_TexelSize.zw + vec2(-1.0, -1.0);
+    u_xlat24.xy = vs_TEXCOORD3.xy * u_xlat24.xy + vec2(0.5, 0.5);
+    u_xlat24.xy = u_xlat24.xy * _Control_TexelSize.xy;
+    u_xlat16_3 = texture(_Control, u_xlat24.xy);
+    u_xlat16_14 = dot(u_xlat16_3, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat24.x = u_xlat16_14 + 0.00100000005;
+    u_xlat3 = u_xlat16_3 / u_xlat24.xxxx;
+    u_xlat16_4.z = u_xlat16_2.x * u_xlat3.x;
+    u_xlat24.xy = vs_TEXCOORD3.xy * _Splat1_ST.xy + _Splat1_ST.zw;
+    u_xlat10_5.xy = texture(_Normal1, u_xlat24.xy).xy;
+    u_xlat10_6 = texture(_Splat1, u_xlat24.xy);
+    u_xlat6 = u_xlat3.yyyy * u_xlat10_6;
+    u_xlat16_2.xz = u_xlat10_5.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat24.xy = u_xlat16_2.xz * vec2(vec2(_NormalScale1, _NormalScale1));
+    u_xlat16_2.x = dot(u_xlat24.xy, u_xlat24.xy);
+    u_xlat16_7.xy = u_xlat3.yy * u_xlat24.xy;
+    u_xlat16_7.z = u_xlat3.y * u_xlat16_2.x;
+    u_xlat16_4.xy = u_xlat0.xy * u_xlat3.xx;
+    u_xlat16_2.xzw = u_xlat16_4.xyz + u_xlat16_7.xyz;
+    u_xlat0.xy = vs_TEXCOORD3.xy * _Splat2_ST.xy + _Splat2_ST.zw;
+    u_xlat10_24.xy = texture(_Normal2, u_xlat0.xy).xy;
+    u_xlat10_4 = texture(_Splat2, u_xlat0.xy);
+    u_xlat4 = u_xlat3.zzzz * u_xlat10_4;
+    u_xlat16_7.xy = u_xlat10_24.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat0.xy = u_xlat16_7.xy * vec2(vec2(_NormalScale2, _NormalScale2));
+    u_xlat16_7.x = dot(u_xlat0.xy, u_xlat0.xy);
+    u_xlat16_8.xy = u_xlat3.zz * u_xlat0.xy;
+    u_xlat16_7.x = min(u_xlat16_7.x, 1.0);
+    u_xlat16_7.x = (-u_xlat16_7.x) + 1.0;
+    u_xlat16_7.x = sqrt(u_xlat16_7.x);
+    u_xlat16_8.z = u_xlat3.z * u_xlat16_7.x;
+    u_xlat16_2.xzw = u_xlat16_2.xzw + u_xlat16_8.xyz;
+    u_xlat0.xy = vs_TEXCOORD3.xy * _Splat3_ST.xy + _Splat3_ST.zw;
+    u_xlat10_24.xy = texture(_Normal3, u_xlat0.xy).xy;
+    u_xlat10_5 = texture(_Splat3, u_xlat0.xy);
+    u_xlat5 = u_xlat3.wwww * u_xlat10_5;
+    u_xlat0.xy = u_xlat16_7.xy * vec2(vec2(_NormalScale3, _NormalScale3));
+    u_xlat16_8.xy = u_xlat3.ww * u_xlat0.xy;
+    u_xlat16_8.z = u_xlat3.w * u_xlat16_7.x;
+    u_xlat0.xy = u_xlat16_2.xz;
+    u_xlat0.z = u_xlat16_2.w + 9.99999975e-06;
+    u_xlat9.x = dot(vs_TEXCOORD0.xyz, u_xlat0.xyz);
+    u_xlat10.xy = u_xlat0.xy;
+    u_xlat9.y = dot(vs_TEXCOORD1.xyz, u_xlat0.xyz);
+    u_xlat10.z = u_xlat0.z;
+    u_xlat9.z = dot(vs_TEXCOORD2.xyz, u_xlat10.xyz);
+    u_xlat0.x = dot(u_xlat9.xyz, u_xlat9.xyz);
+    u_xlat0.xyz = u_xlat0.xxx * u_xlat9.xyz;
+    u_xlat9.x = vs_TEXCOORD0.w;
+    u_xlat9.y = vs_TEXCOORD1.w;
+    u_xlat9.z = vs_TEXCOORD2.w;
+    u_xlat9.xyz = (-u_xlat9.xyz) + _WorldSpaceCameraPos.xyz;
+    u_xlat36 = dot(u_xlat9.xyz, u_xlat9.xyz);
+    u_xlat36 = inversesqrt(u_xlat36);
+    u_xlat9.xyz = vec3(u_xlat36) * u_xlat9.xyz;
+    u_xlat16_2.x = dot((-u_xlat9.xyz), u_xlat0.xyz);
+    u_xlat16_2.x = u_xlat16_2.x + u_xlat16_2.x;
+    u_xlat16_2.xzw = u_xlat0.xyz * (-u_xlat16_2.xxx) + (-u_xlat9.xyz);
+    u_xlat1 = u_xlat16_1 * u_xlat3.xxxx;
+    u_xlat16_7.x = dot(u_xlat3, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat6.w = u_xlat6.w * _Smoothness1;
+    u_xlat1 = u_xlat1 + u_xlat6;
+    u_xlat5.w = u_xlat5.w * _Smoothness3;
+    u_xlat1 = u_xlat1 + u_xlat5;
+    u_xlat16_19.x = (-u_xlat3.z) * 0.699999988 + 1.70000005;
+    u_xlat16_19.x = u_xlat3.z * u_xlat16_19.x;
+    u_xlat16_19.x = u_xlat16_19.x * 6.0;
+    u_xlat16_4 = textureLod(unity_SpecCube0, u_xlat16_2.xzw, u_xlat16_19.x);
+    u_xlat16_2.x = u_xlat16_4.w + -1.0;
+    u_xlat16_2.x = unity_SpecCube0_HDR.w * u_xlat16_2.x + 1.0;
+    u_xlat16_2.x = log2(u_xlat16_2.x);
+    u_xlat16_2.x = u_xlat16_2.x * unity_SpecCube0_HDR.y;
+    u_xlat16_2.x = exp2(u_xlat16_2.x);
+    u_xlat16_2.x = u_xlat16_2.x * unity_SpecCube0_HDR.x;
+    u_xlat16_2.xzw = u_xlat16_4.xyz * u_xlat16_2.xxx;
+    u_xlat36 = dot(u_xlat9.xyz, u_xlat0.xyz);
+    u_xlat15 = u_xlat36;
+    u_xlat36 = u_xlat36 + u_xlat36;
+    u_xlat5.xyz = u_xlat0.xyz * (-vec3(u_xlat36)) + u_xlat9.xyz;
+    u_xlat16_19.xyz = u_xlat0.xxx * _LightColor0.xyz;
+    u_xlat0.x = dot(u_xlat5.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat3.x = u_xlat0.x * u_xlat0.x;
+    u_xlat0.x = texture(unity_NHxRoughness, u_xlat3.xz).x;
+    u_xlat16_8.x = (-u_xlat15) + 1.0;
+    u_xlat12 = u_xlat16_8.x * u_xlat16_8.x;
+    u_xlat12 = u_xlat16_8.x * u_xlat12;
+    u_xlat16_8.x = (-u_xlat16_7.x) * 0.959999979 + 0.959999979;
+    u_xlat16_20.x = (-u_xlat16_8.x) + 1.0;
+    u_xlat16_20.x = u_xlat1.w + u_xlat16_20.x;
+    u_xlat16_20.x = clamp(u_xlat16_20.x, 0.0, 1.0);
+    u_xlat16_11.xyz = u_xlat1.xyz + vec3(-0.0399999991, -0.0399999991, -0.0399999991);
+    u_xlat16_11.xyz = u_xlat16_7.xxx * u_xlat16_11.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_20.xyz = u_xlat16_20.xxx + (-u_xlat16_11.xyz);
+    u_xlat16_20.xyz = vec3(u_xlat12) * u_xlat16_20.xyz + u_xlat16_11.xyz;
+    u_xlat16_11.xyz = u_xlat0.xxx * u_xlat16_11.xyz;
+    u_xlat16_11.xyz = u_xlat1.xyz * u_xlat16_8.xxx + u_xlat16_11.xyz;
+    u_xlat16_2.xzw = u_xlat16_2.xzw * u_xlat16_20.xyz;
+    u_xlat16_2.xzw = u_xlat16_11.xyz * u_xlat16_19.xyz + u_xlat16_2.xzw;
+    SV_Target0.xyz = vec3(u_xlat16_14) * u_xlat16_2.xzw;
+out mediump vec3 vs_TEXCOORD4;
+mediump float u_xlat16_4;
+    u_xlat2 = in_NORMAL0.yyyy * hlslcc_mtx4x4unity_ObjectToWorld[1].xyzz;
+    u_xlat2 = hlslcc_mtx4x4unity_ObjectToWorld[0].xyzz * in_NORMAL0.xxxx + u_xlat2;
+    u_xlat2 = hlslcc_mtx4x4unity_ObjectToWorld[2].xyzz * in_NORMAL0.zzzz + u_xlat2;
+    u_xlat0.x = dot(u_xlat2.xyw, u_xlat2.xyw);
+    u_xlat2 = u_xlat0.xxxx * u_xlat2;
+    u_xlat3.xyz = u_xlat1.xyz * u_xlat2.wxy;
+    u_xlat3.xyz = u_xlat2.ywx * u_xlat1.yzx + (-u_xlat3.xyz);
+    vs_TEXCOORD0.z = u_xlat2.x;
+    vs_TEXCOORD1.z = u_xlat2.y;
+    vs_TEXCOORD2.z = u_xlat2.w;
+    u_xlat16_4 = u_xlat2.y * u_xlat2.y;
+    u_xlat16_4 = u_xlat2.x * u_xlat2.x + (-u_xlat16_4);
+    u_xlat16_0 = u_xlat2.ywzx * u_xlat2;
+    u_xlat16_5.x = dot(unity_SHBr, u_xlat16_0);
+    u_xlat16_5.y = dot(unity_SHBg, u_xlat16_0);
+    u_xlat16_5.z = dot(unity_SHBb, u_xlat16_0);
+    vs_TEXCOORD4.xyz = unity_SHC.xyz * vec3(u_xlat16_4) + u_xlat16_5.xyz;
+in mediump  vec3 vs_TEXCOORD4;
+mediump vec3 u_xlat16_12;
+vec2 u_xlat26;
+mediump vec2 u_xlat16_26;
+mediump vec2 u_xlat10_26;
+float u_xlat48;
+    u_xlat16_26.xy = texture(_Normal0, u_xlat0.xy).xy;
+    u_xlat16_2.xy = u_xlat16_26.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat26.xy = _Control_TexelSize.zw + vec2(-1.0, -1.0);
+    u_xlat26.xy = vs_TEXCOORD3.xy * u_xlat26.xy + vec2(0.5, 0.5);
+    u_xlat26.xy = u_xlat26.xy * _Control_TexelSize.xy;
+    u_xlat16_3 = texture(_Control, u_xlat26.xy);
+    u_xlat16_15 = dot(u_xlat16_3, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat26.x = u_xlat16_15 + 0.00100000005;
+    u_xlat3 = u_xlat16_3 / u_xlat26.xxxx;
+    u_xlat26.xy = vs_TEXCOORD3.xy * _Splat1_ST.xy + _Splat1_ST.zw;
+    u_xlat10_5.xy = texture(_Normal1, u_xlat26.xy).xy;
+    u_xlat10_6 = texture(_Splat1, u_xlat26.xy);
+    u_xlat26.xy = u_xlat16_2.xz * vec2(vec2(_NormalScale1, _NormalScale1));
+    u_xlat16_2.x = dot(u_xlat26.xy, u_xlat26.xy);
+    u_xlat16_7.xy = u_xlat3.yy * u_xlat26.xy;
+    u_xlat10_26.xy = texture(_Normal2, u_xlat0.xy).xy;
+    u_xlat16_7.xy = u_xlat10_26.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat10_26.xy = texture(_Normal3, u_xlat0.xy).xy;
+    u_xlat48 = dot(u_xlat9.xyz, u_xlat9.xyz);
+    u_xlat48 = inversesqrt(u_xlat48);
+    u_xlat9.xyz = vec3(u_xlat48) * u_xlat9.xyz;
+    u_xlat16_20 = (-u_xlat3.z) * 0.699999988 + 1.70000005;
+    u_xlat16_20 = u_xlat3.z * u_xlat16_20;
+    u_xlat16_20 = u_xlat16_20 * 6.0;
+    u_xlat16_4 = textureLod(unity_SpecCube0, u_xlat16_2.xzw, u_xlat16_20);
+    u_xlat16_20 = (-u_xlat16_7.x) * 0.959999979 + 0.959999979;
+    u_xlat16_33 = (-u_xlat16_20) + 1.0;
+    u_xlat16_8.xyz = u_xlat1.xyz * vec3(u_xlat16_20);
+    u_xlat16_20 = u_xlat1.w + u_xlat16_33;
+    u_xlat16_20 = clamp(u_xlat16_20, 0.0, 1.0);
+    u_xlat16_7.xzw = u_xlat16_7.xxx * u_xlat16_11.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_11.xyz = (-u_xlat16_7.xzw) + vec3(u_xlat16_20);
+    u_xlat1.x = dot(u_xlat9.xyz, u_xlat0.xyz);
+    u_xlat14 = u_xlat1.x;
+    u_xlat1.x = u_xlat1.x + u_xlat1.x;
+    u_xlat1.xzw = u_xlat0.xyz * (-u_xlat1.xxx) + u_xlat9.xyz;
+    u_xlat1.x = dot(u_xlat1.xzw, _WorldSpaceLightPos0.xyz);
+    u_xlat3.x = u_xlat1.x * u_xlat1.x;
+    u_xlat1.x = texture(unity_NHxRoughness, u_xlat3.xz).x;
+    u_xlat16_12.xyz = u_xlat1.xxx * u_xlat16_7.xzw + u_xlat16_8.xyz;
+    u_xlat16_20 = (-u_xlat14) + 1.0;
+    u_xlat1.x = u_xlat16_20 * u_xlat16_20;
+    u_xlat1.x = u_xlat16_20 * u_xlat1.x;
+    u_xlat16_7.xyz = u_xlat1.xxx * u_xlat16_11.xyz + u_xlat16_7.xzw;
+    u_xlat16_2.xzw = u_xlat16_2.xzw * u_xlat16_7.xyz;
+    u_xlat1.x = dot(u_xlat0.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat16_7.xyz = u_xlat1.xxx * _LightColor0.xyz;
+    u_xlat16_11.x = dot(unity_SHAr, u_xlat0);
+    u_xlat16_11.y = dot(unity_SHAg, u_xlat0);
+    u_xlat16_11.z = dot(unity_SHAb, u_xlat0);
+    u_xlat16_11.xyz = u_xlat16_11.xyz + vs_TEXCOORD4.xyz;
+    u_xlat16_11.xyz = max(u_xlat16_11.xyz, vec3(0.0, 0.0, 0.0));
+    u_xlat16_2.xzw = u_xlat16_11.xyz * u_xlat16_8.xyz + u_xlat16_2.xzw;
+    u_xlat16_2.xzw = u_xlat16_12.xyz * u_xlat16_7.xyz + u_xlat16_2.xzw;
+    SV_Target0.xyz = vec3(u_xlat16_15) * u_xlat16_2.xzw;
+    vs_TEXCOORD4.xy = in_TEXCOORD1.xy * unity_LightmapST.xy + unity_LightmapST.zw;
+    vs_TEXCOORD4.zw = vec2(0.0, 0.0);
+UNITY_LOCATION(10) uniform mediump sampler2D unity_Lightmap;
+UNITY_LOCATION(11) uniform mediump samplerCube unity_SpecCube0;
+mediump vec4 u_xlat16_8;
+mediump float u_xlat16_21;
+    u_xlat39 = dot(u_xlat9.xyz, u_xlat9.xyz);
+    u_xlat39 = inversesqrt(u_xlat39);
+    u_xlat9.xyz = vec3(u_xlat39) * u_xlat9.xyz;
+    u_xlat16_20.x = (-u_xlat3.z) * 0.699999988 + 1.70000005;
+    u_xlat16_20.x = u_xlat3.z * u_xlat16_20.x;
+    u_xlat16_20.x = u_xlat16_20.x * 6.0;
+    u_xlat16_4 = textureLod(unity_SpecCube0, u_xlat16_2.xzw, u_xlat16_20.x);
+    u_xlat39 = dot(u_xlat9.xyz, u_xlat0.xyz);
+    u_xlat16 = u_xlat39;
+    u_xlat16 = clamp(u_xlat16, 0.0, 1.0);
+    u_xlat39 = u_xlat39 + u_xlat39;
+    u_xlat5.xyz = u_xlat0.xyz * (-vec3(u_xlat39)) + u_xlat9.xyz;
+    u_xlat16_20.xyz = u_xlat0.xxx * _LightColor0.xyz;
+    u_xlat16_8.x = (-u_xlat16) + 1.0;
+    u_xlat13 = u_xlat16_8.x * u_xlat16_8.x;
+    u_xlat13 = u_xlat16_8.x * u_xlat13;
+    u_xlat16_21 = (-u_xlat16_8.x) + 1.0;
+    u_xlat16_8.xzw = u_xlat1.xyz * u_xlat16_8.xxx;
+    u_xlat16_21 = u_xlat1.w + u_xlat16_21;
+    u_xlat16_21 = clamp(u_xlat16_21, 0.0, 1.0);
+    u_xlat16_12.xyz = vec3(u_xlat16_21) + (-u_xlat16_11.xyz);
+    u_xlat16_12.xyz = vec3(u_xlat13) * u_xlat16_12.xyz + u_xlat16_11.xyz;
+    u_xlat16_11.xyz = u_xlat0.xxx * u_xlat16_11.xyz + u_xlat16_8.xzw;
+    u_xlat16_2.xzw = u_xlat16_2.xzw * u_xlat16_12.xyz;
+    u_xlat16_0 = texture(unity_Lightmap, vs_TEXCOORD4.xy);
+    u_xlat16_7.x = log2(u_xlat16_0.w);
+    u_xlat16_7.x = u_xlat16_7.x * unity_Lightmap_HDR.y;
+    u_xlat16_7.x = exp2(u_xlat16_7.x);
+    u_xlat16_7.x = u_xlat16_7.x * unity_Lightmap_HDR.x;
+    u_xlat16_12.xyz = u_xlat16_0.xyz * u_xlat16_7.xxx;
+    u_xlat16_2.xzw = u_xlat16_12.xyz * u_xlat16_8.xzw + u_xlat16_2.xzw;
+    u_xlat16_2.xzw = u_xlat16_11.xyz * u_xlat16_20.xyz + u_xlat16_2.xzw;
+mediump float u_xlat16_16;
+vec2 u_xlat28;
+mediump vec2 u_xlat16_28;
+mediump vec2 u_xlat10_28;
+mediump float u_xlat16_49;
+float u_xlat51;
+    u_xlat16_28.xy = texture(_Normal0, u_xlat0.xy).xy;
+    u_xlat16_2.xy = u_xlat16_28.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat28.xy = _Control_TexelSize.zw + vec2(-1.0, -1.0);
+    u_xlat28.xy = vs_TEXCOORD3.xy * u_xlat28.xy + vec2(0.5, 0.5);
+    u_xlat28.xy = u_xlat28.xy * _Control_TexelSize.xy;
+    u_xlat16_3 = texture(_Control, u_xlat28.xy);
+    u_xlat16_16 = dot(u_xlat16_3, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat28.x = u_xlat16_16 + 0.00100000005;
+    u_xlat3 = u_xlat16_3 / u_xlat28.xxxx;
+    u_xlat28.xy = vs_TEXCOORD3.xy * _Splat1_ST.xy + _Splat1_ST.zw;
+    u_xlat10_5.xy = texture(_Normal1, u_xlat28.xy).xy;
+    u_xlat10_6 = texture(_Splat1, u_xlat28.xy);
+    u_xlat28.xy = u_xlat16_2.xz * vec2(vec2(_NormalScale1, _NormalScale1));
+    u_xlat16_2.x = dot(u_xlat28.xy, u_xlat28.xy);
+    u_xlat16_7.xy = u_xlat3.yy * u_xlat28.xy;
+    u_xlat10_28.xy = texture(_Normal2, u_xlat0.xy).xy;
+    u_xlat16_7.xy = u_xlat10_28.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat10_28.xy = texture(_Normal3, u_xlat0.xy).xy;
+    u_xlat51 = dot(u_xlat9.xyz, u_xlat9.xyz);
+    u_xlat51 = inversesqrt(u_xlat51);
+    u_xlat9.xyz = vec3(u_xlat51) * u_xlat9.xyz;
+    u_xlat16_21 = (-u_xlat3.z) * 0.699999988 + 1.70000005;
+    u_xlat16_21 = u_xlat3.z * u_xlat16_21;
+    u_xlat16_21 = u_xlat16_21 * 6.0;
+    u_xlat16_4 = textureLod(unity_SpecCube0, u_xlat16_2.xzw, u_xlat16_21);
+    u_xlat16_21 = (-u_xlat16_7.x) * 0.959999979 + 0.959999979;
+    u_xlat16_35 = (-u_xlat16_21) + 1.0;
+    u_xlat16_8.xyz = u_xlat1.xyz * vec3(u_xlat16_21);
+    u_xlat16_21 = u_xlat1.w + u_xlat16_35;
+    u_xlat16_11.xyz = (-u_xlat16_7.xzw) + vec3(u_xlat16_21);
+    u_xlat15 = u_xlat1.x;
+    u_xlat16_21 = (-u_xlat15) + 1.0;
+    u_xlat1.x = u_xlat16_21 * u_xlat16_21;
+    u_xlat1.x = u_xlat16_21 * u_xlat1.x;
+    u_xlat16_7.x = u_xlat0.y * u_xlat0.y;
+    u_xlat16_7.x = u_xlat0.x * u_xlat0.x + (-u_xlat16_7.x);
+    u_xlat16_1 = u_xlat0.yzzx * u_xlat0.xyzz;
+    u_xlat16_11.x = dot(unity_SHBr, u_xlat16_1);
+    u_xlat16_11.y = dot(unity_SHBg, u_xlat16_1);
+    u_xlat16_11.z = dot(unity_SHBb, u_xlat16_1);
+    u_xlat16_7.xyz = unity_SHC.xyz * u_xlat16_7.xxx + u_xlat16_11.xyz;
+    u_xlat3.x = dot(u_xlat0.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat16_11.xyz = u_xlat3.xxx * _LightColor0.xyz;
+    u_xlat16_13.x = dot(unity_SHAr, u_xlat0);
+    u_xlat16_13.y = dot(unity_SHAg, u_xlat0);
+    u_xlat16_13.z = dot(unity_SHAb, u_xlat0);
+    u_xlat16_7.xyz = u_xlat16_7.xyz + u_xlat16_13.xyz;
+    u_xlat16_7.xyz = max(u_xlat16_7.xyz, vec3(0.0, 0.0, 0.0));
+    u_xlat16_49 = log2(u_xlat16_0.w);
+    u_xlat16_49 = u_xlat16_49 * unity_Lightmap_HDR.y;
+    u_xlat16_49 = exp2(u_xlat16_49);
+    u_xlat16_49 = u_xlat16_49 * unity_Lightmap_HDR.x;
+    u_xlat16_7.xyz = vec3(u_xlat16_49) * u_xlat16_0.xyz + u_xlat16_7.xyz;
+    u_xlat16_2.xzw = u_xlat16_7.xyz * u_xlat16_8.xyz + u_xlat16_2.xzw;
+    u_xlat16_2.xzw = u_xlat16_12.xyz * u_xlat16_11.xyz + u_xlat16_2.xzw;
+    SV_Target0.xyz = vec3(u_xlat16_16) * u_xlat16_2.xzw;
+UNITY_LOCATION(9) uniform mediump sampler2D unity_Lightmap;
+float u_xlat1;
+mediump float u_xlat16_31;
+    u_xlat0.x = dot(u_xlat0.xyz, u_xlat9.xyz);
+    u_xlat16_7.x = (-u_xlat0.x) + 1.0;
+    u_xlat0 = u_xlat16_1 * u_xlat3.xxxx;
+    u_xlat16_19.x = dot(u_xlat3, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat0 = u_xlat0 + u_xlat6;
+    u_xlat0 = u_xlat0 + u_xlat5;
+    u_xlat1 = (-u_xlat0.w) + 1.0;
+    u_xlat16_31 = (-u_xlat1) * 0.699999988 + 1.70000005;
+    u_xlat16_31 = u_xlat1 * u_xlat16_31;
+    u_xlat16_31 = u_xlat16_31 * 6.0;
+    u_xlat16_1 = textureLod(unity_SpecCube0, u_xlat16_2.xzw, u_xlat16_31);
+    u_xlat16_2.x = u_xlat16_1.w + -1.0;
+    u_xlat16_2.xzw = u_xlat16_1.xyz * u_xlat16_2.xxx;
+    u_xlat1 = u_xlat16_7.x * u_xlat16_7.x;
+    u_xlat1 = u_xlat16_7.x * u_xlat1;
+    u_xlat16_7.x = (-u_xlat16_19.x) * 0.959999979 + 0.959999979;
+    u_xlat16_31 = (-u_xlat16_7.x) + 1.0;
+    u_xlat16_8.xyz = u_xlat0.xyz * u_xlat16_7.xxx;
+    u_xlat16_7.x = u_xlat0.w + u_xlat16_31;
+    u_xlat16_7.x = clamp(u_xlat16_7.x, 0.0, 1.0);
+    u_xlat16_11.xyz = u_xlat0.xyz + vec3(-0.0399999991, -0.0399999991, -0.0399999991);
+    u_xlat16_19.xyz = u_xlat16_19.xxx * u_xlat16_11.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_11.xyz = (-u_xlat16_19.xyz) + u_xlat16_7.xxx;
+    u_xlat16_7.xyz = vec3(u_xlat1) * u_xlat16_11.xyz + u_xlat16_19.xyz;
+    u_xlat16_7.xyz = u_xlat16_0.xyz * u_xlat16_7.xxx;
+mediump float u_xlat16_43;
+float u_xlat45;
+    u_xlat45 = dot(u_xlat9.xyz, u_xlat9.xyz);
+    u_xlat45 = inversesqrt(u_xlat45);
+    u_xlat9.xyz = vec3(u_xlat45) * u_xlat9.xyz;
+    u_xlat9.x = dot(u_xlat0.xyz, u_xlat9.xyz);
+    u_xlat9.x = clamp(u_xlat9.x, 0.0, 1.0);
+    u_xlat16_7.x = (-u_xlat9.x) + 1.0;
+    u_xlat16_31 = (-u_xlat3.x) * 0.699999988 + 1.70000005;
+    u_xlat16_31 = u_xlat3.x * u_xlat16_31;
+    u_xlat16_3 = textureLod(unity_SpecCube0, u_xlat16_2.xzw, u_xlat16_31);
+    u_xlat16_2.x = u_xlat16_3.w + -1.0;
+    u_xlat16_2.xzw = u_xlat16_3.xyz * u_xlat16_2.xxx;
+    u_xlat16_31 = (-u_xlat16_19.x) * 0.959999979 + 0.959999979;
+    u_xlat16_43 = (-u_xlat16_31) + 1.0;
+    u_xlat16_8.xyz = u_xlat1.xyz * vec3(u_xlat16_31);
+    u_xlat16_31 = u_xlat1.w + u_xlat16_43;
+    u_xlat16_31 = clamp(u_xlat16_31, 0.0, 1.0);
+    u_xlat16_11.xyz = u_xlat16_19.xxx * u_xlat16_11.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_19.xyz = vec3(u_xlat16_31) + (-u_xlat16_11.xyz);
+    u_xlat1.x = u_xlat16_7.x * u_xlat16_7.x;
+    u_xlat1.x = u_xlat16_7.x * u_xlat1.x;
+    u_xlat16_7.xyz = u_xlat1.xxx * u_xlat16_19.xyz + u_xlat16_11.xyz;
+    u_xlat16_7.xyz = u_xlat16_7.xyz + u_xlat16_11.xyz;
+    u_xlat16_43 = log2(u_xlat16_0.w);
+    u_xlat16_43 = u_xlat16_43 * unity_Lightmap_HDR.y;
+    u_xlat16_43 = exp2(u_xlat16_43);
+    u_xlat16_43 = u_xlat16_43 * unity_Lightmap_HDR.x;
+    u_xlat16_7.xyz = vec3(u_xlat16_43) * u_xlat16_0.xyz + u_xlat16_7.xyz;
+UNITY_LOCATION(11) uniform highp sampler2D _ShadowMapTexture;
+UNITY_LOCATION(12) uniform highp sampler2DShadow hlslcc_zcmp_ShadowMapTexture;
+float u_xlat37;
+    u_xlat10.xyz = (-u_xlat9.xyz) + _WorldSpaceCameraPos.xyz;
+    u_xlat9.xyz = u_xlat9.xyz + (-unity_ShadowFadeCenterAndType.xyz);
+    u_xlat36 = sqrt(u_xlat36);
+    u_xlat9.x = dot(u_xlat10.xyz, u_xlat10.xyz);
+    u_xlat9.x = inversesqrt(u_xlat9.x);
+    u_xlat9.xyz = u_xlat9.xxx * u_xlat10.xyz;
+    u_xlat16_19 = (-u_xlat3.z) * 0.699999988 + 1.70000005;
+    u_xlat16_19 = u_xlat3.z * u_xlat16_19;
+    u_xlat16_19 = u_xlat16_19 * 6.0;
+    u_xlat16_4 = textureLod(unity_SpecCube0, u_xlat16_2.xzw, u_xlat16_19);
+    u_xlat16_19 = (-u_xlat16_7.x) * 0.959999979 + 0.959999979;
+    u_xlat16_31 = (-u_xlat16_19) + 1.0;
+    u_xlat16_31 = u_xlat1.w + u_xlat16_31;
+    u_xlat16_8.xyz = u_xlat16_7.xxx * u_xlat16_8.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_7.xzw = vec3(u_xlat16_31) + (-u_xlat16_8.xyz);
+    u_xlat37 = dot(u_xlat9.xyz, u_xlat0.xyz);
+    u_xlat15 = u_xlat37;
+    u_xlat37 = u_xlat37 + u_xlat37;
+    u_xlat5.xyz = u_xlat0.xyz * (-vec3(u_xlat37)) + u_xlat9.xyz;
+    u_xlat3.x = u_xlat12 * u_xlat12;
+    u_xlat12 = texture(unity_NHxRoughness, u_xlat3.xz).x;
+    u_xlat16_11.xyz = u_xlat16_8.xyz * vec3(u_xlat12);
+    u_xlat16_11.xyz = u_xlat1.xyz * vec3(u_xlat16_19) + u_xlat16_11.xyz;
+    u_xlat16_19 = (-u_xlat15) + 1.0;
+    u_xlat12 = u_xlat16_19 * u_xlat16_19;
+    u_xlat12 = u_xlat16_19 * u_xlat12;
+    u_xlat16_7.xyz = vec3(u_xlat12) * u_xlat16_7.xzw + u_xlat16_8.xyz;
+    u_xlat1.x = hlslcc_mtx4x4unity_MatrixV[0].z;
+    u_xlat1.y = hlslcc_mtx4x4unity_MatrixV[1].z;
+    u_xlat1.z = hlslcc_mtx4x4unity_MatrixV[2].z;
+    u_xlat12 = dot(u_xlat10.xyz, u_xlat1.xyz);
+    u_xlat24.x = (-u_xlat12) + u_xlat36;
+    u_xlat12 = unity_ShadowFadeCenterAndType.w * u_xlat24.x + u_xlat12;
+    u_xlat1.xyz = vs_TEXCOORD1.www * hlslcc_mtx4x4unity_WorldToShadow[1].xyz;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_WorldToShadow[0].xyz * vs_TEXCOORD0.www + u_xlat1.xyz;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_WorldToShadow[2].xyz * vs_TEXCOORD2.www + u_xlat1.xyz;
+    u_xlat24.x = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec0, 0.0);
+    u_xlat36 = (-_LightShadowData.x) + 1.0;
+    u_xlat24.x = u_xlat24.x * u_xlat36 + _LightShadowData.x;
+    u_xlat16_7.x = (-u_xlat24.x) + 1.0;
+    u_xlat16_7.x = u_xlat12 * u_xlat16_7.x + u_xlat24.x;
+    u_xlat16_7.xyz = u_xlat16_7.xxx * _LightColor0.xyz;
+    u_xlat16_7.xyz = u_xlat0.xxx * u_xlat16_7.xyz;
+    u_xlat16_2.xzw = u_xlat16_11.xyz * u_xlat16_7.xyz + u_xlat16_2.xzw;
+vec3 u_xlat13;
+vec3 u_xlat22;
+    u_xlat9.x = dot(u_xlat9.xyz, u_xlat9.xyz);
+    u_xlat9.x = sqrt(u_xlat9.x);
+    u_xlat22.x = dot(u_xlat10.xyz, u_xlat10.xyz);
+    u_xlat22.x = inversesqrt(u_xlat22.x);
+    u_xlat22.xyz = u_xlat22.xxx * u_xlat10.xyz;
+    u_xlat16_2.x = dot((-u_xlat22.xyz), u_xlat0.xyz);
+    u_xlat16_2.xzw = u_xlat0.xyz * (-u_xlat16_2.xxx) + (-u_xlat22.xyz);
+    u_xlat1.x = dot(u_xlat22.xyz, u_xlat0.xyz);
+    u_xlat1.xzw = u_xlat0.xyz * (-u_xlat1.xxx) + u_xlat22.xyz;
+    u_xlat16_7.x = dot(unity_SHAr, u_xlat0);
+    u_xlat16_7.y = dot(unity_SHAg, u_xlat0);
+    u_xlat16_7.z = dot(unity_SHAb, u_xlat0);
+    u_xlat16_7.xyz = u_xlat16_7.xyz + vs_TEXCOORD4.xyz;
+    u_xlat0.x = dot(u_xlat10.xyz, u_xlat0.xyz);
+    u_xlat13.x = (-u_xlat0.x) + u_xlat9.x;
+    u_xlat0.x = unity_ShadowFadeCenterAndType.w * u_xlat13.x + u_xlat0.x;
+    u_xlat13.xyz = vs_TEXCOORD1.www * hlslcc_mtx4x4unity_WorldToShadow[1].xyz;
+    u_xlat13.xyz = hlslcc_mtx4x4unity_WorldToShadow[0].xyz * vs_TEXCOORD0.www + u_xlat13.xyz;
+    u_xlat13.xyz = hlslcc_mtx4x4unity_WorldToShadow[2].xyz * vs_TEXCOORD2.www + u_xlat13.xyz;
+    u_xlat13.xyz = u_xlat13.xyz + hlslcc_mtx4x4unity_WorldToShadow[3].xyz;
+    vec3 txVec0 = vec3(u_xlat13.xy,u_xlat13.z);
+    u_xlat13.x = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec0, 0.0);
+    u_xlat26.x = (-_LightShadowData.x) + 1.0;
+    u_xlat13.x = u_xlat13.x * u_xlat26.x + _LightShadowData.x;
+    u_xlat16_7.x = (-u_xlat13.x) + 1.0;
+    u_xlat16_7.x = u_xlat0.x * u_xlat16_7.x + u_xlat13.x;
+    u_xlat16_7.xyz = u_xlat1.xxx * u_xlat16_7.xyz;
+    u_xlat16_7.x = u_xlat0.x + u_xlat13.x;
+out highp vec4 vs_TEXCOORD5;
+    u_xlat1.xy = in_NORMAL0.zx * vec2(0.0, 1.0);
+    u_xlat1.xy = in_NORMAL0.yz * vec2(1.0, 0.0) + (-u_xlat1.xy);
+    u_xlat6.xyz = u_xlat1.yyy * hlslcc_mtx4x4unity_ObjectToWorld[1].yzx;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].yzx * u_xlat1.xxx + u_xlat6.xyz;
+    u_xlat16 = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat16 = inversesqrt(u_xlat16);
+    u_xlat1.xyz = vec3(u_xlat16) * u_xlat1.xyz;
+    u_xlat16 = dot(u_xlat2.xyz, u_xlat2.xyz);
+    u_xlat2.xyz = vec3(u_xlat16) * u_xlat2.xyz;
+    u_xlat4.xyz = hlslcc_mtx4x4unity_ObjectToWorld[3].xyz * in_POSITION0.www + u_xlat0.xyz;
+    vs_TEXCOORD0.w = u_xlat4.x;
+    vs_TEXCOORD1.w = u_xlat4.y;
+    vs_TEXCOORD2.w = u_xlat4.z;
+    vs_TEXCOORD5 = hlslcc_mtx4x4unity_WorldToShadow[3] * u_xlat0.wwww + u_xlat1;
+UNITY_LOCATION(12) uniform highp sampler2D _ShadowMapTexture;
+UNITY_LOCATION(13) uniform highp sampler2DShadow hlslcc_zcmp_ShadowMapTexture;
+in highp  vec4 vs_TEXCOORD5;
+    u_xlat39 = sqrt(u_xlat39);
+    u_xlat13 = dot(u_xlat1.xzw, _WorldSpaceLightPos0.xyz);
+    u_xlat13 = u_xlat13 * u_xlat13;
+    u_xlat3.x = u_xlat13 * u_xlat13;
+    u_xlat13 = texture(unity_NHxRoughness, u_xlat3.xz).x;
+    u_xlat13 = u_xlat13 * 16.0;
+    u_xlat16_12.xyz = vec3(u_xlat13) * u_xlat16_7.xzw + u_xlat16_8.xyz;
+    u_xlat13 = u_xlat16_20 * u_xlat16_20;
+    u_xlat13 = u_xlat16_20 * u_xlat13;
+    u_xlat16_7.xyz = vec3(u_xlat13) * u_xlat16_11.xyz + u_xlat16_7.xzw;
+    u_xlat16_1 = texture(unity_Lightmap, vs_TEXCOORD4.xy);
+    u_xlat16_7.x = log2(u_xlat16_1.w);
+    u_xlat16_7.xyz = u_xlat16_1.xyz * u_xlat16_7.xxx;
+    u_xlat3.x = hlslcc_mtx4x4unity_MatrixV[0].z;
+    u_xlat3.y = hlslcc_mtx4x4unity_MatrixV[1].z;
+    u_xlat3.z = hlslcc_mtx4x4unity_MatrixV[2].z;
+    u_xlat13 = dot(u_xlat10.xyz, u_xlat3.xyz);
+    u_xlat26.x = (-u_xlat13) + u_xlat39;
+    u_xlat13 = unity_ShadowFadeCenterAndType.w * u_xlat26.x + u_xlat13;
+    u_xlat13 = u_xlat13 * _LightShadowData.z + _LightShadowData.w;
+    vec3 txVec0 = vec3(vs_TEXCOORD5.xy,vs_TEXCOORD5.z);
+    u_xlat26.x = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec0, 0.0);
+    u_xlat26.x = u_xlat26.x * u_xlat39 + _LightShadowData.x;
+    u_xlat16_7.x = (-u_xlat26.x) + 1.0;
+    u_xlat16_7.x = u_xlat13 * u_xlat16_7.x + u_xlat26.x;
+float u_xlat29;
+float u_xlat42;
+mediump float u_xlat16_46;
+    u_xlat16_46 = log2(u_xlat16_0.w);
+    u_xlat16_46 = u_xlat16_46 * unity_Lightmap_HDR.y;
+    u_xlat16_46 = exp2(u_xlat16_46);
+    u_xlat16_46 = u_xlat16_46 * unity_Lightmap_HDR.x;
+    u_xlat16_7.xyz = vec3(u_xlat16_46) * u_xlat16_0.xyz + u_xlat16_7.xyz;
+    u_xlat16 = dot(u_xlat10.xyz, u_xlat5.xyz);
+    u_xlat29 = (-u_xlat16) + u_xlat9.x;
+    u_xlat16 = unity_ShadowFadeCenterAndType.w * u_xlat29 + u_xlat16;
+    u_xlat16 = u_xlat16 * _LightShadowData.z + _LightShadowData.w;
+    u_xlat29 = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec0, 0.0);
+    u_xlat42 = (-_LightShadowData.x) + 1.0;
+    u_xlat29 = u_xlat29 * u_xlat42 + _LightShadowData.x;
+    u_xlat16_7.x = (-u_xlat29) + 1.0;
+    u_xlat16_7.x = u_xlat16 * u_xlat16_7.x + u_xlat29;
+    u_xlat16_7.xyz = u_xlat3.xxx * u_xlat16_7.xyz;
+    u_xlat16_7.x = dot(u_xlat0.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat0.x = max(u_xlat16_7.x, 0.0);
+    u_xlat16_20.x = dot(u_xlat3, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat13 = (-u_xlat1.w) + 1.0;
+    u_xlat16_33 = (-u_xlat13) * 0.699999988 + 1.70000005;
+    u_xlat16_33 = u_xlat13 * u_xlat16_33;
+    u_xlat16_3 = textureLod(unity_SpecCube0, u_xlat16_2.xzw, u_xlat16_33);
+    u_xlat13 = u_xlat16_7.x * u_xlat16_7.x;
+    u_xlat13 = u_xlat16_7.x * u_xlat13;
+    u_xlat16_7.x = (-u_xlat16_20.x) * 0.959999979 + 0.959999979;
+    u_xlat16_33 = (-u_xlat16_7.x) + 1.0;
+    u_xlat16_8.xyz = u_xlat1.xyz * u_xlat16_7.xxx;
+    u_xlat16_7.x = u_xlat1.w + u_xlat16_33;
+    u_xlat16_20.xyz = u_xlat16_20.xxx * u_xlat16_11.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_11.xyz = (-u_xlat16_20.xyz) + u_xlat16_7.xxx;
+    u_xlat16_7.xyz = vec3(u_xlat13) * u_xlat16_11.xyz + u_xlat16_20.xyz;
+    u_xlat13 = dot(u_xlat10.xyz, u_xlat1.xyz);
+    u_xlat16_7.x = u_xlat13 + u_xlat26.x;
+    u_xlat16_7.x = u_xlat0.x * u_xlat16_7.x;
+    u_xlat16_20.x = log2(u_xlat16_0.w);
+    u_xlat16_20.x = u_xlat16_20.x * unity_Lightmap_HDR.y;
+    u_xlat16_20.x = exp2(u_xlat16_20.x);
+    u_xlat16_20.x = u_xlat16_20.x * unity_Lightmap_HDR.x;
+    u_xlat16_11.xyz = u_xlat16_0.xyz * u_xlat16_20.xxx;
+    u_xlat16_7.xzw = (-u_xlat16_7.xxx) * _LightColor0.xyz + u_xlat16_11.xyz;
+    u_xlat16_7.xzw = max(u_xlat16_7.xzw, unity_ShadowColor.xyz);
+    u_xlat16_12.xyz = u_xlat16_20.xxx * u_xlat16_0.xyz + (-u_xlat16_7.xzw);
+    u_xlat16_7.xyz = _LightShadowData.xxx * u_xlat16_12.xyz + u_xlat16_7.xzw;
+    u_xlat16_7.xyz = min(u_xlat16_7.xyz, u_xlat16_11.xyz);
+    u_xlat22.x = dot(u_xlat0.xyz, u_xlat22.xyz);
+    u_xlat22.x = clamp(u_xlat22.x, 0.0, 1.0);
+    u_xlat16_7.x = (-u_xlat22.x) + 1.0;
+    u_xlat16_33 = (-u_xlat3.x) * 0.699999988 + 1.70000005;
+    u_xlat16_33 = u_xlat3.x * u_xlat16_33;
+    u_xlat16_33 = (-u_xlat16_20.x) * 0.959999979 + 0.959999979;
+    u_xlat16_46 = (-u_xlat16_33) + 1.0;
+    u_xlat16_8.xyz = u_xlat1.xyz * vec3(u_xlat16_33);
+    u_xlat16_33 = u_xlat1.w + u_xlat16_46;
+    u_xlat16_33 = clamp(u_xlat16_33, 0.0, 1.0);
+    u_xlat16_11.xyz = u_xlat16_20.xxx * u_xlat16_11.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_20.xyz = vec3(u_xlat16_33) + (-u_xlat16_11.xyz);
+    u_xlat16_7.xyz = u_xlat1.xxx * u_xlat16_20.xyz + u_xlat16_11.xyz;
+    u_xlat16_46 = dot(u_xlat0.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat3.x = max(u_xlat16_46, 0.0);
+    u_xlat16_46 = u_xlat16 + u_xlat29;
+    u_xlat16_46 = clamp(u_xlat16_46, 0.0, 1.0);
+    u_xlat16_46 = (-u_xlat16_46) + 1.0;
+    u_xlat16_46 = u_xlat3.x * u_xlat16_46;
+    u_xlat16_11.xyz = (-vec3(u_xlat16_46)) * _LightColor0.xyz + u_xlat16_7.xyz;
+    u_xlat16_11.xyz = max(u_xlat16_11.xyz, unity_ShadowColor.xyz);
+    u_xlat16_12.xyz = u_xlat16_7.xyz + (-u_xlat16_11.xyz);
+    u_xlat16_11.xyz = _LightShadowData.xxx * u_xlat16_12.xyz + u_xlat16_11.xyz;
+    u_xlat8.xyz = u_xlat1.yyy * hlslcc_mtx4x4unity_ObjectToWorld[1].yzx;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].yzx * u_xlat1.xxx + u_xlat8.xyz;
+    u_xlat21 = dot(u_xlat2.xyw, u_xlat2.xyw);
+    u_xlat2 = vec4(u_xlat21) * u_xlat2;
+    u_xlat1 = (-u_xlat0.xxxx) + unity_4LightPosX0;
+    u_xlat4 = u_xlat2.yyyy * u_xlat3;
+    u_xlat3 = u_xlat1 * u_xlat1 + u_xlat3;
+    u_xlat1 = u_xlat1 * u_xlat2.xxxx + u_xlat4;
+    u_xlat1 = u_xlat0 * u_xlat2.wwzw + u_xlat1;
+    u_xlat1 = u_xlat1 * u_xlat3;
+    u_xlat1 = max(u_xlat1, vec4(0.0, 0.0, 0.0, 0.0));
+    u_xlat0 = u_xlat0 * u_xlat1;
+    u_xlat1.xyz = u_xlat0.yyy * unity_LightColor[1].xyz;
+    u_xlat1.xyz = unity_LightColor[0].xyz * u_xlat0.xxx + u_xlat1.xyz;
+    u_xlat0.xyz = unity_LightColor[2].xyz * u_xlat0.zzz + u_xlat1.xyz;
+    u_xlat16_5.x = u_xlat2.y * u_xlat2.y;
+    u_xlat16_5.x = u_xlat2.x * u_xlat2.x + (-u_xlat16_5.x);
+    u_xlat16_1 = u_xlat2.ywzx * u_xlat2;
+    vs_TEXCOORD4.xyz = u_xlat0.xyz + u_xlat16_5.xyz;
+    u_xlat16_7.x = u_xlat12 + u_xlat24.x;
+UNITY_LOCATION(6) uniform mediump sampler2D _Normal0;
+UNITY_LOCATION(7) uniform mediump sampler2D _Normal1;
+UNITY_LOCATION(8) uniform mediump sampler2D _Normal2;
+UNITY_LOCATION(9) uniform mediump sampler2D _Normal3;
+UNITY_LOCATION(10) uniform highp sampler2D unity_NHxRoughness;
+    u_xlat0.x = texture(_TerrainHolesTexture, vs_TEXCOORD3.xy).x;
+UNITY_LOCATION(11) uniform mediump sampler2D unity_Lightmap;
+UNITY_LOCATION(12) uniform mediump samplerCube unity_SpecCube0;
+UNITY_LOCATION(13) uniform highp sampler2D _ShadowMapTexture;
+UNITY_LOCATION(14) uniform highp sampler2DShadow hlslcc_zcmp_ShadowMapTexture;
+FOG_LINEAR
+vec4 unity_FogParams;
+out highp float vs_TEXCOORD3;
+    u_xlat0.x = u_xlat1.y * hlslcc_mtx4x4unity_MatrixVP[1].z;
+    u_xlat0.x = hlslcc_mtx4x4unity_MatrixVP[0].z * u_xlat1.x + u_xlat0.x;
+    u_xlat0.x = hlslcc_mtx4x4unity_MatrixVP[2].z * u_xlat1.z + u_xlat0.x;
+    u_xlat0.x = hlslcc_mtx4x4unity_MatrixVP[3].z * u_xlat1.w + u_xlat0.x;
+    vs_TEXCOORD3 = u_xlat0.x * unity_FogParams.z + unity_FogParams.w;
+in highp  float vs_TEXCOORD3;
+mediump vec3 u_xlat16_2;
+    u_xlat16_2.x = dot(u_xlat16_1, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat3.x = u_xlat16_2.x + 0.00100000005;
+    u_xlat16_2.xyz = u_xlat16_2.xxx * u_xlat16_13.xyz;
+    u_xlat0.x = vs_TEXCOORD3;
+    u_xlat0.xyz = u_xlat16_2.xyz * u_xlat0.xxx;
+    SV_Target0.xyz = u_xlat0.xyz;
+    vs_TEXCOORD4.xyz = unity_SHC.xyz * vec3(u_xlat16_2) + u_xlat16_3.xyz;
+    u_xlat16_1.xyz = u_xlat16_1.xyz + vs_TEXCOORD4.xyz;
+    u_xlat16_1.xyz = vec3(u_xlat16_34) * u_xlat16_1.xyz;
+    u_xlat0.xyz = u_xlat16_1.xyz * u_xlat0.xxx;
+    u_xlat16_0.xyz = vec3(u_xlat16_33) * u_xlat16_0.xyz;
+    u_xlat1.x = vs_TEXCOORD3;
+    u_xlat1.xyz = u_xlat16_0.xyz * u_xlat1.xxx;
+    SV_Target0.xyz = u_xlat1.xyz;
+    u_xlat16_0.xyz = vec3(u_xlat16_36) * u_xlat16_0.xyz;
+    u_xlat3.x = vs_TEXCOORD3;
+    u_xlat3.xyz = u_xlat16_0.xyz * u_xlat3.xxx;
+    SV_Target0.xyz = u_xlat3.xyz;
+    u_xlat16_2.xyz = u_xlat16_2.xxx * u_xlat16_8.xyz;
+    u_xlat1.xyz = u_xlat16_2.xyz * u_xlat1.xxx;
+    u_xlat16_0.xyz = vec3(u_xlat16_24) * u_xlat16_0.xyz;
+float u_xlat4;
+    u_xlat4 = u_xlat1.y * hlslcc_mtx4x4unity_MatrixVP[1].z;
+    u_xlat1.x = hlslcc_mtx4x4unity_MatrixVP[0].z * u_xlat1.x + u_xlat4;
+    u_xlat1.x = hlslcc_mtx4x4unity_MatrixVP[2].z * u_xlat1.z + u_xlat1.x;
+    u_xlat1.x = hlslcc_mtx4x4unity_MatrixVP[3].z * u_xlat1.w + u_xlat1.x;
+    vs_TEXCOORD3 = u_xlat1.x * unity_FogParams.z + unity_FogParams.w;
+    u_xlat16_2.xyz = u_xlat16_2.xxx * u_xlat16_10.xyz;
+    u_xlat16_0.xyz = vec3(u_xlat16_27) * u_xlat16_0.xyz;
+    u_xlat21 = u_xlat1.y * hlslcc_mtx4x4unity_MatrixVP[1].z;
+    u_xlat21 = hlslcc_mtx4x4unity_MatrixVP[0].z * u_xlat1.x + u_xlat21;
+    u_xlat21 = hlslcc_mtx4x4unity_MatrixVP[2].z * u_xlat1.z + u_xlat21;
+    u_xlat21 = hlslcc_mtx4x4unity_MatrixVP[3].z * u_xlat1.w + u_xlat21;
+    vs_TEXCOORD3 = u_xlat21 * unity_FogParams.z + unity_FogParams.w;
+    u_xlat16_1.xyz = vec3(u_xlat16_37) * u_xlat16_1.xyz;
+    u_xlat2.x = vs_TEXCOORD3;
+    u_xlat2.xyz = u_xlat16_1.xyz * u_xlat2.xxx;
+    SV_Target0.xyz = u_xlat2.xyz;
+    u_xlat3.xyz = u_xlat16_1.xyz * u_xlat3.xxx;
+    u_xlat16_1.xyz = vec3(u_xlat16_25) * u_xlat16_1.xyz;
+    u_xlat16_1.xyz = vec3(u_xlat16_28) * u_xlat16_1.xyz;
+out highp float vs_TEXCOORD4;
+highp vec4 vs_TEXCOORD7;
+    u_xlat2.xyz = u_xlat0.www * hlslcc_mtx4x4unity_ObjectToWorld[1].yzx;
+    u_xlat2.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].yzx * u_xlat0.xxx + u_xlat2.xyz;
+    u_xlat3.xyz = in_NORMAL0.yyy * hlslcc_mtx4x4unity_ObjectToWorld[1].zxy;
+    u_xlat3.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].zxy * in_NORMAL0.xxx + u_xlat3.xyz;
+    u_xlat3.xyz = hlslcc_mtx4x4unity_ObjectToWorld[2].zxy * in_NORMAL0.zzz + u_xlat3.xyz;
+    u_xlat0.x = dot(u_xlat3.xyz, u_xlat3.xyz);
+    u_xlat3.xyz = u_xlat0.xxx * u_xlat3.xyz;
+    u_xlat4.xyz = u_xlat2.xyz * u_xlat3.xyz;
+    u_xlat4.xyz = u_xlat3.zxy * u_xlat2.yzx + (-u_xlat4.xyz);
+    u_xlat4.xyz = u_xlat4.xyz * (-unity_WorldTransformParams.www);
+    vs_TEXCOORD0.y = u_xlat4.x;
+    vs_TEXCOORD0.x = u_xlat2.z;
+    vs_TEXCOORD0.z = u_xlat3.y;
+    vs_TEXCOORD1.x = u_xlat2.x;
+    vs_TEXCOORD2.x = u_xlat2.y;
+    vs_TEXCOORD1.z = u_xlat3.z;
+    vs_TEXCOORD2.z = u_xlat3.x;
+    vs_TEXCOORD1.y = u_xlat4.y;
+    vs_TEXCOORD2.y = u_xlat4.z;
+    vs_TEXCOORD4 = u_xlat0.x * unity_FogParams.z + unity_FogParams.w;
+    vs_TEXCOORD7 = vec4(0.0, 0.0, 0.0, 0.0);
+in highp  float vs_TEXCOORD4;
+    u_xlat16_2.xyz = vec3(u_xlat16_14) * u_xlat16_2.xzw;
+    u_xlat0.x = vs_TEXCOORD4;
+out mediump vec3 vs_TEXCOORD5;
+mediump float u_xlat16_5;
+    u_xlat3 = in_NORMAL0.yyyy * hlslcc_mtx4x4unity_ObjectToWorld[1].xyzz;
+    u_xlat3 = hlslcc_mtx4x4unity_ObjectToWorld[0].xyzz * in_NORMAL0.xxxx + u_xlat3;
+    u_xlat3 = hlslcc_mtx4x4unity_ObjectToWorld[2].xyzz * in_NORMAL0.zzzz + u_xlat3;
+    u_xlat0.x = dot(u_xlat3.xyw, u_xlat3.xyw);
+    u_xlat3 = u_xlat0.xxxx * u_xlat3;
+    u_xlat4.xyz = u_xlat2.xyz * u_xlat3.wxy;
+    u_xlat4.xyz = u_xlat3.ywx * u_xlat2.yzx + (-u_xlat4.xyz);
+    vs_TEXCOORD0.z = u_xlat3.x;
+    vs_TEXCOORD1.z = u_xlat3.y;
+    vs_TEXCOORD2.z = u_xlat3.w;
+    u_xlat16_5 = u_xlat3.y * u_xlat3.y;
+    u_xlat16_5 = u_xlat3.x * u_xlat3.x + (-u_xlat16_5);
+    u_xlat16_0 = u_xlat3.ywzx * u_xlat3;
+    u_xlat16_11.x = dot(unity_SHBr, u_xlat16_0);
+    u_xlat16_11.y = dot(unity_SHBg, u_xlat16_0);
+    u_xlat16_11.z = dot(unity_SHBb, u_xlat16_0);
+    vs_TEXCOORD5.xyz = unity_SHC.xyz * vec3(u_xlat16_5) + u_xlat16_11.xyz;
+in mediump  vec3 vs_TEXCOORD5;
+    u_xlat16_11.xyz = u_xlat16_11.xyz + vs_TEXCOORD5.xyz;
+    u_xlat16_2.xyz = vec3(u_xlat16_15) * u_xlat16_2.xzw;
+    vs_TEXCOORD5.xy = in_TEXCOORD1.xy * unity_LightmapST.xy + unity_LightmapST.zw;
+    vs_TEXCOORD5.zw = vec2(0.0, 0.0);
+    u_xlat16_0 = texture(unity_Lightmap, vs_TEXCOORD5.xy);
+    u_xlat1.x = vs_TEXCOORD4;
+    u_xlat16_2.xyz = vec3(u_xlat16_16) * u_xlat16_2.xzw;
+    u_xlat3.x = vs_TEXCOORD4;
+    u_xlat3.xyz = u_xlat16_2.xyz * u_xlat3.xxx;
+vec3 u_xlat1;
+    u_xlat1.x = (-u_xlat0.w) + 1.0;
+    u_xlat16_31 = (-u_xlat1.x) * 0.699999988 + 1.70000005;
+    u_xlat16_31 = u_xlat1.x * u_xlat16_31;
+    u_xlat16_7.xyz = u_xlat1.xxx * u_xlat16_11.xyz + u_xlat16_19.xyz;
+    u_xlat16_7.xyz = u_xlat16_7.xyz + vs_TEXCOORD5.xyz;
+out highp vec4 vs_TEXCOORD6;
+float u_xlat7;
+float u_xlat20;
+    u_xlat2.xy = in_NORMAL0.zx * vec2(0.0, 1.0);
+    u_xlat2.xy = in_NORMAL0.yz * vec2(1.0, 0.0) + (-u_xlat2.xy);
+    u_xlat8.xyz = u_xlat2.yyy * hlslcc_mtx4x4unity_ObjectToWorld[1].yzx;
+    u_xlat2.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].yzx * u_xlat2.xxx + u_xlat8.xyz;
+    u_xlat20 = dot(u_xlat2.xyz, u_xlat2.xyz);
+    u_xlat20 = inversesqrt(u_xlat20);
+    u_xlat2.xyz = vec3(u_xlat20) * u_xlat2.xyz;
+    u_xlat20 = dot(u_xlat3.xyz, u_xlat3.xyz);
+    u_xlat3.xyz = vec3(u_xlat20) * u_xlat3.xyz;
+    u_xlat5.xyz = hlslcc_mtx4x4unity_ObjectToWorld[3].xyz * in_POSITION0.www + u_xlat0.xyz;
+    vs_TEXCOORD0.w = u_xlat5.x;
+    vs_TEXCOORD1.w = u_xlat5.y;
+    vs_TEXCOORD2.w = u_xlat5.z;
+    u_xlat7 = u_xlat1.y * hlslcc_mtx4x4unity_MatrixVP[1].z;
+    u_xlat1.x = hlslcc_mtx4x4unity_MatrixVP[0].z * u_xlat1.x + u_xlat7;
+    vs_TEXCOORD4 = u_xlat1.x * unity_FogParams.z + unity_FogParams.w;
+    vs_TEXCOORD6 = hlslcc_mtx4x4unity_WorldToShadow[3] * u_xlat0.wwww + u_xlat1;
+in highp  vec4 vs_TEXCOORD6;
+    u_xlat16_1 = texture(unity_Lightmap, vs_TEXCOORD5.xy);
+    vec3 txVec0 = vec3(vs_TEXCOORD6.xy,vs_TEXCOORD6.z);
+float u_xlat18;
+    u_xlat18 = dot(u_xlat2.xyz, u_xlat2.xyz);
+    u_xlat18 = inversesqrt(u_xlat18);
+    u_xlat2.xyz = vec3(u_xlat18) * u_xlat2.xyz;
+    u_xlat18 = dot(u_xlat3.xyw, u_xlat3.xyw);
+    u_xlat3 = vec4(u_xlat18) * u_xlat3;
+    u_xlat18 = u_xlat1.y * hlslcc_mtx4x4unity_MatrixVP[1].z;
+    u_xlat18 = hlslcc_mtx4x4unity_MatrixVP[0].z * u_xlat1.x + u_xlat18;
+    u_xlat18 = hlslcc_mtx4x4unity_MatrixVP[2].z * u_xlat1.z + u_xlat18;
+    u_xlat18 = hlslcc_mtx4x4unity_MatrixVP[3].z * u_xlat1.w + u_xlat18;
+    vs_TEXCOORD4 = u_xlat18 * unity_FogParams.z + unity_FogParams.w;
+    u_xlat2 = (-u_xlat0.yyyy) + unity_4LightPosY0;
+    u_xlat4 = u_xlat3.yyyy * u_xlat2;
+    u_xlat2 = u_xlat2 * u_xlat2;
+    u_xlat2 = u_xlat1 * u_xlat1 + u_xlat2;
+    u_xlat1 = u_xlat1 * u_xlat3.xxxx + u_xlat4;
+    u_xlat1 = u_xlat0 * u_xlat3.wwzw + u_xlat1;
+    u_xlat0 = u_xlat0 * u_xlat0 + u_xlat2;
+    u_xlat2 = inversesqrt(u_xlat0);
+    u_xlat1 = u_xlat1 * u_xlat2;
+    u_xlat16_5.x = u_xlat3.y * u_xlat3.y;
+    u_xlat16_5.x = u_xlat3.x * u_xlat3.x + (-u_xlat16_5.x);
+    u_xlat16_1 = u_xlat3.ywzx * u_xlat3;
+    u_xlat16_5.xyz = unity_SHC.xyz * u_xlat16_5.xxx + u_xlat16_11.xyz;
+    vs_TEXCOORD5.xyz = u_xlat0.xyz + u_xlat16_5.xyz;
+unity_WorldToLight
+_LightTexture0
+_LightTextureB0
+_ShadowOffsets
+$Globals`
+_LightPositionRange
+_LightProjectionParams
+$Globalsp
+vec4 hlslcc_mtx4x4unity_WorldToLight[4];
+highp vec3 vs_TEXCOORD3;
+    u_xlat1.xyz = u_xlat0.yyy * hlslcc_mtx4x4unity_WorldToLight[1].xyz;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_WorldToLight[0].xyz * u_xlat0.xxx + u_xlat1.xyz;
+    u_xlat0.xyz = hlslcc_mtx4x4unity_WorldToLight[2].xyz * u_xlat0.zzz + u_xlat1.xyz;
+    vs_TEXCOORD3.xyz = hlslcc_mtx4x4unity_WorldToLight[3].xyz * u_xlat0.www + u_xlat0.xyz;
+vec4 _WorldSpaceLightPos0;
+UNITY_LOCATION(5) uniform highp sampler2D _LightTexture0;
+    u_xlat16_9.x = dot(u_xlat1, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat1.y = (-u_xlat0.w) + 1.0;
+    u_xlat21 = dot(u_xlat3.xyz, u_xlat3.xyz);
+    u_xlat3.xyz = vec3(u_xlat21) * u_xlat3.xyz;
+    u_xlat21 = dot(vs_TEXCOORD0.xyz, vs_TEXCOORD0.xyz);
+    u_xlat4.xyz = vec3(u_xlat21) * vs_TEXCOORD0.xyz;
+    u_xlat21 = dot(u_xlat3.xyz, u_xlat4.xyz);
+    u_xlat21 = u_xlat21 + u_xlat21;
+    u_xlat3.xyz = u_xlat4.xyz * (-vec3(u_xlat21)) + u_xlat3.xyz;
+    u_xlat5.xyz = (-vs_TEXCOORD1.xyz) + _WorldSpaceLightPos0.xyz;
+    u_xlat21 = dot(u_xlat5.xyz, u_xlat5.xyz);
+    u_xlat5.xyz = vec3(u_xlat21) * u_xlat5.xyz;
+    u_xlat21 = dot(u_xlat3.xyz, u_xlat5.xyz);
+    u_xlat15 = dot(u_xlat4.xyz, u_xlat5.xyz);
+    u_xlat21 = u_xlat21 * u_xlat21;
+    u_xlat1.x = u_xlat21 * u_xlat21;
+    u_xlat21 = texture(unity_NHxRoughness, u_xlat1.xy).x;
+    u_xlat21 = u_xlat21 * 16.0;
+    u_xlat16_6.xyz = u_xlat16_9.xxx * u_xlat16_6.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_9.x = (-u_xlat16_9.x) * 0.959999979 + 0.959999979;
+    u_xlat16_6.xyz = vec3(u_xlat21) * u_xlat16_6.xyz;
+    u_xlat16_9.xyz = u_xlat0.xyz * u_xlat16_9.xxx + u_xlat16_6.xyz;
+    u_xlat0.xyz = vs_TEXCOORD1.yyy * hlslcc_mtx4x4unity_WorldToLight[1].xyz;
+    u_xlat0.xyz = hlslcc_mtx4x4unity_WorldToLight[0].xyz * vs_TEXCOORD1.xxx + u_xlat0.xyz;
+    u_xlat0.xyz = hlslcc_mtx4x4unity_WorldToLight[2].xyz * vs_TEXCOORD1.zzz + u_xlat0.xyz;
+    u_xlat0.xyz = u_xlat0.xyz + hlslcc_mtx4x4unity_WorldToLight[3].xyz;
+    u_xlat0.x = dot(u_xlat0.xyz, u_xlat0.xyz);
+    u_xlat0.x = texture(_LightTexture0, u_xlat0.xx).x;
+    u_xlat16_6.xyz = u_xlat0.xxx * _LightColor0.xyz;
+    u_xlat16_6.xyz = vec3(u_xlat15) * u_xlat16_6.xyz;
+    u_xlat16_9.xyz = u_xlat16_9.xyz * u_xlat16_6.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_2) * u_xlat16_9.xyz;
+vec2 u_xlat12;
+    u_xlat0.xyz = (-vs_TEXCOORD1.xyz) + _WorldSpaceCameraPos.xyz;
+    u_xlat18 = dot(u_xlat0.xyz, u_xlat0.xyz);
+    u_xlat0.xyz = vec3(u_xlat18) * u_xlat0.xyz;
+    u_xlat18 = dot(vs_TEXCOORD0.xyz, vs_TEXCOORD0.xyz);
+    u_xlat1.xyz = vec3(u_xlat18) * vs_TEXCOORD0.xyz;
+    u_xlat18 = dot(u_xlat0.xyz, u_xlat1.xyz);
+    u_xlat18 = u_xlat18 + u_xlat18;
+    u_xlat0.xyz = u_xlat1.xyz * (-vec3(u_xlat18)) + u_xlat0.xyz;
+    u_xlat18 = dot(u_xlat1.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat18 = clamp(u_xlat18, 0.0, 1.0);
+    u_xlat16_2.xyz = vec3(u_xlat18) * _LightColor0.xyz;
+    u_xlat12.xy = vs_TEXCOORD2.xy * _Splat0_ST.xy + _Splat0_ST.zw;
+    u_xlat16_1 = texture(_Splat0, u_xlat12.xy);
+    u_xlat12.xy = _Control_TexelSize.zw + vec2(-1.0, -1.0);
+    u_xlat12.xy = vs_TEXCOORD2.xy * u_xlat12.xy + vec2(0.5, 0.5);
+    u_xlat12.xy = u_xlat12.xy * _Control_TexelSize.xy;
+    u_xlat16_3 = texture(_Control, u_xlat12.xy);
+    u_xlat16_20 = dot(u_xlat16_3, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat12.x = u_xlat16_20 + 0.00100000005;
+    u_xlat3 = u_xlat16_3 / u_xlat12.xxxx;
+    u_xlat12.xy = vs_TEXCOORD2.xy * _Splat1_ST.xy + _Splat1_ST.zw;
+    u_xlat10_4 = texture(_Splat1, u_xlat12.xy);
+    u_xlat4 = u_xlat3.yyyy * u_xlat10_4;
+    u_xlat12.xy = vs_TEXCOORD2.xy * _Splat2_ST.xy + _Splat2_ST.zw;
+    u_xlat10_4 = texture(_Splat2, u_xlat12.xy);
+    u_xlat12.xy = vs_TEXCOORD2.xy * _Splat3_ST.xy + _Splat3_ST.zw;
+    u_xlat10_4 = texture(_Splat3, u_xlat12.xy);
+    u_xlat4 = u_xlat3.wwww * u_xlat10_4;
+    u_xlat16_5.x = dot(u_xlat3, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat0.y = (-u_xlat1.w) + 1.0;
+    u_xlat0.x = texture(unity_NHxRoughness, u_xlat0.xy).x;
+    u_xlat16_11.xyz = u_xlat16_5.xxx * u_xlat16_11.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_5.x = (-u_xlat16_5.x) * 0.959999979 + 0.959999979;
+    u_xlat16_5.xyz = u_xlat1.xyz * u_xlat16_5.xxx + u_xlat16_11.xyz;
+    u_xlat16_2.xyz = u_xlat16_2.xyz * u_xlat16_5.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_20) * u_xlat16_2.xyz;
+highp vec4 vs_TEXCOORD3;
+    u_xlat1 = u_xlat0.yyyy * hlslcc_mtx4x4unity_WorldToLight[1];
+    u_xlat1 = hlslcc_mtx4x4unity_WorldToLight[0] * u_xlat0.xxxx + u_xlat1;
+    u_xlat1 = hlslcc_mtx4x4unity_WorldToLight[2] * u_xlat0.zzzz + u_xlat1;
+    vs_TEXCOORD3 = hlslcc_mtx4x4unity_WorldToLight[3] * u_xlat0.wwww + u_xlat1;
+UNITY_LOCATION(6) uniform highp sampler2D _LightTextureB0;
+UNITY_LOCATION(7) uniform highp sampler2D unity_NHxRoughness;
+bool u_xlatb1;
+    u_xlat0 = vs_TEXCOORD1.yyyy * hlslcc_mtx4x4unity_WorldToLight[1];
+    u_xlat0 = hlslcc_mtx4x4unity_WorldToLight[0] * vs_TEXCOORD1.xxxx + u_xlat0;
+    u_xlat0 = hlslcc_mtx4x4unity_WorldToLight[2] * vs_TEXCOORD1.zzzz + u_xlat0;
+    u_xlat0 = u_xlat0 + hlslcc_mtx4x4unity_WorldToLight[3];
+    u_xlat1.xy = u_xlat0.xy / u_xlat0.ww;
+    u_xlat1.xy = u_xlat1.xy + vec2(0.5, 0.5);
+    u_xlat21 = texture(_LightTexture0, u_xlat1.xy).w;
+    u_xlatb1 = 0.0<u_xlat0.z;
+    u_xlat0.x = texture(_LightTextureB0, u_xlat0.xx).x;
+    u_xlat16_6.x = (u_xlatb1) ? 1.0 : 0.0;
+    u_xlat16_6.x = u_xlat21 * u_xlat16_6.x;
+    u_xlat16_6.x = u_xlat0.x * u_xlat16_6.x;
+    u_xlat16_6.xyz = u_xlat16_6.xxx * _LightColor0.xyz;
+POINT_COOKIE
+UNITY_LOCATION(5) uniform highp sampler2D _LightTextureB0;
+UNITY_LOCATION(6) uniform highp samplerCube _LightTexture0;
+    u_xlat21 = dot(u_xlat0.xyz, u_xlat0.xyz);
+    u_xlat0.x = texture(_LightTexture0, u_xlat0.xyz).w;
+    u_xlat7 = texture(_LightTextureB0, vec2(u_xlat21)).x;
+    u_xlat0.x = u_xlat0.x * u_xlat7;
+DIRECTIONAL_COOKIE
+highp vec2 vs_TEXCOORD3;
+    u_xlat1.xy = u_xlat0.yy * hlslcc_mtx4x4unity_WorldToLight[1].xy;
+    u_xlat0.xy = hlslcc_mtx4x4unity_WorldToLight[0].xy * u_xlat0.xx + u_xlat1.xy;
+    u_xlat0.xy = hlslcc_mtx4x4unity_WorldToLight[2].xy * u_xlat0.zz + u_xlat0.xy;
+    vs_TEXCOORD3.xy = hlslcc_mtx4x4unity_WorldToLight[3].xy * u_xlat0.ww + u_xlat0.xy;
+mediump float u_xlat16_3;
+    u_xlat16_3 = dot(u_xlat16_2, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat12 = u_xlat16_3 + 0.00100000005;
+    u_xlat2 = u_xlat16_2 / vec4(u_xlat12);
+    u_xlat16_9.x = dot(u_xlat2, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat16_5.xyz = u_xlat1.xyz + vec3(-0.0399999991, -0.0399999991, -0.0399999991);
+    u_xlat16_5.xyz = u_xlat16_9.xxx * u_xlat16_5.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_5.xyz = u_xlat0.xxx * u_xlat16_5.xyz;
+    u_xlat16_9.xyz = u_xlat1.xyz * u_xlat16_9.xxx + u_xlat16_5.xyz;
+    u_xlat0.xy = vs_TEXCOORD1.yy * hlslcc_mtx4x4unity_WorldToLight[1].xy;
+    u_xlat0.xy = hlslcc_mtx4x4unity_WorldToLight[0].xy * vs_TEXCOORD1.xx + u_xlat0.xy;
+    u_xlat0.xy = hlslcc_mtx4x4unity_WorldToLight[2].xy * vs_TEXCOORD1.zz + u_xlat0.xy;
+    u_xlat0.xy = u_xlat0.xy + hlslcc_mtx4x4unity_WorldToLight[3].xy;
+    u_xlat0.x = texture(_LightTexture0, u_xlat0.xy).w;
+    u_xlat16_5.xyz = u_xlat0.xxx * _LightColor0.xyz;
+    u_xlat16_5.xyz = vec3(u_xlat18) * u_xlat16_5.xyz;
+    u_xlat16_9.xyz = u_xlat16_9.xyz * u_xlat16_5.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_3) * u_xlat16_9.xyz;
+SHADOWS_DEPTH
+SPOT^&
+float u_xlat17;
+float u_xlat24;
+    u_xlat16_4.xyz = u_xlat0.xyz + vec3(-0.0399999991, -0.0399999991, -0.0399999991);
+    u_xlat16_4.xyz = u_xlat16_10.xxx * u_xlat16_4.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_10.x = (-u_xlat16_10.x) * 0.959999979 + 0.959999979;
+    u_xlat24 = dot(u_xlat3.xyz, u_xlat3.xyz);
+    u_xlat24 = inversesqrt(u_xlat24);
+    u_xlat5.xyz = vec3(u_xlat24) * u_xlat3.xyz;
+    u_xlat24 = dot(vs_TEXCOORD0.xyz, vs_TEXCOORD0.xyz);
+    u_xlat6.xyz = vec3(u_xlat24) * vs_TEXCOORD0.xyz;
+    u_xlat24 = dot(u_xlat5.xyz, u_xlat6.xyz);
+    u_xlat24 = u_xlat24 + u_xlat24;
+    u_xlat5.xyz = u_xlat6.xyz * (-vec3(u_xlat24)) + u_xlat5.xyz;
+    u_xlat7.xyz = (-vs_TEXCOORD1.xyz) + _WorldSpaceLightPos0.xyz;
+    u_xlat24 = dot(u_xlat7.xyz, u_xlat7.xyz);
+    u_xlat7.xyz = vec3(u_xlat24) * u_xlat7.xyz;
+    u_xlat24 = dot(u_xlat5.xyz, u_xlat7.xyz);
+    u_xlat17 = dot(u_xlat6.xyz, u_xlat7.xyz);
+    u_xlat17 = clamp(u_xlat17, 0.0, 1.0);
+    u_xlat24 = u_xlat24 * u_xlat24;
+    u_xlat1.x = u_xlat24 * u_xlat24;
+    u_xlat24 = texture(unity_NHxRoughness, u_xlat1.xy).x;
+    u_xlat24 = u_xlat24 * 16.0;
+    u_xlat16_4.xyz = u_xlat16_4.xyz * vec3(u_xlat24);
+    u_xlat16_10.xyz = u_xlat0.xyz * u_xlat16_10.xxx + u_xlat16_4.xyz;
+    u_xlat3 = vs_TEXCOORD1.yyyy * hlslcc_mtx4x4unity_WorldToShadow[1];
+    u_xlat3 = hlslcc_mtx4x4unity_WorldToShadow[0] * vs_TEXCOORD1.xxxx + u_xlat3;
+    u_xlat3 = hlslcc_mtx4x4unity_WorldToShadow[2] * vs_TEXCOORD1.zzzz + u_xlat3;
+    u_xlat3 = u_xlat3 + hlslcc_mtx4x4unity_WorldToShadow[3];
+    u_xlat8.xyz = u_xlat3.xyz / u_xlat3.www;
+    vec3 txVec0 = vec3(u_xlat8.xy,u_xlat8.z);
+    u_xlat16_4.x = (-u_xlat8.x) + 1.0;
+    u_xlat16_4.x = u_xlat0.x * u_xlat16_4.x + u_xlat8.x;
+    u_xlat24 = texture(_LightTexture0, u_xlat1.xy).w;
+    u_xlat16_12 = (u_xlatb1) ? 1.0 : 0.0;
+    u_xlat16_12 = u_xlat24 * u_xlat16_12;
+    u_xlat16_12 = u_xlat0.x * u_xlat16_12;
+    u_xlat16_4.x = u_xlat16_4.x * u_xlat16_12;
+    u_xlat16_4.xyz = vec3(u_xlat17) * u_xlat16_4.xyz;
+    u_xlat16_10.xyz = u_xlat16_10.xyz * u_xlat16_4.xyz;
+SHADOWS_SOFT
+vec4 _ShadowOffsets[4];
+    u_xlat1.xyw = u_xlat8.xyz + _ShadowOffsets[0].xyz;
+    vec3 txVec0 = vec3(u_xlat1.xy,u_xlat1.w);
+    u_xlat1.xyw = u_xlat8.xyz + _ShadowOffsets[1].xyz;
+    vec3 txVec1 = vec3(u_xlat1.xy,u_xlat1.w);
+    u_xlat3.y = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec1, 0.0);
+    u_xlat1.xyw = u_xlat8.xyz + _ShadowOffsets[2].xyz;
+    u_xlat8.xyz = u_xlat8.xyz + _ShadowOffsets[3].xyz;
+    vec3 txVec2 = vec3(u_xlat8.xy,u_xlat8.z);
+    u_xlat3.w = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec2, 0.0);
+    vec3 txVec3 = vec3(u_xlat1.xy,u_xlat1.w);
+    u_xlat3.z = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec3, 0.0);
+    u_xlat8.x = dot(u_xlat3, vec4(0.25, 0.25, 0.25, 0.25));
+SPOTZ&
+    u_xlat16_4.x = u_xlat0.x + u_xlat8.x;
+UNITY_LOCATION(6) uniform highp sampler2D _ShadowMapTexture;
+UNITY_LOCATION(7) uniform highp sampler2DShadow hlslcc_zcmp_ShadowMapTexture;
+    u_xlat16_4.xyz = u_xlat16_9.xxx * u_xlat16_4.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat5.xyz = vec3(u_xlat21) * u_xlat3.xyz;
+    u_xlat6.xyz = vec3(u_xlat21) * vs_TEXCOORD0.xyz;
+    u_xlat21 = dot(u_xlat5.xyz, u_xlat6.xyz);
+    u_xlat5.xyz = u_xlat6.xyz * (-vec3(u_xlat21)) + u_xlat5.xyz;
+    u_xlat21 = dot(u_xlat6.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat21 = clamp(u_xlat21, 0.0, 1.0);
+    u_xlat1.x = u_xlat15 * u_xlat15;
+    u_xlat1.x = texture(unity_NHxRoughness, u_xlat1.xy).x;
+    u_xlat16_4.xyz = u_xlat16_4.xyz * u_xlat1.xxx;
+    u_xlat16_9.xyz = u_xlat0.xyz * u_xlat16_9.xxx + u_xlat16_4.xyz;
+    u_xlat7 = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat7 = sqrt(u_xlat7);
+    u_xlat7 = (-u_xlat0.x) + u_xlat7;
+    u_xlat0.x = unity_ShadowFadeCenterAndType.w * u_xlat7 + u_xlat0.x;
+    u_xlat7 = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec0, 0.0);
+    u_xlat14 = (-_LightShadowData.x) + 1.0;
+    u_xlat7 = u_xlat7 * u_xlat14 + _LightShadowData.x;
+    u_xlat16_4.x = (-u_xlat7) + 1.0;
+    u_xlat16_4.x = u_xlat0.x * u_xlat16_4.x + u_xlat7;
+    u_xlat16_4.xyz = vec3(u_xlat21) * u_xlat16_4.xyz;
+    u_xlat16_9.xyz = u_xlat16_9.xyz * u_xlat16_4.xyz;
+    u_xlat16_4.xyz = u_xlat0.xxx * _LightColor0.xyz;
+    u_xlat16_4.x = u_xlat0.x + u_xlat7;
+SHADOWS_CUBE3%
+vec4 _LightPositionRange;
+vec4 _LightProjectionParams;
+UNITY_LOCATION(7) uniform highp samplerCube _ShadowMapTexture;
+UNITY_LOCATION(8) uniform highp samplerCubeShadow hlslcc_zcmp_ShadowMapTexture;
+    u_xlat8.xyz = vs_TEXCOORD1.xyz + (-_LightPositionRange.xyz);
+    u_xlat1.x = max(abs(u_xlat8.y), abs(u_xlat8.x));
+    u_xlat1.x = max(abs(u_xlat8.z), u_xlat1.x);
+    u_xlat1.x = u_xlat1.x + (-_LightProjectionParams.z);
+    u_xlat1.x = max(u_xlat1.x, 9.99999975e-06);
+    u_xlat1.x = u_xlat1.x * _LightProjectionParams.w;
+    u_xlat1.x = _LightProjectionParams.y / u_xlat1.x;
+    u_xlat1.x = u_xlat1.x + (-_LightProjectionParams.x);
+    vec4 txVec0 = vec4(u_xlat8.xyz,u_xlat1.x);
+    u_xlat8.x = texture(hlslcc_zcmp_ShadowMapTexture, txVec0);
+SHADOWS_CUBE
+    u_xlat3.xyz = u_xlat8.xyz + vec3(0.0078125, 0.0078125, 0.0078125);
+    vec4 txVec0 = vec4(u_xlat3.xyz,u_xlat1.x);
+    u_xlat3.x = texture(hlslcc_zcmp_ShadowMapTexture, txVec0);
+    u_xlat5.xyz = u_xlat8.xyz + vec3(-0.0078125, -0.0078125, 0.0078125);
+    vec4 txVec1 = vec4(u_xlat5.xyz,u_xlat1.x);
+    u_xlat3.y = texture(hlslcc_zcmp_ShadowMapTexture, txVec1);
+    u_xlat5.xyz = u_xlat8.xyz + vec3(-0.0078125, 0.0078125, -0.0078125);
+    u_xlat8.xyz = u_xlat8.xyz + vec3(0.0078125, -0.0078125, -0.0078125);
+    vec4 txVec2 = vec4(u_xlat8.xyz,u_xlat1.x);
+    u_xlat3.w = texture(hlslcc_zcmp_ShadowMapTexture, txVec2);
+    vec4 txVec3 = vec4(u_xlat5.xyz,u_xlat1.x);
+    u_xlat3.z = texture(hlslcc_zcmp_ShadowMapTexture, txVec3);
+SHADOWS_CUBE/%
+UNITY_LOCATION(8) uniform highp samplerCube _ShadowMapTexture;
+UNITY_LOCATION(9) uniform highp samplerCubeShadow hlslcc_zcmp_ShadowMapTexture;
+    u_xlat24 = dot(u_xlat0.xyz, u_xlat0.xyz);
+    u_xlat8.x = texture(_LightTextureB0, vec2(u_xlat24)).x;
+    u_xlat0.x = u_xlat0.x * u_xlat8.x;
+SHADOWS_SOFT{(
+SHADOWS_SOFTw(
+UNITY_LOCATION(6) uniform highp sampler2D _LightTexture0;
+UNITY_LOCATION(7) uniform highp sampler2D _LightTextureB0;
+UNITY_LOCATION(8) uniform highp sampler2D unity_NHxRoughness;
+UNITY_LOCATION(7) uniform highp samplerCube _LightTexture0;
+UNITY_LOCATION(9) uniform highp samplerCube _ShadowMapTexture;
+UNITY_LOCATION(10) uniform highp samplerCubeShadow hlslcc_zcmp_ShadowMapTexture;
+out highp vec3 vs_TEXCOORD2;
+out highp vec3 vs_TEXCOORD3;
+highp vec3 vs_TEXCOORD5;
+    u_xlat5.xyz = u_xlat1.yyy * hlslcc_mtx4x4unity_ObjectToWorld[1].yzx;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].yzx * u_xlat1.xxx + u_xlat5.xyz;
+    u_xlat13 = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat1.xyz = vec3(u_xlat13) * u_xlat1.xyz;
+    u_xlat13 = dot(u_xlat2.xyz, u_xlat2.xyz);
+    u_xlat2.xyz = vec3(u_xlat13) * u_xlat2.xyz;
+    vs_TEXCOORD3.xyz = hlslcc_mtx4x4unity_ObjectToWorld[3].xyz * in_POSITION0.www + u_xlat0.xyz;
+    vs_TEXCOORD4.xy = in_TEXCOORD0.xy;
+    vs_TEXCOORD5.xyz = hlslcc_mtx4x4unity_WorldToLight[3].xyz * u_xlat0.www + u_xlat0.xyz;
+UNITY_LOCATION(9) uniform highp sampler2D _LightTexture0;
+in highp  vec3 vs_TEXCOORD2;
+in highp  vec3 vs_TEXCOORD3;
+mediump float u_xlat16_13;
+vec2 u_xlat22;
+mediump vec2 u_xlat16_22;
+mediump vec2 u_xlat10_22;
+    u_xlat0.xy = vs_TEXCOORD4.xy * _Splat0_ST.xy + _Splat0_ST.zw;
+    u_xlat16_22.xy = texture(_Normal0, u_xlat0.xy).xy;
+    u_xlat16_2.xy = u_xlat16_22.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat22.xy = _Control_TexelSize.zw + vec2(-1.0, -1.0);
+    u_xlat22.xy = vs_TEXCOORD4.xy * u_xlat22.xy + vec2(0.5, 0.5);
+    u_xlat22.xy = u_xlat22.xy * _Control_TexelSize.xy;
+    u_xlat16_3 = texture(_Control, u_xlat22.xy);
+    u_xlat16_13 = dot(u_xlat16_3, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat22.x = u_xlat16_13 + 0.00100000005;
+    u_xlat3 = u_xlat16_3 / u_xlat22.xxxx;
+    u_xlat22.xy = vs_TEXCOORD4.xy * _Splat1_ST.xy + _Splat1_ST.zw;
+    u_xlat10_5.xy = texture(_Normal1, u_xlat22.xy).xy;
+    u_xlat10_6 = texture(_Splat1, u_xlat22.xy);
+    u_xlat22.xy = u_xlat16_2.xz * vec2(vec2(_NormalScale1, _NormalScale1));
+    u_xlat16_2.x = dot(u_xlat22.xy, u_xlat22.xy);
+    u_xlat16_7.xy = u_xlat3.yy * u_xlat22.xy;
+    u_xlat0.xy = vs_TEXCOORD4.xy * _Splat2_ST.xy + _Splat2_ST.zw;
+    u_xlat10_22.xy = texture(_Normal2, u_xlat0.xy).xy;
+    u_xlat16_7.xy = u_xlat10_22.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat0.xy = vs_TEXCOORD4.xy * _Splat3_ST.xy + _Splat3_ST.zw;
+    u_xlat10_22.xy = texture(_Normal3, u_xlat0.xy).xy;
+    u_xlat9.xyz = (-vs_TEXCOORD3.xyz) + _WorldSpaceCameraPos.xyz;
+    u_xlat33 = dot(u_xlat9.xyz, u_xlat9.xyz);
+    u_xlat9.xyz = vec3(u_xlat33) * u_xlat9.xyz;
+    u_xlat33 = dot(u_xlat9.xyz, u_xlat0.xyz);
+    u_xlat9.xyz = u_xlat0.xyz * (-vec3(u_xlat33)) + u_xlat9.xyz;
+    u_xlat10.xyz = (-vs_TEXCOORD3.xyz) + _WorldSpaceLightPos0.xyz;
+    u_xlat33 = dot(u_xlat10.xyz, u_xlat10.xyz);
+    u_xlat10.xyz = vec3(u_xlat33) * u_xlat10.xyz;
+    u_xlat33 = dot(u_xlat9.xyz, u_xlat10.xyz);
+    u_xlat0.x = dot(u_xlat0.xyz, u_xlat10.xyz);
+    u_xlat11.x = u_xlat33 * u_xlat33;
+    u_xlat9.x = u_xlat11.x * u_xlat11.x;
+    u_xlat16_2.x = dot(u_xlat3, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat9.y = (-u_xlat1.w) + 1.0;
+    u_xlat11.x = texture(unity_NHxRoughness, u_xlat9.xy).x;
+    u_xlat11.x = u_xlat11.x * 16.0;
+    u_xlat16_7.xyz = u_xlat16_2.xxx * u_xlat16_7.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_2.x = (-u_xlat16_2.x) * 0.959999979 + 0.959999979;
+    u_xlat16_7.xyz = u_xlat11.xxx * u_xlat16_7.xyz;
+    u_xlat16_2.xzw = u_xlat1.xyz * u_xlat16_2.xxx + u_xlat16_7.xyz;
+    u_xlat11.xyz = vs_TEXCOORD3.yyy * hlslcc_mtx4x4unity_WorldToLight[1].xyz;
+    u_xlat11.xyz = hlslcc_mtx4x4unity_WorldToLight[0].xyz * vs_TEXCOORD3.xxx + u_xlat11.xyz;
+    u_xlat11.xyz = hlslcc_mtx4x4unity_WorldToLight[2].xyz * vs_TEXCOORD3.zzz + u_xlat11.xyz;
+    u_xlat11.xyz = u_xlat11.xyz + hlslcc_mtx4x4unity_WorldToLight[3].xyz;
+    u_xlat11.x = dot(u_xlat11.xyz, u_xlat11.xyz);
+    u_xlat11.x = texture(_LightTexture0, u_xlat11.xx).x;
+    u_xlat16_7.xyz = u_xlat11.xxx * _LightColor0.xyz;
+    SV_Target0.xyz = vec3(u_xlat16_13) * u_xlat16_2.xzw;
+vec3 u_xlat2;
+float u_xlat9;
+    u_xlat0.xy = in_NORMAL0.zx * vec2(0.0, 1.0);
+    u_xlat0.xy = in_NORMAL0.yz * vec2(1.0, 0.0) + (-u_xlat0.xy);
+    u_xlat3.xyz = u_xlat0.yyy * hlslcc_mtx4x4unity_ObjectToWorld[1].yzx;
+    u_xlat0.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].yzx * u_xlat0.xxx + u_xlat3.xyz;
+    u_xlat9 = dot(u_xlat0.xyz, u_xlat0.xyz);
+    u_xlat9 = inversesqrt(u_xlat9);
+    u_xlat0.xyz = vec3(u_xlat9) * u_xlat0.xyz;
+    u_xlat1.xyz = in_NORMAL0.yyy * hlslcc_mtx4x4unity_ObjectToWorld[1].zxy;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].zxy * in_NORMAL0.xxx + u_xlat1.xyz;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_ObjectToWorld[2].zxy * in_NORMAL0.zzz + u_xlat1.xyz;
+    u_xlat9 = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat1.xyz = vec3(u_xlat9) * u_xlat1.xyz;
+    u_xlat2.xyz = u_xlat0.xyz * u_xlat1.xyz;
+    u_xlat2.xyz = u_xlat1.zxy * u_xlat0.yzx + (-u_xlat2.xyz);
+    u_xlat2.xyz = u_xlat2.xyz * (-unity_WorldTransformParams.www);
+    vs_TEXCOORD0.y = u_xlat2.x;
+    vs_TEXCOORD0.x = u_xlat0.z;
+    vs_TEXCOORD0.z = u_xlat1.y;
+    vs_TEXCOORD1.x = u_xlat0.x;
+    vs_TEXCOORD2.x = u_xlat0.y;
+    vs_TEXCOORD1.z = u_xlat1.z;
+    vs_TEXCOORD2.z = u_xlat1.x;
+    vs_TEXCOORD1.y = u_xlat2.y;
+    vs_TEXCOORD2.y = u_xlat2.z;
+mediump vec3 u_xlat16_18;
+    u_xlat16_2.xzw = u_xlat0.xxx * _LightColor0.xyz;
+    u_xlat0.x = dot(u_xlat9.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat16_18.xyz = u_xlat1.xyz + vec3(-0.0399999991, -0.0399999991, -0.0399999991);
+    u_xlat16_18.xyz = u_xlat16_7.xxx * u_xlat16_18.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_7.x = (-u_xlat16_7.x) * 0.959999979 + 0.959999979;
+    u_xlat16_18.xyz = u_xlat0.xxx * u_xlat16_18.xyz;
+    u_xlat16_7.xyz = u_xlat1.xyz * u_xlat16_7.xxx + u_xlat16_18.xyz;
+    vs_TEXCOORD5 = hlslcc_mtx4x4unity_WorldToLight[3] * u_xlat0.wwww + u_xlat1;
+UNITY_LOCATION(10) uniform highp sampler2D _LightTextureB0;
+UNITY_LOCATION(11) uniform highp sampler2D unity_NHxRoughness;
+vec2 u_xlat11;
+bool u_xlatb22;
+    u_xlat1 = vs_TEXCOORD3.yyyy * hlslcc_mtx4x4unity_WorldToLight[1];
+    u_xlat1 = hlslcc_mtx4x4unity_WorldToLight[0] * vs_TEXCOORD3.xxxx + u_xlat1;
+    u_xlat1 = hlslcc_mtx4x4unity_WorldToLight[2] * vs_TEXCOORD3.zzzz + u_xlat1;
+    u_xlat1 = u_xlat1 + hlslcc_mtx4x4unity_WorldToLight[3];
+    u_xlat11.xy = u_xlat1.xy / u_xlat1.ww;
+    u_xlat11.xy = u_xlat11.xy + vec2(0.5, 0.5);
+    u_xlat11.x = texture(_LightTexture0, u_xlat11.xy).w;
+    u_xlatb22 = 0.0<u_xlat1.z;
+    u_xlat33 = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat33 = texture(_LightTextureB0, vec2(u_xlat33)).x;
+    u_xlat16_7.x = (u_xlatb22) ? 1.0 : 0.0;
+    u_xlat16_7.x = u_xlat11.x * u_xlat16_7.x;
+    u_xlat16_7.x = u_xlat33 * u_xlat16_7.x;
+UNITY_LOCATION(9) uniform highp sampler2D _LightTextureB0;
+UNITY_LOCATION(10) uniform highp samplerCube _LightTexture0;
+    u_xlat1.x = dot(u_xlat11.xyz, u_xlat11.xyz);
+    u_xlat11.x = texture(_LightTexture0, u_xlat11.xyz).w;
+    u_xlat22.x = texture(_LightTextureB0, u_xlat1.xx).x;
+    u_xlat11.x = u_xlat11.x * u_xlat22.x;
+highp vec2 vs_TEXCOORD5;
+    vs_TEXCOORD5.xy = hlslcc_mtx4x4unity_WorldToLight[3].xy * u_xlat0.ww + u_xlat0.xy;
+    u_xlat11.x = dot(u_xlat9.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat11.x = u_xlat11.x * u_xlat11.x;
+    u_xlat11.xy = vs_TEXCOORD3.yy * hlslcc_mtx4x4unity_WorldToLight[1].xy;
+    u_xlat11.xy = hlslcc_mtx4x4unity_WorldToLight[0].xy * vs_TEXCOORD3.xx + u_xlat11.xy;
+    u_xlat11.xy = hlslcc_mtx4x4unity_WorldToLight[2].xy * vs_TEXCOORD3.zz + u_xlat11.xy;
+    u_xlat11.xy = u_xlat11.xy + hlslcc_mtx4x4unity_WorldToLight[3].xy;
+bool u_xlatb24;
+    u_xlat24.xy = vs_TEXCOORD4.xy * u_xlat24.xy + vec2(0.5, 0.5);
+    u_xlat24.xy = vs_TEXCOORD4.xy * _Splat1_ST.xy + _Splat1_ST.zw;
+    u_xlat10.xyz = vec3(u_xlat36) * u_xlat9.xyz;
+    u_xlat36 = dot(u_xlat10.xyz, u_xlat0.xyz);
+    u_xlat10.xyz = u_xlat0.xyz * (-vec3(u_xlat36)) + u_xlat10.xyz;
+    u_xlat11.xyz = (-vs_TEXCOORD3.xyz) + _WorldSpaceLightPos0.xyz;
+    u_xlat36 = dot(u_xlat11.xyz, u_xlat11.xyz);
+    u_xlat11.xyz = vec3(u_xlat36) * u_xlat11.xyz;
+    u_xlat36 = dot(u_xlat10.xyz, u_xlat11.xyz);
+    u_xlat0.x = dot(u_xlat0.xyz, u_xlat11.xyz);
+    u_xlat12.x = u_xlat36 * u_xlat36;
+    u_xlat10.x = u_xlat12.x * u_xlat12.x;
+    u_xlat10.y = (-u_xlat1.w) + 1.0;
+    u_xlat12.x = texture(unity_NHxRoughness, u_xlat10.xy).x;
+    u_xlat12.x = u_xlat12.x * 16.0;
+    u_xlat16_7.xyz = u_xlat12.xxx * u_xlat16_7.xyz;
+    u_xlat12.x = dot(u_xlat9.xyz, u_xlat1.xyz);
+    u_xlat1.xyz = vs_TEXCOORD3.xyz + (-unity_ShadowFadeCenterAndType.xyz);
+    u_xlat24.x = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat24.x = sqrt(u_xlat24.x);
+    u_xlat24.x = (-u_xlat12.x) + u_xlat24.x;
+    u_xlat12.x = unity_ShadowFadeCenterAndType.w * u_xlat24.x + u_xlat12.x;
+    u_xlat1 = vs_TEXCOORD3.yyyy * hlslcc_mtx4x4unity_WorldToShadow[1];
+    u_xlat1 = hlslcc_mtx4x4unity_WorldToShadow[0] * vs_TEXCOORD3.xxxx + u_xlat1;
+    u_xlat1 = hlslcc_mtx4x4unity_WorldToShadow[2] * vs_TEXCOORD3.zzzz + u_xlat1;
+    u_xlat1 = u_xlat1 + hlslcc_mtx4x4unity_WorldToShadow[3];
+    u_xlat1.xyz = u_xlat1.xyz / u_xlat1.www;
+    u_xlat16_7.x = u_xlat12.x * u_xlat16_7.x + u_xlat24.x;
+    u_xlat12.xy = u_xlat1.xy / u_xlat1.ww;
+    u_xlat12.xy = u_xlat12.xy + vec2(0.5, 0.5);
+    u_xlat12.x = texture(_LightTexture0, u_xlat12.xy).w;
+    u_xlatb24 = 0.0<u_xlat1.z;
+    u_xlat36 = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat36 = texture(_LightTextureB0, vec2(u_xlat36)).x;
+    u_xlat16_19 = (u_xlatb24) ? 1.0 : 0.0;
+    u_xlat16_19 = u_xlat12.x * u_xlat16_19;
+    u_xlat16_19 = u_xlat36 * u_xlat16_19;
+    u_xlat16_7.x = u_xlat16_7.x * u_xlat16_19;
+    u_xlat3.xyz = u_xlat1.xyz + _ShadowOffsets[0].xyz;
+    vec3 txVec0 = vec3(u_xlat3.xy,u_xlat3.z);
+    u_xlat5.xyz = u_xlat1.xyz + _ShadowOffsets[1].xyz;
+    vec3 txVec1 = vec3(u_xlat5.xy,u_xlat5.z);
+    u_xlat5.xyz = u_xlat1.xyz + _ShadowOffsets[2].xyz;
+    u_xlat1.xyz = u_xlat1.xyz + _ShadowOffsets[3].xyz;
+    vec3 txVec2 = vec3(u_xlat1.xy,u_xlat1.z);
+    vec3 txVec3 = vec3(u_xlat5.xy,u_xlat5.z);
+    u_xlat24.x = dot(u_xlat3, vec4(0.25, 0.25, 0.25, 0.25));
+    u_xlat16_7.x = u_xlat12.x + u_xlat24.x;
+UNITY_LOCATION(10) uniform highp sampler2D _ShadowMapTexture;
+UNITY_LOCATION(11) uniform highp sampler2DShadow hlslcc_zcmp_ShadowMapTexture;
+    u_xlat10.xyz = vec3(u_xlat33) * u_xlat9.xyz;
+    u_xlat33 = dot(u_xlat10.xyz, u_xlat0.xyz);
+    u_xlat10.xyz = u_xlat0.xyz * (-vec3(u_xlat33)) + u_xlat10.xyz;
+    u_xlat11 = dot(u_xlat10.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat10.x = u_xlat11 * u_xlat11;
+    u_xlat11 = texture(unity_NHxRoughness, u_xlat10.xy).x;
+    u_xlat16_7.xyz = vec3(u_xlat11) * u_xlat16_7.xyz;
+    u_xlat11 = dot(u_xlat9.xyz, u_xlat1.xyz);
+    u_xlat22.x = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat22.x = sqrt(u_xlat22.x);
+    u_xlat22.x = (-u_xlat11) + u_xlat22.x;
+    u_xlat11 = unity_ShadowFadeCenterAndType.w * u_xlat22.x + u_xlat11;
+    u_xlat1.xyz = vs_TEXCOORD3.yyy * hlslcc_mtx4x4unity_WorldToShadow[1].xyz;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_WorldToShadow[0].xyz * vs_TEXCOORD3.xxx + u_xlat1.xyz;
+    u_xlat1.xyz = hlslcc_mtx4x4unity_WorldToShadow[2].xyz * vs_TEXCOORD3.zzz + u_xlat1.xyz;
+    u_xlat22.x = textureLod(hlslcc_zcmp_ShadowMapTexture, txVec0, 0.0);
+    u_xlat22.x = u_xlat22.x * u_xlat33 + _LightShadowData.x;
+    u_xlat16_7.x = u_xlat11 * u_xlat16_7.x + u_xlat22.x;
+    u_xlat11.x = dot(u_xlat10.xyz, _WorldSpaceLightPos0.xyz);
+    u_xlat10.x = u_xlat11.x * u_xlat11.x;
+    u_xlat11.x = texture(unity_NHxRoughness, u_xlat10.xy).x;
+    u_xlat11.x = dot(u_xlat9.xyz, u_xlat1.xyz);
+    u_xlat22.x = (-u_xlat11.x) + u_xlat22.x;
+    u_xlat11.x = unity_ShadowFadeCenterAndType.w * u_xlat22.x + u_xlat11.x;
+    u_xlat11.x = u_xlat11.x * _LightShadowData.z + _LightShadowData.w;
+    u_xlat16_7.x = u_xlat11.x * u_xlat16_7.x + u_xlat22.x;
+    u_xlat11.x = u_xlat16_7.x * u_xlat11.x;
+    u_xlat16_7.x = u_xlat11 + u_xlat22.x;
+    u_xlat16_7.x = u_xlat11.x + u_xlat22.x;
+UNITY_LOCATION(11) uniform highp samplerCube _ShadowMapTexture;
+UNITY_LOCATION(12) uniform highp samplerCubeShadow hlslcc_zcmp_ShadowMapTexture;
+    u_xlat1.xyz = vs_TEXCOORD3.xyz + (-_LightPositionRange.xyz);
+    u_xlat24.x = max(abs(u_xlat1.y), abs(u_xlat1.x));
+    u_xlat24.x = max(abs(u_xlat1.z), u_xlat24.x);
+    u_xlat24.x = u_xlat24.x + (-_LightProjectionParams.z);
+    u_xlat24.x = max(u_xlat24.x, 9.99999975e-06);
+    u_xlat24.x = u_xlat24.x * _LightProjectionParams.w;
+    u_xlat24.x = _LightProjectionParams.y / u_xlat24.x;
+    u_xlat24.x = u_xlat24.x + (-_LightProjectionParams.x);
+    vec4 txVec0 = vec4(u_xlat1.xyz,u_xlat24.x);
+    u_xlat24.x = texture(hlslcc_zcmp_ShadowMapTexture, txVec0);
+    u_xlat12.xyz = vs_TEXCOORD3.yyy * hlslcc_mtx4x4unity_WorldToLight[1].xyz;
+    u_xlat12.xyz = hlslcc_mtx4x4unity_WorldToLight[0].xyz * vs_TEXCOORD3.xxx + u_xlat12.xyz;
+    u_xlat12.xyz = hlslcc_mtx4x4unity_WorldToLight[2].xyz * vs_TEXCOORD3.zzz + u_xlat12.xyz;
+    u_xlat12.xyz = u_xlat12.xyz + hlslcc_mtx4x4unity_WorldToLight[3].xyz;
+    u_xlat12.x = texture(_LightTexture0, u_xlat12.xx).x;
+    u_xlat12.x = u_xlat16_7.x * u_xlat12.x;
+    u_xlat16_7.xyz = u_xlat12.xxx * _LightColor0.xyz;
+    u_xlat3.xyz = u_xlat1.xyz + vec3(0.0078125, 0.0078125, 0.0078125);
+    vec4 txVec0 = vec4(u_xlat3.xyz,u_xlat24.x);
+    u_xlat5.xyz = u_xlat1.xyz + vec3(-0.0078125, -0.0078125, 0.0078125);
+    vec4 txVec1 = vec4(u_xlat5.xyz,u_xlat24.x);
+    u_xlat5.xyz = u_xlat1.xyz + vec3(-0.0078125, 0.0078125, -0.0078125);
+    u_xlat1.xyz = u_xlat1.xyz + vec3(0.0078125, -0.0078125, -0.0078125);
+    vec4 txVec2 = vec4(u_xlat1.xyz,u_xlat24.x);
+    vec4 txVec3 = vec4(u_xlat5.xyz,u_xlat24.x);
+UNITY_LOCATION(12) uniform highp samplerCube _ShadowMapTexture;
+UNITY_LOCATION(13) uniform highp samplerCubeShadow hlslcc_zcmp_ShadowMapTexture;
+    u_xlat1.x = dot(u_xlat12.xyz, u_xlat12.xyz);
+    u_xlat12.x = texture(_LightTexture0, u_xlat12.xyz).w;
+    u_xlat24.x = texture(_LightTextureB0, u_xlat1.xx).x;
+    u_xlat12.x = u_xlat12.x * u_xlat24.x;
+UNITY_LOCATION(10) uniform highp sampler2D _LightTexture0;
+    u_xlat0.x = texture(_TerrainHolesTexture, vs_TEXCOORD4.xy).x;
+UNITY_LOCATION(11) uniform highp sampler2D _LightTextureB0;
+UNITY_LOCATION(12) uniform highp sampler2D unity_NHxRoughness;
+UNITY_LOCATION(11) uniform highp samplerCube _LightTexture0;
+UNITY_LOCATION(13) uniform highp samplerCube _ShadowMapTexture;
+UNITY_LOCATION(14) uniform highp samplerCubeShadow hlslcc_zcmp_ShadowMapTexture;
+highp vec3 vs_TEXCOORD4;
+    vs_TEXCOORD4.xyz = hlslcc_mtx4x4unity_WorldToLight[3].xyz * u_xlat0.www + u_xlat0.xyz;
+    u_xlat16_2.xyz = u_xlat16_2.xxx * u_xlat16_9.xyz;
+    u_xlat16_2.xyz = vec3(u_xlat16_20) * u_xlat16_2.xyz;
+    vs_TEXCOORD4 = hlslcc_mtx4x4unity_WorldToLight[3] * u_xlat0.wwww + u_xlat1;
+POINT_COOKIEg!
+highp vec2 vs_TEXCOORD4;
+    vs_TEXCOORD4.xy = hlslcc_mtx4x4unity_WorldToLight[3].xy * u_xlat0.ww + u_xlat0.xy;
+    u_xlat16_3.x = dot(u_xlat16_2, vec4(1.0, 1.0, 1.0, 1.0));
+    u_xlat12 = u_xlat16_3.x + 0.00100000005;
+    u_xlat16_3.xyz = u_xlat16_3.xxx * u_xlat16_9.xyz;
+    u_xlat0.xyz = u_xlat16_3.xyz * u_xlat0.xxx;
+SPOT[+
+SPOTW+
+SHADOWS_SOFT@*
+SHADOWS_SOFT<*
+SHADOWS_CUBE8(
+SHADOWS_CUBE4(
+out highp float vs_TEXCOORD5;
+highp vec3 vs_TEXCOORD6;
+    u_xlat5.x = u_xlat1.y * hlslcc_mtx4x4unity_MatrixVP[1].z;
+    u_xlat1.x = hlslcc_mtx4x4unity_MatrixVP[0].z * u_xlat1.x + u_xlat5.x;
+    vs_TEXCOORD5 = u_xlat1.x * unity_FogParams.z + unity_FogParams.w;
+    vs_TEXCOORD6.xyz = hlslcc_mtx4x4unity_WorldToLight[3].xyz * u_xlat0.www + u_xlat0.xyz;
+in highp  float vs_TEXCOORD5;
+    u_xlat16_2.xyz = vec3(u_xlat16_13) * u_xlat16_2.xzw;
+    u_xlat0.x = vs_TEXCOORD5;
+    vs_TEXCOORD5 = u_xlat0.x * unity_FogParams.z + unity_FogParams.w;
+    vs_TEXCOORD6 = hlslcc_mtx4x4unity_WorldToLight[3] * u_xlat0.wwww + u_xlat1;
+highp vec2 vs_TEXCOORD6;
+    vs_TEXCOORD6.xy = hlslcc_mtx4x4unity_WorldToLight[3].xy * u_xlat0.ww + u_xlat0.xy;
+highp vec3 vs_TEXCOORD1;
+layout(location = 1) out mediump vec4 SV_Target1;
+layout(location = 2) out mediump vec4 SV_Target2;
+layout(location = 3) out mediump vec4 SV_Target3;
+    u_xlat16_7.x = dot(u_xlat1, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat16_12 = (-u_xlat16_7.x) * 0.959999979 + 0.959999979;
+    u_xlat16_4.xyz = u_xlat0.xyz * vec3(u_xlat16_12);
+    SV_Target0.xyz = vec3(u_xlat16_2) * u_xlat16_4.xyz;
+    SV_Target1.w = u_xlat16_2 * u_xlat0.w;
+    u_xlat16_7.xyz = u_xlat16_7.xxx * u_xlat16_4.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    SV_Target1.xyz = vec3(u_xlat16_2) * u_xlat16_7.xyz;
+    u_xlat0.xyz = vs_TEXCOORD0.xyz * vec3(0.5, 0.5, 0.5) + vec3(0.5, 0.5, 0.5);
+    SV_Target2.xyz = vec3(u_xlat16_2) * u_xlat0.xyz;
+    SV_Target3 = vec4(u_xlat16_2);
+    SV_Target2.w = 1.0;
+    vs_TEXCOORD5.xyz = unity_SHC.xyz * vec3(u_xlat16_2) + u_xlat16_3.xyz;
+    u_xlat16_8.xyz = u_xlat16_8.xxx * u_xlat16_5.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    SV_Target1.xyz = vec3(u_xlat16_2) * u_xlat16_8.xyz;
+    u_xlat16_5.x = dot(unity_SHAr, u_xlat0);
+    u_xlat16_5.y = dot(unity_SHAg, u_xlat0);
+    u_xlat16_5.z = dot(unity_SHAb, u_xlat0);
+    u_xlat16_8.xyz = u_xlat16_5.xyz + vs_TEXCOORD5.xyz;
+    u_xlat16_8.xyz = max(u_xlat16_8.xyz, vec3(0.0, 0.0, 0.0));
+    u_xlat16_8.xyz = u_xlat16_4.xyz * u_xlat16_8.xyz;
+    u_xlat16_0.xyz = exp2((-u_xlat16_8.xyz));
+    u_xlat16_0.w = 1.0;
+    SV_Target3 = vec4(u_xlat16_2) * u_xlat16_0;
+float u_xlat3;
+    u_xlat2.xyz = in_NORMAL0.yyy * hlslcc_mtx4x4unity_ObjectToWorld[1].xyz;
+    u_xlat2.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].xyz * in_NORMAL0.xxx + u_xlat2.xyz;
+    u_xlat2.xyz = hlslcc_mtx4x4unity_ObjectToWorld[2].xyz * in_NORMAL0.zzz + u_xlat2.xyz;
+    u_xlat9 = dot(u_xlat2.xyz, u_xlat2.xyz);
+    vs_TEXCOORD0.xyz = vec3(u_xlat9) * u_xlat2.xyz;
+    u_xlat0.xyz = u_xlat0.xyz + (-unity_ShadowFadeCenterAndType.xyz);
+    vs_TEXCOORD5.xyz = u_xlat0.xyz * unity_ShadowFadeCenterAndType.www;
+    u_xlat0.x = u_xlat1.y * hlslcc_mtx4x4unity_MatrixV[1].z;
+    u_xlat0.x = hlslcc_mtx4x4unity_MatrixV[0].z * u_xlat1.x + u_xlat0.x;
+    u_xlat0.x = hlslcc_mtx4x4unity_MatrixV[2].z * u_xlat1.z + u_xlat0.x;
+    u_xlat0.x = hlslcc_mtx4x4unity_MatrixV[3].z * u_xlat1.w + u_xlat0.x;
+    u_xlat3 = (-unity_ShadowFadeCenterAndType.w) + 1.0;
+    vs_TEXCOORD5.w = u_xlat3 * (-u_xlat0.x);
+    u_xlat16_8.x = log2(u_xlat16_0.w);
+    u_xlat16_8.x = u_xlat16_8.x * unity_Lightmap_HDR.y;
+    u_xlat16_8.x = exp2(u_xlat16_8.x);
+    u_xlat16_8.x = u_xlat16_8.x * unity_Lightmap_HDR.x;
+    u_xlat16_8.xyz = u_xlat16_0.xyz * u_xlat16_8.xxx;
+    u_xlat16_8.x = vs_TEXCOORD0.y * vs_TEXCOORD0.y;
+    u_xlat16_8.x = vs_TEXCOORD0.x * vs_TEXCOORD0.x + (-u_xlat16_8.x);
+    u_xlat16_8.xyz = unity_SHC.xyz * u_xlat16_8.xxx + u_xlat16_5.xyz;
+    u_xlat16_8.xyz = u_xlat16_8.xyz + u_xlat16_5.xyz;
+    u_xlat16_8.xyz = vec3(u_xlat16_22) * u_xlat16_0.xyz + u_xlat16_8.xyz;
+UNITY_HDR_ON?
+    SV_Target3 = vec4(u_xlat16_2) * vec4(0.0, 0.0, 0.0, 1.0);
+UNITY_HDR_ON
+    u_xlat16_0.xyz = u_xlat16_4.xyz * u_xlat16_8.xyz;
+UNITY_HDR_ONb
+mediump vec2 u_xlat16_0;
+vec2 u_xlat16;
+mediump vec2 u_xlat10_16;
+vec2 u_xlat20;
+mediump vec2 u_xlat10_20;
+    u_xlat16_0.xy = texture(_Normal0, u_xlat0.xy).xy;
+    u_xlat16_2.xy = u_xlat16_0.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat16.xy = _Control_TexelSize.zw + vec2(-1.0, -1.0);
+    u_xlat16.xy = vs_TEXCOORD3.xy * u_xlat16.xy + vec2(0.5, 0.5);
+    u_xlat16.xy = u_xlat16.xy * _Control_TexelSize.xy;
+    u_xlat16_2 = texture(_Control, u_xlat16.xy);
+    u_xlat16.x = u_xlat16_3 + 0.00100000005;
+    u_xlat2 = u_xlat16_2 / u_xlat16.xxxx;
+    u_xlat16.xy = vs_TEXCOORD3.xy * _Splat1_ST.xy + _Splat1_ST.zw;
+    u_xlat10_4 = texture(_Splat1, u_xlat16.xy);
+    u_xlat10_16.xy = texture(_Normal1, u_xlat16.xy).xy;
+    u_xlat16_11.xy = u_xlat10_16.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat16.xy = u_xlat16_11.xy * vec2(vec2(_NormalScale1, _NormalScale1));
+    u_xlat4.xy = vs_TEXCOORD3.xy * _Splat2_ST.xy + _Splat2_ST.zw;
+    u_xlat10_5 = texture(_Splat2, u_xlat4.xy);
+    u_xlat10_4.xy = texture(_Normal2, u_xlat4.xy).xy;
+    u_xlat16_11.xy = u_xlat10_4.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat4.xy = u_xlat16_11.xy * vec2(vec2(_NormalScale2, _NormalScale2));
+    u_xlat5 = u_xlat2.zzzz * u_xlat10_5;
+    u_xlat5.w = u_xlat5.w * _Smoothness2;
+    u_xlat20.xy = vs_TEXCOORD3.xy * _Splat3_ST.xy + _Splat3_ST.zw;
+    u_xlat10_5 = texture(_Splat3, u_xlat20.xy);
+    u_xlat10_20.xy = texture(_Normal3, u_xlat20.xy).xy;
+    u_xlat16_11.xy = u_xlat10_20.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat20.xy = u_xlat16_11.xy * vec2(vec2(_NormalScale3, _NormalScale3));
+    u_xlat5 = u_xlat2.wwww * u_xlat10_5;
+    u_xlat16_11.x = dot(u_xlat2, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat16_19 = (-u_xlat16_11.x) * 0.959999979 + 0.959999979;
+    u_xlat16_6.xyz = u_xlat1.xyz * vec3(u_xlat16_19);
+    SV_Target0.xyz = vec3(u_xlat16_3) * u_xlat16_6.xyz;
+    SV_Target1.w = u_xlat16_3 * u_xlat1.w;
+    u_xlat16_11.xyz = u_xlat16_11.xxx * u_xlat16_6.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    SV_Target1.xyz = vec3(u_xlat16_3) * u_xlat16_11.xyz;
+    u_xlat16_11.x = dot(u_xlat0.xy, u_xlat0.xy);
+    u_xlat16_6.xy = u_xlat0.xy * u_xlat2.xx;
+    u_xlat16_11.x = min(u_xlat16_11.x, 1.0);
+    u_xlat16_11.x = (-u_xlat16_11.x) + 1.0;
+    u_xlat16_11.x = sqrt(u_xlat16_11.x);
+    u_xlat16_6.z = u_xlat2.x * u_xlat16_11.x;
+    u_xlat16_11.x = dot(u_xlat16.xy, u_xlat16.xy);
+    u_xlat16_7.xy = u_xlat2.yy * u_xlat16.xy;
+    u_xlat16_7.z = u_xlat2.y * u_xlat16_11.x;
+    u_xlat16_11.xyz = u_xlat16_6.xyz + u_xlat16_7.xyz;
+    u_xlat16_6.x = dot(u_xlat4.xy, u_xlat4.xy);
+    u_xlat16_7.xy = u_xlat2.zz * u_xlat4.xy;
+    u_xlat16_6.x = min(u_xlat16_6.x, 1.0);
+    u_xlat16_6.x = (-u_xlat16_6.x) + 1.0;
+    u_xlat16_6.x = sqrt(u_xlat16_6.x);
+    u_xlat16_7.z = u_xlat2.z * u_xlat16_6.x;
+    u_xlat16_11.xyz = u_xlat16_11.xyz + u_xlat16_7.xyz;
+    u_xlat16_6.x = dot(u_xlat20.xy, u_xlat20.xy);
+    u_xlat16_7.xy = u_xlat2.ww * u_xlat20.xy;
+    u_xlat16_7.z = u_xlat2.w * u_xlat16_6.x;
+    u_xlat0.xy = u_xlat16_11.xy;
+    u_xlat0.z = u_xlat16_11.z + 9.99999975e-06;
+    u_xlat1.x = dot(vs_TEXCOORD0.xyz, u_xlat0.xyz);
+    u_xlat4.xy = u_xlat0.xy;
+    u_xlat1.y = dot(vs_TEXCOORD1.xyz, u_xlat0.xyz);
+    u_xlat4.z = u_xlat0.z;
+    u_xlat1.z = dot(vs_TEXCOORD2.xyz, u_xlat4.xyz);
+    u_xlat0.xyz = u_xlat0.xxx * u_xlat1.xyz;
+    u_xlat0.xyz = u_xlat0.xyz * vec3(0.5, 0.5, 0.5) + vec3(0.5, 0.5, 0.5);
+    SV_Target2.xyz = vec3(u_xlat16_3) * u_xlat0.xyz;
+    SV_Target3 = vec4(u_xlat16_3);
+out mediump vec3 vs_TEXCOORD6;
+    vs_TEXCOORD6.xyz = unity_SHC.xyz * vec3(u_xlat16_4) + u_xlat16_5.xyz;
+in mediump  vec3 vs_TEXCOORD6;
+vec2 u_xlat18;
+mediump vec2 u_xlat10_18;
+    u_xlat18.xy = _Control_TexelSize.zw + vec2(-1.0, -1.0);
+    u_xlat18.xy = vs_TEXCOORD3.xy * u_xlat18.xy + vec2(0.5, 0.5);
+    u_xlat18.xy = u_xlat18.xy * _Control_TexelSize.xy;
+    u_xlat16_2 = texture(_Control, u_xlat18.xy);
+    u_xlat18.x = u_xlat16_3 + 0.00100000005;
+    u_xlat2 = u_xlat16_2 / u_xlat18.xxxx;
+    u_xlat18.xy = vs_TEXCOORD3.xy * _Splat1_ST.xy + _Splat1_ST.zw;
+    u_xlat10_4 = texture(_Splat1, u_xlat18.xy);
+    u_xlat10_18.xy = texture(_Normal1, u_xlat18.xy).xy;
+    u_xlat16_12.xy = u_xlat10_18.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat18.xy = u_xlat16_12.xy * vec2(vec2(_NormalScale1, _NormalScale1));
+    u_xlat16_12.xy = u_xlat10_4.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat4.xy = u_xlat16_12.xy * vec2(vec2(_NormalScale2, _NormalScale2));
+    u_xlat22.xy = vs_TEXCOORD3.xy * _Splat3_ST.xy + _Splat3_ST.zw;
+    u_xlat10_5 = texture(_Splat3, u_xlat22.xy);
+    u_xlat10_22.xy = texture(_Normal3, u_xlat22.xy).xy;
+    u_xlat16_12.xy = u_xlat10_22.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    u_xlat22.xy = u_xlat16_12.xy * vec2(vec2(_NormalScale3, _NormalScale3));
+    u_xlat16_12.x = dot(u_xlat2, vec4(_Metallic0, _Metallic1, _Metallic2, _Metallic3));
+    u_xlat16_21 = (-u_xlat16_12.x) * 0.959999979 + 0.959999979;
+    u_xlat16_6.xyz = u_xlat1.xyz * vec3(u_xlat16_21);
+    u_xlat16_12.xyz = u_xlat16_12.xxx * u_xlat16_7.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    SV_Target1.xyz = vec3(u_xlat16_3) * u_xlat16_12.xyz;
+    u_xlat16_12.x = dot(u_xlat0.xy, u_xlat0.xy);
+    u_xlat16_7.xy = u_xlat0.xy * u_xlat2.xx;
+    u_xlat16_12.x = min(u_xlat16_12.x, 1.0);
+    u_xlat16_12.x = (-u_xlat16_12.x) + 1.0;
+    u_xlat16_12.x = sqrt(u_xlat16_12.x);
+    u_xlat16_7.z = u_xlat2.x * u_xlat16_12.x;
+    u_xlat16_12.x = dot(u_xlat18.xy, u_xlat18.xy);
+    u_xlat16_8.xy = u_xlat2.yy * u_xlat18.xy;
+    u_xlat16_8.z = u_xlat2.y * u_xlat16_12.x;
+    u_xlat16_12.xyz = u_xlat16_7.xyz + u_xlat16_8.xyz;
+    u_xlat16_33 = dot(u_xlat4.xy, u_xlat4.xy);
+    u_xlat16_33 = min(u_xlat16_33, 1.0);
+    u_xlat16_33 = (-u_xlat16_33) + 1.0;
+    u_xlat16_33 = sqrt(u_xlat16_33);
+    u_xlat16_7.z = u_xlat2.z * u_xlat16_33;
+    u_xlat16_12.xyz = u_xlat16_12.xyz + u_xlat16_7.xyz;
+    u_xlat16_33 = dot(u_xlat22.xy, u_xlat22.xy);
+    u_xlat16_7.xy = u_xlat2.ww * u_xlat22.xy;
+    u_xlat16_7.z = u_xlat2.w * u_xlat16_33;
+    u_xlat0.xy = u_xlat16_12.xy;
+    u_xlat0.z = u_xlat16_12.z + 9.99999975e-06;
+    u_xlat1.xyz = u_xlat0.xyz * vec3(0.5, 0.5, 0.5) + vec3(0.5, 0.5, 0.5);
+    SV_Target2.xyz = vec3(u_xlat16_3) * u_xlat1.xyz;
+    u_xlat16_12.xyz = u_xlat16_7.xyz + vs_TEXCOORD6.xyz;
+    u_xlat16_12.xyz = max(u_xlat16_12.xyz, vec3(0.0, 0.0, 0.0));
+    u_xlat16_12.xyz = u_xlat16_6.xyz * u_xlat16_12.xyz;
+    u_xlat16_0.xyz = exp2((-u_xlat16_12.xyz));
+    SV_Target3 = vec4(u_xlat16_3) * u_xlat16_0;
+float u_xlat5;
+    u_xlat7.xyz = u_xlat2.yyy * hlslcc_mtx4x4unity_ObjectToWorld[1].yzx;
+    u_xlat2.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].yzx * u_xlat2.xxx + u_xlat7.xyz;
+    u_xlat15 = dot(u_xlat2.xyz, u_xlat2.xyz);
+    u_xlat2.xyz = vec3(u_xlat15) * u_xlat2.xyz;
+    u_xlat15 = dot(u_xlat3.xyz, u_xlat3.xyz);
+    u_xlat3.xyz = vec3(u_xlat15) * u_xlat3.xyz;
+    vs_TEXCOORD6.xyz = u_xlat0.xyz * unity_ShadowFadeCenterAndType.www;
+    u_xlat5 = (-unity_ShadowFadeCenterAndType.w) + 1.0;
+    vs_TEXCOORD6.w = u_xlat5 * (-u_xlat0.x);
+    u_xlat16_12.x = log2(u_xlat16_0.w);
+    u_xlat16_12.x = u_xlat16_12.x * unity_Lightmap_HDR.y;
+    u_xlat16_12.x = exp2(u_xlat16_12.x);
+    u_xlat16_12.x = u_xlat16_12.x * unity_Lightmap_HDR.x;
+    u_xlat16_12.xyz = u_xlat16_0.xyz * u_xlat16_12.xxx;
+    u_xlat16_12.x = u_xlat0.y * u_xlat0.y;
+    u_xlat16_12.x = u_xlat0.x * u_xlat0.x + (-u_xlat16_12.x);
+    u_xlat16_7.x = dot(unity_SHBr, u_xlat16_1);
+    u_xlat16_7.y = dot(unity_SHBg, u_xlat16_1);
+    u_xlat16_7.z = dot(unity_SHBb, u_xlat16_1);
+    u_xlat16_12.xyz = unity_SHC.xyz * u_xlat16_12.xxx + u_xlat16_7.xyz;
+    u_xlat16_12.xyz = vec3(u_xlat16_33) * u_xlat16_0.xyz + u_xlat16_12.xyz;
+    SV_Target3 = vec4(u_xlat16_3) * vec4(0.0, 0.0, 0.0, 1.0);
+    u_xlat16_0.xyz = u_xlat16_6.xyz * u_xlat16_12.xyz;
+PGlobals857057348
+VGlobals857057348
+PGlobals387764772
+VGlobals387764772
+PGlobals2076096351
+VGlobals2076096351
+PGlobals3376373128
+VGlobals3376373128
+PGlobals3165497361
+VGlobals3165497361
+PGlobals3895336578
+VGlobals3895336578
+PGlobals3488439883
+VGlobals3488439883
+PGlobals221768970
+VGlobals221768970
+PGlobals3204144432
+VGlobals3204144432
+PGlobals516754339
+VGlobals516754339
+PGlobals3932283738
+VGlobals3932283738
+PGlobals2836375902
+VGlobals2836375902
+PGlobals3681300742
+VGlobals3681300742
+PGlobals4290342267
+VGlobals4290342267
+unity_4LightAtten0
+unity_4LightPosX0
+unity_4LightPosY0
+unity_4LightPosZ0
+unity_LightColor
+PGlobals1121299569
+VGlobals1121299569
+PGlobals744103425
+VGlobals744103425
+PGlobals2220838401
+VGlobals2220838401
+PGlobals1084399236
+VGlobals1084399236
+PGlobals1187418323
+VGlobals1187418323
+PGlobals1287631296
+VGlobals1287631296
+PGlobals3654779986
+VGlobals3654779986
+PGlobals84321553
+VGlobals84321553
+PGlobals1639877677
+VGlobals1639877677
+PGlobals2410249708
+VGlobals2410249708
+PGlobals3001017852
+VGlobals3001017852
+PGlobals1448091872
+VGlobals1448091872
+PGlobals1011461260
+VGlobals1011461260
+PGlobals2022980285
+VGlobals2022980285
+PGlobals721463331
+VGlobals721463331
+PGlobals3194609161
+VGlobals3194609161
+PGlobals2727702152
+VGlobals2727702152
+PGlobals1826732135
+VGlobals1826732135
+PGlobals3771573883
+VGlobals3771573883
+PGlobals3941662521
+VGlobals3941662521
+PGlobals3911524806
+VGlobals3911524806
+PGlobals1352798557
+VGlobals1352798557
+PGlobals2372601608
+VGlobals2372601608
+PGlobals2995159152
+VGlobals2995159152
+PGlobals3313870364
+VGlobals3313870364
+PGlobals3808040901
+VGlobals3808040901
+PGlobals1137388992
+VGlobals1137388992
+PGlobals2279272215
+VGlobals2279272215
+PGlobals385282136
+VGlobals385282136
+PGlobals130529432
+VGlobals130529432
+PGlobals1139742653
+VGlobals1139742653
+PGlobals3515629092
+VGlobals3515629092
+PGlobals713195645
+VGlobals713195645
+PGlobals1851883694
+VGlobals1851883694
+PGlobals4211649500
+VGlobals4211649500
+PGlobals454976462
+VGlobals454976462
+PGlobals3332481230
+VGlobals3332481230
+PGlobals2819702766
+VGlobals2819702766
+PGlobals350151605
+VGlobals350151605
+PGlobals4135337792
+VGlobals4135337792
+PGlobals3059158864
+VGlobals3059158864
+PGlobals2841870792
+VGlobals2841870792
+PGlobals1137162333
+VGlobals1137162333
+PGlobals1916046874
+VGlobals1916046874
+PGlobals3380999578
+VGlobals3380999578
+PGlobals1057892706
+VGlobals1057892706
+PGlobals2713625348
+VGlobals2713625348
+PGlobals4026019114
+VGlobals4026019114
+PGlobals1745523210
+VGlobals1745523210
+PGlobals3306174510
+VGlobals3306174510
+PGlobals3032226323
+VGlobals3032226323
+PGlobals3828537906
+VGlobals3828537906
+PGlobals3298364337
+VGlobals3298364337
+PGlobals3245072408
+VGlobals3245072408
+PGlobals3934222917
+VGlobals3934222917
+_ProjectionParams
+PGlobals3757051733
+VGlobals3757051733
+PGlobals89810470
+VGlobals89810470
+PGlobals4441440
+VGlobals4441440
+PGlobals303152679
+VGlobals303152679
+PGlobals697987539
+VGlobals697987539
+PGlobals4148202022
+VGlobals4148202022
+PGlobals3953760861
+VGlobals3953760861
+PGlobals380574407
+VGlobals380574407
+PGlobals2361216526
+VGlobals2361216526
+PGlobals2553853334
+VGlobals2553853334
+PGlobals3506822988
+VGlobals3506822988
+PGlobals3514939093
+VGlobals3514939093
+PGlobals3206833075
+VGlobals3206833075
+PGlobals59312314@
+VGlobals59312314
+PGlobals59312314
+PGlobals1142836927
+VGlobals1142836927
+PGlobals3884080924
+VGlobals3884080924
+PGlobals2391044544
+VGlobals2391044544
+PGlobals2851545095
+VGlobals2851545095
+PGlobals330998730
+VGlobals330998730
+PGlobals481050171
+VGlobals481050171
+PGlobals2769740011
+VGlobals2769740011
+PGlobals399996002
+VGlobals399996002
+PGlobals2526835700
+VGlobals2526835700
+PGlobals2925761705
+VGlobals2925761705
+PGlobals3609728053
+VGlobals3609728053
+PGlobals1735198100
+VGlobals1735198100
+PGlobals1530377186
+VGlobals1530377186
+PGlobals350720198
+VGlobals350720198
+PGlobals1814978355
+VGlobals1814978355
+PGlobals3331837612
+VGlobals3331837612
+PGlobals2326730081
+VGlobals2326730081
+PGlobals3743733733
+VGlobals3743733733
+PGlobals2308964148
+VGlobals2308964148
+PGlobals3903644516
+VGlobals3903644516
+PGlobals3647426819
+VGlobals3647426819
+PGlobals859993784
+VGlobals859993784
+PGlobals824102260
+VGlobals824102260
+PGlobals3441025387
+VGlobals3441025387
+PGlobals1330787906
+VGlobals1330787906
+PGlobals2788080991
+VGlobals2788080991
+PGlobals3328185617
+VGlobals3328185617
+PGlobals1465958633
+VGlobals1465958633
+PGlobals3161703108
+VGlobals3161703108
+PGlobals2682465145
+VGlobals2682465145
+PGlobals810663364
+VGlobals810663364
+PGlobals1075438657
+VGlobals1075438657
+PGlobals4020508631
+VGlobals4020508631
+PGlobals3801316561
+VGlobals3801316561
+PGlobals1847514089
+VGlobals1847514089
+PGlobals520145099
+VGlobals520145099
+PGlobals2331155652
+VGlobals2331155652
+PGlobals3930789512
+VGlobals3930789512
+PGlobals2549812915
+VGlobals2549812915
+PGlobals2901142108
+VGlobals2901142108
+PGlobals2010550544
+VGlobals2010550544
+PGlobals726329195
+VGlobals726329195
+PGlobals1907017499
+VGlobals1907017499
+PGlobals2889834646
+VGlobals2889834646
+PGlobals2907990237
+VGlobals2907990237
+PGlobals888152264
+VGlobals888152264
+PGlobals2025087782
+VGlobals2025087782
+PGlobals497243432
+VGlobals497243432
+PGlobals3593005835
+VGlobals3593005835
+PGlobals512943768
+VGlobals512943768
+PGlobals1661083432
+VGlobals1661083432
+PGlobals3707618162
+VGlobals3707618162
+PGlobals4285671451
+VGlobals4285671451
+GLSL.std.450
+vs_TEXCOORD2
+vs_TEXCOORD1
+vs_TEXCOORD0
+vs_TEXCOORD4
+vs_TEXCOORD5
+vs_TEXCOORD3
+jjjj9^
+!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!
+CHVjNq
+!!!!!!!!!!+!!!!!!!!
+M9u^%2
+!!!!!!!!!!+!!!!!!!!!
+vs_TEXCOORD6
+vs_TEXCOORD7
+'s&Tsgje/
+PGlobals614821032
+VGlobals614821032
+PGlobals792617412
+VGlobals792617412
+PGlobals756101705
+VGlobals756101705
+PGlobals3624067312
+VGlobals3624067312
+PGlobals3973599531
+VGlobals3973599531
+PGlobals3257047367
+VGlobals3257047367
+PGlobals2113829984
+VGlobals2113829984
+PGlobals1871654987
+VGlobals1871654987
+PGlobals1279545534
+VGlobals1279545534
+PGlobals1829219799
+VGlobals1829219799
+PGlobals174020268
+VGlobals174020268
+PGlobals1124109575
+VGlobals1124109575
+PGlobals2638143163
+VGlobals2638143163
+PGlobals3600238364
+VGlobals3600238364
+PGlobals1083140360
+VGlobals1083140360
+PGlobals4025231565
+VGlobals4025231565
+PGlobals454385054
+VGlobals454385054
+PGlobals3055631852
+VGlobals3055631852
+PGlobals462089058
+VGlobals462089058
+PGlobals2711152162
+VGlobals2711152162
+PGlobals2230345333
+VGlobals2230345333
+PGlobals2167320120
+VGlobals2167320120
+PGlobals1118010440
+VGlobals1118010440
+PGlobals2933745283
+VGlobals2933745283
+PGlobals2886222857
+VGlobals2886222857
+PGlobals450509664
+VGlobals450509664
+PGlobals2088098667
+VGlobals2088098667
+PGlobals144152756
+VGlobals144152756
+PGlobals1750240884
+VGlobals1750240884
+PGlobals3762209719
+VGlobals3762209719
+PGlobals693552445
+VGlobals693552445
+PGlobals3477306719
+VGlobals3477306719
+PGlobals4064077110
+VGlobals4064077110
+PGlobals950562048
+VGlobals950562048
+PGlobals469263370
+VGlobals469263370
+PGlobals869061319
+VGlobals869061319
+PGlobals98377148`
+VGlobals98377148
+PGlobals98377148
+PGlobals532547140
+VGlobals532547140
+PGlobals3475949444
+VGlobals3475949444
+PGlobals4030979054
+VGlobals4030979054
+PGlobals3223407328
+VGlobals3223407328
+PGlobals3179965096
+VGlobals3179965096
+PGlobals60417682
+VGlobals60417682
+PGlobals2162107891
+VGlobals2162107891
+PGlobals1943089517
+VGlobals1943089517
+PGlobals1597730150
+VGlobals1597730150
+PGlobals601869857
+VGlobals601869857
+PGlobals638797040
+VGlobals638797040
+PGlobals4051093849
+VGlobals4051093849
+PGlobals3216047381
+VGlobals3216047381
+PGlobals2199530030
+VGlobals2199530030
+PGlobals3445363885
+VGlobals3445363885
+PGlobals3659015765
+VGlobals3659015765
+PGlobals1891771163
+VGlobals1891771163
+PGlobals1621529904
+VGlobals1621529904
+PGlobals544081347
+VGlobals544081347
+PGlobals3433908569
+VGlobals3433908569
+PGlobals345621479
+VGlobals345621479
+PGlobals3757948247
+VGlobals3757948247
+PGlobals3395136672
+VGlobals3395136672
+PGlobals2796132825
+VGlobals2796132825
+PGlobals2853431936
+VGlobals2853431936
+PGlobals2012063545
+VGlobals2012063545
+PGlobals3591149565
+VGlobals3591149565
+PGlobals1659719591
+VGlobals1659719591
+PGlobals1032192166
+VGlobals1032192166
+PGlobals1729999342
+VGlobals1729999342
+PGlobals491273670
+VGlobals491273670
+PGlobals7619383
+VGlobals7619383
+PGlobals229592647
+VGlobals229592647
+PGlobals3548988212
+VGlobals3548988212
+PGlobals3753287379
+VGlobals3753287379
+PGlobals379320388
+VGlobals379320388
+PGlobals687183825
+VGlobals687183825
+PGlobals450188749
+VGlobals450188749
+PGlobals2811362787
+VGlobals2811362787
+PGlobals357752607
+VGlobals357752607
+PGlobals3614826269
+VGlobals3614826269
+PGlobals4212756597
+VGlobals4212756597
+PGlobals3788122139
+VGlobals3788122139
+PGlobals4111387937
+VGlobals4111387937
+PGlobals376865190
+VGlobals376865190
+PGlobals3560921979
+VGlobals3560921979
+PGlobals2274425358
+VGlobals2274425358
+PGlobals2203669183
+VGlobals2203669183
+PGlobals543862919
+VGlobals543862919
+PGlobals3743731849
+VGlobals3743731849
+PGlobals737993278
+VGlobals737993278
+PGlobals3288784139
+VGlobals3288784139
+PGlobals2986228825
+VGlobals2986228825
+PGlobals4293019037
+VGlobals4293019037
+PGlobals1852012470
+VGlobals1852012470
+PGlobals1705747510
+VGlobals1705747510
+PGlobals137173045
+VGlobals137173045
+PGlobals1817133992
+VGlobals1817133992
+PGlobals2050821295
+VGlobals2050821295
+PGlobals4083916364
+VGlobals4083916364
+PGlobals4083303593
+VGlobals4083303593
+PGlobals498248233
+VGlobals498248233
+PGlobals474612957
+VGlobals474612957
+PGlobals193709750
+VGlobals193709750
+PGlobals3255391341
+VGlobals3255391341
+PGlobals1382978527
+VGlobals1382978527
+PGlobals4282290667
+VGlobals4282290667
+PGlobals3685923336
+VGlobals3685923336
+PGlobals143791882
+VGlobals143791882
+PGlobals2576776933
+VGlobals2576776933
+PGlobals2652966094
+VGlobals2652966094
+PGlobals2688290212
+VGlobals2688290212
+PGlobals129663619
+VGlobals129663619
+PGlobals383425571
+VGlobals383425571
+PGlobals510286221
+VGlobals510286221
+PGlobals3744102679
+VGlobals3744102679
+PGlobals871172105
+VGlobals871172105
+PGlobals3332802707
+VGlobals3332802707
+PGlobals2157527167
+VGlobals2157527167
+PGlobals395831727
+VGlobals395831727
+PGlobals2603809169
+VGlobals2603809169
+PGlobals459492377
+VGlobals459492377
+PGlobals2469231666
+VGlobals2469231666
+PGlobals2269625221
+VGlobals2269625221
+PGlobals1952771142
+VGlobals1952771142
+PGlobals3173280533
+VGlobals3173280533
+PGlobals127083105
+VGlobals127083105
+PGlobals2727646680
+VGlobals2727646680
+PGlobals397476486
+VGlobals397476486
+PGlobals1178304930
+VGlobals1178304930
+PGlobals2781942277
+VGlobals2781942277
+PGlobals3826235429
+VGlobals3826235429
+PGlobals2793326243
+VGlobals2793326243
+PGlobals564681416
+VGlobals564681416
+PGlobals4074303045
+VGlobals4074303045
+PGlobals1183952466
+VGlobals1183952466
+PGlobals3440184187
+VGlobals3440184187
+PGlobals2271224405
+VGlobals2271224405
+PGlobals2784472353
+VGlobals2784472353
+PGlobals2345292695
+VGlobals2345292695
+PGlobals3597721138
+VGlobals3597721138
+PGlobals2544292053
+VGlobals2544292053
+PGlobals1503699165
+VGlobals1503699165
+PGlobals2332535665
+VGlobals2332535665
+PGlobals1500752306
+VGlobals1500752306
+PGlobals1110097882
+VGlobals1110097882
+PGlobals3783212107
+VGlobals3783212107
+PGlobals1907302537
+VGlobals1907302537
+PGlobals1220302803
+VGlobals1220302803
+PGlobals2695626183
+VGlobals2695626183
+PGlobals2127775808
+VGlobals2127775808
+PGlobals4219220623
+VGlobals4219220623
+PGlobals2104395294
+VGlobals2104395294
+PGlobals3287350329
+VGlobals3287350329
+PGlobals1165455707
+VGlobals1165455707
+PGlobals2311445572
+VGlobals2311445572
+PGlobals3851490093
+VGlobals3851490093
+PGlobals3309180868
+VGlobals3309180868
+PGlobals2392112151
+VGlobals2392112151
+PGlobals434942081
+VGlobals434942081
+PGlobals3548318724
+VGlobals3548318724
+PGlobals4045081477
+VGlobals4045081477
+PGlobals3911632760
+VGlobals3911632760
+PGlobals779400528
+VGlobals779400528
+PGlobals771741614
+VGlobals771741614
+PGlobals3233988497
+VGlobals3233988497
+PGlobals4127137163
+VGlobals4127137163
+PGlobals3813634957
+VGlobals3813634957
+PGlobals2583418499
+VGlobals2583418499
+PGlobals315674045
+VGlobals315674045
+PGlobals2604398784
+VGlobals2604398784
++HIJ"d
++KLM"d
+SHADOWS_SOFTh
+SHADOWS_SOFT 
++fgh"b
++hij"b
+g*K)Z@4
+Xnp}L'u
+POINT_COOKIEk
+SHADOWS_CUBEm
+SHADOWS_CUBEa
+'u(-o[
+PGlobals2683058419
+VGlobals2683058419
+PGlobals1685586011
+VGlobals1685586011
+PGlobals3772844509
+VGlobals3772844509
+PGlobals4010450150
+VGlobals4010450150
+PGlobals804700998
+VGlobals804700998
+PGlobals4048723859
+VGlobals4048723859
+PGlobals3166288520
+VGlobals3166288520
+PGlobals3393899663
+VGlobals3393899663
+PGlobals2465531222
+VGlobals2465531222
+PGlobals1829096149
+VGlobals1829096149
+PGlobals985332029
+VGlobals985332029
+PGlobals419836910
+VGlobals419836910
+PGlobals4181628898
+VGlobals4181628898
+PGlobals379282656
+VGlobals379282656
+PGlobals1707692345
+VGlobals1707692345
+PGlobals3325721744
+VGlobals3325721744
+PGlobals3759504957
+VGlobals3759504957
+PGlobals494554112
+VGlobals494554112
+PGlobals2207348423
+VGlobals2207348423
+PGlobals2315562590
+VGlobals2315562590
+PGlobals1241269084
+VGlobals1241269084
+PGlobals1726438527
+VGlobals1726438527
+PGlobals111803457
+VGlobals111803457
+PGlobals484401369
+VGlobals484401369
+PGlobals1425108190
+VGlobals1425108190
+PGlobals2034829538
+VGlobals2034829538
+PGlobals50097666
+VGlobals50097666
+PGlobals487406100
+VGlobals487406100
+PGlobals3944473963
+VGlobals3944473963
+PGlobals2478553022
+VGlobals2478553022
+PGlobals2585341128
+VGlobals2585341128
+PGlobals1159211459
+VGlobals1159211459

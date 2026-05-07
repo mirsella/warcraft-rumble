@@ -1,0 +1,170 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "77c8948a67ad74c679b98a188737337a"
+  ],
+  "name": "MissionSelect_FTUE_UIDisplaySequence",
+  "object_type": "MonoBehaviour",
+  "path_id": -8979317574395255497,
+  "typetree": {
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 21,
+      "m_PathID": -7091797278799882997
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "MissionSelect_FTUE_UIDisplaySequence",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -5245919444507963373
+    },
+    "m_autoCompleteConditions": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": -2198729213469813698
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "m_background": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_bypassQueue": 0,
+    "m_clientProgressionTrackingModule": {
+      "<HasBeenCompleted>k__BackingField": 0,
+      "<PlayerProfileKey>k__BackingField": {
+        "assetReference": {
+          "m_FileID": 22,
+          "m_PathID": -5327318417760100237
+        },
+        "m_assetGuid": "911a333f21eff4c5bbd22b7ccc3c8f90",
+        "m_dataType": 1,
+        "m_serializedVersion": 1
+      },
+      "<ShouldSavePartialProgress>k__BackingField": 1
+    },
+    "m_keysToMarkCompleted": [],
+    "m_localPrefKey": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_optionalModules": [
+      {
+        "rid": 0
+      },
+      {
+        "rid": 1
+      },
+      {
+        "rid": 2
+      }
+    ],
+    "m_trackedQueueables": [
+      {
+        "m_millisecondTimeout": 0,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 2256977036431545404
+        },
+        "m_saveBehavior": 0
+      },
+      {
+        "m_millisecondTimeout": 0,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": -3587251478865496528
+        },
+        "m_saveBehavior": 2
+      },
+      {
+        "m_millisecondTimeout": 0,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": -5013523252200538553
+        },
+        "m_saveBehavior": 2
+      },
+      {
+        "m_millisecondTimeout": 0,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": -7601954953213779661
+        },
+        "m_saveBehavior": 2
+      }
+    ],
+    "references": {
+      "RefIds": [
+        {
+          "data": {
+            "m_errorCodesToHandle": [
+              "{'m_FileID': 0, 'm_PathID': -53057261073852373}",
+              "{'m_FileID': 0, 'm_PathID': 3953706020373551331}"
+            ],
+            "m_errorCodesToIgnore": [],
+            "m_errorDisplaySequence": {
+              "m_FileID": "0",
+              "m_PathID": "-4343326832899745464"
+            },
+            "m_handleAllRpcErrors": 0,
+            "m_onAfterErrorDisplay": {
+              "m_PersistentCalls": "{'m_Calls': []}"
+            },
+            "m_onBeforeErrorDisplay": {
+              "m_PersistentCalls": "{'m_Calls': []}"
+            }
+          },
+          "rid": 0,
+          "type": {
+            "asm": "Assembly-CSharp",
+            "class": "TutorialErrorHandlerModule",
+            "ns": "Gryphon.Client.UI"
+          }
+        },
+        {
+          "data": {
+            "m_moduleAction": {
+              "m_PersistentCalls": "{'m_Calls': [{'m_Target': {'m_FileID': 0, 'm_PathID': -8979317574395255497}, 'm_TargetAssemblyTypeName': 'Gryphon.Client.UI.UIDisplaySequence, Assembly-CSharp', 'm_MethodName': 'CompleteImmediately', 'm_Mode': 1, 'm_Arguments': {'m_ObjectArgument': {'m_FileID': 0, 'm_PathID': 0}, 'm_ObjectArgumentAssemblyTypeName': 'UnityEngine.Object, UnityEngine', 'm_IntArgument': 0, 'm_FloatArgument': 0.0, 'm_StringArgument': '', 'm_BoolArgument': 0}, 'm_CallState': 2}]}"
+            },
+            "m_rewardGrantedTypeToListenFor": 9
+          },
+          "rid": 1,
+          "type": {
+            "asm": "Assembly-CSharp",
+            "class": "OnRewardClaimedListenerModule",
+            "ns": "Gryphon.Client.UI"
+          }
+        },
+        {
+          "data": {
+            "m_moduleAction": {
+              "m_PersistentCalls": "{'m_Calls': []}"
+            },
+            "m_rewardGrantedTypeToListenFor": 1
+          },
+          "rid": 2,
+          "type": {
+            "asm": "Assembly-CSharp",
+            "class": "OnRewardClaimedListenerModule",
+            "ns": "Gryphon.Client.UI"
+          }
+        }
+      ],
+      "version": 2
+    }
+  }
+}

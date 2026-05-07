@@ -1,0 +1,89 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "97e40861614f1544dbe56e162fc06192"
+  ],
+  "name": "PVPPopup_FTUE_UIDisplaySequence",
+  "object_type": "MonoBehaviour",
+  "path_id": -4336728869311873004,
+  "typetree": {
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 21,
+      "m_PathID": 2829007846384266714
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "PVPPopup_FTUE_UIDisplaySequence",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -5245919444507963373
+    },
+    "m_autoCompleteConditions": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": -3651386397232802987
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "m_background": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_bypassQueue": 0,
+    "m_clientProgressionTrackingModule": {
+      "<HasBeenCompleted>k__BackingField": 0,
+      "<PlayerProfileKey>k__BackingField": {
+        "assetReference": {
+          "m_FileID": 22,
+          "m_PathID": -4594401451552262887
+        },
+        "m_assetGuid": "538290a1f98f8ad43b91618856435932",
+        "m_dataType": 1,
+        "m_serializedVersion": 1
+      },
+      "<ShouldSavePartialProgress>k__BackingField": 0
+    },
+    "m_keysToMarkCompleted": [],
+    "m_localPrefKey": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_optionalModules": [],
+    "m_trackedQueueables": [
+      {
+        "m_millisecondTimeout": 45000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": -821769889466379886
+        },
+        "m_saveBehavior": 0
+      },
+      {
+        "m_millisecondTimeout": 45000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": -632767202901124197
+        },
+        "m_saveBehavior": 0
+      }
+    ],
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

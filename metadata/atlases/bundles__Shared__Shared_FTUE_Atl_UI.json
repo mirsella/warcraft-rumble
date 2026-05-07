@@ -1,0 +1,853 @@
+{
+  "asset_file": "CAB-c4c05bd4bcd292972af295d9f7e56250",
+  "container_paths": [
+    "a9384421add654538a68dd557ad52ad5"
+  ],
+  "name": "Shared_FTUE_Atl_UI",
+  "object_type": "SpriteAtlas",
+  "path_id": 4766555320492760953,
+  "typetree": {
+    "m_IsVariant": false,
+    "m_Name": "Shared_FTUE_Atl_UI",
+    "m_PackedSpriteNamesToIndex": [
+      "Gradient_White_Centered",
+      "SoftQuad",
+      "Mask_Square",
+      "Trans",
+      "Shared_Tex_GoldNugget",
+      "Vignette",
+      "SoftCircle",
+      "Gradient_White",
+      "Mask_Circle",
+      "HardCircle",
+      "Checkmark",
+      "SoftPoint",
+      "Arrow",
+      "Gradient_WhiteUp",
+      "Mini_Example_Pose",
+      "Gradient_Reflected",
+      "Gradient_WhiteLeft"
+    ],
+    "m_PackedSprites": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 8990239559578544936
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 3618655646284902605
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 5379819792402363858
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -2449890652734447190
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -5361485143628901755
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -1988831793096072582
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -2377271117364377099
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 7766868821011036866
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -107890833221008026
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 890424210562927826
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -4385896806218848150
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -1883776088002867861
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 4893410813700666627
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -4550193290328516085
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 5311524521085571136
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 8859606038864552064
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 3898781099200833181
+      }
+    ],
+    "m_RenderDataMap": [
+      [
+        [
+          {
+            "data[0]": 35023876,
+            "data[1]": 1206132521,
+            "data[2]": 2882003895,
+            "data[3]": 3963570058
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 574.0,
+            "y": 446.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 65,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 29.923879623413086,
+            "width": 32.0,
+            "x": 574.0,
+            "y": 446.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 462.0,
+            "x": 100.0,
+            "y": 590.0,
+            "z": 100.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 139341643,
+            "data[1]": 1209594232,
+            "data[2]": 3376904842,
+            "data[3]": 3113306367
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": -4.0,
+            "y": 780.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 65,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 120.0,
+            "width": 120.0,
+            "x": 0.0,
+            "y": 784.0
+          },
+          "textureRectOffset": {
+            "x": 4.0,
+            "y": 4.0
+          },
+          "uvTransform": {
+            "w": 844.0,
+            "x": 200.0,
+            "y": 60.0,
+            "z": 200.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 463344221,
+            "data[1]": 1205930204,
+            "data[2]": 2717581490,
+            "data[3]": 688800490
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 132.0,
+            "y": 520.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 65,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 20.0,
+            "width": 20.0,
+            "x": 132.0,
+            "y": 520.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 530.0,
+            "x": 200.0,
+            "y": 142.0,
+            "z": 200.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 592637017,
+            "data[1]": 1088437656,
+            "data[2]": 3606760621,
+            "data[3]": 3436493805
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 132.0,
+            "y": 563.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 65,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 4.0,
+            "width": 4.0,
+            "x": 132.0,
+            "y": 563.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 565.0,
+            "x": 200.0,
+            "y": 134.0,
+            "z": 200.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 630429313,
+            "data[1]": 1228678556,
+            "data[2]": 3050662024,
+            "data[3]": 637951484
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 0.0,
+            "y": 520.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 1,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 128.0,
+            "width": 128.0,
+            "x": 0.0,
+            "y": 520.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 584.0,
+            "x": 100.0,
+            "y": 64.0,
+            "z": 100.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 833633218,
+            "data[1]": 1216607528,
+            "data[2]": 1568111018,
+            "data[3]": 592230009
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 0.0,
+            "y": 652.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 65,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 128.0,
+            "width": 128.0,
+            "x": 0.0,
+            "y": 652.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 716.0,
+            "x": 100.0,
+            "y": 64.0,
+            "z": 100.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 888560438,
+            "data[1]": 4282921091,
+            "data[2]": 4198652307,
+            "data[3]": 3515598082
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 260.0,
+            "y": 510.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 1,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 128.0,
+            "width": 128.0,
+            "x": 260.0,
+            "y": 510.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 574.0,
+            "x": 200.0,
+            "y": 324.0,
+            "z": 200.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 1606172145,
+            "data[1]": 3729415592,
+            "data[2]": 2143703939,
+            "data[3]": 2593757324
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 156.0,
+            "y": 520.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 65,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 15.414213180541992,
+            "width": 16.0,
+            "x": 156.0,
+            "y": 520.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 528.0,
+            "x": 200.0,
+            "y": 164.0,
+            "z": 200.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 1725475578,
+            "data[1]": 1322584593,
+            "data[2]": 289606802,
+            "data[3]": 1993006518
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 1,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 256.0,
+            "width": 256.0,
+            "x": 0.0,
+            "y": 0.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 128.0,
+            "x": 100.0,
+            "y": 128.0,
+            "z": 100.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 1811121880,
+            "data[1]": 1294526284,
+            "data[2]": 3754393747,
+            "data[3]": 1685598952
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 260.0,
+            "y": 0.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 1,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 256.0,
+            "width": 256.0,
+            "x": 260.0,
+            "y": 0.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 128.0,
+            "x": 100.0,
+            "y": 388.0,
+            "z": 100.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 1812421714,
+            "data[1]": 1088270894,
+            "data[2]": 4053139371,
+            "data[3]": 2473982752
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 520.0,
+            "y": 0.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 1,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 256.0,
+            "width": 256.0,
+            "x": 520.0,
+            "y": 0.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 128.0,
+            "x": 200.0,
+            "y": 648.0,
+            "z": 200.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 2181786317,
+            "data[1]": 3829973654,
+            "data[2]": 3527261579,
+            "data[3]": 2295369512
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 132.0,
+            "y": 642.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 1,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 128.0,
+            "width": 128.0,
+            "x": 132.0,
+            "y": 642.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 706.0,
+            "x": 200.0,
+            "y": 196.0,
+            "z": 200.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 2392800249,
+            "data[1]": 458117761,
+            "data[2]": 827377810,
+            "data[3]": 2451299521
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 520.0,
+            "y": 260.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 65,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 203.0,
+            "width": 168.0,
+            "x": 520.0,
+            "y": 260.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 361.5,
+            "x": 200.0,
+            "y": 604.0,
+            "z": 200.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 2649058802,
+            "data[1]": 1262233226,
+            "data[2]": 2272671646,
+            "data[3]": 2903462225
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 132.0,
+            "y": 543.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 65,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 15.414213180541992,
+            "width": 16.0,
+            "x": 132.0,
+            "y": 543.5858154296875
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.5857863426208496
+          },
+          "uvTransform": {
+            "w": 551.0,
+            "x": 200.0,
+            "y": 140.0,
+            "z": 200.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 2760706281,
+            "data[1]": 1323127966,
+            "data[2]": 3207266465,
+            "data[3]": 2385678770
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 0.0,
+            "y": 260.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 1,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 256.0,
+            "width": 256.0,
+            "x": 0.0,
+            "y": 260.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 388.0,
+            "x": 100.0,
+            "y": 128.0,
+            "z": 100.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 3948025440,
+            "data[1]": 1131890846,
+            "data[2]": 3479676038,
+            "data[3]": 1784561736
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 260.0,
+            "y": 255.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 65,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 245.82843017578125,
+            "width": 256.0,
+            "x": 260.0,
+            "y": 259.5857849121094
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 4.585784912109375
+          },
+          "uvTransform": {
+            "w": 383.0,
+            "x": 200.0,
+            "y": 388.0,
+            "z": 200.0
+          }
+        }
+      ],
+      [
+        [
+          {
+            "data[0]": 4170509021,
+            "data[1]": 1101642565,
+            "data[2]": 1465302930,
+            "data[3]": 1668852925
+          },
+          21300000
+        ],
+        {
+          "alphaTexture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "atlasRectOffset": {
+            "x": 780.0,
+            "y": 0.0
+          },
+          "downscaleMultiplier": 1.0,
+          "secondaryTextures": [],
+          "settingsRaw": 65,
+          "texture": {
+            "m_FileID": 0,
+            "m_PathID": -7638022011676740751
+          },
+          "textureRect": {
+            "height": 16.0,
+            "width": 15.414213180541992,
+            "x": 780.0,
+            "y": 0.0
+          },
+          "textureRectOffset": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "uvTransform": {
+            "w": 8.0,
+            "x": 200.0,
+            "y": 788.0,
+            "z": 200.0
+          }
+        }
+      ]
+    ],
+    "m_Tag": "Shared_FTUE_Atl_UI"
+  }
+}

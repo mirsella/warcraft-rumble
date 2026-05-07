@@ -1,0 +1,78 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "a335095ccc20c4d49be7c4cb5def1932",
+  "m_statueIconProgressInset": {
+    "m_maximum": 1
+  },
+  "m_flags": "Spell",
+  "m_deploys": [
+    {
+      "m_assetReference": "f4a835eb27b75b54695f79ec24479935"
+    }
+  ],
+  "m_gold": "6",
+  "m_placementRange": "1024",
+  "m_spawns": [
+    {
+      "m_assetReference": "9fb099bbad136c44998262e74cfbbf59"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "1b3604c4818d44915aa937baed7169fd",
+  "m_portraitImage": "0bad92179013c2c4b903dd7af4115d1c,Indicator_LivingBomb_Pose",
+  "m_collectionNameRef": "f5fbcd140f414038a4bf2553e90730aa",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "3e51512565ace461b8dbfb63df319f5f"
+  ],
+  "m_descriptionRef": "377ad47a58644eb1b9ee3ffc2268091b",
+  "m_shortSummaryRef": "b1361eb13e7843d2b6c5b8d45d744b12",
+  "m_rewardStringRef": "7a750ef85ec14bffb50810cc8e3457fa",
+  "m_stats": "6eccaf56a0b144741a1d61edf6963a7e",
+  "m_traits": [
+    "d9069f90feff79d4b9db4604b4a88dcf"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_LivingBomb_MOS",
+  "m_equipPermission": "2586c4b13f6b54acfad66c119cb24e19",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchasePermission": "35ce273e5f98d4f65af036cbc4f853a1",
+  "m_purchaseEvent": "8103c80529a61ea45b957335e448e397",
+  "m_availableTalents": [
+    "2186f03c2ef265f4db62fd530e146fa2",
+    "8170ede4a77852840ab3fe3d1d7ce52f",
+    "fbef37c48d8430b4bb1d731cc2a8df3f"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "fbef37c48d8430b4bb1d731cc2a8df3f",
+      "m_deploys": [
+        {
+          "m_assetReference": "f4a835eb27b75b54695f79ec24479935"
+        },
+        {
+          "m_assetReference": "7d48aaab6b09dcc4e80a2875e5040604"
+        }
+      ],
+      "m_spawns": [
+        {
+          "m_assetReference": "9fb099bbad136c44998262e74cfbbf59"
+        }
+      ],
+      "m_overrideTraits": true,
+      "m_traits": [
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "4d379d78eaf808d46b0363677c35c8bd"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_Spell_LivingBomb_Celebration",
+    "m_bankName": "Spell_LivingBomb"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "7e7f019717956fb4dbd6d0c7ce396576",
+  "name": "LivingBomb_Mini"
+}

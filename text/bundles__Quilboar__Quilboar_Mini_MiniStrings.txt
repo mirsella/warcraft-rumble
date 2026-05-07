@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "7cb5c8060981c424b99a0eb9d07fed9d"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "f5104f83788b4db59955393dddc6ac60"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "991ee833628342979e57eb7da8ebca62"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "04bdf9aeb84442e5a2b97414bdceb283"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "1ec19b4b90bb4ec19a6c0438663d905b"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "7928f138d6cf47a0bfe27a064eb88816"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "1ce38d38c1ac4aad95dd320449653c21"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "b910cbe885b4411bb38e09e49d1f86ad"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "424658a9cfc544c88534a538f5125840"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "6eb13b8d8ca6439abb2326a785d78808"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "bcc89c0f4832425dace508252ba9992d"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "f136afe285a545f7b444cb1f701bb74f"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "bd2b68f80b85438db4432fb5db5cecb9"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "21df4f97526f40689e15b0e8c1327da3"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Quilboar_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "136191235d5a45d1a14895684ecbfd1e"
+    },
+    {
+      "ObjectName": "Quilboar_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "7ac798a9ebe34b569934c24ae8bbce59"
+    },
+    {
+      "ObjectName": "Quilboar_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "bc4aba2824ec4ff683a679760b80669c"
+    },
+    {
+      "ObjectName": "Quilboar_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "f154e44709d949e1b10d601441602973"
+    },
+    {
+      "ObjectName": "Quilboar_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "d2a5f5ad4eea471bb90051f5b9565cab"
+    },
+    {
+      "ObjectName": "Quilboar_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "41250b66689f4342875161a3ae05618b"
+    },
+    {
+      "ObjectName": "Quilboar_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "e8e96d97ca8e4a26a112084759a78c5d"
+    }
+  ],
+  "guid": "f3849c42342fb8c4aaa72f6ebfd85b08",
+  "name": "Quilboar_Mini_MiniStrings"
+}

@@ -1,0 +1,202 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "fc24943706c4e52419cdc7e9a3bb1d3d"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "69493d7e6c6a4cc6b106897675747864"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "31e67c4dd6b74b3e827eabfb2dbd3d7f"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "1718d7ab247640c5848edccdb668836b"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "c6340cc0b8904d2e909ca03b2494d308"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "8e88fa5fc4274a3f8b09ac965fe60d11"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "04b964d7e1a245139b6cc22f604c21aa"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "0d0eb1202f0946c9aa06bba269c87829"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "ef2df9dfd5044362bfb17f4084093822"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "bef0a32665884730b129e2e3fa43f0f0"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "ce358e8b6f934cd78f3cd985fa0d9b8e"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "b88541697dce4b63a89706e63106bdd3"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "38cb58053dfe4e18b93a02b4e395b00b"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "38b2c51ed6254f23874367869e3a2731"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "DarkspearTroll_DefaultSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "",
+      "Id": "0d14285827f2433ebcc2fb2e58b27454"
+    },
+    {
+      "ObjectName": "DarkspearTroll_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "7289b8e194064b0092bf3a43d90e4261"
+    },
+    {
+      "ObjectName": "DarkspearTroll_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "734a2e16c7ce4627a06cb378d2ce0580"
+    },
+    {
+      "ObjectName": "DarkspearTroll_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "e7bd00b0eae74c3a91c989d36e0df72b"
+    },
+    {
+      "ObjectName": "DarkspearTroll_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "8f2a22f5f7c343c3a9adb31c19e74d9e"
+    },
+    {
+      "ObjectName": "DarkspearTroll_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "a10f67be79954dac9df0c3e7ac3c6a81"
+    },
+    {
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "3a5ff39bc37a4ad9b1014b5c51be07d7"
+    },
+    {
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "48e25e226ac14d37af93660ae24e27fa"
+    },
+    {
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "a178ca47ce764fb5ac303728af32fd87"
+    },
+    {
+      "ObjectName": "DarkspearTroll_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "49b18b735c744fd0a4547e01a63497c3"
+    },
+    {
+      "ObjectName": "DarkspearTroll_DefaultSkin.data",
+      "KeyFilter": "Skin/Description",
+      "Context": "The description of what this skin.",
+      "ContentCreatorComment": "",
+      "Id": "4d4a8393f24f4ea384a838abc45454b6"
+    },
+    {
+      "ObjectName": "DarkspearTroll_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "e18cd523ac154040b913154c6e29fff8"
+    },
+    {
+      "ObjectName": "DarkspearTroll_BigBadVoodoo_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "9d0731eee32748faabaeef6b3a9d7656"
+    },
+    {
+      "ObjectName": "DarkspearTroll_SerpentSting_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "286c8ac1a22545a5bf47a42223a54a00"
+    },
+    {
+      "ObjectName": "DarkspearTroll_Headhunter_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "fdf70e80e5a84057ac2c425af2d35edb"
+    },
+    {
+      "ObjectName": "DarkspearTroll_BigBadVoodoo_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "839b9a55ecf44affa7b60caf878c81ec"
+    },
+    {
+      "ObjectName": "DarkspearTroll_Headhunter_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "364c2e20eca54cf58d8e4409f1e448c1"
+    },
+    {
+      "ObjectName": "DarkspearTroll_SerpentSting_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "18df5ba17f32408dbcf57fe00c1bf05b"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "cb68634667aa4df79144150f0bce4299"
+    },
+    {
+      "ObjectName": "DarkspearTroll_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "f2fa7d6a38a34332a5fceb7ae7386df8"
+    }
+  ],
+  "guid": "77d0d8f6872d9c2439003bc678c4bf3f",
+  "name": "DarkspearTroll_Mini_MiniStrings"
+}

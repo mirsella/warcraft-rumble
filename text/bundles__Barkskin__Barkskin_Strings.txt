@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Barkskin_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "7aa14b67bdbefe342a80d52986119316"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "0d7f1266a0714c398ff684444dcfc174"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "36ae157cbf79479688cfe437386d4fc3"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "40e87ead2995467da843ae3a8cb133b3"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "7913033aeb0c4bc9ad9b5c7e8ec6fe6a"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "24f7c403b6fa45edbb659dccaf310cae"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "447ca6488df94d7da4054d5dbf6bf22f"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "a4bc442963744026b63feb946f248f50"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "25324b5def604f1598b673a7f7cdec30"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "e27f0d8abe9b433988bfb74fb628a7c1"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "e6ba1cd8b9de428d96c13d21e84f838d"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "d612a4034a174736996ebcb24095d9cb"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "a646ae57183745989e21b690ef3c2951"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "216c3bd86b1b44239b2c08350c69d130"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "OnuLeader_TalentBarkskin.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "a9dcef3e055e464a86bfc3f22d7c98fd"
+    },
+    {
+      "ObjectName": "OnuLeader_TalentBarkskin.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": null,
+      "Id": "c4d9eca0ec4d4cf0b1f6cea788c72cc5"
+    }
+  ],
+  "guid": "c760de5b68cd2c849adc64e0f8587300",
+  "name": "Barkskin_Strings"
+}

@@ -1,0 +1,36 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Self",
+  "m_canAcquireSelf": true,
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-10",
+  "m_ignoreTaunter": true,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestTurnAngle",
+  "m_acquireRadius": "2",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operations": [
+        "5bbfb7b0f54f42f44bf40a32b104a52d"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_rotateTowardsTarget": false,
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_lineOfSightRayHeight": "10",
+  "m_range": "10",
+  "m_ignorePathing": true,
+  "m_retainTarget": false,
+  "m_requiresCharges": true,
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 8,
+  "guid": "5d407f24445ffa147bc7e5de21820af7",
+  "name": "Boss_Arthas_AwakenGish_90_AspectAbility"
+}

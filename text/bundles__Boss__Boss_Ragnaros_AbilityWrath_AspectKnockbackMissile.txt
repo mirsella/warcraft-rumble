@@ -1,0 +1,19 @@
+{
+  "$type": "Gryphon.Data.AspectMissile, Assembly-CSharp",
+  "m_useProjectionForImpact": true,
+  "m_impactProjectionData": {
+    "m_start": "Source",
+    "m_additionalDistance": "5"
+  },
+  "m_ballisticHeight": "5",
+  "m_fixedTravelTime": true,
+  "m_fixedTravelTimeDuration": "0.8",
+  "m_bounce": {},
+  "m_retarget": {},
+  "m_impactOperations": [
+    "4df19059cddc1ff49a5b8f7db9e2d1bf"
+  ],
+  "m_destroyMissileOnDetach": false,
+  "guid": "4afb6c6f239c1c14ea59fbe229034599",
+  "name": "Boss_Ragnaros_AbilityWrath_AspectKnockbackMissile"
+}

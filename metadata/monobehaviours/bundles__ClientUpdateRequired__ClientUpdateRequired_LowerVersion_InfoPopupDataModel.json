@@ -1,0 +1,159 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "af451518c0a16cb429033732ac3ac7ae"
+  ],
+  "name": "ClientUpdateRequired_LowerVersion_InfoPopupDataModel",
+  "object_type": "MonoBehaviour",
+  "path_id": 6587013528025485709,
+  "typetree": {
+    "<BypassQueue>k__BackingField": 1,
+    "<OnPopupHidden>k__BackingField": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "<OnRequestShowPopup>k__BackingField": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "<PermanentUIElement>k__BackingField": 0,
+    "<PopupParentLocation>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 3220085697206229132
+    },
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "OnHideEvent": {
+      "m_eventName": "OnHideEvent",
+      "m_id": "35c647be-5846-4f45-9a41-a05c83f55acd",
+      "m_requiredEvent": 1
+    },
+    "OnRequestShowEvent": {
+      "m_eventName": "OnRequestShowEvent",
+      "m_id": "4e9c68cc-eb9e-4470-b101-9038312ee4d9",
+      "m_requiredEvent": 1
+    },
+    "OnShowEvent": {
+      "m_eventName": "OnShowEvent",
+      "m_id": "e3038b3e-ed08-44e0-9d38-d07e98e6e1a6",
+      "m_requiredEvent": 1
+    },
+    "Preload": 0,
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "ClientUpdateRequired_LowerVersion_InfoPopupDataModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -6301033698149499921
+    },
+    "m_additionalButtons": [],
+    "m_additionalTextRefs": [
+      {
+        "m_userFacingStringRef": {
+          "assetReference": {
+            "m_FileID": 20,
+            "m_PathID": 339737576926979167
+          },
+          "m_assetGuid": "844f93a0c9eb4a6481ef2db96f170ee8",
+          "m_dataType": 0,
+          "m_serializedVersion": 1
+        }
+      },
+      {
+        "m_userFacingStringRef": {
+          "assetReference": {
+            "m_FileID": 20,
+            "m_PathID": 339737576926979167
+          },
+          "m_assetGuid": "bfb6692b5ddf417e8602501039a897a0",
+          "m_dataType": 0,
+          "m_serializedVersion": 1
+        }
+      }
+    ],
+    "m_allowEarlyClose": 0,
+    "m_blockForceClose": 1,
+    "m_buttonRef": {
+      "assetReference": {
+        "m_FileID": 20,
+        "m_PathID": 339737576926979167
+      },
+      "m_assetGuid": "0b77fd6274534ef695bebbc8556a74a4",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_deprecatedPopupPrefab": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_disableDismissPopupOnTap": 0,
+    "m_disableFullScreenInputBlocker": 0,
+    "m_disableGlueScreenSelectorToggleFunctionality": 0,
+    "m_enforceUIStateModel": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_eventRegistry": {
+      "m_events": [],
+      "m_popupContext": {
+        "m_FileID": 0,
+        "m_PathID": 6587013528025485709
+      }
+    },
+    "m_hideOverlaySocialBarVisibility": 0,
+    "m_isFullscreen": 0,
+    "m_isModal": 0,
+    "m_linkDisplay": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_linkUrl": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_lockOverlaidSocialBar": 0,
+    "m_optOutOfRealtimeBlur": 0,
+    "m_optionalModules": [],
+    "m_overlayGlueScreenSelector": 0,
+    "m_overlaySocialBar": 0,
+    "m_popupPrefabReference": "18f138e79cdd0ba439169561906cbee2",
+    "m_requiredConditionsToClose": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [],
+      "m_shouldCloseImmediatelyOnAllConditionsMet": 0
+    },
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": []
+    },
+    "m_titleRef": {
+      "assetReference": {
+        "m_FileID": 20,
+        "m_PathID": 339737576926979167
+      },
+      "m_assetGuid": "6dba9efc002c4046adad140fbcf7428e",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

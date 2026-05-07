@@ -1,0 +1,199 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "AnubarakLeader_Mini_MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "c8aaa27e5cada6c45991bf7e06c5c6bb"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "4174715ed2d1476aaf48f1508a9aa684"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "8c3422575a4f4d18958f8f4588119938"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "fdf8df72b59c42d9a929f691bddddb4c"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "71ebbc79ca9c4ac9afb8b735fb70fd72"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "86710643bcf54c2a9014cf5899735b77"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "84c3feb54001412f8f5e2e62aafebada"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "2530b7dc7c39467d807190d0ea42c150"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "c5b75ec1e00a45d0aba04a0de5fcbfee"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "4aa0b09daf0f4faa9ff3b9ae50324100"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "5c638d65343f444c9f6db61e9f8277e2"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "613e4f0334bb49a899cb42e30c124345"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "236376625dd243f7ac3a65b123c44c57"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "8d0cd0085ed2497bb55be60a97392e14"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "AnubarakLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "0063f644dc4842b393efbb2b1fe945b5"
+    },
+    {
+      "ObjectName": "AnubarakLeader_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "1d51b5a7bf7c4a0a8e695d155b679505"
+    },
+    {
+      "ObjectName": "Scarab_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "1e69b1ccbc574674ba2f9d50129e67a9"
+    },
+    {
+      "ObjectName": "Scarab_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "Description of the scarab mini. Currently not set to anything. This is not player facing",
+      "Id": "219dc3291db34f24976401795d32db1e"
+    },
+    {
+      "ObjectName": "Scarab_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "28bb10b8fbb34f4d87da5f4d0fb1f949"
+    },
+    {
+      "ObjectName": "AnubarakLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "2b9cbddfe7144d58be1ff1b84b69ba58"
+    },
+    {
+      "ObjectName": "Scarab_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "3c60db6aa1034e8f967fba382646add8"
+    },
+    {
+      "ObjectName": "Carrion_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "4e7fb20859234be789dac088044e3ea3"
+    },
+    {
+      "ObjectName": "Scarab_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "584466dcc7354282ae0a8a6460c78bc1"
+    },
+    {
+      "ObjectName": "Scarab_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": null,
+      "Id": "5a4fccf0a4654f138f848affaf230cd2"
+    },
+    {
+      "ObjectName": "AnubarakLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "6a282412149049deadc1c39411484577"
+    },
+    {
+      "ObjectName": "AnubarakLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "6db565ebdaf2440e89f570a5a3648726"
+    },
+    {
+      "ObjectName": "Scarab_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "7c430657618b4955b070d627f3674f2d"
+    },
+    {
+      "ObjectName": "Player_Anubarak_ArmyBoard.data",
+      "KeyFilter": "ArmyBoard/BoardName",
+      "Context": "The name of the army board",
+      "ContentCreatorComment": null,
+      "Id": "881f6d7223174c28b5e389f6b1ae45c8"
+    },
+    {
+      "ObjectName": "AnubarakLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "abd9eb5a6b904380b5d3c309826d2c91"
+    },
+    {
+      "ObjectName": "Carrion_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "bc27b39fb379423dbf784c80b4c64ffa"
+    },
+    {
+      "ObjectName": "AnubarakLeader_Avatar.data",
+      "KeyFilter": "Avatar/UnlockName",
+      "Context": "A short name that may be displayed to players to say which portrait this is.",
+      "ContentCreatorComment": "",
+      "Id": "c56d24b7d4ce4c0f9438811bb504c89c"
+    },
+    {
+      "ObjectName": "AnubarakLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": null,
+      "Id": "d394f2014efa445ea5ae3227030bc153"
+    },
+    {
+      "ObjectName": "AnubarakLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "f4e4cb5b4861404ea15aaa66515a73e7"
+    }
+  ],
+  "guid": "7447e3498002abd4196e5533db0f35fe",
+  "name": "AnubarakLeader_Mini_MiniStrings"
+}

@@ -1,0 +1,69 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "52bdae946c30863419ca79a4d610a9e1",
+    "c03fbdd489ffda84da40d330fafd9426",
+    "c453baef353e74591a1101ac2883e581",
+    "83219486f1472411c94f1e2828897331",
+    "4883d0ce65cba4356bf8f43545f26b52",
+    "f2edadc19ff2140eaa9c656d466f9ac8",
+    "be94d4a47cd2a48468685d8c5b4eea3c",
+    "f2e83a3d8f2db0c4c94f1e4c4a053b12",
+    "70bd0cc40a3ee8745bd1311c1329de92",
+    "e78718a4fffe6c5409ebf51aed7e1cf5"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "-1.25, 1.5, 0.5",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "95299935f0c9b4e0d8bfe8879d27c83f",
+    "822f2a121533d4c5ebbf95c7b6575de8",
+    "696b3efb6e32d24448a823acbdd85353"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "aaef5b336a0214c7a89175f97e74b296"
+      ]
+    },
+    {
+      "m_talent": "8d075c3ecaecf6543be7c1ffd4af9c4f",
+      "m_aspects": [
+        "7e1830d58d9a39d4db2db7cfece58b67"
+      ]
+    },
+    {
+      "m_talent": "0e1d01696c5927b43abd2b582b5338aa",
+      "m_aspects": [
+        "aaef5b336a0214c7a89175f97e74b296"
+      ]
+    },
+    {
+      "m_talent": "476e9ccd158cd2c47bc277a8df22f025",
+      "m_aspects": [
+        "c8a22ca8d5d743b4581152bec53d931f",
+        "6e1549789d8eb214f9e98f16a82fb428",
+        "65b3c3fa2f6b278458788072422acee1",
+        "aaef5b336a0214c7a89175f97e74b296"
+      ],
+      "m_reactors": [
+        "fee4943260f4c754483292acc3038b3d"
+      ]
+    }
+  ],
+  "m_scriptLines": [
+    "60b27076e3244f68b121e660c1f0bb00"
+  ],
+  "guid": "dd23f2af31e6544abbeb3bc952ed5129",
+  "name": "Huntress_Unit"
+}

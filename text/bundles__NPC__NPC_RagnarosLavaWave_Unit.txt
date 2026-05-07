@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "25d87c4ff883fe148be3be8f71b95004",
+    "0f5cd66c40dc105408d44c4134055332",
+    "c46e499ce6d1d6f4b85278deb1cb9f29",
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "7baf0f6424fdb9a4e8dd41a6329a10b2",
+    "399c537bdddb79d46aa238c8d86f9eda"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "-3, 5, 5",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "19b72c07c05b3794c999ae160510f87a",
+    "d9f7f84b2f4d1194ca80a7970a20a1df"
+  ],
+  "m_unitFlags": "AINonThreatening,NonAggressive",
+  "guid": "54dc6725eb89b404685b1d9c49dd6c78",
+  "name": "NPC_RagnarosLavaWave_Unit"
+}

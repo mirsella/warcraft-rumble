@@ -1,0 +1,60 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "16",
+  "m_phases": [
+    {
+      "m_phasePeriodSeconds": "0.6",
+      "m_interruptionChecks": [
+        "248827217e1cb7a42acf066b66e64bf1"
+      ],
+      "m_operations": [
+        "42e0ed3964cc0d74086eabd3c7d1599a",
+        "a7e9ee4d4f346484aa271f96363c4a59",
+        "e66fe7d9b14aac341bfc9cf195bd143e",
+        "0939775ececae24498a6e7dcf5407795",
+        "0ce14b9058dd761498e3a9fb34591a43",
+        "402e10cdf7091e441ab73e9200f050b2"
+      ],
+      "m_animParamName": "AbilityCharge_IsCasting",
+      "m_endsWindup": false
+    },
+    {
+      "m_operations": [
+        "4a4163aa28867e2418b672ab45c32376"
+      ],
+      "m_animParamName": "AbilityCharge_IsCharging"
+    },
+    {
+      "m_phasePeriodSeconds": "0.8",
+      "m_animParamName": "AbilityCharge_IsHit"
+    }
+  ],
+  "m_arc": "30",
+  "m_checks": [
+    "29c087819e028d545ad8eab176ef7a51"
+  ],
+  "m_periodSeconds": "1.3",
+  "m_totalAbilityTime": "1.3",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "16",
+  "m_acquirePathLimit": "16",
+  "m_acquirePathConeOffset": "-6",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_requiresCharges": true,
+  "m_initialCharges": 1,
+  "m_updateCooldownWithNoCharges": false,
+  "m_maximumCharges": 1,
+  "m_priority": 3,
+  "m_stopOperations": [
+    "92168d4fc17578849b4b3f5813ac0520"
+  ],
+  "guid": "fcb7e0a3d2cd72e44a75c93acd988ab2",
+  "name": "Mission_Thrall_ChallengedMini_AspectAbility"
+}

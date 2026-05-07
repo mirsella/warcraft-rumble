@@ -1,0 +1,154 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "d6db8176ceb5fab44808586b9f28a363"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "930164232fac46758faa1e292f4a526c"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "349e426a0f9f4a03a5bb11143e3a81f3"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "002136f0dc6d4988a573f241600deb13"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "7acba860ae3f49a49395fd20abcd2dfa"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "67b7fe7cc55444b7aae494a371bb52c2"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "833463cf27284901a5f2bfea0e7bde7e"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "ddc5b53f011545249ed9cadfd58765d3"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "2deafed90c244e67b1c7f90a1eae4e27"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "f6ddf9c5a4e74f07806b467c53a8df5d"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "ec0c691fbd1c4c16bf9b6ce6d5ba99c1"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "0580f2bf87214b758dac93a08f4fe357"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "906dfeae075240c4a2ffeb019e086b64"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "c813abcff08f4619b40537a71bc65206"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Execute_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "1f4ccb024f8549f1ac099d7c68480abc"
+    },
+    {
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "e3eb699b4fcf400bbf93d9415f8fc047"
+    },
+    {
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "52a9d5c7b9db49caa0587ee0967509a8"
+    },
+    {
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "50db68bd13504e33b4bdcb8b3521d853"
+    },
+    {
+      "ObjectName": "Execute_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "fd21c2a3de464d50bb4e194228fc26a0"
+    },
+    {
+      "ObjectName": "Execute_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "d740f462179544bb81c9ad757edd2b46"
+    },
+    {
+      "ObjectName": "Execute_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "6d421f03063d4fbdaaed9acea7b099b5"
+    },
+    {
+      "ObjectName": "zTest_TestingPurpose_MostlyDead_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "9284aa909c344d6c9feacfcd65427c22"
+    },
+    {
+      "ObjectName": "zTest_TestingPurpose_MostlyDead_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "6e6efb0fc11a4c5a8dd237a11a781de5"
+    },
+    {
+      "ObjectName": "zTest_TestingPurpose_MostlyDead_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "8b3ef16662654ec4bfdbb96f69a4c2ac"
+    },
+    {
+      "ObjectName": "zTest_TestingPurpose_MostlyDead_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "d8844daeaf234252bffb0f5e6cf3995c"
+    },
+    {
+      "ObjectName": "zTest_TestingPurpose_MostlyDead_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "e013ee84469f4db79bf5d9d533837276"
+    },
+    {
+      "ObjectName": "Execute_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "f0ff6f49d7c44c16ab7e83b9ee5eb5c7"
+    }
+  ],
+  "guid": "65954167bbdbe6d4db795357dd780307",
+  "name": "Execute_Mini_MiniStrings"
+}

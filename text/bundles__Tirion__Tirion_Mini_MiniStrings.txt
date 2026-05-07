@@ -1,0 +1,216 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "b407d62655bb16a4f844972ffc3515d9"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "10567ff16c7242af9ebce85eb685c55c"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "1788a1d7f4264870ae677a90cc82222f"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "11efc4ccf39a44ed8c7f1cfeb3cfe5eb"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "13ffc59f4a2547d483273d9c6ba1f13f"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "5e49836b7f3844be84a493468f1e40cd"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "7961cf05092f46d1beec5801ec8a8b53"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "1b0a19e9ac024134838ada9f36b2c20e"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "d5e3bcddf49a4967b7f7fb589a043539"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "f8f4bdc0ebf04e4581658e8e8f6b3a78"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "23f88090710f47acbee6289a79a58af2"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "fcc2e26c6e1840fc833fa0e5204bc305"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "ae79d406671940f49331347115ab967f"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "bb51590c070a4275ab6202415af8a966"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Tirion_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "07c6c36ad2064829b078a623c12a5dec"
+    },
+    {
+      "ObjectName": "Boss_Tirion_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "1473f8a5523c431faed20cebbe2dd66b"
+    },
+    {
+      "ObjectName": "TirionLeaderGold_Avatar.data",
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "389cc52058d14331a51e321e0dbbb520"
+    },
+    {
+      "ObjectName": "Tirion_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "4e860eaea433464a907f39ae3a23f68d"
+    },
+    {
+      "ObjectName": "Avatar_TirionGold_Reward.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "4eb94032249041cb82c561a2bf7f7046"
+    },
+    {
+      "ObjectName": "Boss_Tirion_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "7c3f1c8b64e643e8b5a9c9865cb7a651"
+    },
+    {
+      "ObjectName": "TirionLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "b44f5fd531b44dadad7427023dc316df"
+    },
+    {
+      "ObjectName": "TirionLeader_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "4c2691e2ae804230a967f4016243cf05"
+    },
+    {
+      "ObjectName": "TirionLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "494e3f6f98194dfe814302e3939b4540"
+    },
+    {
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "6fc8c8b0f0f34edb854e602ab104caca"
+    },
+    {
+      "ObjectName": "TirionLeader_DefaultSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "",
+      "Id": "8e09d90f72bc4ec3b8d058a5280aea5e"
+    },
+    {
+      "ObjectName": "TirionLeaderGold_Avatar.data",
+      "KeyFilter": "Avatar/UnlockName",
+      "Context": "A short name that may be displayed to players to say which portrait this is.",
+      "ContentCreatorComment": "",
+      "Id": "a050b6051fd04e61af63697c75084a11"
+    },
+    {
+      "ObjectName": "TirionLeader_DefaultSkin.data",
+      "KeyFilter": "Skin/Description",
+      "Context": "The description of what this skin.",
+      "ContentCreatorComment": null,
+      "Id": "a061ecf95e9f444d9fd4e287a15f16b1"
+    },
+    {
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "ff6a70c1540c4cce9920cc1371ac7a21"
+    },
+    {
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "75feb73552f74bd3821a0e1abfb985d1"
+    },
+    {
+      "ObjectName": "Tirion_DivineShield_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "982c64be869a48d89112b0578988cfb0"
+    },
+    {
+      "ObjectName": "Tirion_DivineShield_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "2bdf64ec8b72495f829e26c7d4e9a491"
+    },
+    {
+      "ObjectName": "TirionLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "46f85bfa5978447e835786baefde19d9"
+    },
+    {
+      "ObjectName": "TirionLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "2f31ebbe926e4eb0853766931d0527d6"
+    },
+    {
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "e6e8af46cb0a4291931e4702951cd4d7"
+    },
+    {
+      "ObjectName": "TirionLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": "",
+      "Id": "e168d0675cc4449d83d77c024f957f39"
+    },
+    {
+      "ObjectName": "TirionLeader_DefaultSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": null,
+      "Id": "e7559ae669f94090881813a27f850d69"
+    }
+  ],
+  "guid": "e816031de2798c844882bdbf55bbdd71",
+  "name": "Tirion_Mini_MiniStrings"
+}

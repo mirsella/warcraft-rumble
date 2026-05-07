@@ -1,0 +1,58 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "6e0e4104840f9334293945cc0ddbc42c",
+    "f97e5a9817ddd824cb9e801b3c07286b",
+    "0c21e9f10c49d424f95a591ebb6c47df",
+    "3321b75701278e148b1173c3039e96a4",
+    "fa724137495980246a9f1b03d972dc91",
+    "b255722aed4d84e4ca4d3e60c2422b4b",
+    "1175ec59ff3366845b5def3d24afe160",
+    "5aae8c58f6f015141a6a51910d033f39",
+    "6a9fba2aec3effe4fbd2c1edd657b84b",
+    "f674d1f76e5c0954abe298e24f61a392"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "d7de0b33db9ce6c429adee5036eda333",
+    "93a9926c9593b144abee7e0cc47f9d9c",
+    "9dba88ad267873c43a11d140c543c8d5"
+  ],
+  "m_unitFlags": "Creature,Leader",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "2ddec4f66c9ff374cb9b8a6fe09dc661"
+      ]
+    },
+    {
+      "m_talent": "2a426f3146175bf40ace7b3660f44f23",
+      "m_aspects": [
+        "7c6c32ff299b7c245a129bbb84a797ff",
+        "2ddec4f66c9ff374cb9b8a6fe09dc661"
+      ]
+    },
+    {
+      "m_talent": "bcf8de3e7b863bb43b46b4b91b9eb0ae",
+      "m_aspects": [
+        "8dbeec7ee3a6d7a44b2c85e636bf070e"
+      ]
+    },
+    {
+      "m_talent": "69a5bda5c6dd3054489d797192877e65",
+      "m_aspects": [
+        "31a0621f8c11cd34991336eb86827fc1",
+        "2ddec4f66c9ff374cb9b8a6fe09dc661"
+      ]
+    }
+  ],
+  "guid": "594e85261937d2042ba2931963476c03",
+  "name": "DrakkisathLeader_Unit"
+}

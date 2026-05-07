@@ -1,0 +1,24 @@
+{
+  "$type": "Gryphon.Data.AspectTrigger, Assembly-CSharp",
+  "m_height": "20",
+  "m_radius": "37",
+  "m_teamAlignment": "Ally",
+  "m_checks": [
+    "a218f94bbf7cd5c4ab44866a6af3e492"
+  ],
+  "m_acquireSource": true,
+  "m_acquireCaster": true,
+  "m_layerMask": "Unit",
+  "m_onEntrance": [
+    "243b54a6ef42cff48863a4bca0260422"
+  ],
+  "m_onExit": [
+    "e5adbd46f33e8864086a09e94b3c04d0"
+  ],
+  "m_pulseInterval": "1.0",
+  "m_pulseOperations": [
+    "a3607588061eb8a40907b2cba370c267"
+  ],
+  "guid": "172c730696ae7fd45ae915df661a8b69",
+  "name": "Boss_Cenarius_TranquilityAura_AspectTrigger"
+}

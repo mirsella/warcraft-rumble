@@ -1,0 +1,140 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "ca0f6e1abd38c43428646555ea9ed455"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "12d38f90dcad475185e4eba7912e4d7b"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "a9fbd3175b2344088f4af0e2cfe2a36f"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "3120a4a0c46b4f2f9ddbf63e25918a52"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "60164fc772f34b55b73c1a235e5fce49"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "a1b1a41ffdad481e9aeeb99e7109b171"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "1ee1cb4dfe9d438a80f1fa9f250794a5"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "73e6bddc841b4a19b287a88b9a25ee15"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "59743e50930545e08e01c81dd183c4b1"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "5a4d6e9461d84d77b05dc5260c399245"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "29e87127db1c4363adbaa7784b6863cb"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "0efe0bfa6dca4f1996b5f521fbb6d22f"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "5ec917c288684f3a94cb2f586260dc7f"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "59dd1eb037d54e06af50716b33671274"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "MaievLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "bc86e668c3514e69a27388c2a9f56898"
+    },
+    {
+      "ObjectName": "MaievLeader_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "bc0d12e890eb41bcbae5149f78706cb9"
+    },
+    {
+      "ObjectName": "MaievLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "cf62f04253224f3a9b53c23091e7d530"
+    },
+    {
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "55abfc2fede94cce8c85e9ac08a51753"
+    },
+    {
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "aafb190a454f450ba6225d8f375c4439"
+    },
+    {
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "1f0baca7909d42a38bce1ff1d0425e6f"
+    },
+    {
+      "ObjectName": "MaievLeader_AssassinsMantle_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "144ab6eee27949e581e49121b8ab1258"
+    },
+    {
+      "ObjectName": "MaievLeader_AssassinsMantle_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "d9572ce559a041da96b97712a7877899"
+    },
+    {
+      "ObjectName": "MaievLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "c05c849bd74e4d21be22d462625cd278"
+    },
+    {
+      "ObjectName": "MaievLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "54c96a44e2a5497b852b8695a441d009"
+    },
+    {
+      "ObjectName": "MaievLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": "",
+      "Id": "c593edf4e07142da9f22df7e12079c48"
+    }
+  ],
+  "guid": "d5c98fe9f0ed19d4895d4dff2768872b",
+  "name": "MaievLeader_Mini_MiniStrings"
+}

@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.66",
+      "m_operations": [
+        "b4ebc245a355af449b622b62335283ef"
+      ]
+    }
+  ],
+  "m_checks": [
+    "5e27d9f6e70cc4d909c7484aa3c5627b"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityPickHit",
+  "m_priority": 1,
+  "guid": "fd5efed721e44a749953de823567203f",
+  "name": "DungeonLoot_GoldenBalloon_FlyingKobold_AbilityPickHit_AspectAbility"
+}

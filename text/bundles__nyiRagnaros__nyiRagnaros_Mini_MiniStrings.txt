@@ -1,0 +1,171 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "48bfab6cf72964141b04c6c919d97b60"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "954794e221544aa5b20ec65b19a7e476"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "db03b9c93304402c877844bd8c1f2aaf"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "1cc9d7c1400e4613b0872a6f3bcc2fa5"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "dcb01f8dbf664cb49ceebba1a05ef135"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "31a670be97074b9bb61391dc8c7d7f60"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "76411822dcde4ab9a2f8471179cd82e4"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "907d98d509524297a4aef62a7e9dccae"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "a96de7088d6d4673beaf57e2ca140c34"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "575f14833f6940faa0fbe979975b8221"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "0c1a077e35bc4a1599e9169de28af5de"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "bec7fa31ceff47dcbf6eaae06dd7c452"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "337bffe0ee004a0da201590bc2743a81"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "235834addefa4c14962375e0e7c36280"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "nyiRagnaros_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "056360e7d4674071a1761749554bb692"
+    },
+    {
+      "ObjectName": "NPC_RagnarosLavaWave_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "06acc906cece4a57a71cfb1d6e3dd2f5"
+    },
+    {
+      "ObjectName": "RagnarosLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": null,
+      "Id": "0c6388fda5d048ea9dd76b7b0146ea7a"
+    },
+    {
+      "ObjectName": "RagnarosLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "6651744d05d84c95a1082c8dad3dd6b3"
+    },
+    {
+      "ObjectName": "nyiRagnaros_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "c9c61acb74fd46c3bf7da055ae3e33fb"
+    },
+    {
+      "ObjectName": "nyiRagnaros_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "5a0829dba481493a9678f98f8f91c395"
+    },
+    {
+      "ObjectName": "RagnarosLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "7cb309ebf25749e5854dc4b652b064cb"
+    },
+    {
+      "ObjectName": "RagnarosLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "838c7ecdbbf84eb2bbb35486c9d1508c"
+    },
+    {
+      "ObjectName": "RagnarosLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "8cd08ad3ccbd46c19a01c342ee9766cb"
+    },
+    {
+      "ObjectName": "RagnarosLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "9a5e81e9aaf14cf4b9ac079a1950286d"
+    },
+    {
+      "ObjectName": "RagnarosLeader_ArmyBoard.data",
+      "KeyFilter": "ArmyBoard/BoardName",
+      "Context": "The name of the army board",
+      "ContentCreatorComment": null,
+      "Id": "a01460e910ca45b98bf727079b312482"
+    },
+    {
+      "ObjectName": "RagnarosLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "b049052c330c489693a66569798ae437"
+    },
+    {
+      "ObjectName": "nyiRagnaros_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": "",
+      "Id": "bbe24926255b49499f71c9f5bb445492"
+    },
+    {
+      "ObjectName": "NPC_RagnarosLavaWave_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "cb72acf28cc0429c991acfc2f7593610"
+    },
+    {
+      "ObjectName": "RagnarosLeader_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "efb204fb902346f2b12e762166644965"
+    }
+  ],
+  "guid": "cc44ad30881187c4aa5320c1e120fe53",
+  "name": "nyiRagnaros_Mini_MiniStrings"
+}

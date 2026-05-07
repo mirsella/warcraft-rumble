@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.33",
+      "m_operations": [
+        "6bdd2785aef73eb41b23a357f89009d2",
+        "15de6e497544cac4cad8c9db1bb681c4"
+      ]
+    }
+  ],
+  "m_checks": [
+    "dbe1c1a3acd551b47b12ef520ef61386"
+  ],
+  "m_periodSeconds": "0.8",
+  "m_totalAbilityTime": "0.8",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_animParamName": "AbilityAmbush",
+  "m_priority": 2,
+  "guid": "96b5c5ec631b1e3498797c090746607f",
+  "name": "Worgen_AbilityAmbush_AspectAbility"
+}

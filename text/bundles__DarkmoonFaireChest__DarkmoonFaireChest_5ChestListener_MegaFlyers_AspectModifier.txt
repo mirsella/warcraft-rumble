@@ -1,0 +1,23 @@
+{
+  "$type": "Gryphon.Data.AspectModifier, Assembly-CSharp",
+  "m_modifierList": [
+    {
+      "m_additiveMultiplier": "0.25"
+    },
+    {
+      "m_additiveMultiplier": "0.25",
+      "m_modType": "DamageDealt"
+    },
+    {
+      "m_additiveMultiplier": "0.25",
+      "m_modType": "MovementSpeed"
+    },
+    {
+      "m_additiveMultiplier": "0.25",
+      "m_modType": "RotationSpeed"
+    }
+  ],
+  "m_maxStacks": 1,
+  "guid": "87d60e1c1c2b51d41b0f98efaf0ecffb",
+  "name": "DarkmoonFaireChest_5ChestListener_MegaFlyers_AspectModifier"
+}

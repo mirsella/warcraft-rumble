@@ -1,0 +1,17 @@
+{
+  "$type": "Gryphon.Data.AspectModifier, Assembly-CSharp",
+  "m_modifierList": [
+    {
+      "m_unifiedMultiplier": "0.333984",
+      "m_modType": "MovementSpeed"
+    },
+    {
+      "m_unifiedMultiplier": "0.333984",
+      "m_modType": "RotationSpeed"
+    }
+  ],
+  "m_flags": "KeepOnMorph",
+  "m_maxStacks": 1,
+  "guid": "2ab475b0e2bd6c049826b485e81f49ea",
+  "name": "Shared_BloodlustMovementSpeed_AspectModifier"
+}

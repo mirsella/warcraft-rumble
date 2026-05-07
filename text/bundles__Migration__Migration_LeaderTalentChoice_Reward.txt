@@ -1,0 +1,45 @@
+{
+  "$type": "Gryphon.Data.Reward, Assembly-CSharp",
+  "m_rewardName": "e2dc18770f324ab08064ac70697ffbee",
+  "m_sprite": "e1db555b6cba04b4fa3c4ce3279d1e82,Store_Tex_TalentIcon_Bar",
+  "m_itemChoiceDialogTitle": "29aafd3f4c364f5298a627e52a01baa7",
+  "m_itemChoiceDescriptionFormat": "098afb9dbef241dfbb1fc42991c76759",
+  "m_rewardEntryType": "Migration",
+  "m_grantType": "ItemChoice",
+  "m_numberOfSelections": 3,
+  "m_rewardItemChoices": [
+    {
+      "m_rewardItems": [
+        {
+          "m_progressionEvent": "830a8e6de85af02489051bf6cd9b7ac8",
+          "m_talent": {
+            "m_rewardTargetType": "HighestRarityLevelLeader"
+          }
+        }
+      ]
+    },
+    {
+      "m_rewardItems": [
+        {
+          "m_progressionEvent": "830a8e6de85af02489051bf6cd9b7ac8",
+          "m_talent": {
+            "m_rewardTargetType": "HighestRarityLevelLeader"
+          }
+        }
+      ]
+    },
+    {
+      "m_rewardItems": [
+        {
+          "m_progressionEvent": "830a8e6de85af02489051bf6cd9b7ac8",
+          "m_talent": {
+            "m_rewardTargetType": "HighestRarityLevelLeader"
+          }
+        }
+      ]
+    }
+  ],
+  "m_rewardTargetType": "HighestRarityLevelLeader",
+  "guid": "e071e471e2525994580fb85a0f7ae917",
+  "name": "Migration_LeaderTalentChoice_Reward"
+}

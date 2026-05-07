@@ -1,0 +1,216 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "52e10ccaa8dad634cb2a0a754416936b"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "d0ff94539c604dd79d5f2c9dd010dd5e"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "dcd98df68ae04e9b8805f04fe043ae54"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "187474723d424e3cbc34161326b7a1af"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "88865242a56a43e78be634cddde98c7d"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "067891836b1743cba7c129c1d37001e6"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "111fd14377e3441d9d39b0de7601aca6"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "7fa65991064540cfb36b6e7a9c9f5883"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "ddb063e8abba4508a2ba0b9e6516353b"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "43d5ae9ae36f46a983d64b1cbe78278f"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "8bce49eb013e4dd89a093f9e534d340a"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "cb22525fde42412a8df92397979a269f"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "934c31c4e7444b0790e98f6aedd4e69a"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "04c8eb75bdb84389bdcdb4ee2cc2f7c3"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_BossCaptureTower_02.wav",
+      "ObjectName": "WitchDoctor_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "0b4a203082ca4999830e669472273446"
+    },
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_BossWin_01.wav",
+      "ObjectName": "WitchDoctor_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "145c582cf9304553b6b44564d651ef35"
+    },
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_Marketing_02.wav",
+      "ObjectName": "WitchDoctor_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "1dd076033c0747b4bc501a0c7a733607"
+    },
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_Ready_02.wav",
+      "ObjectName": "WitchDoctor_ReadyReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "2959400758a04d77b69afc405043c8bc"
+    },
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_Ready_01.wav",
+      "ObjectName": "WitchDoctor_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "42e1875ae2234d699a3b3a9630fc041d"
+    },
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_PlayerWin_02.wav",
+      "ObjectName": "WitchDoctor_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "67dc364b720c48e08d0478b11be8c051"
+    },
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_Ready_02.wav",
+      "ObjectName": "WitchDoctor_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "6c4500e89ec0473f977f58c9fe4c61c6"
+    },
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_Intro_02.wav",
+      "ObjectName": "WitchDoctor_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "72388d7d476642af8dc70cb9e82b5bb9"
+    },
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_BossWin_02.wav",
+      "ObjectName": "WitchDoctor_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "a808fc3fda214724a40d53cd104b2870"
+    },
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_Ready_Enemy_02.wav",
+      "ObjectName": "WitchDoctor_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "bfe3cf4f25b6483d9a76a4bd682ea93d"
+    },
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_Emotes_02.wav",
+      "ObjectName": "WitchDoctor_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "ce0fee71ca1d4ea1b6b562af954c7105"
+    },
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_Ready_Enemy_01.wav",
+      "ObjectName": "WitchDoctor_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "d91486c054474d36af55f16b6b357c26"
+    },
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_PlayerWin_01.wav",
+      "ObjectName": "WitchDoctor_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "ebdfa5db40164ad594e5b1a793ad33be"
+    },
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_BossCaptureTower_01.wav",
+      "ObjectName": "WitchDoctor_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "edc2002f2d474d5b8a0c8bfad4ce5178"
+    },
+    {
+      "Speaker": "Witch Doctor",
+      "Gender": "Male",
+      "AudioFileName": "DX_Witch_Doctor_Intro_01.wav",
+      "ObjectName": "WitchDoctor_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "fbd1adbd86d04d5cad7941a4ab0be7e7"
+    }
+  ],
+  "guid": "4d5c7435451266e42b2c4d46edd3573b",
+  "name": "WitchDoctor_VOStrings"
+}

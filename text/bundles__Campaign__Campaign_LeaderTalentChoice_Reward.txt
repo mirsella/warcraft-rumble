@@ -1,0 +1,45 @@
+{
+  "$type": "Gryphon.Data.Reward, Assembly-CSharp",
+  "m_rewardName": "8ac32bc5fea34d678ec357944d06cc25",
+  "m_sprite": "e1db555b6cba04b4fa3c4ce3279d1e82,Store_Tex_TalentIcon_Bar",
+  "m_itemChoiceDialogTitle": "094b63b9d9f242c994923d1e8329b629",
+  "m_itemChoiceDescriptionFormat": "36c768054b9644278cc69ee24b7e8337",
+  "m_rewardEntryType": "Mission",
+  "m_grantType": "ItemChoice",
+  "m_numberOfSelections": 3,
+  "m_rewardItemChoices": [
+    {
+      "m_rewardItems": [
+        {
+          "m_progressionEvent": "830a8e6de85af02489051bf6cd9b7ac8",
+          "m_talent": {
+            "m_rewardTargetType": "HighestRarityLevelLeader"
+          }
+        }
+      ]
+    },
+    {
+      "m_rewardItems": [
+        {
+          "m_progressionEvent": "830a8e6de85af02489051bf6cd9b7ac8",
+          "m_talent": {
+            "m_rewardTargetType": "HighestRarityLevelLeader"
+          }
+        }
+      ]
+    },
+    {
+      "m_rewardItems": [
+        {
+          "m_progressionEvent": "830a8e6de85af02489051bf6cd9b7ac8",
+          "m_talent": {
+            "m_rewardTargetType": "HighestRarityLevelLeader"
+          }
+        }
+      ]
+    }
+  ],
+  "m_rewardTargetType": "HighestRarityLevelLeader",
+  "guid": "42f3569bc1f795f459e8e6b855763ff3",
+  "name": "Campaign_LeaderTalentChoice_Reward"
+}

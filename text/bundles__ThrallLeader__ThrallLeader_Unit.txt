@@ -1,0 +1,63 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspectSkin": "0b5aac8c078fe8c4883a28a3a06bd613",
+  "m_aspects": [
+    "d8eda811e724d3f4d96a60167a492708",
+    "c45f26f0cf001454990e671867f0bdce",
+    "134c8c2a811ec2a4faf290b4fff742bb",
+    "8924607b9caab884489d3ced73afaea7",
+    "3edcf681ef9354f41a2f39dc77b47f07",
+    "fbcc7d96aed1fae4b923c9ab1ed07239",
+    "842581a1c1e69f3418b4e2c05a6ad6de",
+    "8b8a9d8c808692f46b0eae75bd1835b8",
+    "b49f9e85176b66644b51738aebf3a0d0",
+    "768b3fccd73922548a895feb413564c4",
+    "1f1d286eb2ebd954da12c984ee8c289b",
+    "766818b4c7d8fb446903423b0cde014e",
+    "092561d4357d9c64ea39c0ab9fc2af64"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_L",
+      "m_position": "-1, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_R",
+      "m_position": "1, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "339f87ea3bde68f4b999c96e55e2f016",
+    "2724aa767a395d444b247568bf527380"
+  ],
+  "m_unitFlags": "Creature,Leader,SkinnableMini",
+  "m_talents": [
+    {
+      "m_talent": "6fba61094bd4a4f4789a32eac6d3d333",
+      "m_aspects": [
+        "abc180191262a9644aaee310f43bd7b9"
+      ]
+    },
+    {
+      "m_talent": "99509276640d3234f83eba7570a64889",
+      "m_aspects": [
+        "dac621dcedff3854e8323d07937eafdb"
+      ]
+    },
+    {
+      "m_talent": "0b9558ba699a16e498beb9fcadb217a7",
+      "m_aspects": [
+        "14ab1ad24d4f7d1489b0f3826d6ee9c6"
+      ]
+    }
+  ],
+  "guid": "1f25e3e074e07eb49931925fc669a576",
+  "name": "ThrallLeader_Unit"
+}

@@ -1,0 +1,68 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "1f59b269f55c8044ba016c8dea0088e4",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.3732801,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "0d49aa14ea760f14289f44d265dd2bbc"
+    }
+  ],
+  "m_gold": "3",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "c2c842c5c600b344ca4cf399c9c07abf",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5",
+        "60d398f33339a43c0ad0ee7a7d57db7d"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "6363a4379e20042fc930e58c68a2c54d",
+  "m_portraitImage": "78e12a00c11511b448d42e98534ed54d,Indicator_DarkspearTroll_Pose",
+  "m_defaultSkin": "3faa3c8c4ae6c0c41ab1d324cb0a283c",
+  "m_collectionNameRef": "e7bd00b0eae74c3a91c989d36e0df72b",
+  "m_wildcardNameRef": "f2fa7d6a38a34332a5fceb7ae7386df8",
+  "m_balanceType": "27abf625c024e44dab45d2de69c69614",
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "m_descriptionRef": "a10f67be79954dac9df0c3e7ac3c6a81",
+  "m_shortSummaryRef": "7289b8e194064b0092bf3a43d90e4261",
+  "m_rewardStringRef": "734a2e16c7ce4627a06cb378d2ce0580",
+  "m_stats": "9d325e643cbeef64c8afcd062ff26cd8",
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_DarkspearTroll",
+  "m_equipPermission": "fde5c1da68591453280554d1dcee3b0b",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchaseEvent": "bab36061717874bd1bc20ba863087464",
+  "m_deployMethod": "Back",
+  "m_availableTalents": [
+    "1f1ab816cf486f04393815a11a853894",
+    "9889cd63606fa7046905abb0a2e04013",
+    "999be8b70ba4db94bb95ea673fb776ec"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "999be8b70ba4db94bb95ea673fb776ec",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "6bec13104f77a0044a92730cea10aded"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_DarkspearTroll_Celebration",
+    "m_bankName": "DX_Unit_DarkspearTroll"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "e63c9fb8027924c40a4dc3ea251ae368",
+  "name": "DarkspearTroll_Mini"
+}

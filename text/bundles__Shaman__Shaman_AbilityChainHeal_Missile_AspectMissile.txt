@@ -1,0 +1,27 @@
+{
+  "$type": "Gryphon.Data.AspectMissile, Assembly-CSharp",
+  "m_impactProjectionData": {},
+  "m_range": "0.050049",
+  "m_speedMax": "60",
+  "m_bounce": {
+    "m_bounceCount": 2,
+    "m_onlyNewUnits": true,
+    "m_rings": [
+      {
+        "m_range": "5.5",
+        "m_height": "10",
+        "m_teamAlignment": "Ally",
+        "m_worldLayer": "Unit",
+        "m_targetValidChecks": [
+          "b1d43a2a664b4a04c88533adc46e49f2"
+        ]
+      }
+    ]
+  },
+  "m_retarget": {},
+  "m_impactOperations": [
+    "b7eb2e19c243cbc44a86e727a8da3da0"
+  ],
+  "guid": "327a3482a7f4b4e4696de2bee5517644",
+  "name": "Shaman_AbilityChainHeal_Missile_AspectMissile"
+}

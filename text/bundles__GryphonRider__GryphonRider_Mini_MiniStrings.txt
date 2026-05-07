@@ -1,0 +1,261 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "7b91eb5b3674cdd488b103e1c23d2a09"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "fe2f1a4c2ce94e68a4de7c1c2fe14b6b"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "914748a01f7e4677a9d8a63d26384ebd"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "5f5178187ede447686fcdda86a2ef7ae"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "08b85d98676b412c85a10a94fc20d4a6"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "3c005a52704f4991b0bbb11e2eef35b5"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "3eed620ae90d41edbae9e723ade5b093"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "aaca344181dc4ab8a382e97789b51b63"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "96f46e08661a44ddb01cf91d65b6dbaf"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "32436cd0ce2543dca6cdef19ffb1ec05"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "138cc999376a4f86859777d9c1e792b1"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "acbe6ad4db4145119fe4b444b7eae0c2"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "86cabeb51e4e4383b3e73fd2a3be224c"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "fc875436363a4da981b73631fefe63a7"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "GryphonRider_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "0ebb6c101dc945078f9293e36c5e2a05"
+    },
+    {
+      "ObjectName": "GryphonRider_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "ea410a860c61478b8ee858761bb5efbd"
+    },
+    {
+      "ObjectName": "GryphonRider_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "03beb11959bf4b0ca571a63372b87645"
+    },
+    {
+      "ObjectName": "Avatar_GryphonRiderGold_Reward.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "2a3ce7fd64cd4a099cb95847a44eb8cb"
+    },
+    {
+      "ObjectName": "GryphonRider_DefaultSkin.data",
+      "KeyFilter": "Skin/Description",
+      "Context": "The description of what this skin.",
+      "ContentCreatorComment": "",
+      "Id": "6c3faad6ca7644f096cf1aec4a2f8c86"
+    },
+    {
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "742d7b9d5a1341778690776b9646e08d"
+    },
+    {
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "69c560f1f3d949b4887e94ba80e88653"
+    },
+    {
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "b497e1063ff04aabb3de4a27cfd564bd"
+    },
+    {
+      "ObjectName": "GryphonRider_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "509fafea94d24c78b3945361f447fc33"
+    },
+    {
+      "ObjectName": "GryphonRider_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "3a6c4a99d2084b2e8d745b2f562c329d"
+    },
+    {
+      "ObjectName": "GryphonRider_OdynsFury_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "48611c01cf1b48d8a6f88a6407f6557a"
+    },
+    {
+      "ObjectName": "GryphonRider_BarrelRoll_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "598af70743ce4f469d8e800382bd3b83"
+    },
+    {
+      "ObjectName": "GryphonRider_SkyRidersGlory_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "34cb03a117f74464b9b18148f8fd15c0"
+    },
+    {
+      "ObjectName": "GryphonRiderGold_Avatar.data",
+      "KeyFilter": "Avatar/UnlockName",
+      "Context": "A short name that may be displayed to players to say which portrait this is.",
+      "ContentCreatorComment": "",
+      "Id": "84caaed9a83640a5b405c27175ff09b3"
+    },
+    {
+      "ObjectName": "GryphonRider_DefaultSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": null,
+      "Id": "8bee1cc7142e46ad99746900f2ce26d8"
+    },
+    {
+      "ObjectName": "GryphonRider_DefaultSkin.data",
+      "KeyFilter": "Skin/Description",
+      "Context": "The description of what this skin.",
+      "ContentCreatorComment": null,
+      "Id": "934c238e8f1f466da0e7d88e15e5cb8b"
+    },
+    {
+      "ObjectName": "GryphonRider_BarrelRoll_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "d9042a90bfdf4270b231ba918d361bce"
+    },
+    {
+      "ObjectName": "GryphonRider_OdynsFury_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "ac5a46b873c84ad499383918e9ac31aa"
+    },
+    {
+      "ObjectName": "GryphonRider_SkyRidersGlory_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "9366ace50818444c9318d2024c745569"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "6f0f0e0ded1e425791dd84e466758e85"
+    },
+    {
+      "ObjectName": "GryphonRider_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "b944d25bb393435b8113613954462054"
+    },
+    {
+      "ObjectName": "GryphonRaider_DefaultSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "",
+      "Id": "cc5ec020d6dc43ce95915899da234b69"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "e63448191d7e46f9b93760583677829c"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "e1a799ee06084cbeab7f435d742df25c"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "1c591c4387e64e5f856a6c5c1f0e566e"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "b2cfe5b5a18c42748a221d37bcd9df4f"
+    },
+    {
+      "ObjectName": "GryphonRider_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "d028103869544224b1f5d9fd786f6162"
+    },
+    {
+      "ObjectName": "GryphonRider_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "f19929719ae5413faa090ef5337902e2"
+    },
+    {
+      "ObjectName": "GryphonRiderGold_Avatar.data",
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "f7217fbc79e24653ad9e329f9b0447b5"
+    }
+  ],
+  "guid": "fd95ee13d668c58448da01b4afa03d5e",
+  "name": "GryphonRider_Mini_MiniStrings"
+}

@@ -1,0 +1,73 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "b9b1ed04de302ce439e8fa03034deeed",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.2826781,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "9cdf585257c20894092716abb327aec9"
+    }
+  ],
+  "m_gold": "4",
+  "m_spawns": [
+    {
+      "m_assetReference": "bc9233d2a6d1640e088c755f73f429ee",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "1b3604c4818d44915aa937baed7169fd",
+  "m_portraitImage": "063005c0eec052b4ab067f04250554fc,Indicator_Flamewaker_Pose",
+  "m_defaultSkin": "4b5292f49e496cc429f5e36c97fb858a",
+  "m_collectionNameRef": "e67eeaa6f64844d1bf832575dcf7f4ed",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "m_descriptionRef": "2cf735b72c7e4214b23f31c4ab095420",
+  "m_shortSummaryRef": "3510ef72fbde4f26901c146fc44e2507",
+  "m_rewardStringRef": "3706e6545976408ba24b4f9e3dae0c1e",
+  "m_stats": "c5edf0d7f7f2a406dba58283b2390e5c",
+  "m_traits": [
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "1bd3a420cad9c2848b8a1bf83572ce79"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_FlameWalker_MOS",
+  "m_equipPermission": "ae2e51a8281314f398a00d77baa7d984",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchasePermission": "d5f1caddb740649168a7d41aa468a896",
+  "m_purchaseEvent": "e29740bbc7ade4d76bdd615ed9034abf",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "730496e62852ffd43afb1cf2d48f4dd3",
+    "2e789cb6d536c96429497a8697635296",
+    "a3bf7bdde8df2fe41b0680e839f7107a"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "2e789cb6d536c96429497a8697635296",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "1bd3a420cad9c2848b8a1bf83572ce79",
+        "4d379d78eaf808d46b0363677c35c8bd"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_Flamewaker_Celebration",
+    "m_bankName": "DX_Unit_Flamewaker"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "4530dab8a336c4d03b952fd00f11779e",
+  "name": "Flamewaker_Mini"
+}

@@ -1,0 +1,82 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.6",
+      "m_operations": [
+        "c5bb5cbd0e959ff43b2a972c005a9a04"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "c5bb5cbd0e959ff43b2a972c005a9a04"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "c5bb5cbd0e959ff43b2a972c005a9a04"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "c5bb5cbd0e959ff43b2a972c005a9a04"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "c5bb5cbd0e959ff43b2a972c005a9a04"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "c5bb5cbd0e959ff43b2a972c005a9a04"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "c5bb5cbd0e959ff43b2a972c005a9a04"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "c5bb5cbd0e959ff43b2a972c005a9a04"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "c5bb5cbd0e959ff43b2a972c005a9a04"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "c5bb5cbd0e959ff43b2a972c005a9a04"
+      ]
+    }
+  ],
+  "m_arc": "60",
+  "m_checks": [
+    "73ed22f0abfe917428ee62bbc54f3cdf"
+  ],
+  "m_periodSeconds": "1.4",
+  "m_totalAbilityTime": "2.7",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "9",
+  "m_animParamName": "AbilityFireSplash",
+  "guid": "698256c079798db418abeb5ceb649a52",
+  "name": "Boss_RendDrake_AbilityRangedAttack_AspectAbility"
+}

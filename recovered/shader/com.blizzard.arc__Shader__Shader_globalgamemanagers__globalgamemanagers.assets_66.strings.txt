@@ -1,0 +1,131 @@
+LutBuilderLdr
+<noninit>
+unity_FogStart
+unity_FogEnd
+unity_FogDensity
+unity_FogColor
+RenderPipeline
+UniversalPipeline
+RenderType
+Opaque
+STEREO_INSTANCING_ON
+UNITY_SINGLE_PASS_STEREO
+STEREO_MULTIVIEW_ON
+STEREO_CUBEMAP_RENDER_ON
+Hidden/Universal Render Pipeline/LutBuilderLdr
+$Globals
+rMipBias,
+Lut_Params(
+ColorBalance
+oFilter(
+_ChannelMixerRed,
+_Green
+HueSatCoX
+Oamma$
+OGainH
+_Shadows$
+MidtonesL
+Highlight
+ShaHiLimitx
+WSplit
+surveMasD
+dHueVsH$
+#ifdef VERTEX
+#version 300 es
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+TUNITY
+ uniform
+#endif%
+SUPPORTSh
+LOCATION
+(x) layout(locat
+K= x)/
+wBINDING.
+pbinding-
+, std140)
+vec4 _B\
+out highp vec2 vs_TEXCOORD0;
+u_xlat0;
+int int_bitfieldInsert(
+bbase, !
+Soffse
+bits) {
+amask =
+R0) <<
+`returnW
+ase) & ~U
+void main()
+c.x =  K
+0, gl_VertexID, 1 &
+0x1F), 1)
+a0.xy =
+pgl_Posi~
+2.0, 2.0) +
+Hzw =q
+FRAGMENT]
+Qpreci
+mfloat;
+mediump %
+sampler2D 
+SV_Targets
+efloor(
+_ + (-?
+Fyz *P
+(0.390404999, 0.549941003
+00892631989),^
+r0708416D
+963172019Q
+135775004Q
+231081992E
+12802100
+93624502P
+2.85846996
+Q62879
+48910002$
+-0.210181R
+u1.15820u
+0324280991%
+418119989
+R11816
+1.06867003&
+479959995, 
+_log2(
+r3499783
+75523961, 
+G.zzzC
+13.6054821, 
+212672904!
+r7151522
+@0721\
+J27 =^
+dclamp(
+greaterThanEqual
+J : 0b
+I2.zyj
+]#20.6
+J31 =9
+* 6.0 + 9.W
+o75e-05
+texture(g!
+E1.0</
+Oy : n
+jfract(
+ b039062
+UnityDisplayOrientationPreTransform,
+PGlobals101475385|
+_ChannelMixerBlue
+_Green0
+olorBalanc
+OGainL
+vMipBias,
+HighlightsT
+ueSatCoD
+Lut_Paramt
+MidtonesP
+ShaHiLimits(
+ZSplit
+VCurve
+dHueVsHD
+^kgg$bm
+GLSL.std.450z
+vs_TEXCOORD*

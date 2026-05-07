@@ -1,0 +1,20 @@
+{
+  "$type": "Gryphon.Data.AspectMissile, Assembly-CSharp",
+  "m_useProjectionForImpact": true,
+  "m_impactProjectionData": {
+    "m_start": "Source",
+    "m_fallbackStart": "Source",
+    "m_additionalDistance": "3"
+  },
+  "m_ballisticHeight": "5",
+  "m_fixedTravelTime": true,
+  "m_fixedTravelTimeDuration": "0.6",
+  "m_bounce": {},
+  "m_retarget": {},
+  "m_impactOperations": [
+    "4df19059cddc1ff49a5b8f7db9e2d1bf"
+  ],
+  "m_destroyMissileOnDetach": false,
+  "guid": "db5a25b4f53ad6d4e801fa03e1fc7c32",
+  "name": "DoomhammerLeader_Charge_Knockback_AspectKnockbackMissile"
+}

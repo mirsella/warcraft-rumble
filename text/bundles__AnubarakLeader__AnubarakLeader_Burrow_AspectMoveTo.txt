@@ -1,0 +1,23 @@
+{
+  "$type": "Gryphon.Data.AspectMoveTo, Assembly-CSharp",
+  "m_range": "1.600098",
+  "m_inRangeOperations": [
+    "2404fed653ae6ae469a465d4fc5bb66d"
+  ],
+  "m_destinationProjectionData": {},
+  "m_retarget": {
+    "m_rings": [
+      {
+        "m_range": "5",
+        "m_locationExcluded": "Caster",
+        "m_teamAlignment": "Enemy",
+        "m_worldLayer": "Unit,Building"
+      }
+    ]
+  },
+  "m_interruptChecks": [
+    "f5ad7be8b2ab36d47ada47a6d6a7f3f7"
+  ],
+  "guid": "06b56b2ebe1d17246b3d4af8cb6bea39",
+  "name": "AnubarakLeader_Burrow_AspectMoveTo"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "Gryphon.Data.AspectModifier, Assembly-CSharp",
+  "m_modifierList": [
+    {
+      "m_additiveMultiplier": "1",
+      "m_modType": "DamageDealt"
+    },
+    {
+      "m_additiveMultiplier": "1",
+      "m_modType": "HealingDealt"
+    },
+    {
+      "m_additiveMultiplier": "1",
+      "m_modType": "MaxHealth"
+    }
+  ],
+  "guid": "218b2d85fdcdaf6489407a20b3b60430",
+  "name": "CoopBoss_ModifierSet_AspectModifier"
+}

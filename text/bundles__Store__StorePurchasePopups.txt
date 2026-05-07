@@ -1,0 +1,458 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "StorePurchasePopups",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "fa3b1996fd24c45a5b2236c6e1d0da24"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "e56859e531384f45b311a869cdf0bff2"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "d354f5a377054d81882cab80bf8c33e1"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "d63601506dd54d599b71f83072ea6778"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "c50af6c41e94402589c60c71d7a1ed4a"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "9d76534a00494968a48c4977d2896ca2"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "511d72bc37e342e792601417e529afb3"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "39a35c7273214a1eb14db441a1bcc7b7"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "1211a808ac7947a6ba9a96bf0ef435a9"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "5a7aaa0c8692413fa27c6b16e7083e6c"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "5cc7b14308664736aa6d017a83ace25f"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "8b0db211804c43638e67c6b677ce0c80"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "d8bad2a2b2694af9a629bdc41ff32025"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "f73117e8c9bf471f99df42ce70da3ac1"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster/DialogAnchor/DialogGroup/Container/TempBoostContainer/Global_Button_Var_Purchase_01/ButtonGroup/Mask/Button/PriceBox/Label_Price",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Free",
+      "Id": "01070f2d81eb4516ba360d8647d3ac9f"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster/DialogAnchor/DialogGroup/Scroll View/Viewport/Content/LifetimeBoostContainer_01/Global_Button_Var_Purchase_01/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "025880a9a5384e7fb30715a94c5696d3"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster/DialogAnchor/DialogGroup/Scroll View/Viewport/Content/TempBoostContainer_01/Global_Button_Var_Purchase_01/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "039f8e1695d045078e3b02f62e6bc11b"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster",
+      "KeyFilter": "ArcBoosterDetailComponent/m_boostRemainingStringRef",
+      "Context": "Boost Remaining String",
+      "ContentCreatorComment": "",
+      "Id": "08bd50f9b0ee441fa003c1589c1bdbb1"
+    },
+    {
+      "ObjectName": "ArcBoosterTrial_OrcyBank_InfoSectionItem",
+      "KeyFilter": "SeasonalEventsInfoSection/Header",
+      "Context": "Section header within the event info popup",
+      "ContentCreatorComment": "Arclight Bank Header",
+      "Id": "0b5dec319eae4fe09bcd7b3c274bd23e"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_FreeTrial_ConfirmationPopup/DialogAnchor/DialogGroup/BodyLabel_01",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Free Trial Description",
+      "Id": "0e65d04b18e0420dae3b4d171456eaee"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster",
+      "KeyFilter": "LimitedOfferDetailPopup/m_boostRemainingStringRef",
+      "Context": "Boost Remaining String",
+      "ContentCreatorComment": "boost remaining",
+      "Id": "0f5884c1c1b24da0bcca45fd5254ca62"
+    },
+    {
+      "ObjectName": "ArcBoosterTrial_OrcyBankInfoSection",
+      "KeyFilter": "UI/SectionTitle",
+      "Context": "Info Section Title",
+      "ContentCreatorComment": "Arclight Bank Title",
+      "Id": "11405a2efd3545a3a91c7649961dea99"
+    },
+    {
+      "ObjectName": "Canvas (Environment)/StoreGlueScreen/CompCurrencyCashOutHandler",
+      "KeyFilter": "CompCurrencyCashOutHandler/ErrorMessage",
+      "Context": "Message displayed if an error occurred during compensation currency cash out request",
+      "ContentCreatorComment": "",
+      "Id": "184121d215174ea3a6534c9b41f07328"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster",
+      "KeyFilter": "LimitedOfferDetailPopup/m_upgradeBoosterStringRef",
+      "Context": "Upgrade Booster!",
+      "ContentCreatorComment": "Upgrade Booster!",
+      "Id": "1907820a641f45cd89e36d905c8f0660"
+    },
+    {
+      "ObjectName": "StoreAlternatePurchase_PopupDataModel",
+      "KeyFilter": "UI/StorePurchasePopup",
+      "Context": "Purchase popup real money description",
+      "ContentCreatorComment": "",
+      "Id": "1c8de5c18e764196b1173c4c23162391"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup Var_MonthlyCard/DialogAnchor/DialogGroup/Scroll View/Viewport/Content/Text_Description",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Monthly Card descriptive legal text",
+      "Id": "1d33aa2a46974477ab63384c528c769a"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster/DialogAnchor_ArcBoosterOfferComponent",
+      "KeyFilter": "UI/ArcBoosterOffer",
+      "Context": "Booster Time remaining",
+      "ContentCreatorComment": "Days of Boosts Remaining!",
+      "Id": "258f6c26059649ac947ddece598a7d1e"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster/DialogAnchor/DialogGroup/Scroll View/Viewport/Content/LifetimeBoostContainer/SecondaryDescriptionContainer/Text_Description_01",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Arclight booster secondary description",
+      "Id": "2993f73b588e4151aa01d5c5c8f1c23d"
+    },
+    {
+      "ObjectName": "CompCurrencyCashOut_InfoPopupDataModel",
+      "KeyFilter": "UI/TutorialPopups",
+      "Context": "Info popup button",
+      "ContentCreatorComment": "",
+      "Id": "2c416d6ba8924a62bd84876b9e90dd05"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster/DialogAnchor_ArcBoosterOfferComponent/DialogGroup/Container/InnerFrameImage/TempBoostContainer/Disclaimer",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "No Credit Card Disclaimer",
+      "Id": "2eabdb7003c549fca8cdb990602f733a"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster",
+      "KeyFilter": "ArcBoosterDetailComponent/m_upgradeBoosterStringRef",
+      "Context": "Upgrade Booster Button",
+      "ContentCreatorComment": "",
+      "Id": "31f56daf342449388edaff27b4c5ff12"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup/DialogAnchor/DialogGroup/Footer/Global_Button_Var_Purchase/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Purchase Button",
+      "Id": "394c0dba58bd4038910b743db8006814"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster/DialogAnchor_ArcBoosterOfferComponent",
+      "KeyFilter": "ArcBoosterOfferComponent/m_upgradeBoosterStringRef",
+      "Context": "Upgrade Booster Button",
+      "ContentCreatorComment": "Upgrade Booster Button",
+      "Id": "43a6cdfea9df44c09cf5ca410ed77d9b"
+    },
+    {
+      "ObjectName": "ArcBooster_InstantRewards_InfoSection",
+      "KeyFilter": "UI/SectionTitle",
+      "Context": "Info Section Title",
+      "ContentCreatorComment": "Instant Rewards Title",
+      "Id": "446167aef0f9429a9a5e572354fe49e8"
+    },
+    {
+      "ObjectName": "StoreLocalizationData_",
+      "KeyFilter": "StoreLocalizationData/m_grantedRarityPoints",
+      "Context": "displays granted rarity points with the sprite",
+      "ContentCreatorComment": "displays granted rarity points with the sprite",
+      "Id": "47f8f0849b1446beba8ee48abc11b616"
+    },
+    {
+      "ObjectName": "ArcBooster_GenericInfoSection",
+      "KeyFilter": "UI/SectionTitle",
+      "Context": "Info Section Title",
+      "ContentCreatorComment": "Arc Booster Info Section Title",
+      "Id": "4a5d385a1d9b49b28555edcab7265944"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_FreeTrial_ConfirmationPopup/DialogAnchor/DialogGroup/Subtitle",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "3 Days of Boosts",
+      "Id": "4fdada50a1f144d0bc35048b1f0034f4"
+    },
+    {
+      "ObjectName": "StoreAlternatePurchase_PopupDataModel",
+      "KeyFilter": "UI/StorePurchasePopup",
+      "Context": "Purchase popup compensation currency description",
+      "ContentCreatorComment": "",
+      "Id": "64988150441e4a64abe5697c23984665"
+    },
+    {
+      "ObjectName": "StoreLocalizationData_",
+      "KeyFilter": "StoreLocalizationData/m_progressWithGrantedRarityPoints",
+      "Context": "progress with granted rarity points",
+      "ContentCreatorComment": "progress with granted rarity points",
+      "Id": "653fcc7e7bdd46a88140c7e014a3270a"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster",
+      "KeyFilter": "ArcBoosterComponent/m_remainingBoostsStringRef",
+      "Context": "booster expiration string",
+      "ContentCreatorComment": "booster expiration string",
+      "Id": "6f199df395d44cc0a8ab5545042beaba"
+    },
+    {
+      "ObjectName": "CompCurrencyCashOut_InfoPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "6fa06e46e69643bfa9bb6d3a76526d44"
+    },
+    {
+      "ObjectName": "ArcBoosterTrial_OrcyBank_InfoSection",
+      "KeyFilter": "UI/SectionTitle",
+      "Context": "Info Section Title",
+      "ContentCreatorComment": "Arclight Bank Section Title",
+      "Id": "730aede64e5a408c89f5541383e57c71"
+    },
+    {
+      "ObjectName": "ProfileFlair_InfoSectionItem",
+      "KeyFilter": "SeasonalEventsInfoSection/Header",
+      "Context": "Section header within the event info popup",
+      "ContentCreatorComment": "Profile Flair",
+      "Id": "7cfd737b012342d1be1d7cafd99320c6"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster",
+      "KeyFilter": "ArcBoosterDetailComponent/m_boostExpiredStringRef",
+      "Context": "Boost Expired String",
+      "ContentCreatorComment": "",
+      "Id": "7f6584eb646041dea985c1fefefd5829"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster/DialogAnchor/DialogGroup/Scroll View/Viewport/Content/LifetimeBoostFrameImage/Text_Description_01",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "81a210f0b801456dbdc14fa585b1254b"
+    },
+    {
+      "ObjectName": "ArcBoosterTrial_OrcyBank_InfoSectionItem",
+      "KeyFilter": "SeasonalEventsInfoSection/Body",
+      "Context": "Section body within the event info popup",
+      "ContentCreatorComment": "Arclight Bank Description",
+      "Id": "88bcd953ff964031a51eefd849b58e5a"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup/DialogAnchor/DialogGroup/BundleDetailTitle",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Bundle Details2",
+      "Id": "96810ccf5df44b41afc512e6ff6b356d"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster",
+      "KeyFilter": "ArcBoosterDetailComponent/m_buyBoosterStringRef",
+      "Context": "Buy Booster String",
+      "ContentCreatorComment": "",
+      "Id": "9ba2896634d34dc48df25834e1f08546"
+    },
+    {
+      "ObjectName": "ArcBooster_BoostedFeatures_InfoSection",
+      "KeyFilter": "UI/SectionTitle",
+      "Context": "Info Section Title",
+      "ContentCreatorComment": "Boosted Features Title",
+      "Id": "9d278233bcc845b7b0fe6b97928caa9c"
+    },
+    {
+      "ObjectName": "StoreAlternatePurchase_PopupDataModel",
+      "KeyFilter": "UI/StorePurchasePopup",
+      "Context": "Purchase popup title",
+      "ContentCreatorComment": "",
+      "Id": "a1a0d9cee6fe4927824bd22e4ac51a83"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster/DialogAnchor_ArcBoosterOfferComponent",
+      "KeyFilter": "UI/ArcBoosterOffer",
+      "Context": "Buy Booster Button",
+      "ContentCreatorComment": "Buy Booster",
+      "Id": "a206ce8985d04fadbfaf8594ec9e888e"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_FreeTrial_ConfirmationPopup/DialogAnchor/DialogGroup/Header/TitleLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Free Trial Title",
+      "Id": "a73fd07b9e744a07ae39dbbd261f8be3"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster/DialogAnchor_ArcBoosterOfferComponent",
+      "KeyFilter": "UI/ArcBoosterOffer",
+      "Context": "Booster Time Hours Min remaining",
+      "ContentCreatorComment": "Booster Time Hours min Remaining",
+      "Id": "a81cd97754ee470d8f396365798207d1"
+    },
+    {
+      "ObjectName": "CompCurrencyCashOut_InfoPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "a89cd60c6e8442abac941f110478d0b5"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster",
+      "KeyFilter": "LimitedOfferDetailPopup/m_boostExpiredStringRef",
+      "Context": "Booster Expiered!",
+      "ContentCreatorComment": "Booster Expiered!",
+      "Id": "ab0d6e046d4a44d8960c16d96d5e3a4f"
+    },
+    {
+      "ObjectName": "ProfileFlair_InfoSectionItem",
+      "KeyFilter": "SeasonalEventsInfoSection/Body",
+      "Context": "Section body within the event info popup",
+      "ContentCreatorComment": "Profile Flair Description",
+      "Id": "ac0bd770596a410a92b146fb534a74d1"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster/DialogAnchor/DialogGroup/Store_Fab_Bundle_Frame/Content/Store_Fab_Bundle_Frame/Content/InnerFrameImage/BundleVisualsParent/SecondaryDescription",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Frame Secondary Description",
+      "Id": "ace1098444be48a9bc14530f7805e022"
+    },
+    {
+      "ObjectName": "ArcBooster_BoosterEffects_InfoSection",
+      "KeyFilter": "UI/SectionTitle",
+      "Context": "Info Section Title",
+      "ContentCreatorComment": "Booster Effects Title",
+      "Id": "b76301b5398a447bb30a7de050f16288"
+    },
+    {
+      "ObjectName": "StoreAlternatePurchase_PopupDataModel",
+      "KeyFilter": "UI/StorePurchasePopup",
+      "Context": "Purchase popup body",
+      "ContentCreatorComment": "",
+      "Id": "b823682766244e25b6b1a134bdc47bc7"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster/DialogAnchor/DialogGroup/Container/LifetimeBoostContainer/UpperContainer/Global_Button_Var_Purchase_01/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Buy Booster",
+      "Id": "c0d6451517014c1d87cffd1b5dca762c"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_FreeTrial_ConfirmationPopup",
+      "KeyFilter": "UI/StoreOfferFreeTrialConfirmationPopup",
+      "Context": "Booster Duration Label",
+      "ContentCreatorComment": "Boost Duration Days",
+      "Id": "d04480d5f96d41a696362c0147567a20"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster",
+      "KeyFilter": "LimitedOfferDetailPopup/m_buyBoosterStringRef",
+      "Context": "Buy Booster!",
+      "ContentCreatorComment": "Buy Booster!",
+      "Id": "d68330f3c3ff45f2b1ff6cea94432d42"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_BundlePopup_ListItem_Base/ButtonGroup/NewMiniGroup/Frame/NewMiniLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "New Mini",
+      "Id": "d8898162cd48448c844368eb31b9dfd3"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster/DialogAnchor_ArcBoosterOfferComponent",
+      "KeyFilter": "UI/ArcBoosterOffer",
+      "Context": "Booster Expired Label",
+      "ContentCreatorComment": "Booster Expired",
+      "Id": "d9c39ca1d759425e8bef36b178de82a5"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup/DialogAnchor/DialogGroup/Footer/Global_Button_Var_Purchase/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Purchase Button",
+      "Id": "e1b543e68acb454cb0c5a820034fd59a"
+    },
+    {
+      "ObjectName": "CompCurrencyCashOut_InfoPopupDataModel",
+      "KeyFilter": "UI/TutorialPopups",
+      "Context": "Info popup title",
+      "ContentCreatorComment": "",
+      "Id": "e2fa94d82f9e49cabcdcf1085b986825"
+    },
+    {
+      "ObjectName": "StoreAlternatePurchase_PopupDataModel",
+      "KeyFilter": "UI/StorePurchasePopup",
+      "Context": "Purchase popup back button",
+      "ContentCreatorComment": "",
+      "Id": "e67ac5cbcd3041e2bb8fded6e3662704"
+    },
+    {
+      "ObjectName": "CompCurrencyCashOut_InfoPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "ec6cadceac314715b852ecb39a0da630"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_BundlePopup_ListItem_Base/ButtonGroup/TomeProbability",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Tome Probabilities",
+      "Id": "fbf3dfab196c473ea439d9cc50c75afe"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Store_Fab_Bundle_Popup_Var_ArcBooster/DialogAnchor/DialogGroup/Container/TempBoostContainer/RewardsClaimedContainer/RewardsClaimedTitle",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Rewards Claimed",
+      "Id": "fc33124ffb88407688c83673b7d796c7"
+    }
+  ],
+  "guid": "b6e86e6f7aa8744ce9471379b3b6400e",
+  "name": "StorePurchasePopups"
+}

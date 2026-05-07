@@ -1,0 +1,157 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "16631d2286ec7bd4e8e6a2a326edb468"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "6335945b9bb041ed9721a8c3eb1e0f1e"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "c570b396da4b45e7b4351fca38fbd356"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "65659908faef44a2978f5ed224c48bae"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "e6ce8ba2473a4701b1ae60e19c0f6e42"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "8e1f87142bdb42eab3f9b0feaeac4704"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "98430863e9334d37bfc40e95f8336c22"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "d5d1600fed4d49d49a14b65507e9fa80"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "3287fb604eed401da8033e739afa25a4"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "bf112da2e3d04030ae0e6a6dc00ea44a"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "7ab191f3f6d64c9d82afcb47260c2547"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "0d88c002e03043ddb3c530ef70aa4dc2"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "4956b4c3f7994126a09c9970045fa4d9"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "436b9e6f9e9c41ffb86833ed13235f43"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "DefiasBandits_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "532c054094164fc58cea1eec773c4744"
+    },
+    {
+      "ObjectName": "DefiasBandits_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c6631b8dde8742dabadc97f915ea1bde"
+    },
+    {
+      "ObjectName": "DefiasBandits_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "81dae6d7c541450f8ec54c1cec3e6ae9"
+    },
+    {
+      "ObjectName": "DefiasBandits_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "cf1dc1d5406d489882a086fa595b5eaf"
+    },
+    {
+      "ObjectName": "DefiasBandits_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "8ddad3ffa97d45b1a4136f28354e1917"
+    },
+    {
+      "ObjectName": "DefiasBandits_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "dc7e062d31754362a739c2d05f4111dd"
+    },
+    {
+      "ObjectName": "DefiasBandits_NightBlades_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "aac6b20ee4864152832be954566f1f65"
+    },
+    {
+      "ObjectName": "DefiasBandits_Vanish_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "e018ebc597cb43b2b60ded4e3af2c697"
+    },
+    {
+      "ObjectName": "DefiasBandits_DeadlyPoison_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "d4c6db8e01744edc9c6e0add896c14ac"
+    },
+    {
+      "ObjectName": "DefiasBandits_DeadlyPoison_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "62d38f6886f34c66babb8f8db388e657"
+    },
+    {
+      "ObjectName": "DefiasBandits_NightBlades_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "ab47de92c83046d0bfc4dc3d615d6381"
+    },
+    {
+      "ObjectName": "DefiasBandits_Vanish_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "7550a2bd482b4a388e91216dd580e31b"
+    },
+    {
+      "ObjectName": "DefiasBandits_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "fb7b44f456e4431cb8ef44b4a7a1d7cc"
+    }
+  ],
+  "guid": "5e7a47bfffd62fa47925d8000f6602c9",
+  "name": "DefiasBandits_Mini_MiniStrings"
+}

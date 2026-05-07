@@ -1,0 +1,33 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-10",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "15",
+  "m_onlyInterruptIfAnotherTargetInRange": true,
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.1",
+      "m_phasePeriodSeconds": "0.9",
+      "m_operations": [
+        "eef6493d11c4ca64fa4134e0c8cefe86"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_rotateTowardsTarget": false,
+  "m_checks": [
+    "bafc5a310e164d44f87b9d8fb68bd833",
+    "6cb13d2935c0cf44fbef52ca414208da"
+  ],
+  "m_periodSeconds": "2.5",
+  "m_totalAbilityTime": "2.7",
+  "m_losWorldMask": "Bounds",
+  "m_range": "15",
+  "m_animParamName": "AbilityMeleeSweepRight",
+  "m_globalCooldown": "1.6",
+  "m_priority": 1,
+  "guid": "8833d3298b12b154bb9da2ef4dd2524c",
+  "name": "Boss_Ragnaros_AbilityMeleeSweepRightSulfuras_AspectAbility"
+}

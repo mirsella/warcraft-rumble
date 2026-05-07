@@ -1,0 +1,41 @@
+{
+  "asset_file": "CAB-aebb6f0da5c1982beb00c5af4f736739",
+  "container_paths": [
+    "f1e6e85bea1efaa4db3cd6bcf40f3d13"
+  ],
+  "name": "StarPointTome_RaSequence_Popup_Exit",
+  "object_type": "MonoBehaviour",
+  "path_id": -2871336573141962685,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "StarPointTome_RaSequence_Popup_Exit",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 1705585135973706271
+    },
+    "m_sequencePairs": [
+      {
+        "m_baseReactiveAnimatorSequenceElement": {
+          "m_FileID": 0,
+          "m_PathID": 6888317526021410361
+        },
+        "m_delayInSeconds": {
+          "m_milliseconds": 0
+        }
+      },
+      {
+        "m_baseReactiveAnimatorSequenceElement": {
+          "m_FileID": 0,
+          "m_PathID": -6511614584769238885
+        },
+        "m_delayInSeconds": {
+          "m_milliseconds": 700
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$type": "Gryphon.Data.ProgressionRewardTableTimeScaled, Assembly-CSharp",
+  "m_startingValue": "8ba11056de2f93748b949e5ea9a75e7e",
+  "m_stages": [
+    {
+      "m_endDuration": {
+        "m_hours": 20
+      },
+      "m_baseValue": "2b1133595030946e4b17e097dd9330c3",
+      "m_multiplierDuration": {
+        "m_hours": 1
+      }
+    },
+    {
+      "m_endDuration": {
+        "m_hours": 72
+      },
+      "m_baseValue": "2b1133595030946e4b17e097dd9330c3",
+      "m_multiplier": "0.5",
+      "m_multiplierDuration": {
+        "m_hours": 1
+      }
+    },
+    {
+      "m_endDuration": {
+        "m_hours": 720
+      },
+      "m_baseValue": "2b1133595030946e4b17e097dd9330c3",
+      "m_multiplierDuration": {
+        "m_hours": 10
+      }
+    }
+  ],
+  "guid": "2bdfa09ecd63b4408a105e5de1b85ac9",
+  "name": "FreeGiftTimeScaledXpTable"
+}

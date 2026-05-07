@@ -1,0 +1,56 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspectSkin": "1552b8f4e7a249141ad091875fe8fb78",
+  "m_aspects": [
+    "52bdae946c30863419ca79a4d610a9e1",
+    "b8f800fd4438d9742afdfc7d61bdafab",
+    "42b3b466672df3442830b5cbec74e7f5",
+    "fd30b466f67d798438b1dcbf50cb3845",
+    "0d409573eb9f63544bbeb88498912a68",
+    "c19f49016fe4ef746a76ba8579ef0aa2",
+    "4ca1a427354bee34cb319ef653c1ff23",
+    "46679251ace4a10418b8b6b6b32a26c0",
+    "254719292e917f1439b210cb497ee614",
+    "b797e20538d8745c197cd0d8a781bf98",
+    "b3a956e9352bcfd408fd81cb17a9aae8",
+    "2ab475b0e2bd6c049826b485e81f49ea",
+    "3c07dc8ae0541d74c969d468adc506db"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "1f0e9be7e355b5d4ba80bd15a6b29681",
+    "339f87ea3bde68f4b999c96e55e2f016",
+    "6eb095f5ca4faca45870739507fbb05a"
+  ],
+  "m_unitFlags": "Creature,Leader,SkinnableMini",
+  "m_talents": [
+    {
+      "m_talent": "60398a91729f94c4aa95819400292291",
+      "m_aspects": [
+        "4034bfe96907bbd43b0ecfb64f99d203"
+      ],
+      "m_reactors": [
+        "3c1369240cf9ec140babda6ef075b5ff"
+      ]
+    },
+    {
+      "m_talent": "752a9c1c1c05d1d4cad80dd7a06339d8",
+      "m_aspects": [
+        "d4faefeb47704824291156e5726ed92d",
+        "f68b3371fbad4134e82ab17e4c8ac607",
+        "4facfc9abbe13bc4c9095fb4e974e78f"
+      ],
+      "m_reactors": [
+        "ecff705f6342da84ebadbe530fd5e64b"
+      ]
+    }
+  ],
+  "guid": "7000c7e0036827345817a64ade53c133",
+  "name": "GrommashLeader_Unit"
+}

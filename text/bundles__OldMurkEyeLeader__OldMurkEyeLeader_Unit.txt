@@ -1,0 +1,61 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "52bdae946c30863419ca79a4d610a9e1",
+    "a71b9af3e59bb2c4eb048659492cf0e4",
+    "ae29247de2fffa843acd2967f6b74609",
+    "5fbb7828884f79e43869c8755136680f",
+    "e1c8dd59938255a4dadff6ee0161be31",
+    "33ad6b037d2ce104fba56b8438ff097d",
+    "cacc578d81fa90d4c961053520bbc33c",
+    "56ee50f22188b8448af3952c29360ada",
+    "b0fdcda054cc2dc49a66abc6280b34cb",
+    "72754b8f04354e54ba04210b4c4cae08",
+    "cd0311b9911e09b4fbebcbee94eb4d31"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "0.571045, 1.690918, 0.822998",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "497d97300bcdf224983415d8816d3f15",
+    "c53cc70a9e053a243b5bf7d5f384cdbd",
+    "59b002b4a52b10f479e1b73e886f15cc"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "b012674c4e1654c499f790b4a710a50e"
+      ]
+    },
+    {
+      "m_talent": "8596fa52304cafa4baba8281e98c31d4",
+      "m_aspects": [
+        "b012674c4e1654c499f790b4a710a50e"
+      ]
+    },
+    {
+      "m_talent": "5d9b52af2637d414d9e4f893d0b6e8d3",
+      "m_aspects": [
+        "4bb86661a06b2d647bf3a33efb892cd6"
+      ]
+    },
+    {
+      "m_talent": "cacc1e187311ded47910835ff9af1719",
+      "m_aspects": [
+        "b012674c4e1654c499f790b4a710a50e"
+      ]
+    }
+  ],
+  "guid": "e8153267f0253014986033358f592076",
+  "name": "OldMurkEyeLeader_Unit"
+}

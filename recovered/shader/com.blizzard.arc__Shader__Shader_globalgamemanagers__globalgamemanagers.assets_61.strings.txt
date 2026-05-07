@@ -1,0 +1,81 @@
+<noninit>
+unity_FogStart
+unity_FogEnd
+unity_FogDensity
+unity_FogColor
+RenderPipeline
+UniversalPipeline
+RenderType
+Opaque
+STEREO_INSTANCING_ON
+UNITY_SINGLE_PASS_STEREO
+STEREO_MULTIVIEW_ON
+STEREO_CUBEMAP_RENDER_ON
+_ENABLE_ALPHA_OUTPUT
+Hidden/Universal Render Pipeline/Edge Adaptive Spatial Upsampling
+$GlobalsP
+_ScreenParams,
+FsrEasuConstants00
+BlitTexture
+#ifdef VERTEX
+#version 310 es
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+TUNITY
+ uniform
+#endif%
+SUPPORTSh
+LOCATION
+(x) layout(locat
+K= x)/
+wBINDING.
+pbinding-
+, std140)
+ScaleBias;
+0) out highp vec2 vs_TEXCOORD0;
+u_xlat0;
+oid main()
+.x =  uint(
+bitfieldInsert(0, gl_VertexID, 1 & '
+0x1F), 1)));O
+h) & 2u)
+a0.xy =
+pgl_Posi
+2.0, 2.0) +
+Hzw =q
+return;
+FRAGMENT
+Qpreci
+mfloat;
+ mediump sampler2D 
+SV_Target
+HwzzwK
+Tfloor
+D+ (-:
+Iww *Q
+O4.xx7
+xGather(
+X1.xzw
+max(abs(
+[clamp
+_45.yx
+packHalf2x16(
+x<3.05175781e-0
+>> (1u & u
+Y229478
+_30596z
+a-0.289
+Oyzww%
+[3.xxy
+1.5625, 
+[ww) *
+o4.wwwwL
+H57),"
+C0.yw7
+UnityDisplayOrientationPreTransform,
+Globals2295414622
+_FsrEasuConstants0
+ScreenParams
+BlitScaleBiasP
+sTexture
+GLSL.std.45
+vs_TEXCOORD*

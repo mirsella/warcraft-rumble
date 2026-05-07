@@ -1,0 +1,24 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "Schedule",
+  "m_fixedDuration": {},
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {},
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleTimeZone": "Local",
+  "m_scheduleType": "Recurring",
+  "m_scheduleOffsetAmount": {},
+  "m_scheduleOfferDuration": {
+    "m_days": 3
+  },
+  "m_scheduleWindowDuration": {},
+  "m_scheduleMinimumRemainingTime": {
+    "m_hours": 1
+  },
+  "m_recurringSchedule": "b4fc78a0a0750a44ab4258888b16f0fb",
+  "guid": "62fa657b7a592204da2aa45be5a0378e",
+  "name": "CoreEnhancement_StartTiming"
+}

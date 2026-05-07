@@ -1,0 +1,405 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Shared_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "e4daf883583b45c45a54341bd28ac04c"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "9224954034c744d1a60ea2eae9c718ab"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "fad66a1bbafd459098b4f7800c3347c6"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "21c22199fdb74e51a4f615861e0f5c0c"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "0c96dccdd7f14f5382839f49217e3889"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "f5fad5798c3948c687e7afcb034ba3ae"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "2d9d57e2d83f4888b620aa367465a1c7"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "09357595c762460691255035ebedc8b1"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "27d0f1b8747f47828a4652b58532bf7d"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "cb44709fb52f4aa281d2b3d54f17429d"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "d9846b00a7dd4b4195332f777761b2b8"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "703af9cb19654adc8cd38cccc87fc10c"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "e5c5415bb6da4424960b4a1bc893ab44"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "a955034d646146fa9b14f5ed6c2129ed"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "FamilySpells.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "07e69fa7c2f243e8810d4d567f97d58e"
+    },
+    {
+      "ObjectName": "FamilyClash.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "09b39e7ad04a434b931e39cdffadd143"
+    },
+    {
+      "ObjectName": "FamilyAllianceUndead.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "0f937c30421443ba833136e8ca471b1a"
+    },
+    {
+      "ObjectName": "FamilySpells.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "1b237a6eb05b4bdb805e2f2e25cb1dd8"
+    },
+    {
+      "ObjectName": "FamilyNeutral.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "20d34c0008334c9fa6159c6d1ebca02b"
+    },
+    {
+      "ObjectName": "FamilyCenarionAlliance.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "225983d747134e40827eba5fddd1b338"
+    },
+    {
+      "ObjectName": "FamilyNeutral.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "264f444d69d44237a41e5f1c82a41a0c"
+    },
+    {
+      "ObjectName": "FamilyHorde.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "42ec1edd03f647e6bfc2622d3258de31"
+    },
+    {
+      "ObjectName": "FamilyAlliance.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "464a87e4a7694f10ab43e0925fda70b2"
+    },
+    {
+      "ObjectName": "FamilyBlackrock.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "56b7b7b571554eb4bd0d5ddf6ed70798"
+    },
+    {
+      "ObjectName": "FamilyBeastBlackrock.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "6813030bdfcb40679d672f13efdf765a"
+    },
+    {
+      "ObjectName": "FamilyBeasts.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "832178fef58545be8d3a88b8c670ef1f"
+    },
+    {
+      "ObjectName": "FamilyAlliance.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "849708042e454d54b513813c8eb92bcd"
+    },
+    {
+      "ObjectName": "FamilyBlackrock.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "cf117f86e39440dfa42e8d7f38e2e365"
+    },
+    {
+      "ObjectName": "FamilyUndead.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "d1c19c0a181c474eb800ec8749922ac5"
+    },
+    {
+      "ObjectName": "FamilyHumanoids.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "f7a305b7fbbe4c9083ad46e7ee3c08a1"
+    },
+    {
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "875e3377cc1a4978a8a2028d6e2f374c"
+    },
+    {
+      "ObjectName": "FamilyHorde.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "8a779a36922f4e1ea021e8986e343365"
+    },
+    {
+      "ObjectName": "FamilyCenarion.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "8d7ab24e8398468bbbfb508e64b3bd9f"
+    },
+    {
+      "ObjectName": "FamilyUndeadHorde.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "9c14d73359d444d49bbe3840efbb0bda"
+    },
+    {
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "badcedfad0ee4fb38198bbd11378777f"
+    },
+    {
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "d3945a0ec19b4b5e9332e7487d3246a1"
+    },
+    {
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "1b4e0078a64b4d08bc9df98d708b9627"
+    },
+    {
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "a9f0e93d45104064b9d36bbcd1221f6d"
+    },
+    {
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "3cf263a91b9243f987ab0f1150e6ea4d"
+    },
+    {
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "d0a9f8f8b9ce4218adff1fc0e540ce33"
+    },
+    {
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "0bafea10ffb24a78887d48930118c4f1"
+    },
+    {
+      "ObjectName": "FamilyUndead.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "20c497640d0b45c3887a37ba4adf2248"
+    },
+    {
+      "ObjectName": "FamilyCenarionAlliance.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "2a846ff3c4ca4335b399605af992a679"
+    },
+    {
+      "ObjectName": "FamilyAllianceUndead.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "475c9ccb487b470ea091f3eea12932bf"
+    },
+    {
+      "ObjectName": "FamilyHordeBlackrock.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "477105ed72004070bb932ad9aa431970"
+    },
+    {
+      "ObjectName": "FamilyBeastUndead.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "743e5f319aed4fb3bd38b2bdd006c25c"
+    },
+    {
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "a9bc0852a1b640699df861c310cbdcb8"
+    },
+    {
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "b5a8a75b512841b3a3ccd135906dda19"
+    },
+    {
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "fed340f169b54cf18f8f65376795f3d6"
+    },
+    {
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "25a3e10821684e9da0876b2715b777a6"
+    },
+    {
+      "ObjectName": "FamilyClash.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "526552d3a627419b8c57d4dc4d318573"
+    },
+    {
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "66972b4eb2ef44c3a66c73b6da457aad"
+    },
+    {
+      "ObjectName": "FamilyBeastUndead.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "cb29c02cd3cc4849826482981f429a92"
+    },
+    {
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "e80b74b57c9548e7b909e03e1f114093"
+    },
+    {
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "15c2b5bd1bdf46029cd0710ee5cce26c"
+    },
+    {
+      "ObjectName": "FamilyHumanoids.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "47b0c64edb064794956d7435bd7ad15d"
+    },
+    {
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "a3f4f75d94cc4b4a8f85f641db1635e5"
+    },
+    {
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "86c22153e3c34489812fe2ca330017fd"
+    },
+    {
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "a20d04daa08e4b2783f033d600009b47"
+    },
+    {
+      "ObjectName": "SpeedStationary.data",
+      "KeyFilter": "UserFacingStringDataSource",
+      "Context": "Data",
+      "ContentCreatorComment": null,
+      "Id": "b15b1f9d4d294d0b994fea0a51861959"
+    },
+    {
+      "ObjectName": "FamilyBeasts.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "b28a093fa2a447ab9fba51b2b00a19e2"
+    },
+    {
+      "ObjectName": "FamilyCenarion.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "c69a8a9706154132a34e5b3e2646f3ee"
+    },
+    {
+      "ObjectName": "FamilyUndeadHorde.data",
+      "KeyFilter": "Family/IconText",
+      "Context": "Format string with Family icon.",
+      "ContentCreatorComment": null,
+      "Id": "cdf32e18dab944f184f3abe887b25ff1"
+    },
+    {
+      "ObjectName": "FamilyHordeBlackrock.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "dad3f0075c614677a1bdfd6e2e0b5eb6"
+    },
+    {
+      "ObjectName": "FamilyBeastBlackrock.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "f4432c7303c943a7af73c35d9c2c4521"
+    }
+  ],
+  "guid": "4c82c44cc6f3cc941a0f11cf1038ae82",
+  "name": "Shared_Strings"
+}

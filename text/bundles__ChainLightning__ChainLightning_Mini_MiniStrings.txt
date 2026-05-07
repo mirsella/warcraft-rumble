@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "af87217a74304624ab7146eaaed89a4b"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "20d4d93289854aa6a4279ff8b74cc07f"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "d0446199ee844b6f80dcbece7268dd90"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "918466b09e6d467aa510096e82f50434"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "d7b0ebccdcbf40b4a1f3027be85972b2"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "3def2c8a83154d1dbd00df8e0107e17e"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "c14a67bcee4a416fb38722a2c9ec373f"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "b7ba84de8126496689a88311615b5cf4"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "ae08bca7905d4846adaab52741ba4b5f"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "954cae8f0b2b4a1aa8eba548db1f26c3"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "1dc2bf36ef954b7db477e0a234acf77b"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "5eef17056c50473db0d5152c8b78647c"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "c960dc8d093a4c24b66619abc8725b42"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "2bf52f445cd04778826d847754dcb41d"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "ChainLightning_DefaultSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "",
+      "Id": "8a1c3f6a14334b64bc70b5046e35df49"
+    },
+    {
+      "ObjectName": "ChainLightning_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "92d917bf5e024ebab8d06bea6329d05a"
+    },
+    {
+      "ObjectName": "ChainLightning_DefaultSkin.data",
+      "KeyFilter": "Skin/Description",
+      "Context": "The description of what this skin.",
+      "ContentCreatorComment": "",
+      "Id": "9e8623e9e7f14cfc928d42d0ecbc8bac"
+    },
+    {
+      "ObjectName": "ChainLightning_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "c0584ba5142148c4b6facae54831769c"
+    },
+    {
+      "ObjectName": "ChainLightning_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "6f2d1b31bfdf426895e748557c83c3cb"
+    },
+    {
+      "ObjectName": "ChainLightning_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "ad2ed4dfc2564053bdb48ad1f6f0a8ca"
+    },
+    {
+      "ObjectName": "ChainLightning_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "c30b66379dba4ab48e8eb1ce09c5e7cf"
+    }
+  ],
+  "guid": "8e14b39d338f4354ba47e3c9c0a68d2b",
+  "name": "ChainLightning_Mini_MiniStrings"
+}

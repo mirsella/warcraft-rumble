@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MoirasWit_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "2933a9841af55d441b07f360e1117103"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "38c458b358914c7e8cfda86eea821fae"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "b5323467d3594d42802b03d0ac7854cb"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "d431ed44d9724f56a3075efbb2cf6728"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "44f24ab732e64f7eaf23720a5da714de"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "38e9278ca1094bdc85bc9520ce0bdbec"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "eddbb14d6e404c11a8fbc3bc14cf668a"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "61c29cf625ac4f1da4dcbb31d9301001"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "b26bc881c41b4878b2cd31c003753fdc"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "e11d66008b8741e28d190f4a4ad6b4f9"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "4904e606a45847f69aecd54be46cfa3e"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "4aaa7157d1c1445f992f6e50122f9d2d"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "119aa4ac79cf472b996dd6690e3f0af7"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "f7ea6c86362c40f7878c20c6511973ee"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "ThaurissanLeader_TalentMoirasWit.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": null,
+      "Id": "3d86e0e2d1f54004bbf2f3734c532a85"
+    },
+    {
+      "ObjectName": "ThaurissanLeader_TalentMoirasWit.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "ccf41f6c842049cba10c2f4c916c6bc3"
+    }
+  ],
+  "guid": "8298e1ef53a8d9d48bd113f2e7c738a7",
+  "name": "MoirasWit_Strings"
+}

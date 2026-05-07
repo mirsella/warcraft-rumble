@@ -1,0 +1,28 @@
+{
+  "$type": "Gryphon.Data.AspectChainMissile, Assembly-CSharp",
+  "m_bounceCount": 2,
+  "m_initialSearchRings": [
+    {
+      "m_range": "5",
+      "m_height": "20",
+      "m_teamAlignment": "Enemy",
+      "m_worldLayer": "Unit"
+    }
+  ],
+  "m_bounceSearchRings": [
+    {
+      "m_range": "5",
+      "m_height": "20",
+      "m_teamAlignment": "Enemy",
+      "m_worldLayer": "Unit"
+    }
+  ],
+  "m_maxSpeed": "60",
+  "m_pitchArc": "20",
+  "m_impactRange": "0.050049",
+  "m_impactOperations": [
+    "41eeabc64ac51434f91e19165c785bb6"
+  ],
+  "guid": "5d7e00223f546624887070f30774930f",
+  "name": "OldMurkEyeLeader_AbilityRanged_AspectMissileBounce"
+}

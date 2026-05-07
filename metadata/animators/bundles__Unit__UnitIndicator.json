@@ -1,0 +1,224 @@
+{
+  "asset_file": "CAB-d10c149721a59c2a215fb215d2180320",
+  "container_paths": [
+    "fa150741573642b45bdbdeeacf251b9f"
+  ],
+  "name": "UnitIndicator",
+  "object_type": "AnimatorController",
+  "path_id": 1229127187576475899,
+  "typetree": {
+    "m_AnimationClips": [
+      {
+        "m_FileID": 0,
+        "m_PathID": -6223203391223711513
+      }
+    ],
+    "m_Controller": {
+      "m_DefaultValues": {
+        "data": {
+          "m_BoolValues": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "m_FloatValues": [
+            0.0
+          ],
+          "m_IntValues": [],
+          "m_PositionValues": [],
+          "m_QuaternionValues": [],
+          "m_ScaleValues": []
+        }
+      },
+      "m_LayerArray": [
+        {
+          "data": {
+            "(int&)m_LayerBlendingMode": 0,
+            "m_Binding": 1846505479,
+            "m_BodyMask": {
+              "word0": "4294967295",
+              "word1": "4294967295",
+              "word2": "524287"
+            },
+            "m_DefaultWeight": 0.0,
+            "m_IKPass": false,
+            "m_SkeletonMask": {
+              "data": "{'m_Data': []}"
+            },
+            "m_StateMachineIndex": 0,
+            "m_StateMachineSynchronizedLayerIndex": 0,
+            "m_SyncedLayerAffectsTiming": false
+          }
+        }
+      ],
+      "m_StateMachineArray": [
+        {
+          "data": {
+            "m_AnyStateTransitionConstantArray": [
+              "{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 1, 'm_EventID': 1979450136, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 0, 'm_FullPathID': 1826717441, 'm_ID': 3186365611, 'm_UserID': 0, 'm_TransitionDuration': 0.0, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.75, 'm_HasExitTime': False, 'm_HasFixedDuration': False, 'm_InterruptionSource': 1, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}"
+            ],
+            "m_DefaultState": 0,
+            "m_SelectorStateConstantArray": [
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_Destination': 0, 'm_ConditionConstantArray': []}}], 'm_FullPathID': 1846505479, 'm_IsEntry': True}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_Destination': 30000, 'm_ConditionConstantArray': []}}], 'm_FullPathID': 1846505479, 'm_IsEntry': False}}"
+            ],
+            "m_StateConstantArray": [
+              "{'data': {'m_TransitionConstantArray': [], 'm_BlendTreeConstantIndexArray': [0], 'm_BlendTreeConstantArray': [{'data': {'m_NodeArray': [{'data': {'m_BlendType': 0, 'm_BlendEventID': 4294967295, 'm_BlendEventYID': 4294967295, 'm_ChildIndices': [], 'm_Blend1dData': {'data': {'m_ChildThresholdArray': []}}, 'm_Blend2dData': {'data': {'m_ChildPositionArray': [], 'm_ChildMagnitudeArray': [], 'm_ChildPairVectorArray': [], 'm_ChildPairAvgMagInvArray': [], 'm_ChildNeighborListArray': []}}, 'm_BlendDirectData': {'data': {'m_ChildBlendEventIDArray': [], 'm_NormalizedBlendValues': False}}, 'm_ClipID': 0, 'm_Duration': 1.0, 'm_CycleOffset': 0.0, 'm_Mirror': False}}]}}], 'm_NameID': 2697033226, 'm_PathID': 724317137, 'm_FullPathID': 724317137, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 0, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': False, 'm_Mirror': False}}"
+            ],
+            "m_SynchronizedLayerCount": 1
+          }
+        }
+      ],
+      "m_Values": {
+        "data": {
+          "m_ValueArray": [
+            {
+              "m_ID": "2296225287",
+              "m_Index": "0",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "364263346",
+              "m_Index": "1",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "1339879167",
+              "m_Index": "2",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "2557441536",
+              "m_Index": "3",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "4259907592",
+              "m_Index": "4",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "1713761883",
+              "m_Index": "5",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "2560683970",
+              "m_Index": "6",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "3455943259",
+              "m_Index": "7",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "2973810891",
+              "m_Index": "8",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "1979450136",
+              "m_Index": "9",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "4144964170",
+              "m_Index": "0",
+              "m_Type": "1"
+            }
+          ]
+        }
+      }
+    },
+    "m_ControllerSize": 1150,
+    "m_MultiThreadedStateMachine": true,
+    "m_Name": "UnitIndicator",
+    "m_StateMachineBehaviourVectorDescription": {
+      "m_StateMachineBehaviourIndices": [],
+      "m_StateMachineBehaviourRanges": []
+    },
+    "m_StateMachineBehaviours": [],
+    "m_TOS": [
+      [
+        1846505479,
+        "Flash"
+      ],
+      [
+        1979450136,
+        "Wounded"
+      ],
+      [
+        1339879167,
+        "IsMagical"
+      ],
+      [
+        2973810891,
+        "Captured"
+      ],
+      [
+        724317137,
+        "Flash.UnitIndicator_Flash"
+      ],
+      [
+        2296225287,
+        "ShouldShowLife"
+      ],
+      [
+        2105523844,
+        "GravityWeight"
+      ],
+      [
+        1713761883,
+        "IsBase"
+      ],
+      [
+        2697033226,
+        "UnitIndicator_Flash"
+      ],
+      [
+        4259907592,
+        "IsMiniBoss"
+      ],
+      [
+        4144964170,
+        "WoundTime"
+      ],
+      [
+        1826717441,
+        "Entry -> Flash.UnitIndicator_Flash"
+      ],
+      [
+        0,
+        ""
+      ],
+      [
+        2557441536,
+        "IsBoss"
+      ],
+      [
+        3455943259,
+        "IsLeader"
+      ],
+      [
+        3186365611,
+        "AnyState -> UnitIndicator_Flash"
+      ],
+      [
+        364263346,
+        "IsArmored"
+      ],
+      [
+        2560683970,
+        "IsTower"
+      ]
+    ]
+  }
+}

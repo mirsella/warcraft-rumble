@@ -1,0 +1,28 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "100",
+  "m_minimumAcquireRadius": "40",
+  "m_phases": [
+    {}
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_checks": [
+    "e2cb154cd13fde345967724ff7e6a1dc"
+  ],
+  "m_periodSeconds": "0.5",
+  "m_totalAbilityTime": "0.5",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "100",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_requiresCharges": true,
+  "m_priority": 6,
+  "guid": "4bbd101d400bd124cbd6b9ec5038f690",
+  "name": "Boss_Thrall_Shaman_ReturnFacing_AspectAbility"
+}

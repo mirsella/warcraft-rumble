@@ -1,0 +1,57 @@
+{
+  "asset_file": "CAB-c2843698d02ce0a1a1c1b860c66be83d",
+  "container_paths": [
+    "8cd78f4396d9dd249afc9136ea8708da"
+  ],
+  "name": "Transition",
+  "object_type": "MonoBehaviour",
+  "path_id": 3676339999881666015,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Transition",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 7276645126109982265
+    },
+    "m_conditions": [
+      {
+        "m_floatComparisonType": 0,
+        "m_floatValue": 0.0,
+        "m_intComparisonType": 0,
+        "m_intValue": 0,
+        "m_requiredBoolValue": 0,
+        "m_targetParameter": {
+          "m_FileID": 0,
+          "m_PathID": -2383475341197912904
+        }
+      }
+    ],
+    "m_destinationReactiveAnimatorControllerState": {
+      "m_FileID": 0,
+      "m_PathID": 8106323487277600135
+    },
+    "m_exitTimeInSeconds": {
+      "m_milliseconds": 0
+    },
+    "m_hasExitTime": 0,
+    "m_parentController": {
+      "m_FileID": 0,
+      "m_PathID": 2880474631919501233
+    },
+    "m_parentControllerState": {
+      "m_FileID": 0,
+      "m_PathID": -978896626793327435
+    },
+    "m_sequenceKey": "",
+    "m_transitionDurationInSeconds": {
+      "m_milliseconds": 50
+    },
+    "m_transitionType": 2,
+    "m_trigger": "",
+    "m_triggerHash": 0
+  }
+}

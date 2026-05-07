@@ -1,0 +1,46 @@
+{
+  "$type": "Gryphon.Data.OperationSpawn, Assembly-CSharp",
+  "m_locationSpawn": "Caster",
+  "m_useTeamDirection": true,
+  "m_useProjection": true,
+  "m_projectionData": {
+    "m_start": "Target",
+    "m_fallbackStart": "Target",
+    "m_fixedDistance": "3",
+    "m_angle": "360"
+  },
+  "m_spawns": [
+    {
+      "m_assetReference": "923e5fc0ef6ed564ebd3591e31b6a75e",
+      "m_modifications": [
+        "dc8ce18bb262b354dbf8c4bb9c22312f",
+        "a359cdf68daa2f942ae36ee039e12c9a",
+        "52e3667f6d125d5469b4b613bbf458b1"
+      ],
+      "m_offset": "0, 6"
+    },
+    {
+      "m_assetReference": "923e5fc0ef6ed564ebd3591e31b6a75e",
+      "m_modifications": [
+        "dc8ce18bb262b354dbf8c4bb9c22312f",
+        "a359cdf68daa2f942ae36ee039e12c9a",
+        "52e3667f6d125d5469b4b613bbf458b1"
+      ],
+      "m_offset": "0, 6"
+    },
+    {
+      "m_assetReference": "923e5fc0ef6ed564ebd3591e31b6a75e",
+      "m_modifications": [
+        "dc8ce18bb262b354dbf8c4bb9c22312f",
+        "a359cdf68daa2f942ae36ee039e12c9a",
+        "52e3667f6d125d5469b4b613bbf458b1"
+      ],
+      "m_offset": "0, 6"
+    }
+  ],
+  "m_checks": [
+    "2ab3cceddc8153b4cb2c31e79fe23fa5"
+  ],
+  "guid": "d2bd1695b40f85e47aee6cfa5f5b568a",
+  "name": "Boss_Arthas_SkeletonArmy_OpPoiSpawn"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.5",
+      "m_operations": [
+        "749c3b4e5dfcbd641a00ed0b9f6d7b7c"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Hand_L",
+    "Ref_Hand_R"
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.2",
+  "m_totalAbilityTime": "2.0",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.800049",
+  "m_animParamName": "AbilityMelee",
+  "m_attachmentSelector": "Alternate",
+  "guid": "103b0abd243c74b4da1bb785a27e534d",
+  "name": "DoomhammerLeader_Revealed_Melee_AOE_AspectAbility"
+}

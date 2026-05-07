@@ -1,0 +1,24 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "Schedule",
+  "m_fixedDuration": {},
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {},
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleOffsetAmount": {
+    "m_days": 12
+  },
+  "m_scheduleOfferDuration": {
+    "m_days": 7
+  },
+  "m_scheduleWindowDuration": {},
+  "m_scheduleMinimumRemainingTime": {
+    "m_hours": 1
+  },
+  "m_fixedSchedule": "c522397b3dad16944824d2c4efaf94f3",
+  "guid": "7d7395115ca8a524aa3369c91c37c63e",
+  "name": "Holiday_Thanksgiving2024_BD_InGameTiming"
+}

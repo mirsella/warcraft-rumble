@@ -1,0 +1,762 @@
+{
+  "asset_file": "CAB-1b402eec31eac337e054209015f133ec",
+  "container_paths": [
+    "972f7d07fba0f48d6a05d09323ce7c6c"
+  ],
+  "name": "UISettings",
+  "object_type": "MonoBehaviour",
+  "path_id": 1809598304100734173,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "UISettings",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -1599388715272424700
+    },
+    "m_arclightSurgeTitleFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "46a23e8160e8452db7659cd8034d09cf",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_armyDialogTitle": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "7830f3c62b434260babaceaf14f109bd",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_averageArmyCost": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "2c60c6a0706c43aa81536fa5dac1dd74",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_averageArmyLevel": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "fbf1349053e747729c5069ec171525fb",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_betaCompCurrencyFormat": "{0}<sprite name=\"Beta\">",
+    "m_bossLevelFormat": "{0}",
+    "m_claimed": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "4a47e4ec272649abbb5976d9186e6cfd",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_collectionLevel": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "c558c22f3472497bbda257d85d40c02f",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_creditCostFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "a62b868a3ef043a6b226957bc2580b99",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_expFormat": "+{0}<sprite name=\"XP\">",
+    "m_grantedRarityPoints": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "0e992a03b9e249e383681fcd0d8dcd4f",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_heroicZoneRewardProgressFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "029360cdddda47d7a2d614bab24d8b37",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_honorAmountFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "031a3ef43c9442728c55a52ccf23137c",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_honorFormat": "{0}/{1}<sprite name=\"Honor\">",
+    "m_honorFormatSingle": "{0}<sprite name=\"Honor\">",
+    "m_honorFormatSingleReference": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "de270c2432004b6a821d97a82934e78a",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_honorGainFormatStringReference": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "96d2f166fbdf4c5aa8935b2973688f31",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_honorRangeFinalRankFormat": "{0}<sprite=\"Iconography_Icon_VictoryPoint\" name=\"VictoryPoint\">",
+    "m_honorRangeFormat": "{0}-{1}<sprite=\"Iconography_Icon_VictoryPoint\" name=\"VictoryPoint\">",
+    "m_levelFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "454b48bbcef8420d841ad49db3602740",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_levelTruncation": "0.0",
+    "m_lockedLevel": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "bc51627dc0bb41bc964436b46a7b1a66",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_lvMiniName": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "e459f555026c4637a4080589cbbdf73f",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_lvMiniNameRarityGrantAmount": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "b18f1a2ff3d443bbb504559637c28a47",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_lvRarityMiniName": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "761a090fc0bd478d86f23436251fd301",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_lvRarityMiniNameGrantAmount": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "df847a7c96ba48fbba68f2e5cd7d1160",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_maxPointsFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "8746ae798f044b92aba5dfbdc5acae05",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_maxPointsWithIconAndBoostArcEnergyFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "6cc8395d44fe4412874efc0c4ff9e593",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_maxPointsWithIconFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "c0878e951cb34334855c3032f5236a59",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_memberHonorFormat": "{0} <sprite name=\"Honor\">",
+    "m_memberLevelFormat": "{0} <sprite name=\"PlayerLevel\">",
+    "m_memberSkullFormat": "{0} <sprite name=\"Skull\">",
+    "m_miniAtMaxLevel": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "5acb791f8a744a238be5fde560164e26",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_miniNameAndOverflowGrantAmount": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "3f11e631b8f944939406f2d18d7fbf36",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_miniNameAndXpAndOverflowGrantAmount": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "33a47a46fcf44163939a6388f941f405",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_miniNameAndXpAndRarityGrantAmount": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "5d676cb2a89a4be498cb9d2be1a46c88",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_miniNameAndXpGrantAmount": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "5a3014c6dfe947ac8981e4e23306e90f",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_miniNameRarityAndCurrencyOverflowFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "ace2a433534b407e9ba3223ffd2cad6b",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_miniNameRarityGrantAmount": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "970b10e7e84748319ba5d65e21b9edc6",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_missionListCurrencyRewardFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "46f42371be014f8faefe9771b09c1f76",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_missionListEnergyFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "59197172804a48fca1b6d3a53b6f470b",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_missionListLevelRewardFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "810ab250a63141d58a7f2513a95cee08",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_missionListRequirementFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "2ce86eaf4b9248cd88048c759357b9aa",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_missionListTomeFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "d28ae5ea4b5a4ccdbf36de94237d930b",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_participationFormatSingle": "{0}<sprite=\"Iconography_Icon_VictoryPoint\" name=\"VictoryPoint\">",
+    "m_participationPoints": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "5170cc87b832423986f841a5c07ee5d5",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_participationPointsSingle": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "b3c16ef143d641c68c5dde9f424f8805",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_pendingRewardPlayerLevel": "+{0}<sprite name=\"PlayerLevel\">",
+    "m_pendingRewardSkullFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "a19bd487dc834903a5a33ac10e296699",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_pendingRewardSkullString": "+1<sprite name=\"Skull\">",
+    "m_pendingRewardStarPoints": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "15239a47ec6d49c5a216200dc085d1b4",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_plainFormatString": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "308a39161ef74b70acedb118cb997947",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_playerLevelCoinsFormat": "+{0}<sprite name=\"Gem\">",
+    "m_playerSeasonRanking": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "6b4aab0affaf4cd6b451c7c0e46869c5",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_presenceDaysAgo": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "0b48cd466fc6406fa38580809a302311",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_presenceHoursAgo": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "0b8d9dd46c2e4ce590cb05fd958348fb",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_presenceJustNow": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "4d87339e526745048d7f55c3764782c2",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_presenceMaxDaysAgo": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "dd1f2267079f4de3862ff04da1202cbf",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_presenceMaxDaysShown": 42,
+    "m_presenceMinutesAgo": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "42defa844b9a4abfbaf405e710356355",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_productCostDisplayWrapper": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "3b171b9d327546c7a40e4b11e4fd7c83",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_progressFormatString": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "96961b70212d40048fc775d4cb81b1bc",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_questCurrencyReward": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "c31d26f1ed1e4776bed9a4f2c3a6ccf7",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_rarityAndTheWordMini": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "19e72f658481470495366d91901f44e4",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_rarityMiniName": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "435175ef9e3a4d49b01cd27ab3abb47d",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_rarityOverflowCurrencyFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "255af4a5165846169c5e4f5e47dfbf7d",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_rarityPointsTextFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "30473bb5cad844a4a2a8492c23bc48b5",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_rewardAmountFormatString": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "277d645707c04b34b9f56585fe9e9b77",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_rewardMultipleFormatString": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "ecd84319910642b7aa4b1aee26d16e84",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_rewardXpFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "49fc19f566af4433ad174779cbd7ddc8",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_seasonalEventTitleFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "cbfe767f59b344ba9f75b9cf7e9122ee",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_skullAmountFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "8178838ab4b04eb59ef475ec576dd19e",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_skullsEarnedFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "9ab17fa8ee744edaba999053c16ac757",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_storeCurrency": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "32380aee0b064647a2097d5e01447d7e",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_storeCurrencyFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "0e822d9e2fb049ad82a1c255092436a6",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_storeCurrencyFormatString": "{0}<sprite name=\"Gem\">",
+    "m_talentUnlockedFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "dcf8fb51f40f4d84a040d9d74718a2e5",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_textLimitFormat": "{0}/{1}",
+    "m_timeDaysAgo": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "9a28e01cc1834f7e90711b6fee69e950",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_timeHoursAgo": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "15fc32b858b447b28b7b8262deea4426",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_timeJustNow": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "a8f281694a344ff8bca2530cffcfe115",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_timeMinutesAgo": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "c62d77e34c494a0cb5d4519f232b9c59",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_timeRemainingFormat": "Time Remaining: {0}",
+    "m_tomeCount": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "ed4f63e3d12b4080bcd970507c2b53c9",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_tomeNameAndCount": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "d5876e83a6a445179acb737434ac8bce",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_totalValorFormat": "{0}<sprite name=\"Valor\" tint=\"1\">",
+    "m_unopenedTomeItemDescription": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "a339b284effe403aaf95476717ec7936",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_unopenedTomesItemDescription": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "c75eb112dfa647b998050cc74f4ca535",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_upgradeRarityPointsTextFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "901e159b4bd642fc9af28686bd0ba956",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_variableCostText": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "832f13d430064acfb83df9de5f8acc02",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_walletCurrencyDisplayFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "823d75d0932e436eab99f72e2c926f9c",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_win": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "a0aae2d4461148d3a16ffbda92a34ad5",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_wins": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "8151d65a2ed94e038c03ad915e06d713",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_xpAndXpOverflowBoostFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "34b55d2b06e94647b4c98c732396f3a7",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_xpBoostAmountFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "aa56545e1e6248c88a460de8f3376e97",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_xpFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "4988553812c64389b87b4a59d76412e3",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_xpGemCount": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "a0562f6b804e420097d2909c2f54d179",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_xpGemNameAndCount": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "6495be2a69ca4617bbe9b44f2ce6afd5",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_xpMaxFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "1a07cdefce4f4a7e8c275a5580d64c81",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_xpOverflowBoostFormat": {
+      "assetReference": {
+        "m_FileID": 4,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "6c18f60dc0f049bd9ca5b1ad9215a785",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_zeroSkullsDoubleDash": "--"
+  }
+}

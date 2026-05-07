@@ -1,0 +1,27 @@
+{
+  "$type": "Gryphon.Data.ServerRewardFunctionParameters, Assembly-CSharp",
+  "m_function": "615b1b1247b78f04bb580b056fd54a21",
+  "m_parameters": [
+    {
+      "m_key": "RewardCount",
+      "m_type": "Int",
+      "m_intValue": 2
+    },
+    {
+      "m_key": "MiniType",
+      "m_stringValue": "Leaders"
+    },
+    {
+      "m_key": "BaseStarPointCount",
+      "m_type": "Int",
+      "m_intValue": 1
+    },
+    {
+      "m_key": "AllowNewMinis",
+      "m_type": "Bool",
+      "m_boolValue": true
+    }
+  ],
+  "guid": "be08469e719ee2340a85ac797e1b3b66",
+  "name": "StarPointTome_ServerGenerationParameters"
+}

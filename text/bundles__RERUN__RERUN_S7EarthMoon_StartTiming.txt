@@ -1,0 +1,26 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "Schedule",
+  "m_fixedDuration": {},
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {},
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleTimeZone": "Local",
+  "m_scheduleType": "Recurring",
+  "m_scheduleOffsetAmount": {
+    "m_days": 7
+  },
+  "m_scheduleOfferDuration": {
+    "m_days": 7
+  },
+  "m_scheduleWindowDuration": {},
+  "m_scheduleMinimumRemainingTime": {
+    "m_hours": 1
+  },
+  "m_recurringSchedule": "09493bf1ecf701048985eb58aa3dcee5",
+  "guid": "3cb6f8d9c464a33489e74d6b57fe127b",
+  "name": "RERUN_S7EarthMoon_StartTiming"
+}

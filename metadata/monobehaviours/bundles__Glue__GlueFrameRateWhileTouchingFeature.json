@@ -1,0 +1,33 @@
+{
+  "asset_file": "CAB-c77e092bceaa3250d31efe56c70e575a",
+  "container_paths": [
+    "dab3b45feb137470683a0eb399598b22"
+  ],
+  "name": "GlueFrameRateWhileTouchingFeature",
+  "object_type": "MonoBehaviour",
+  "path_id": 2210174495535334302,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "GlueFrameRateWhileTouchingFeature",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -2665504454724378161
+    },
+    "m_data": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_description": "Adjusts the framerate when the screen is being touched and other specific interactions such as a scroll view animating.",
+    "m_featureAvailable": 1,
+    "m_tierValues": [
+      30,
+      30,
+      30,
+      60
+    ]
+  }
+}

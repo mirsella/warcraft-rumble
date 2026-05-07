@@ -1,0 +1,17 @@
+{
+  "$type": "Gryphon.Data.AspectModifier, Assembly-CSharp",
+  "m_modifierList": [
+    {
+      "m_unifiedMultiplier": "1.5",
+      "m_modType": "MovementSpeed"
+    },
+    {
+      "m_unifiedMultiplier": "1.5",
+      "m_modType": "RotationSpeed"
+    }
+  ],
+  "m_flags": "RemoveOnDeath",
+  "m_maxStacks": 1,
+  "guid": "3814be003d7a76241bd2d9264fe2b0e3",
+  "name": "CairneLeader_TalentPlainsrunning_AspectModifier_SpeedIncrease"
+}

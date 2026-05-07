@@ -1,0 +1,135 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "97090527d8a747b44a7632282c98e53c"
+  ],
+  "name": "Skulls_FTUE_1_GenericPopupDataModel",
+  "object_type": "MonoBehaviour",
+  "path_id": 5320010331068819813,
+  "typetree": {
+    "<BypassQueue>k__BackingField": 1,
+    "<PermanentUIElement>k__BackingField": 0,
+    "<PopupParentLocation>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 3220085697206229132
+    },
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 21,
+      "m_PathID": -6988736541686638132
+    },
+    "LibraryOverride": "",
+    "OnHideEvent": {
+      "m_eventName": "OnHideEvent",
+      "m_id": "35c647be-5846-4f45-9a41-a05c83f55acd",
+      "m_requiredEvent": 1
+    },
+    "OnRequestShowEvent": {
+      "m_eventName": "OnRequestShowEvent",
+      "m_id": "4e9c68cc-eb9e-4470-b101-9038312ee4d9",
+      "m_requiredEvent": 1
+    },
+    "OnShowEvent": {
+      "m_eventName": "OnShowEvent",
+      "m_id": "e3038b3e-ed08-44e0-9d38-d07e98e6e1a6",
+      "m_requiredEvent": 1
+    },
+    "Preload": 0,
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Skulls_FTUE_1_GenericPopupDataModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -8836714259958833312
+    },
+    "m_allowEarlyClose": 0,
+    "m_blockForceClose": 1,
+    "m_completeOnce": 0,
+    "m_deprecatedPopupPrefab": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_disableDismissPopupOnTap": 1,
+    "m_disableFullScreenInputBlocker": 1,
+    "m_disableGlueScreenSelectorToggleFunctionality": 0,
+    "m_enforceUIStateModel": {
+      "m_FileID": 0,
+      "m_PathID": 4010754051379993257
+    },
+    "m_eventRegistry": {
+      "m_events": [],
+      "m_popupContext": {
+        "m_FileID": 0,
+        "m_PathID": 5320010331068819813
+      }
+    },
+    "m_hideOverlaySocialBarVisibility": 0,
+    "m_isFullscreen": 0,
+    "m_isModal": 0,
+    "m_lockOverlaidSocialBar": 0,
+    "m_optOutOfRealtimeBlur": 1,
+    "m_optionalModules": [
+      {
+        "rid": 2945708900419895296
+      }
+    ],
+    "m_overlayGlueScreenSelector": 0,
+    "m_overlaySocialBar": 0,
+    "m_popupPrefabReference": "0a1741c840ba54ffea91c2251d08c161",
+    "m_requiredConditionsToClose": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 50,
+            "m_PathID": 9117277409987162997
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ],
+      "m_shouldCloseImmediatelyOnAllConditionsMet": 0
+    },
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": []
+    },
+    "m_textRefs": [],
+    "m_usesStaticLocalizedText": 1,
+    "m_usesTextInjection": 0,
+    "references": {
+      "RefIds": [
+        {
+          "data": {
+            "m_assetType": 10,
+            "m_clientInteractionSection": 1,
+            "m_event": {
+              "m_backingFieldGuid": "'97090527d8a747b44a7632282c98e53c'",
+              "m_backingFieldHardRef": "{'m_FileID': 0, 'm_PathID': 5320010331068819813}",
+              "m_eventType": "0",
+              "m_onActionUnityEvent": "{'m_PersistentCalls': {'m_Calls': []}}",
+              "m_onPostActionUnityEvent": "{'m_PersistentCalls': {'m_Calls': []}}",
+              "m_onPreActionUnityEvent": "{'m_PersistentCalls': {'m_Calls': []}}",
+              "m_popupFeature": "{'m_FileID': 0, 'm_PathID': 0}",
+              "m_serializedEvent": "{'m_eventName': 'OnShowEvent', 'm_id': 'e3038b3e-ed08-44e0-9d38-d07e98e6e1a6', 'm_requiredEvent': 0}"
+            },
+            "m_userInteractionRef": {
+              "assetReference": "{'m_FileID': 0, 'm_PathID': 6867122456562825588}",
+              "m_assetGuid": "'48e27bc149d3448b5ab6ca668bbf93a6'",
+              "m_dataType": "1",
+              "m_serializedVersion": "1"
+            }
+          },
+          "rid": 2945708900419895296,
+          "type": {
+            "asm": "Assembly-CSharp",
+            "class": "UserInteractionTelemetryModule",
+            "ns": "Gryphon.Client.UI"
+          }
+        }
+      ],
+      "version": 2
+    }
+  }
+}

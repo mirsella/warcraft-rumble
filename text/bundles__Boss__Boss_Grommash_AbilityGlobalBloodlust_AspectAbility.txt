@@ -1,0 +1,35 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-10",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.5",
+      "m_operations": [
+        "f19d1aba3dd2f164d9cdcbe3db670515"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_rotateTowardsTarget": false,
+  "m_checks": [
+    "bfec418d185f6524ba88ae9b2918b903"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.5",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "9",
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityAxeThrow",
+  "m_globalCooldown": "0.5",
+  "m_favorNewAbilities": true,
+  "m_useAttackSpeedModifier": false,
+  "guid": "ea06e580ef064ce4ea7dba4ea05b590b",
+  "name": "Boss_Grommash_AbilityGlobalBloodlust_AspectAbility"
+}

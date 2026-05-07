@@ -1,0 +1,91 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "b1ed78b9b5c579f4d898af460d9c1471",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.3882064,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "568270faecaa9b74ea86dc47df1a6ccd"
+    }
+  ],
+  "m_gold": "5",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "daae3c2f691754c859c6cf9ab648d468",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_offset": "1.25, 0"
+    },
+    {
+      "m_assetReference": "daae3c2f691754c859c6cf9ab648d468",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_offset": "-1.25, 0"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "6363a4379e20042fc930e58c68a2c54d",
+  "m_portraitImage": "69039959f05d73747bc60602e0106207,Indicator_WarsongGrunts_Pose",
+  "m_collectionNameRef": "dc9381d6e871462eaa9d597805186183",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "5ccb2f5632e7c47d3846eead9eab9e13",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "b05060a77791404192e50333ba61d396",
+  "m_shortSummaryRef": "e674e0048eaa43ebaabf115bb49e184f",
+  "m_rewardStringRef": "d217a7bb7baf4effb210f883251b37ed",
+  "m_stats": "9413040ea378e46afbd792d2268ab6ab",
+  "m_traits": [
+    "6641067d86863034ab04fe5a3d13349c",
+    "6190bce9bf4db024d9a3748ff119128e"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_WarsongGrunts",
+  "m_equipPermission": "fc5d5e8b58bfc416d9d1cd034940a6a7",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchaseEvent": "3d5f9a1ced5604c9f9e224c1b0b31eb4",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "7ea10e78efda9df49a3f8f51212c4465",
+    "5735d0b7603d3804e91f6f269289e82c",
+    "20d18adc66f4a5b45b308ff497efc021"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "20d18adc66f4a5b45b308ff497efc021",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideArmyBuffs": true,
+      "m_armyBuffs": [
+        "f2887967659734a42a466cc4366a865e"
+      ]
+    },
+    {
+      "m_talent": "5735d0b7603d3804e91f6f269289e82c",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideGold": true,
+      "m_gold": "4",
+      "m_overrideTraits": true,
+      "m_traits": [
+        "6641067d86863034ab04fe5a3d13349c",
+        "6190bce9bf4db024d9a3748ff119128e",
+        "bc3250b64554fc94f8aecb3da7aec320"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_WarsongGrunts_Celebration",
+    "m_bankName": "DX_Unit_WarsongGrunt"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "4affac52400e3493d99aabe48b34873c",
+  "name": "WarsongGrunts_Mini"
+}

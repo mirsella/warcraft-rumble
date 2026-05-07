@@ -1,0 +1,49 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "6cad0beaaf52f41bc99065804c235c39",
+    "9ce9fcdc26c374b8889d4da2772c9f70",
+    "dbd6b4df84ea0c143a78d66e8900473c",
+    "2f531573b479b43b4a9c02ba9b47fecf",
+    "c4bf1a48ae2914afa97108036ea6d185",
+    "61016ae28f72d47e5908c0da28bece73",
+    "59e2a62ded3c20042a182657085a9f4d",
+    "a5a8229c6091f3a4f9926771295a0270",
+    "c26a4b394646e4d9b98f4b33c53faec1"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "2.25, 3.25, 2",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "f984c0b36fbd84d45b52290e66d63be1",
+    "42a7c6aa3913d43cfbf523b7732cdfcb",
+    "a39152d79fcac1442994b650eb182f3c"
+  ],
+  "m_unitFlags": "Creature,FlyingUnit",
+  "m_talents": [
+    {
+      "m_talent": "4d25a8b342a7cbf46bdde56f3206573b",
+      "m_aspects": [
+        "ed01fedf2a4b6994d975094fc5a2cb2a"
+      ],
+      "m_reactors": [
+        "4d3b3f5668664f24c8860b2a1e111454"
+      ]
+    }
+  ],
+  "m_scriptLines": [
+    "eab402b29aeb49f496105d8ef729ca9c"
+  ],
+  "guid": "12f05ae9941fe4140bb696cedb0346e2",
+  "name": "BatRider_Unit"
+}

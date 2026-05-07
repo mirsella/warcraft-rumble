@@ -1,0 +1,33 @@
+{
+  "asset_file": "CAB-c77e092bceaa3250d31efe56c70e575a",
+  "container_paths": [
+    "7b0b0611b7680484484a7b148666bcbc"
+  ],
+  "name": "AdaptiveFrameRateFeature",
+  "object_type": "MonoBehaviour",
+  "path_id": -6136863937694625000,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "AdaptiveFrameRateFeature",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -2697119345584171437
+    },
+    "m_data": {
+      "m_FileID": 0,
+      "m_PathID": 8237153327374742185
+    },
+    "m_description": "Adjust the frame rate at runtime when conditions are met.",
+    "m_enabledTiers": [
+      30,
+      0,
+      10,
+      20
+    ],
+    "m_featureAvailable": 0
+  }
+}

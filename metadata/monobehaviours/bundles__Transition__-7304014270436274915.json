@@ -1,0 +1,57 @@
+{
+  "asset_file": "CAB-54dda40c03651c0e0c7beb65986f784e",
+  "container_paths": [
+    "9a3450caa9e8bfb41ade109c88aa5110"
+  ],
+  "name": "Transition",
+  "object_type": "MonoBehaviour",
+  "path_id": -7304014270436274915,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Transition",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 7276645126109982265
+    },
+    "m_conditions": [
+      {
+        "m_floatComparisonType": 0,
+        "m_floatValue": 0.0,
+        "m_intComparisonType": 0,
+        "m_intValue": 0,
+        "m_requiredBoolValue": 0,
+        "m_targetParameter": {
+          "m_FileID": 0,
+          "m_PathID": -2020739626275323635
+        }
+      }
+    ],
+    "m_destinationReactiveAnimatorControllerState": {
+      "m_FileID": 0,
+      "m_PathID": 5502891438579981212
+    },
+    "m_exitTimeInSeconds": {
+      "m_milliseconds": 0
+    },
+    "m_hasExitTime": 0,
+    "m_parentController": {
+      "m_FileID": 0,
+      "m_PathID": 3082233158303888507
+    },
+    "m_parentControllerState": {
+      "m_FileID": 0,
+      "m_PathID": -2275051126421043164
+    },
+    "m_sequenceKey": "ArmyInventory_Anim_LeaderSelect_Selected",
+    "m_transitionDurationInSeconds": {
+      "m_milliseconds": 50
+    },
+    "m_transitionType": 2,
+    "m_trigger": "",
+    "m_triggerHash": 0
+  }
+}

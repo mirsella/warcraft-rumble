@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.34",
+      "m_operations": [
+        "80deb77682a979a43b1089c920cc0593"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon"
+  ],
+  "m_periodSeconds": "1.5",
+  "m_totalAbilityTime": "1.5",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8",
+  "m_animParamName": "ClawHit",
+  "m_favorNewAbilities": true,
+  "m_priority": 1,
+  "guid": "9b568268f7f729e439f380e6136a0e1c",
+  "name": "Shaman_AbilityRangedAttack_AspectAbility"
+}

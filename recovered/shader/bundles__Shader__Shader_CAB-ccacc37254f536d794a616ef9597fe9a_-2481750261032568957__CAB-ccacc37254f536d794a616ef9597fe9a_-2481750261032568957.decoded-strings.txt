@@ -1,0 +1,99 @@
+$Globals
+_ScreenSize
+unity_OrthoParams
+unity_MatrixV
+unity_MatrixInvVP
+UnityPerMaterialP
+_BlitTexture
+UnityPerMaterial
+#ifdef VERTEX
+#version 300 es
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+#if HLSLCC_ENABLE_UNIFORM_BUFFERS
+#define UNITY_UNIFORM
+#define UNITY_UNIFORM uniform
+#endif
+#define UNITY_SUPPORTS_UNIFORM_LOCATION 1
+#if UNITY_SUPPORTS_UNIFORM_LOCATION
+#define UNITY_LOCATION(x) layout(location = x)
+#define UNITY_BINDING(x) layout(binding = x, std140)
+#define UNITY_LOCATION(x)
+#define UNITY_BINDING(x) layout(std140)
+uniform 
+vec3 _WorldSpaceCameraPos;
+vec4 unity_OrthoParams;
+vec4 hlslcc_mtx4x4unity_MatrixV[4];
+vec4 hlslcc_mtx4x4unity_MatrixInvVP[4];
+out highp vec4 vs_INTERP0;
+highp vec4 vs_INTERP1;
+vec4 u_xlat0;
+uvec3 u_xlatu0;
+vec4 u_xlat1;
+bool u_xlatb6;
+int int_bitfieldInsert(int base, int insert, int offset, int bits) {
+    uint mask = uint(~(int(~0) << uint(bits)) << uint(offset));
+    return int((uint(base) & ~mask) | ((uint(insert) << uint(offset)) & mask));
+void main()
+    gl_Position.zw = vec2(-1.0, 1.0);
+    u_xlatu0.x =  uint(int(int_bitfieldInsert(0, gl_VertexID, 1 & int(0x1F), 1)));
+    u_xlatu0.z = uint(uint(gl_VertexID) & 2u);
+    u_xlat0.xy = vec2(u_xlatu0.xz);
+    u_xlat0.xy = u_xlat0.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    gl_Position.xy = u_xlat0.xy;
+    u_xlat1.xy = u_xlat0.xy * vec2(0.5, 0.5);
+    u_xlat1.z = float(-0.5);
+    u_xlat1.w = float(0.5);
+    vs_INTERP0 = u_xlat1 + vec4(0.5, 0.5, 0.5, 0.5);
+    u_xlat1 = u_xlat0.yyyy * hlslcc_mtx4x4unity_MatrixInvVP[1];
+    u_xlat0 = hlslcc_mtx4x4unity_MatrixInvVP[0] * u_xlat0.xxxx + u_xlat1;
+    u_xlat0 = u_xlat0 + (-hlslcc_mtx4x4unity_MatrixInvVP[2]);
+    u_xlat0 = u_xlat0 + hlslcc_mtx4x4unity_MatrixInvVP[3];
+    u_xlat0.xyz = u_xlat0.xyz / u_xlat0.www;
+    u_xlat0.xyz = (-u_xlat0.xyz) + _WorldSpaceCameraPos.xyz;
+    u_xlatb6 = unity_OrthoParams.w==0.0;
+    vs_INTERP1.x = (u_xlatb6) ? u_xlat0.x : hlslcc_mtx4x4unity_MatrixV[0].z;
+    vs_INTERP1.y = (u_xlatb6) ? u_xlat0.y : hlslcc_mtx4x4unity_MatrixV[1].z;
+    vs_INTERP1.z = (u_xlatb6) ? u_xlat0.z : hlslcc_mtx4x4unity_MatrixV[2].z;
+    vs_INTERP1.w = 0.0;
+    return;
+#ifdef FRAGMENT
+precision highp float;
+precision highp int;
+vec4 _ScreenSize;
+UNITY_BINDING(0) uniform UnityPerMaterial {
+UNITY_UNIFORM float                _Intensity;
+UNITY_UNIFORM vec4 Xhlslcc_UnusedXunity_MipmapStreaming_DebugTex_ST;
+UNITY_UNIFORM vec4 Xhlslcc_UnusedXunity_MipmapStreaming_DebugTex_TexelSize;
+UNITY_UNIFORM vec4 Xhlslcc_UnusedXunity_MipmapStreaming_DebugTex_MipInfo;
+UNITY_UNIFORM vec4 Xhlslcc_UnusedXunity_MipmapStreaming_DebugTex_StreamInfo;
+UNITY_LOCATION(0) uniform mediump sampler2D _BlitTexture;
+in highp  vec4 vs_INTERP0;
+layout(location = 0) out highp vec4 SV_TARGET0;
+vec3 u_xlat0;
+uvec4 u_xlatu0;
+vec3 u_xlat1;
+    u_xlat0.xy = vs_INTERP0.xy * _ScreenSize.xy;
+    u_xlatu0.xy = uvec2(u_xlat0.xy);
+    u_xlatu0.z = uint(uint(0u));
+    u_xlatu0.w = uint(uint(0u));
+    u_xlat0.xyz = texelFetch(_BlitTexture, ivec2(u_xlatu0.xy), int(u_xlatu0.w)).xyz;
+    u_xlat1.xyz = u_xlat0.xyz * vec3(-2.0, -2.0, -2.0) + vec3(1.0, 1.0, 1.0);
+    SV_TARGET0.xyz = vec3(_Intensity) * u_xlat1.xyz + u_xlat0.xyz;
+    SV_TARGET0.w = 1.0;
+int u_xlati0;
+uvec2 u_xlatu0;
+    u_xlati0 = int(uint(uint(gl_VertexID) & 1u));
+    u_xlatu0.y = uint(uint(gl_VertexID) >> (1u & uint(0x1F)));
+    u_xlati0 = (-u_xlati0) + (-int(u_xlatu0.y));
+    u_xlati0 = u_xlati0 + 1;
+    u_xlatu0.x = uint(uint(u_xlati0) & 1u);
+    u_xlat1.xy = vec2(u_xlatu0.yx);
+    u_xlat0.xy = u_xlat1.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+UnityDisplayOrientationPreTransform
+PGlobals2672027907
+VGlobals2672027907
+_FlipY
+_WorldSpaceCameraPos
+GLSL.std.450
+PGlobals2928009294
+VGlobals2928009294

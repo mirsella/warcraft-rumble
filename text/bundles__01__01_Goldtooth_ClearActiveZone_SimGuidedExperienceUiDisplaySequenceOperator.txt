@@ -1,0 +1,13 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceUiDisplaySequenceOperator, Assembly-CSharp",
+  "m_uiDisplaySequence": "5cf604b328e014805a47408865bd3768",
+  "m_waitForOperationCompleted": true,
+  "m_trigger": {
+    "m_trigger": "GameplayEndedWithResult",
+    "m_supportedEogResults": [
+      "Victory"
+    ]
+  },
+  "guid": "383c3db74d39a438f919ee930391c16d",
+  "name": "01_Goldtooth_ClearActiveZone_SimGuidedExperienceUiDisplaySequenceOperator"
+}

@@ -1,0 +1,376 @@
+{
+  "asset_file": "CAB-cf8134e74b0f520031d4af2b79a821ea",
+  "container_paths": [
+    "ff7d420a35a5e4e4197b862896bcd56d"
+  ],
+  "name": "MiniCelebration_Scr_SequenceAnimationData",
+  "object_type": "MonoBehaviour",
+  "path_id": -136579029433897382,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "MiniCelebration_Scr_SequenceAnimationData",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -5117832640427693820
+    },
+    "m_avatarPortraitRewardSequence": {
+      "m_animationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 2,
+            "Name": "AvatarPortraitTween",
+            "m_id": 166210549
+          },
+          "m_durationSeconds": 1.2999999523162842,
+          "m_wwiseEvent": {
+            "m_bankName": "",
+            "m_eventName": ""
+          }
+        }
+      ]
+    },
+    "m_crushSequence": {
+      "m_backAnimationData": [],
+      "m_frontAnimationData": [],
+      "m_legacyType": 1,
+      "m_miniCelebrationLegacyAnimationData": {
+        "m_durationSeconds": 0.9300000071525574
+      }
+    },
+    "m_eogIntroSequence": {
+      "m_animationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 0,
+            "Name": "EOG_Intro",
+            "m_id": -484217269
+          },
+          "m_durationSeconds": 0.5,
+          "m_wwiseEvent": {
+            "m_bankName": "UI_Glue",
+            "m_eventName": "Play_SFX_GRY_UI_CelebrationIntro"
+          }
+        },
+        {
+          "m_animationTrigger": {
+            "Layer": 2,
+            "Name": "MiniCelebration_Ani_XpTween",
+            "m_id": 1631160569
+          },
+          "m_durationSeconds": 1.2000000476837158,
+          "m_wwiseEvent": {
+            "m_bankName": "",
+            "m_eventName": ""
+          }
+        }
+      ]
+    },
+    "m_idleSequence": {
+      "m_animationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 0,
+            "Name": "LevelUpIdle",
+            "m_id": 796687197
+          },
+          "m_durationSeconds": 0.0,
+          "m_wwiseEvent": {
+            "m_bankName": "",
+            "m_eventName": ""
+          }
+        }
+      ]
+    },
+    "m_introSequence": {
+      "m_animationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 0,
+            "Name": "Intro",
+            "m_id": -607851996
+          },
+          "m_durationSeconds": 1.2000000476837158,
+          "m_wwiseEvent": {
+            "m_bankName": "UI_Glue",
+            "m_eventName": "Play_SFX_GRY_UI_CelebrationIntro"
+          }
+        }
+      ]
+    },
+    "m_levelUpSequence": {
+      "m_animationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 0,
+            "Name": "LevelUp",
+            "m_id": -359618899
+          },
+          "m_durationSeconds": 0.20000000298023224,
+          "m_wwiseEvent": {
+            "m_bankName": "UI_Glue",
+            "m_eventName": "Play_SFX_GRY_UI_CelebrationFlourish"
+          }
+        }
+      ]
+    },
+    "m_miniLevelStats": {
+      "m_backAnimationData": [],
+      "m_frontAnimationData": [],
+      "m_legacyType": 4,
+      "m_miniCelebrationLegacyAnimationData": {
+        "m_durationSeconds": 1.7000000476837158
+      }
+    },
+    "m_rarityPointSequence": {
+      "m_backAnimationData": [],
+      "m_frontAnimationData": [],
+      "m_legacyType": 5,
+      "m_miniCelebrationLegacyAnimationData": {
+        "m_durationSeconds": 1.2999999523162842
+      }
+    },
+    "m_rarityPointTween": {
+      "m_animationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 2,
+            "Name": "RarityTween",
+            "m_id": -1754502675
+          },
+          "m_durationSeconds": 2.799999952316284,
+          "m_wwiseEvent": {
+            "m_bankName": "",
+            "m_eventName": ""
+          }
+        }
+      ]
+    },
+    "m_rarityPointsBeforeMax": {
+      "m_backAnimationData": [],
+      "m_frontAnimationData": [],
+      "m_legacyType": 7,
+      "m_miniCelebrationLegacyAnimationData": {
+        "m_durationSeconds": 0.20000000298023224
+      }
+    },
+    "m_rarityUpgradeTalentPanelSequence": {
+      "m_backAnimationData": [],
+      "m_frontAnimationData": [],
+      "m_legacyType": 6,
+      "m_miniCelebrationLegacyAnimationData": {
+        "m_durationSeconds": 1.0
+      }
+    },
+    "m_rewardDisplayMaxRarityTransition": {
+      "m_animationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 4,
+            "Name": "MiniCelebration_Ani_MaxRarityTransition",
+            "m_id": -2024229574
+          },
+          "m_durationSeconds": 0.20000000298023224,
+          "m_wwiseEvent": {
+            "m_bankName": "",
+            "m_eventName": ""
+          }
+        }
+      ]
+    },
+    "m_rewardDisplayOrder": [
+      0,
+      1,
+      2,
+      5,
+      3,
+      4
+    ],
+    "m_rewardDisplaySequence": {
+      "m_animationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 0,
+            "Name": "RewardDisplayIntro",
+            "m_id": 64244634
+          },
+          "m_durationSeconds": 0.699999988079071,
+          "m_wwiseEvent": {
+            "m_bankName": "UI_Glue",
+            "m_eventName": "Play_UI_GRY_MiniRarity_RewardPanel"
+          }
+        }
+      ]
+    },
+    "m_shardSequence": {
+      "m_backAnimationData": [],
+      "m_frontAnimationData": [],
+      "m_legacyType": 0,
+      "m_miniCelebrationLegacyAnimationData": {
+        "m_durationSeconds": 1.2999999523162842
+      }
+    },
+    "m_statBoardIntro": {
+      "m_animationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 4,
+            "Name": "MiniCelebration_Ani_StatBoardIntro",
+            "m_id": 1070603218
+          },
+          "m_durationSeconds": 0.0,
+          "m_wwiseEvent": {
+            "m_bankName": "",
+            "m_eventName": ""
+          }
+        }
+      ]
+    },
+    "m_statsIntro": {
+      "m_animationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 5,
+            "Name": "MiniCelebration_Ani_StatsIntro",
+            "m_id": -226467158
+          },
+          "m_durationSeconds": 0.10000000149011612,
+          "m_wwiseEvent": {
+            "m_bankName": "",
+            "m_eventName": ""
+          }
+        }
+      ]
+    },
+    "m_statsLevelUp": {
+      "m_animationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 5,
+            "Name": "MiniCelebration_Ani_StatsLevelUp",
+            "m_id": -1393348290
+          },
+          "m_durationSeconds": 0.20000000298023224,
+          "m_wwiseEvent": {
+            "m_bankName": "",
+            "m_eventName": ""
+          }
+        }
+      ]
+    },
+    "m_statueSequence": {
+      "m_backAnimationData": [],
+      "m_frontAnimationData": [],
+      "m_legacyType": 3,
+      "m_miniCelebrationLegacyAnimationData": {
+        "m_durationSeconds": 0.10000000149011612
+      }
+    },
+    "m_talentBoardIntro": {
+      "m_animationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 3,
+            "Name": "TalentBoardIntro",
+            "m_id": -1042673623
+          },
+          "m_durationSeconds": 0.20000000298023224,
+          "m_wwiseEvent": {
+            "m_bankName": "",
+            "m_eventName": ""
+          }
+        }
+      ]
+    },
+    "m_talentBoardOutro": {
+      "m_animationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 3,
+            "Name": "TalentBoardOutro",
+            "m_id": -914213609
+          },
+          "m_durationSeconds": 0.20000000298023224,
+          "m_wwiseEvent": {
+            "m_bankName": "",
+            "m_eventName": ""
+          }
+        }
+      ]
+    },
+    "m_talentPurchasedPanelSequence": {
+      "m_backAnimationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 0,
+            "Name": "MiniCelebration_Ani_StatBoardIntro",
+            "m_id": 1070603218
+          },
+          "m_durationSeconds": 0.0,
+          "m_wwiseEvent": {
+            "m_bankName": "",
+            "m_eventName": ""
+          }
+        },
+        {
+          "m_animationTrigger": {
+            "Layer": 3,
+            "Name": "TalentBoardIntro",
+            "m_id": -1042673623
+          },
+          "m_durationSeconds": 0.0,
+          "m_wwiseEvent": {
+            "m_bankName": "",
+            "m_eventName": ""
+          }
+        },
+        {
+          "m_animationTrigger": {
+            "Layer": 2,
+            "Name": "MiniCelebration_Ani_TalentTween",
+            "m_id": 1129601856
+          },
+          "m_durationSeconds": 2.799999952316284,
+          "m_wwiseEvent": {
+            "m_bankName": "",
+            "m_eventName": ""
+          }
+        }
+      ],
+      "m_frontAnimationData": [],
+      "m_legacyType": 6,
+      "m_miniCelebrationLegacyAnimationData": {
+        "m_durationSeconds": 0.0
+      }
+    },
+    "m_xpMeterBonusLevelDuration": 0.20000000298023224,
+    "m_xpMeterCollectedDuration": 0.10000000149011612,
+    "m_xpMeterSequence": {
+      "m_backAnimationData": [],
+      "m_frontAnimationData": [],
+      "m_legacyType": 2,
+      "m_miniCelebrationLegacyAnimationData": {
+        "m_durationSeconds": 1.399999976158142
+      }
+    },
+    "m_xpTween": {
+      "m_animationData": [
+        {
+          "m_animationTrigger": {
+            "Layer": 2,
+            "Name": "MiniCelebration_Ani_XpTween",
+            "m_id": 1631160569
+          },
+          "m_durationSeconds": 1.2999999523162842,
+          "m_wwiseEvent": {
+            "m_bankName": "",
+            "m_eventName": ""
+          }
+        }
+      ]
+    }
+  }
+}

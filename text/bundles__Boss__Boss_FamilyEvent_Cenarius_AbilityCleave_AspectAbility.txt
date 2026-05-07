@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "7",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.816",
+      "m_operations": [
+        "8c622bce44c31284a9e9831579dee3a3"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "2.0",
+  "m_totalAbilityTime": "3.0",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityCleave",
+  "m_globalCooldown": "15.0",
+  "guid": "6f5568bfce269924a847e114fd77a8a3",
+  "name": "Boss_FamilyEvent_Cenarius_AbilityCleave_AspectAbility"
+}

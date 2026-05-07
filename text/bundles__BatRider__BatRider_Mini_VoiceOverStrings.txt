@@ -1,0 +1,86 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "bc03cd921dfce414eb1eb2d9b4787cd2"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "e974451ab0364d6bb3f168ec83971600"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "34ad8a0f81a74c9f851c3811839396ee"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "6f7a4573625740d6a5923d7fb087287d"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "019ca6f53c3c40eb98a10ef18418f51a"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "1c00dfdad9b24fae8b5c58a71d57339d"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "cd1196943abc4b489fe31881cd1f54d7"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "4c5d1665fb83415994d6573e29e1a060"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "dfb8f32afd484b518908fee125350353"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "9cf134bc52d54fd29b79b285646ac27b"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "ae95b4a0161345fc86e5084c4dde2ab8"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "2c477f5add5a4b608b6c0fd738b0c510"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "e9d3f0f43782458dbb317413881060b7"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "4aa67edd5cfa42268c6de88eb1dfd50d"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Bat Rider",
+      "Gender": "Female",
+      "AudioFileName": "DX_BatRider_Ready_01.wav",
+      "ObjectName": "BatRider_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "b5ceea70eaa241b5bd2d7d41cd49f8c3"
+    },
+    {
+      "Speaker": "Bat Rider",
+      "Gender": "Female",
+      "AudioFileName": "DX_BatRider_Ready_02.wav",
+      "ObjectName": "BatRider_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "eab402b29aeb49f496105d8ef729ca9c"
+    }
+  ],
+  "guid": "d9958128992c02646827a0fd53d85422",
+  "name": "BatRider_Mini_VoiceOverStrings"
+}

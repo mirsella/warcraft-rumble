@@ -1,0 +1,37 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_keyToTrackProgress": "cb41be4789178a548a8762136e6b4e2a",
+  "m_abortOnGameEnd": true,
+  "m_subExperiences": [
+    {
+      "m_subExperienceReference": "d138ac29f2d2a4cf7bbaecc09b54cd7e"
+    },
+    {
+      "m_subExperienceReference": "463ec8771004bc64b8bcf6989a38766d"
+    },
+    {
+      "m_subExperienceReference": "b5a97cc16a15d4d43bc9091cc74f9f0d"
+    },
+    {
+      "m_subExperienceReference": "32c73f750377741fb87c6aacf06b4e33"
+    },
+    {
+      "m_subExperienceReference": "decab8a2c8e897543ac2a1f159862770"
+    },
+    {
+      "m_subExperienceReference": "9e6ee8228dc5441e18af3dc371798e66"
+    },
+    {
+      "m_subExperienceReference": "cbbda7ff2d7c740ac81daf0381630857"
+    },
+    {
+      "m_subExperienceReference": "b5a9cf198150b4fbda345aa068fdeda5"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "GameplayStarted"
+  },
+  "guid": "e2f1269203507b74592e41074f1bffa4",
+  "name": "00_Padfoot_ArtOfWar_SimGuidedExperienceSequence"
+}

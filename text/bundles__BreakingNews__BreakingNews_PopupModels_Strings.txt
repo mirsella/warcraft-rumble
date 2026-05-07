@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "PopupStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "d4e909c40401e3f4f928248bab28511b"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "f2b077a46a6a435a8d47ddda18daaa10"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "5bd81818ac38487192284b63daaa145a"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "b9b2ab064a024691b7637c3608ad0d6e"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "2df63588c065417db991f7942c782b19"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "389a10a551aa4ea598cbe7cdab300432"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "dcea101f1c964cf2b44c4e3cb09788f8"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "499d30d367c54721a8db792b69637ff6"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "36c28937f2514b3491c8f06e9cd5829b"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "e95dd0d9367543de8e0a867fd1407f96"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "1a6edb06036e4c30adbe0fb8c064f8c6"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "40ef13dc94a747c09a1f68475135178f"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "70254633f06f4fd88a2d829aae69705b"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "0fa99af67fa442eaae86ebb0b05beba5"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "BreakingNews_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Breaking News popup title",
+      "Id": "8787dcd821db4eb3b6ffc6cf0d4f3f48"
+    },
+    {
+      "ObjectName": "BreakingNews_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Breaking News popup okay/accept button",
+      "Id": "ef7d31c3e20b403d81384b1986cc7f78"
+    }
+  ],
+  "guid": "7032bf4b977bda842aa5480152f85bc9",
+  "name": "BreakingNews_PopupModels_Strings"
+}

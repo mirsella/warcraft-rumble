@@ -1,0 +1,2406 @@
+{
+  "Info": {
+    "Name": "EchoRidge",
+    "Guid": "c409d9eed16a20e4e88c98e001c622db"
+  },
+  "GlueInfoRef": "1d84440cf7b89344fa792aad802523f2",
+  "VictoryInfoRef": "0b4e84267fec2d749ba80c61cf22789e",
+  "MissionSpecificTooltipIndicators": [
+    "e309125e893504b89bda0a0738b31430",
+    "33a90a62d199d4712a8a550751a40d05",
+    "669a29b1d413842bab2bf84ccd75c960",
+    "0d2bc067bc5d24bbc97ba65a9d6df08a",
+    "f01ba96ae5698443a82d6da963291516",
+    "710b19067774e475695885f2fe334794",
+    "a61cf7cf39482436f949c4894da20c54"
+  ],
+  "ClientAssetReferenceContainer": {
+    "DeployAreaPrefabAssetGuid": "6e80a8db65831466f8aa8187ba3289d4",
+    "DeployAreaPendingPrefabAssetGuid": "faf604947490347ceb8b9990d7348844",
+    "DeployAreaPositivePrefabAssetGuid": "37fc4a963448f4220b9c0ca27f17924b",
+    "DeployAreaMeshAssetGuids": [
+      "770b31fe4d3308c4285567847d6e5799",
+      "95f024943088675488b15c9fad942221",
+      "5abe066e555a27945b3cdbeff5de5c61",
+      "81d26b4221aff1740b6d2a95ce2dd050"
+    ],
+    "CameraSettingsAssetGuid": "b97f4f2526a6aab4e895c31113b9bada",
+    "RenderSettingsAssetGuid": "d38668098b2745b4b948930fea9ef4df",
+    "ReactorSetGuids": [
+      "ab5ac70647483e848943fd4dec87b771",
+      "3782e4c529513504bbb1da562a30c85e",
+      "6c41869ae826ee94ab01b3790c71e9be"
+    ],
+    "SessionReactors": [
+      "49cace979c06c7b45896e5dba09fb51b"
+    ],
+    "ClockReactors": [
+      "f83308215292e0349aea9d62fa4c12b6",
+      "1803de1802b44e8458e8689bb2b2388b",
+      "1c583270cca9b8a44b41afacd2779d02",
+      "c9f05e9656f45fd4ca9a24c574b8adfd",
+      "cebfb316329091543b71cbde75a16714",
+      "8ea560ef97e3e624da3e6d42ef9780ce"
+    ],
+    "IntroCutsceneDirectorAssetGuid": "e2284fe118bd32a459e01cb5de9dcdfc",
+    "MaxAspectRatio": 0.75
+  },
+  "Terrain": {
+    "AssetGuid": "4c572f3b5d52449428fa49d8fe908dbd",
+    "Rotation": {
+      "x": "0",
+      "y": "0",
+      "z": "0",
+      "w": "1"
+    },
+    "Scale": "1, 1, 1",
+    "Name": "Terrain",
+    "Guid": "15ff197c4da14745b9fd49245a597c00"
+  },
+  "Navigation": {
+    "SettingsAssetGuid": "6aae61d92f3e61c48990a7f22745f33a",
+    "GeneratedNavGraphAssetGuid": "5ebd9292cdfdeac4cb4d4652a26f182d"
+  },
+  "Roads": [
+    {
+      "Goals": [
+        {
+          "Road": "3ec9d269132f402f895a41ba2210d69a"
+        },
+        {
+          "Road": "813620035f2040c49b5011279c71d827",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "49, 0, 41.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0.421631",
+        "z": "0",
+        "w": "0.906738"
+      },
+      "Scale": "5, 1, 0.5",
+      "Name": "Upper 3",
+      "Guid": "1bdece417af54976b897fb89749b99f3",
+      "UIOrder": 1
+    },
+    {
+      "Goals": [
+        {},
+        {
+          "Road": "72d716c4b1484ca3be6388dbda423345",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "39, -6, 56",
+      "Rotation": {
+        "x": "0",
+        "y": "0.707031",
+        "z": "0",
+        "w": "0.707031"
+      },
+      "Scale": "3, 1, 0.5",
+      "Name": "Lower 5L",
+      "Guid": "3283a008fa404ad6baa5536a52035270",
+      "UIOrder": 4
+    },
+    {
+      "Goals": [
+        {
+          "Road": "e82aacc43bbc430c9ada02e73129a1f0"
+        },
+        {
+          "Road": "72d716c4b1484ca3be6388dbda423345",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "42.5, -6, 57.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0.707031",
+        "z": "0",
+        "w": "0.707031"
+      },
+      "Scale": "4.5, 1, 0.5",
+      "Name": "Lower 5R",
+      "Guid": "3a16af86d631467c84192e0b474d41b3",
+      "UIOrder": 6
+    },
+    {
+      "Goals": [
+        {},
+        {
+          "Road": "1bdece417af54976b897fb89749b99f3",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "58, 0, 47",
+      "Rotation": {
+        "x": "-0.005127",
+        "y": "0.334229",
+        "z": "0.012207",
+        "w": "0.942383"
+      },
+      "Scale": "5, 1, 0.5",
+      "Name": "Upper 4",
+      "Guid": "3ec9d269132f402f895a41ba2210d69a"
+    },
+    {
+      "Goals": [
+        {
+          "Road": "3a16af86d631467c84192e0b474d41b3"
+        },
+        {
+          "Road": "8c56f911fa7040a18d3fd9315224686d",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "41, -6, 52.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "4, 1, 0.5",
+      "Name": "Lower 4",
+      "Guid": "72d716c4b1484ca3be6388dbda423345",
+      "UIOrder": 7
+    },
+    {
+      "Goals": [
+        {
+          "Road": "1bdece417af54976b897fb89749b99f3"
+        },
+        {
+          "Road": "eab8e7beec78409b810fa66429ce8eaf",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "46, 0, 39.5",
+      "Rotation": {
+        "x": "-0.000977",
+        "y": "0.376221",
+        "z": "-0.010498",
+        "w": "0.926514"
+      },
+      "Scale": "5, 1, 0.5",
+      "Name": "Upper 2",
+      "Guid": "813620035f2040c49b5011279c71d827",
+      "UIOrder": 2
+    },
+    {
+      "Goals": [
+        {
+          "Road": "72d716c4b1484ca3be6388dbda423345"
+        },
+        {
+          "Road": "bb41c4e6ba974c3d81897dd256d236c6",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "45, -6, 48",
+      "Rotation": {
+        "x": "0",
+        "y": "-0.095947",
+        "z": "0",
+        "w": "0.995361"
+      },
+      "Scale": "4.5, 1, 0.5",
+      "Name": "Lower 3",
+      "Guid": "8c56f911fa7040a18d3fd9315224686d",
+      "UIOrder": 8
+    },
+    {
+      "Goals": [
+        {
+          "Road": "8c56f911fa7040a18d3fd9315224686d"
+        },
+        {
+          "Road": "db48b74b457244a08cba762c2af41885",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "58.5, -6, 37.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "5, 1, 0.5",
+      "Name": "Lower 2",
+      "Guid": "bb41c4e6ba974c3d81897dd256d236c6",
+      "UIOrder": 9
+    },
+    {
+      "Goals": [
+        {
+          "Road": "bb41c4e6ba974c3d81897dd256d236c6"
+        },
+        {
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "59, 0, 30",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "4.5, 1, 0.5",
+      "Name": "Lower 1",
+      "Guid": "db48b74b457244a08cba762c2af41885",
+      "UIOrder": 10
+    },
+    {
+      "Goals": [
+        {},
+        {
+          "Road": "3a16af86d631467c84192e0b474d41b3",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "50.5, 0, 57",
+      "Rotation": {
+        "x": "0",
+        "y": "0.707031",
+        "z": "0",
+        "w": "0.707031"
+      },
+      "Scale": "4.5, 1, 0.5",
+      "Name": "Lower 6 RampTop",
+      "Guid": "e82aacc43bbc430c9ada02e73129a1f0",
+      "UIOrder": 5
+    },
+    {
+      "Goals": [
+        {
+          "Road": "813620035f2040c49b5011279c71d827"
+        },
+        {
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "44, 0, 35",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "5.5, 1, 0.5",
+      "Name": "Upper 1",
+      "Guid": "eab8e7beec78409b810fa66429ce8eaf",
+      "UIOrder": 3
+    }
+  ],
+  "PropSetScenes": [
+    {
+      "Name": "EchoRidgeV1_PropSet_Base",
+      "AssetGuid": "d1703fda8574f3541804be2cf6399894",
+      "Enabled": true
+    }
+  ],
+  "Teams": [
+    {
+      "Direction": "TowardsBottom",
+      "Name": "TeamEnemy",
+      "Guid": "300b3d42fb884a1a92b906b88bfdaffd",
+      "UIOrder": 1
+    },
+    {
+      "ReactorSets": [
+        "18a27f3fec4fc9f429180217fa1238c4"
+      ],
+      "Name": "TeamPlayer",
+      "Guid": "487faf9538834024b291d84f7f42f92e"
+    },
+    {
+      "Name": "TeamCreep",
+      "Guid": "a9befac669c2437a8bfa7b30ed728839",
+      "UIOrder": 2
+    }
+  ],
+  "Armies": [
+    {
+      "EditorArmyColor": "1, 0.921631, 0.015625, 1",
+      "Team": "a9befac669c2437a8bfa7b30ed728839",
+      "MissionArmyInfo": "40ecb443782df244a83f073d9d7b00c2",
+      "Name": "ArmyCreep",
+      "Guid": "5630f66648de46c6b030abdae9c80c04",
+      "UIOrder": 2
+    },
+    {
+      "EditorArmyColor": "1, 0, 0, 1",
+      "Team": "300b3d42fb884a1a92b906b88bfdaffd",
+      "MissionArmyInfo": "20269304c9686394ab640e96d0bffd97",
+      "Name": "ArmyEnemy",
+      "Guid": "a404a3e34654456a8ac8a28d50c9c3c6"
+    },
+    {
+      "EditorArmyColor": "0, 0, 1, 1",
+      "Team": "487faf9538834024b291d84f7f42f92e",
+      "MissionArmyInfo": "10aab5e5640dc1b458109338524ea3ef",
+      "Name": "ArmyPlayer",
+      "Guid": "f4d82b9d4c4f429fa6255ea61c6b3cb2",
+      "UIOrder": 1
+    }
+  ],
+  "Units": [
+    {
+      "UnitAsset": "ab9f6c34474ebee4bb59e1b4df768aa2",
+      "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+      "Spawns": [
+        {
+          "UnitAsset": "680295a95fb1c41ebb1fc6e515f69faa",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "9085cfafc6ced4d97b590458dc179c62",
+          "UnitModifications": [
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "37.5, -6, 56",
+          "Rotation": {
+            "x": "0",
+            "y": "0.923828",
+            "z": "0",
+            "w": "0.382568"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn",
+          "Guid": "b206405b284a49bbbf22706f2e01275f"
+        }
+      ],
+      "Position": "38.5, -6, 56",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "Brute W Tunnel",
+      "Guid": "052be87a5bc747d9bbd8b8d725541cb3",
+      "UIOrder": 8
+    },
+    {
+      "UnitAsset": "49f29c79031fc44429da99c0f48d0b04",
+      "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+      "Spawns": [
+        {
+          "UnitAsset": "4f567a0fb9d394e6e9d7a625c3371c35",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "724ebbab65fd2477db54c91707f4a6d8",
+          "UnitModifications": [
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "52.5, 0, 59",
+          "Rotation": {
+            "x": "0",
+            "y": "-0.707031",
+            "z": "0",
+            "w": "0.707031"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn",
+          "Guid": "c76b8342e8924b8fb61de9b5f307a2b0"
+        }
+      ],
+      "Position": "53.5, 0, 53",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "Gryphon",
+      "Guid": "084a4cd202b84cd9bd6c80921c9b2a52",
+      "UIOrder": 7
+    },
+    {
+      "UnitAsset": "079738f777ad5d24db7dd65223c761f8",
+      "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+      "Position": "59.5, 0, 55",
+      "Rotation": {
+        "x": "0",
+        "y": "0.943848",
+        "z": "0",
+        "w": "-0.330322"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "Cluc",
+      "Guid": "1e26fc517d074edeba5d83b7c55748e5"
+    },
+    {
+      "UnitAsset": "371d1a6b8a3fadc44aae754bbcc9672d",
+      "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+      "Spawns": [
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "1aad0a0924ad5a2418a962974a7fc722",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "9db9b2acd4ba71c45ac2950113591e3f",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "40, -6, 54.5",
+          "Rotation": {
+            "x": "0",
+            "y": "-0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_01",
+          "Guid": "843312979f5b4833802a000e90a50a36"
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "1aad0a0924ad5a2418a962974a7fc722",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "9db9b2acd4ba71c45ac2950113591e3f",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "39, -6, 55",
+          "Rotation": {
+            "x": "0",
+            "y": "-0.96582",
+            "z": "0",
+            "w": "-0.258789"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_02",
+          "Guid": "971a4de9bec34af8b93bb791fc456741",
+          "UIOrder": 1
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "1aad0a0924ad5a2418a962974a7fc722",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "9db9b2acd4ba71c45ac2950113591e3f",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "38, -6, 55.5",
+          "Rotation": {
+            "x": "0",
+            "y": "-0.96582",
+            "z": "0",
+            "w": "-0.258789"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_03",
+          "Guid": "14c6f950a6174be6bdd6663db161b862",
+          "UIOrder": 2
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "1aad0a0924ad5a2418a962974a7fc722",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "9db9b2acd4ba71c45ac2950113591e3f",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "41, -6, 55.5",
+          "Rotation": {
+            "x": "0",
+            "y": "-1",
+            "z": "0",
+            "w": "0"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_04",
+          "Guid": "121dcb5b5c5f490d899b8b4ce85db709",
+          "UIOrder": 3
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "1aad0a0924ad5a2418a962974a7fc722",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "9db9b2acd4ba71c45ac2950113591e3f",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "40.5, -6, 56.5",
+          "Rotation": {
+            "x": "0",
+            "y": "-1",
+            "z": "0",
+            "w": "0"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_05",
+          "Guid": "e23ba2346f3045a8973afe5e59914e74",
+          "UIOrder": 4
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "1aad0a0924ad5a2418a962974a7fc722",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "9db9b2acd4ba71c45ac2950113591e3f",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "39, -6, 56.5",
+          "Rotation": {
+            "x": "0",
+            "y": "-0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_06",
+          "Guid": "f1886721d4914b34b4179ff50825210c",
+          "UIOrder": 5
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "1aad0a0924ad5a2418a962974a7fc722",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "9db9b2acd4ba71c45ac2950113591e3f",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "40, -6, 55.5",
+          "Rotation": {
+            "x": "0",
+            "y": "-0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_07",
+          "Guid": "aa021977fdf04516891d37eaa02ff2f2",
+          "UIOrder": 6
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "1aad0a0924ad5a2418a962974a7fc722",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "9db9b2acd4ba71c45ac2950113591e3f",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "37.5, -6, 54",
+          "Rotation": {
+            "x": "0",
+            "y": "-0.923828",
+            "z": "0",
+            "w": "-0.382813"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_08",
+          "Guid": "3d51dead74bd4090afb1fe0a453e937f",
+          "UIOrder": 7
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "1aad0a0924ad5a2418a962974a7fc722",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "9db9b2acd4ba71c45ac2950113591e3f",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "39, -6, 53.5",
+          "Rotation": {
+            "x": "0",
+            "y": "-0.923828",
+            "z": "0",
+            "w": "-0.382813"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_09",
+          "Guid": "17f2f13d7b9d467e874f94f566219bd4",
+          "UIOrder": 8
+        }
+      ],
+      "Position": "39.5, -6, 55.5",
+      "Rotation": {
+        "x": "0",
+        "y": "-0.991455",
+        "z": "0",
+        "w": "-0.130615"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "Starting Chickens",
+      "Guid": "71f7665b939b466a8fb5135c8edb6d41",
+      "UIOrder": 6
+    },
+    {
+      "UnitAsset": "56050298b506c114793532c15c82aee2",
+      "OwnerArmy": "5630f66648de46c6b030abdae9c80c04",
+      "Position": "39, 0, 35.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0.96582",
+        "z": "0",
+        "w": "0.258789"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "TreasureChest_W",
+      "Guid": "76cc3aae12ab4f809ebb10a6cece7e1f",
+      "UIOrder": 2
+    },
+    {
+      "UnitAsset": "9878a8a4baf79874289b10c41019c70b",
+      "OwnerArmy": "f4d82b9d4c4f429fa6255ea61c6b3cb2",
+      "UnitModifications": [
+        {
+          "Aspect": "8789824242ef3df45bd0a17a216e743d",
+          "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative,Event"
+        },
+        {
+          "Aspect": "a6ab225606f3b23459f6645a9cbbca78",
+          "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+        },
+        {
+          "Aspect": "48a0e35f7cc393f4a960f461c9c78a39",
+          "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+        },
+        {
+          "Aspect": "65318b9fef71326469e0d4e8738fbf1a",
+          "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+        }
+      ],
+      "Position": "50, 0, 23",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "HomeBase",
+      "Guid": "799ba047f3b344db894d89dbb6476e90",
+      "UIOrder": 1
+    },
+    {
+      "UnitAsset": "4f567a0fb9d394e6e9d7a625c3371c35",
+      "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+      "Mini": "724ebbab65fd2477db54c91707f4a6d8",
+      "UnitModifications": [
+        {
+          "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+          "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative,Event"
+        },
+        {
+          "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+          "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+        },
+        {
+          "Aspect": "7b523ca8d3e11b441ad01c29800d544e",
+          "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+        }
+      ],
+      "Position": "61.5, 0, 50",
+      "Rotation": {
+        "x": "0",
+        "y": "0.924072",
+        "z": "0",
+        "w": "-0.382568"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "Starting Gryphon",
+      "Guid": "806f05a3a7294f539a0fd8e161f70df0",
+      "UIOrder": 3
+    },
+    {
+      "UnitAsset": "23d9bdab7c461e049822bb21e33b76f6",
+      "OwnerArmy": "f4d82b9d4c4f429fa6255ea61c6b3cb2",
+      "Spawns": [
+        {
+          "UnitAsset": "6ade42d4c894d6d4daf7edd539b4ec22",
+          "OwnerArmy": "f4d82b9d4c4f429fa6255ea61c6b3cb2",
+          "Position": "39.5, -6, 55.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "Force Deploy Unit Spawn",
+          "Guid": "5e59174d7fdc45f7b8a8420ff61c180a"
+        }
+      ],
+      "Position": "26, -6, 53",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "Chain Lightning Event Spawner",
+      "Guid": "85e3b4b17443472dac00f68156a80ade",
+      "UIOrder": 12
+    },
+    {
+      "UnitAsset": "a6fe72cc0daaa754e8bb768c60ec5ed0",
+      "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+      "Spawns": [
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "60, 0, 50",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_01",
+          "Guid": "5b6d1a813e1e4040bd051bad937a1d04"
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "59.5, 0, 50",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_02",
+          "Guid": "dd7cd577a1ff48df8b33d71b100d1fb0",
+          "UIOrder": 1
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "60.5, 0, 50",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_03",
+          "Guid": "653faa7a4f054f67a923dcda1b6f14a3",
+          "UIOrder": 2
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "61, 0, 49.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_04",
+          "Guid": "da53a8c35dd4460b88eb649b18c775f9",
+          "UIOrder": 3
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "60, 0, 49.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_05",
+          "Guid": "804d0f097efc4d5facb2144fa0a7e8bc",
+          "UIOrder": 4
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "60.5, 0, 49.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_06",
+          "Guid": "47a7607064784a6d8554ac437f6ac4c0",
+          "UIOrder": 5
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "59, 0, 49.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_07",
+          "Guid": "11e4666833d4498d92b3d8040a9198fe",
+          "UIOrder": 6
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "59, 0, 50.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_08",
+          "Guid": "ba853fffde4f4836ac1034ae20e406fe",
+          "UIOrder": 7
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "59.5, 0, 50.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_09",
+          "Guid": "562f8a20055c45a8b6538473911ed38a",
+          "UIOrder": 8
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "60, 0, 50.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_10",
+          "Guid": "b539e36342ce4a00bd6aa589b2347366",
+          "UIOrder": 9
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "60.5, 0, 50.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_11",
+          "Guid": "f72243613bdb4b0eb61bb6b7a03acdde",
+          "UIOrder": 10
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "58.5, 0, 50",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_12",
+          "Guid": "57434b4c614045058002277dd3ed4647",
+          "UIOrder": 11
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "59, 0, 50.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_13",
+          "Guid": "acab589e337f47f281fc9902c09a2145",
+          "UIOrder": 12
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "59.5, 0, 49",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_14",
+          "Guid": "7d30d226bb34444fb0f7f2689c91ef0e",
+          "UIOrder": 13
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "60.5, 0, 51",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_15",
+          "Guid": "f82e9c5d1bf04484accdcf0c9d9268d6",
+          "UIOrder": 14
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "60, 0, 49",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_16",
+          "Guid": "89f291e57cae4588a1278c5d228bb863",
+          "UIOrder": 15
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "60, 0, 51",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_17",
+          "Guid": "7ecb21b9aa144fdcb2358becd8cec10c",
+          "UIOrder": 16
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "61.5, 0, 50.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_18",
+          "Guid": "1e6db774f2c84875b15c30c25c481c73",
+          "UIOrder": 17
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "58.5, 0, 51",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_19",
+          "Guid": "bdf3ad7fdbb947e882f9489c799c0028",
+          "UIOrder": 18
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "12a6fb871b6b62f4e8e77749637b63bc",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "59.5, 0, 51.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991455",
+            "z": "0",
+            "w": "-0.130615"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_20",
+          "Guid": "add2e6ec125448b9b5bbb1f453e4caf4",
+          "UIOrder": 19
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "55.5, 0, 59",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_21",
+          "Guid": "6dbf5a0b5a8b484caff23558e71ae244",
+          "UIOrder": 20
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "54.5, 0, 59",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_22",
+          "Guid": "384bb388688b44cda654ed23b9201d5c",
+          "UIOrder": 21
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "56.5, 0, 59",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_23",
+          "Guid": "cc363b7d6dfd4836b0cc8bc4353a727b",
+          "UIOrder": 22
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "55.5, 0, 58",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_24",
+          "Guid": "94ca46d2ccd74026bdad5f70b4cc31c1",
+          "UIOrder": 23
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "55, 0, 58.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_25",
+          "Guid": "cae621ce462b474da4b40ed8db81f57e",
+          "UIOrder": 24
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "56, 0, 58.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_26",
+          "Guid": "746765e3ea3d4a489db3ae17705cff42",
+          "UIOrder": 25
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "55, 0, 60.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_27",
+          "Guid": "9f8a3186f398442fbdea3ccc373bbeb7",
+          "UIOrder": 26
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "54.5, 0, 60",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_28",
+          "Guid": "814177016ee248be80ae3c62854df1fc",
+          "UIOrder": 27
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "55, 0, 59.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_29",
+          "Guid": "5bd727c5ca51418dab524d63df3edfb3",
+          "UIOrder": 28
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "55.5, 0, 60",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_30",
+          "Guid": "ea503810551a4ad99aeaec60a58a096d",
+          "UIOrder": 29
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "56, 0, 59.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_31",
+          "Guid": "031b2eb38f8c4975a8c2418b2de3f2df",
+          "UIOrder": 30
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "54, 0, 60.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_32",
+          "Guid": "76d866e8c04f4244af82ac0f0d8e91cd",
+          "UIOrder": 31
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "53.5, 0, 60",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_33",
+          "Guid": "bec52ad90fec464c98a629ca7f9cccf3",
+          "UIOrder": 32
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "54, 0, 59",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_34",
+          "Guid": "1162194ffec745ee957c71f71a98926a",
+          "UIOrder": 33
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "56, 0, 60",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_35",
+          "Guid": "944a7d026e364815b1dfad5b9e2d8258",
+          "UIOrder": 34
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "54, 0, 58.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_36",
+          "Guid": "d3600a28063b4b998d89df15062399d3",
+          "UIOrder": 35
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "53.5, 0, 59",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_37",
+          "Guid": "1828b87bb8424b83a94e7c0db83435d0",
+          "UIOrder": 36
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "54.5, 0, 58",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_38",
+          "Guid": "d91cbc9891ba47d4847e5c7e85938cef",
+          "UIOrder": 37
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "55, 0, 61",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_39",
+          "Guid": "80a01ad022f3406eb81290307e3e9913",
+          "UIOrder": 38
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "56, 0, 61",
+          "Rotation": {
+            "x": "0",
+            "y": "0.865967",
+            "z": "0",
+            "w": "-0.5"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_40",
+          "Guid": "bbf8c5cc48844a098bd69cb43825cd47",
+          "UIOrder": 39
+        }
+      ],
+      "Position": "60, 0, 50",
+      "Rotation": {
+        "x": "0",
+        "y": "0.991455",
+        "z": "0",
+        "w": "-0.130615"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "RTC Unit",
+      "Guid": "a710d749dfa14c93a40a8009bca81a8b",
+      "UIOrder": 9
+    },
+    {
+      "UnitAsset": "6b66c1c55c2dcf8439ca15eabc03f1dc",
+      "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+      "Spawns": [
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "ba29c6dd525bf484d9b530ea094e82bf",
+              "WaypointList": "0b1125a2efc34222a65df21bf7f3aa20",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "58.5, 0, 62",
+          "Rotation": {
+            "x": "0",
+            "y": "0.843506",
+            "z": "0",
+            "w": "-0.537354"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn",
+          "Guid": "f73a53f21a704da2a694a3b3546c32be"
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "ba29c6dd525bf484d9b530ea094e82bf",
+              "WaypointList": "0b1125a2efc34222a65df21bf7f3aa20",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "59.5, 0, 61.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.843506",
+            "z": "0",
+            "w": "-0.537354"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_01",
+          "Guid": "5edd35c62cbb474487dff4220d4865c2",
+          "UIOrder": 1
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "ba29c6dd525bf484d9b530ea094e82bf",
+              "WaypointList": "0b1125a2efc34222a65df21bf7f3aa20",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "60, 0, 62.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.843506",
+            "z": "0",
+            "w": "-0.537354"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_02",
+          "Guid": "2476610a432e427ca11a5d9959de5ad7",
+          "UIOrder": 2
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "ba29c6dd525bf484d9b530ea094e82bf",
+              "WaypointList": "0b1125a2efc34222a65df21bf7f3aa20",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "60, 0, 61",
+          "Rotation": {
+            "x": "0",
+            "y": "0.843506",
+            "z": "0",
+            "w": "-0.537354"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_03",
+          "Guid": "bd999ddd3c4e47d2a525c2dd82603784",
+          "UIOrder": 3
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "ba29c6dd525bf484d9b530ea094e82bf",
+              "WaypointList": "0b1125a2efc34222a65df21bf7f3aa20",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "58.5, 0, 61.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.843506",
+            "z": "0",
+            "w": "-0.537354"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_04",
+          "Guid": "4f6fadc881554cae8aa811df25f7de4f",
+          "UIOrder": 4
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "ba29c6dd525bf484d9b530ea094e82bf",
+              "WaypointList": "0b1125a2efc34222a65df21bf7f3aa20",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "60.5, 0, 62",
+          "Rotation": {
+            "x": "0",
+            "y": "0.843506",
+            "z": "0",
+            "w": "-0.537354"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_05",
+          "Guid": "3ceb8988936943faa03547fb9bd767f8",
+          "UIOrder": 5
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "ba29c6dd525bf484d9b530ea094e82bf",
+              "WaypointList": "0b1125a2efc34222a65df21bf7f3aa20",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "60.5, 0, 61.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.843506",
+            "z": "0",
+            "w": "-0.537354"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_06",
+          "Guid": "f887fb4ec9664bd0a96b3ef9e35ff2b5",
+          "UIOrder": 6
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "ba29c6dd525bf484d9b530ea094e82bf",
+              "WaypointList": "0b1125a2efc34222a65df21bf7f3aa20",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "59, 0, 62.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.843506",
+            "z": "0",
+            "w": "-0.537354"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_07",
+          "Guid": "773ae77091444a708c90af964ad21d0a",
+          "UIOrder": 7
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "ba29c6dd525bf484d9b530ea094e82bf",
+              "WaypointList": "0b1125a2efc34222a65df21bf7f3aa20",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "59, 0, 61",
+          "Rotation": {
+            "x": "0",
+            "y": "0.843506",
+            "z": "0",
+            "w": "-0.537354"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn_08",
+          "Guid": "5b85939ff67a4577872caaec4fee0276",
+          "UIOrder": 8
+        }
+      ],
+      "Position": "67.5, 0, 50.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0.843506",
+        "z": "0",
+        "w": "-0.537354"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "Chickens N",
+      "Guid": "b0df874d5fc64dba9269636d501ac942",
+      "UIOrder": 10
+    },
+    {
+      "UnitAsset": "4c175700a54eb6e4d9d1fce498000412",
+      "OwnerArmy": "5630f66648de46c6b030abdae9c80c04",
+      "Position": "61.5, -6, 39",
+      "Rotation": {
+        "x": "0",
+        "y": "0.96582",
+        "z": "0",
+        "w": "-0.258789"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "TreasureChest_E",
+      "Guid": "c5a93afff8e14579971dd236d71efc5d",
+      "UIOrder": 4
+    },
+    {
+      "UnitAsset": "9825423dfe423a449b45fe9e8a71d844",
+      "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+      "Spawns": [
+        {
+          "UnitAsset": "680295a95fb1c41ebb1fc6e515f69faa",
+          "OwnerArmy": "a404a3e34654456a8ac8a28d50c9c3c6",
+          "Mini": "9085cfafc6ced4d97b590458dc179c62",
+          "UnitModifications": [
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "63, 0, 49.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.843506",
+            "z": "0",
+            "w": "-0.537354"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn",
+          "Guid": "88357882960c4929b71d9025771dd673"
+        }
+      ],
+      "Position": "63, 0, 48",
+      "Rotation": {
+        "x": "0",
+        "y": "0.843506",
+        "z": "0",
+        "w": "-0.537354"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "Brute E Tunnel",
+      "Guid": "eef24f1c38a746fd8af16efa2429fc1e",
+      "UIOrder": 5
+    },
+    {
+      "UnitAsset": "dd3cfd21c85f6e54bb48c926c584cfae",
+      "Position": "53, 0.5, 46.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "Lane Arrows",
+      "Guid": "ef9ffb4356c047acbb28d130f1692e58",
+      "UIOrder": 11
+    }
+  ],
+  "WaypointLists": [
+    {
+      "m_waypoints": [
+        {
+          "m_position": "52.368408, 0, 58.532227",
+          "m_rotation": "0, -0.793457, 0, 0.608643"
+        }
+      ],
+      "Name": "Chickens",
+      "Guid": "0b1125a2efc34222a65df21bf7f3aa20"
+    },
+    {
+      "m_waypoints": [
+        {
+          "m_position": "60.118408, 0, 47.782227",
+          "m_rotation": "0, -0.866211, 0, 0.499756"
+        }
+      ],
+      "Name": "Brute",
+      "Guid": "1259815f0af649e3a91c47e94978da1f"
+    }
+  ],
+  "DeployAreas": [
+    {
+      "Unit": "799ba047f3b344db894d89dbb6476e90",
+      "Goals": [
+        {
+          "Road": "db48b74b457244a08cba762c2af41885"
+        },
+        {
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "TileType": "RightRound",
+      "TileMeshGUID": "5abe066e555a27945b3cdbeff5de5c61",
+      "TileMeshIndex": 2,
+      "Position": "55.5, 0, 23",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "11, 1, 10",
+      "Name": "Right Player",
+      "Guid": "050f17e70a0140c9b4b63f03655e5dae"
+    },
+    {
+      "Unit": "799ba047f3b344db894d89dbb6476e90",
+      "Goals": [
+        {
+          "Road": "eab8e7beec78409b810fa66429ce8eaf"
+        },
+        {
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "TileType": "LeftRound",
+      "TileMeshGUID": "81d26b4221aff1740b6d2a95ce2dd050",
+      "TileMeshIndex": 3,
+      "Position": "44.5, 0, 23",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "11, 1, 10",
+      "Name": "Left Player",
+      "Guid": "d93eb53019754d538d4e48fbddca315e",
+      "UIOrder": 1
+    }
+  ],
+  "CameraBounds": [
+    {
+      "Position": "50.5, 0, 53",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "48, 1, 91",
+      "Name": "CameraBound",
+      "Guid": "1d44955c9aed42e28730e9c5a33f62d0"
+    }
+  ],
+  "GuidedExperiences": [
+    "7845a0ce40ae140658529177db8b0d83",
+    "e2f1269203507b74592e41074f1bffa4",
+    "0514a0cebaa9f4ba1ad6c6e371877a1d",
+    "3b95f545586244173b4839fddfb4e03c",
+    "18ec217e91176b94086ed3ba8d7d6a80"
+  ]
+}

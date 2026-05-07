@@ -1,0 +1,88 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "d9bb01c39d588814ab7f9251507c3b52",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.09466845,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "5fc2a0ff9bd78284dba8e133c7e2ad8e"
+    }
+  ],
+  "m_variableCostMax": "10",
+  "m_gold": "4",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "1b6d646428d5e2b47af17350d263ca61",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5",
+        "a8f67628b9b9e3447bf0278f8b36d0d6"
+      ],
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "0, 2"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "a2fd38ce4e6534788a5dadf60aa8e238",
+  "m_portraitImage": "02582826f9f04194b8c4b89bd025d240,Indicator_HeadlessHorseman_Pose",
+  "m_collectionNameRef": "bfdb983f5f8d44e897943fb0ddaef57b",
+  "m_wildcardNameRef": "2e6b0aedeaea4ea1bd0927eeb78a436e",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654",
+    "bc4cdecc3e1333f48823903e1e14a247"
+  ],
+  "m_descriptionRef": "c5bf84013b1c4b848a15bbf7f65507e1",
+  "m_shortSummaryRef": "bfdb983f5f8d44e897943fb0ddaef57b",
+  "m_rewardStringRef": "bfdb983f5f8d44e897943fb0ddaef57b",
+  "m_stats": "33e16357e9c2b4845bd4dace5ac1548c",
+  "m_traits": [
+    "0b79d782d44f34249a3945f698feca15",
+    "6bec13104f77a0044a92730cea10aded",
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "1bd3a420cad9c2848b8a1bf83572ce79"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_HeadlessHorseman",
+  "m_equipPermission": "7955aaef9e57b344bad8ec5e8f33d39d",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchasePermission": "331f23fe0bb9d474e8a8d17f88ee6f28",
+  "m_usePurchasePermissionAfterSeason": "138cfbc01885e44918eb5a55ff7a4894",
+  "m_purchaseEvent": "369320dd5bb71ae479223bf1625cc1ab",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "fadc1ace5f4f09c489ea46520e4d57c1",
+    "ca64bfbacaf8b50478080c8515d05635",
+    "00b5426cf128fa444bfbeea4028e7cac"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "fadc1ace5f4f09c489ea46520e4d57c1",
+      "m_deploys": [
+        {
+          "m_assetReference": "5fc2a0ff9bd78284dba8e133c7e2ad8e"
+        }
+      ],
+      "m_spawns": [
+        {
+          "m_assetReference": "1b6d646428d5e2b47af17350d263ca61",
+          "m_modifications": [
+            "2c65101d908e4914aad6f68fcada3393",
+            "782b0aa190e4fe1458f40d9fbc2a1ab1"
+          ]
+        }
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_Sylvanas_Celebration",
+    "m_bankName": "DX_Unit_Sylvanas"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "91ebc67b007abb44e8e5b8bce2e34101",
+  "name": "HeadlessHorseman_Mini"
+}

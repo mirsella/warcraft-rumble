@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "1",
+  "m_minimumAcquireHeight": "-7",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.5",
+      "m_operations": [
+        "eb402bbedc4759049b6092dd17762729",
+        "d7ef3b05d134ef745bd1bb3ec63836ff"
+      ],
+      "m_animParamName": "AbilityUnarmed"
+    }
+  ],
+  "m_checks": [
+    "73ed22f0abfe917428ee62bbc54f3cdf"
+  ],
+  "m_periodSeconds": "1.2",
+  "m_totalAbilityTime": "1.2",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.5",
+  "m_animParamName": "AbilityUnarmed",
+  "guid": "ec276461bdfaf60418ea717f2cc3fc5a",
+  "name": "Harpy_AbilityUnarmed_AspectAbility"
+}

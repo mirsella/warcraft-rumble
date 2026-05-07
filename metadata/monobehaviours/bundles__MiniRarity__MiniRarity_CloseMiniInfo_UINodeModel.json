@@ -1,0 +1,52 @@
+{
+  "asset_file": "CAB-999dfa6f7a6f8b9196ee7cc5d8dff7ab",
+  "container_paths": [
+    "3de8775608d1848ef9a6c302000fb141"
+  ],
+  "name": "MiniRarity_CloseMiniInfo_UINodeModel",
+  "object_type": "MonoBehaviour",
+  "path_id": -545440491712976482,
+  "typetree": {
+    "<BlockForceClose>k__BackingField": 1,
+    "<BlockGlueScreenSelector>k__BackingField": 0,
+    "<BypassQueue>k__BackingField": 0,
+    "<PermanentUIElement>k__BackingField": 0,
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 8,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "MiniRarity_CloseMiniInfo_UINodeModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 7215078899757756302
+    },
+    "m_enforceUIStateModel": {
+      "m_FileID": 9,
+      "m_PathID": -3669412718519744890
+    },
+    "m_engageGlobalButtonLock": 0,
+    "m_optionalModules": [],
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": 8643502002265606785
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

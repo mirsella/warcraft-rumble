@@ -1,0 +1,48 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.0",
+      "m_interruptionChecks": [
+        "9ecdacf7299e5d2428875635857dc12e"
+      ],
+      "m_animParamName": "IsCasting"
+    },
+    {
+      "m_interruptionChecks": [
+        "9ecdacf7299e5d2428875635857dc12e"
+      ],
+      "m_operations": [
+        "70afbb09087295544bf9a2415d7e34cc"
+      ],
+      "m_animParamName": "IsCharging"
+    }
+  ],
+  "m_arc": "180",
+  "m_checks": [
+    "73ed22f0abfe917428ee62bbc54f3cdf",
+    "0609fbae45c79894480819cc2818af9a",
+    "ace3c89c34a09f34780a086d8f2feb2b",
+    "9ecdacf7299e5d2428875635857dc12e",
+    "be5b260cd3a9f9f459a135512f39e9db",
+    "36edcc154ce499441834c603461328d4"
+  ],
+  "m_periodSeconds": "0.0",
+  "m_totalAbilityTime": "0.5",
+  "m_addIncomingDamageToTarget": false,
+  "m_losWorldMask": "Bounds",
+  "m_range": "8",
+  "m_acquirePathLimit": "14",
+  "m_acquirePathConeOffset": "-6",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_retainTarget": false,
+  "m_animParamName": "Charge",
+  "guid": "332e2b650f28a194db52fb09bd1f662d",
+  "name": "Banshee_AbilityPossess_AspectAbility"
+}

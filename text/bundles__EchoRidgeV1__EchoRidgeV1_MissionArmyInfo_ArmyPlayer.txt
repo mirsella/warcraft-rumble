@@ -1,0 +1,45 @@
+{
+  "$type": "Gryphon.Data.Missions.MissionArmyInfo, Assembly-CSharp",
+  "ReactorSets": [
+    "22038a35e1f74374e9954a5260cfdb1c"
+  ],
+  "Reactors": [
+    "06523d68b48f9e945810edf67bf4171a"
+  ],
+  "UnitRotation": {
+    "x": "0",
+    "y": "0",
+    "z": "0",
+    "w": "1"
+  },
+  "BoardMiniInfos": [
+    {
+      "MiniReference": "e63c9fb8027924c40a4dc3ea251ae368"
+    },
+    {
+      "MiniReference": "9085cfafc6ced4d97b590458dc179c62"
+    },
+    {
+      "MiniReference": "724ebbab65fd2477db54c91707f4a6d8"
+    },
+    {
+      "MiniReference": "8c2726f49cdf50843a71cd842e1abe96"
+    }
+  ],
+  "ArmyBoardAssetGUID": "9426c9d6176625546b8458fbc337ce05",
+  "CustomArmyPermission": "57418680a736f429bacf1c2c4e6ec59f",
+  "Variants": [
+    {
+      "MissionVariant": "Campaign",
+      "GoldPerSecond": "0.419922",
+      "HandSize": 2,
+      "ShuffleArmy": "CustomArmy",
+      "AI": {
+        "DeployDelaySeconds": "1.0"
+      }
+    }
+  ],
+  "IsPlayer": true,
+  "guid": "10aab5e5640dc1b458109338524ea3ef",
+  "name": "EchoRidgeV1_MissionArmyInfo_ArmyPlayer"
+}

@@ -1,0 +1,77 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "3d774bbc3491cb949826bd9356d4529c",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.4127764,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "f29ee8198551822489f9abbb40a6a216"
+    }
+  ],
+  "m_gold": "3",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "02b71be2bc0a2f9429524e88f32dc7a3",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "-1, -1"
+    },
+    {
+      "m_assetReference": "02b71be2bc0a2f9429524e88f32dc7a3",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "1, -1"
+    },
+    {
+      "m_assetReference": "02b71be2bc0a2f9429524e88f32dc7a3",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "0, 0.5"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "a2ed2c1bd490944529f6049c420f87ee",
+  "m_portraitImage": "203cbd07d35e6b34585db911ede6b11e,Indicator_Raptors_Pose",
+  "m_collectionNameRef": "0611722964724d079ff80df1637769da",
+  "m_wildcardNameRef": "239cedd780b74fb5947543e612e368f0",
+  "m_balanceType": "5ccb2f5632e7c47d3846eead9eab9e13",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "a14169eef2474033a80750c5cdb5a462",
+  "m_shortSummaryRef": "460cd3ea22264a75a80b31fd6671951e",
+  "m_rewardStringRef": "b94e5b3edcd441ee931ec5000236c1d1",
+  "m_stats": "01a374592df29fa46b046f1ecb9aec7b",
+  "m_traits": [
+    "0b79d782d44f34249a3945f698feca15"
+  ],
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchasePermission": "fd2de87c4db802040b5d4fba581265cb",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "ebc1e69c4ad168c4ab3a17b089f78c1f",
+    "de25ead348527f8479dad9e3940c526b",
+    "f5fd0bd267c8f9944a9c99d863bb3fed"
+  ],
+  "m_multiPlayCount": 3,
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_Unit_Raptor_Celebration",
+    "m_bankName": "Unit_Raptor"
+  },
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "5e95932779090d44587ec8209ee5bba8",
+  "name": "RaptorsMulti3_Mini"
+}

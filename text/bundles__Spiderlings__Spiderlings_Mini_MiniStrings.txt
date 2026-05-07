@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "ef0d13044d658a54cbe343574eeb766c"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "8932474d958d4acd89baa8b4d1db9d21"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "9c7cd0c879934661952544e3ee368327"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "a9b11e50de034627bc7e038146d45bef"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "8e8f1eb205264024bf9d8871f831a46d"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "daa3fdd8d4e54b49aeac0a7c0c63ede1"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "f8437cd5e85d4bfdbc4cb18892b1325d"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "3e0c54f170bc49c8a34c26ef03be453b"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "1e54b9fce5f243058e09589c1cc0d614"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "64f1b6a8bef7423a82bcc9cb56934ad7"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "cd1e385944344e9195397acb02a3fccd"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "39d9c30def064ad2a0604fe50a2e0ecf"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "16c41cf09516490488e65bfb3ed71074"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "1a400132aafe46b9bda38c06d6ba9504"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Spiderlings_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "188afe3c7fcd48288063297a82ad0f8e"
+    },
+    {
+      "ObjectName": "Spiderlings_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "19117307b0a1465eae07c3e63165a401"
+    },
+    {
+      "ObjectName": "Spiderlings_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "72021dfaba704289a1ae957d2d728abd"
+    },
+    {
+      "ObjectName": "Spiderlings_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "416726cc00d34147bc8dd849bb819d04"
+    },
+    {
+      "ObjectName": "Spiderlings_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "0cccebd7665740a2aa84c51ffab3bdbf"
+    },
+    {
+      "ObjectName": "Spiderlings_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "81da1f96407d400ba53b98bf3c3e37ee"
+    },
+    {
+      "ObjectName": "Spiderlings_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "84eb5472386a4e0e8829cde30d6510cf"
+    }
+  ],
+  "guid": "31d3dc7e1b9ae2747ade2e33274f264b",
+  "name": "Spiderlings_Mini_MiniStrings"
+}

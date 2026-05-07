@@ -1,0 +1,34 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "11",
+  "m_minimumAcquireRadius": "2.5",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.5",
+      "m_operations": [
+        "f8abd962a83de2e4f824117f28be3fd6",
+        "70c1f7adcfe60bd4daa9d68bd57145c0"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon"
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "2.0",
+  "m_totalAbilityTime": "3.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "11",
+  "m_animParamName": "AbilityMeatSplash",
+  "m_globalCooldown": "1.0",
+  "m_priority": 2,
+  "guid": "5ae8d12f424f5744d8343a69c16939b6",
+  "name": "MeatWagon_AbilityMeatSplash_AspectAbility"
+}

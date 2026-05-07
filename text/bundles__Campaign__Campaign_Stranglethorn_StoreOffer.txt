@@ -1,0 +1,53 @@
+{
+  "$type": "Gryphon.Data.StoreOffer, Assembly-CSharp",
+  "m_costType": "RealMoney",
+  "m_product": {
+    "m_nonAbGroupValue": "5c3a08b9b668844e3b8ce08602dd9b9e",
+    "m_abGroupValues": [
+      {
+        "m_abGroup": "5530adc01977c044d97ae7dcd5236282",
+        "m_value": "5c3a08b9b668844e3b8ce08602dd9b9e"
+      },
+      {
+        "m_abGroup": "832d8bdeab99f41458d876bd1620e551",
+        "m_value": "b064b6735be338f4aa3e0a700b874692"
+      }
+    ]
+  },
+  "m_enableGridLockout": true,
+  "m_chainOfferConfig": {
+    "m_delayAfterParentOffer": {}
+  },
+  "m_timing": "b0461f8052a36be45bc54ab7a2c25ccb",
+  "m_productionStatus": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_bannerImage": "91cba99638c76d9479ad022a7bc1fe96,Store_Tex_ZoneBundleElwynn",
+  "m_offerTitle": "36cbcf99ee844c67801efe7d0fda7c9f",
+  "m_toastText": "b34f607cb0b34d889ecd0c687edfb548",
+  "m_offerTitleColor": "1, 1, 1, 0.9019608",
+  "m_subtitleConfig": {
+    "m_subtitleColorConfig": {}
+  },
+  "m_descriptions": [
+    "7ce9c47d5ce04869a2707231b5793257"
+  ],
+  "m_descriptionColorConfig": {},
+  "m_bestOfferBannerText": "44dbe428e8ba475389d57bc24dcd116f",
+  "m_bestOfferBannerUIGradient": "35ff355473eef044fb2fe8bc183a7979",
+  "m_backgroundConfig": {
+    "m_bgImageGlowColorConfig": {},
+    "m_bgShelfColorConfig": {},
+    "m_bgVfxConfig": {},
+    "m_doorOpeningConfig": {},
+    "m_doorOpeningBackConfig": {},
+    "m_limitedOfferFrameColor": "0.3843138, 0.6705883, 0.2509804, 1"
+  },
+  "m_offerPrefab": "297b3f346abb7c849bf7037839915c0b",
+  "m_bundleTemplatePrefab": "07f7800226bc94f4dbce2d4de88e3847",
+  "m_infoPopupAction": "739c0734fdf068b4badeb2c0c149a0d0",
+  "m_toastPopupModel": "155484225c54a4b23aef5a9febc717ab",
+  "m_purchaseButtonBehaviour": "DetailPopup_Purchase",
+  "m_limitedOfferDetailPopupDataModel": "9e39f6e3a5ca14740b0df917ef362340",
+  "m_complianceRegionFilter": {},
+  "guid": "7630c5868c457ce44b4075ddf1ce21fe",
+  "name": "Campaign_Stranglethorn_StoreOffer"
+}

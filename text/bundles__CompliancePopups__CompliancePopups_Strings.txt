@@ -1,0 +1,374 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "CompliancePopups_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "e86bcd47812b3b14ea5ed76e15593b96"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "fc4a93db4bc141e4b4706767d4714983"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "a930e332cba049cdb61e44720c67e467"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "63ede7e10a884d998678515a2daf2d05"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "a92c296c6e664863bcbad2d26918ff9a"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "ec082f987bfa4716ad7791bc40fd25c3"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "cb4e5e95ce3f4562873369d52d63a8da"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "63d8800cad124d62b4835a98b9748e93"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "498a9c807a504fa99c66b1a9d63a1ed1"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "241a6084dbe24c97a913e6e0f808d9f9"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "c80c76a6421c40e5873f4574dbf9c529"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "1b8d2b9c7f794baf8dcc312bd6c6229f"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "fa60d56d69994bbfbf86e8e39a14f938"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "c33820819947444dbf1f1b9d99df133e"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/ComplianceAADC_Fab_PrivacySettingsPopup/DialogAnchor/DialogGroup/Option2/Global_Toggle/ToggleGroup/Mask/OnButton/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Privacy settings Guild chat button",
+      "Id": "03a14bfe1cba4881b631e609e0982200"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfileSettingsSubview",
+      "KeyFilter": "NotificationSettingFreeGiftNotificationsStringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "098601e98f674f4d9e8e65cf77e569f0"
+    },
+    {
+      "ObjectName": "NotificationSettingChanged_ToastPopupModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "0d0ae8599ad04eee9e9fd0553fdde2f5"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/ComplianceAADC_Fab_PrivacySettingsPopup/DialogAnchor/DialogGroup/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Privacy Settings popup bottom label",
+      "Id": "0d9533856b6143fd9b0a0169740daee3"
+    },
+    {
+      "ObjectName": "OverIndulgenceMessage_Mission_ToastPopupModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Over indulgence toast description - Mission",
+      "Id": "1e2be448a16b4a6abd805780f7eb1c64"
+    },
+    {
+      "ObjectName": "SettingEnableConfirmationPopupDataModel",
+      "KeyFilter": "UI/ProfileSettingsPopups",
+      "Context": "Info popup title",
+      "ContentCreatorComment": "Setting enable confimation popup title",
+      "Id": "29bea87897fa4281a3be482e2cb8468d"
+    },
+    {
+      "ObjectName": "OverIndulgenceMessage_Glue_ToastPopupModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Over indulgence toast title.",
+      "Id": "2a0ef8d39f3c449f8e09c0055fcc6903"
+    },
+    {
+      "ObjectName": "NotificationsEnableConfirmation_PopupDataModel",
+      "KeyFilter": "UI/ProfileSettingsPopups",
+      "Context": "Info body description",
+      "ContentCreatorComment": "Notifications setting enable confirmation popup body",
+      "Id": "2d043e078fd84570b96e60cad0251cac"
+    },
+    {
+      "ObjectName": "SettingEnableConfirmationPopupDataModel",
+      "KeyFilter": "UI/ProfileSettingsPopups",
+      "Context": "Info popup cancel button",
+      "ContentCreatorComment": "Setting enable confimation popup cancel button",
+      "Id": "2f649bb3049d48ecad4c6721ed28a4ed"
+    },
+    {
+      "ObjectName": "TextChatEnableConfirmation_PopupDataModel",
+      "KeyFilter": "UI/ProfileSettingsPopups",
+      "Context": "Info popup title",
+      "ContentCreatorComment": "Guild chat enable confirmation popup title",
+      "Id": "32c1179782a847af9e508e21319a1b5b"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfileSettingsSubview",
+      "KeyFilter": "NotificationSettingDungeonNotificationsStringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "36550a4928914a749ff02a18b9cfe4f8"
+    },
+    {
+      "ObjectName": "BnetGroupsEnableConfirmation_PopupDataModel",
+      "KeyFilter": "UI/ProfileSettingsPopups",
+      "Context": "Info body description",
+      "ContentCreatorComment": "Guilds setting enable confirmation popup body",
+      "Id": "57aa8a8c88b3436185f35f458cca038a"
+    },
+    {
+      "ObjectName": "SettingEnableConfirmationPopupDataModel",
+      "KeyFilter": "UI/ProfileSettingsPopups",
+      "Context": "Info popup confirm button",
+      "ContentCreatorComment": "Setting enable confimation popup confirm button",
+      "Id": "84ffb2088eea418597c67785020eadad"
+    },
+    {
+      "ObjectName": "BnetGroupsEnableConfirmation_PopupDataModel",
+      "KeyFilter": "UI/ProfileSettingsPopups",
+      "Context": "Info popup title",
+      "ContentCreatorComment": "Bnet groups enable confirmation popup title",
+      "Id": "90947d68a1b744499c23ab6c630c5a61"
+    },
+    {
+      "ObjectName": "TextChatEnableConfirmation_PopupDataModel",
+      "KeyFilter": "UI/ProfileSettingsPopups",
+      "Context": "Info body description",
+      "ContentCreatorComment": "Guild chat enable confirmation popup body",
+      "Id": "f183280f790b4b6d9c0daf70f27750f9"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Base_InfoPopup_Var_RegionSettings/DialogAnchor/DialogGroup/BodyLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Regional Settings regulation in place",
+      "Id": "1445d49702734ff88445036ac468f4a5"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Base_TogglePopup_Var_PrivacySettings/DialogAnchor/DialogGroup/Option1/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Single word text",
+      "Id": "268dbbec4e504e63b7764dc550b105f9"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Base_InfoPopup_Var_RegionSettings/DialogAnchor/DialogGroup/OptionsPanel/Option1ButtonGroup/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Single word",
+      "Id": "32a7d4c176474553bff940b38d3708b9"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Base_InfoPopup_Var_RegionSettings/DialogAnchor/DialogGroup/Shared_Fab_Header_Topper_Info_Var/Bottom/Wrapper/Inset/Text_Title",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Title of two words for :Region Settings\"",
+      "Id": "3b14059a30eb4e318985adf724d6b222"
+    },
+    {
+      "ObjectName": "ParentalControlRestriction_InfoPopupDataModel",
+      "KeyFilter": "UI/TutorialPopups",
+      "Context": "Info popup title",
+      "ContentCreatorComment": "",
+      "Id": "465a3b480331415ebaa240a2c6021b36"
+    },
+    {
+      "ObjectName": "SettingUpdateFailed_InfoPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Update Privacy Settings failed popup description",
+      "Id": "6e4e7a4d6eeb463999dc431a365a849c"
+    },
+    {
+      "ObjectName": "NotificationsEnableConfirmation_PopupDataModel",
+      "KeyFilter": "UI/ProfileSettingsPopups",
+      "Context": "Info secondary body description",
+      "ContentCreatorComment": "Notification setting confirmation popup secondary body",
+      "Id": "70c69548add148af837e2de149646a3f"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfileSettingsSubview",
+      "KeyFilter": "NotificationSettingConsentStringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "742321b395c04b0e992ec02ce139ac24"
+    },
+    {
+      "ObjectName": "ParentalControlRestriction_InfoPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "78df5266a8ed4080a98a3dcf3a718eb6"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfileSettingsSubview",
+      "KeyFilter": "NotificationSettingRefusalStringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "8654ac073bd74706b99483a34852beea"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Base_InfoPopup_Var_RegionSettings/DialogAnchor/DialogGroup/LinkButtonAnchor/LinkButtonGroup/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Call to action to go to the settings",
+      "Id": "87dbebd868c6475198f4df61c8176986"
+    },
+    {
+      "ObjectName": "SettingUpdateFailed_InfoPopupDataModel",
+      "KeyFilter": "UI/TutorialPopups",
+      "Context": "Info popup title",
+      "ContentCreatorComment": "Update Privacy Settings failed popup title",
+      "Id": "88e4a90d12e141de85819550d727fb58"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfileSettingsSubview",
+      "KeyFilter": "NotificationSettingNighttimeNotificationsStringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "8cbebf3f9c064725be9b4c996804d863"
+    },
+    {
+      "ObjectName": "OverIndulgenceMessage_PlaytimePopupTrigger.data",
+      "KeyFilter": "PlaytimePopupTrigger/m_textOverrideString",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Over indulgence popup text.",
+      "Id": "8dd16ffa173a4367a7a7c2693240dca4"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Base_InfoPopup_Var_RegionSettings/DialogAnchor/DialogGroup/BodyLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Region Settings over 18",
+      "Id": "92f311878cd8406587e2ac60dd040c33"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/ComplianceAADC_Fab_PrivacySettingsPopup/DialogAnchor/DialogGroup/Option1/Global_Toggle/ToggleGroup/Mask/OnButton/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Privacy settings guilds toggle enabled",
+      "Id": "9ecaa0005f914034ab7893fa7276e6f2"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Base_TogglePopup_Var_PrivacySettings/DialogAnchor/DialogGroup/Option1/Global_Toggle/ToggleGroup/Mask/OffButton/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Disabled Button",
+      "Id": "a6e9c39091ef4d848184ad7d5c64174c"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Base_TogglePopup_Var_PrivacySettings/DialogAnchor/DialogGroup/Shared_Fab_Header_Topper_Info_Var/Bottom/Wrapper/Inset/Text_Title",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Two words title for \"Privacy Settings\"",
+      "Id": "a937520294c24363b376aa2953bb2450"
+    },
+    {
+      "ObjectName": "OverIndulgenceMessage_Glue_ToastPopupModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Over indulgence toast description.",
+      "Id": "afec0cc1af2d40b9ab0944378bd060f6"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Base_InfoPopup_Var_RegionSettings/DialogAnchor/DialogGroup/SecondaryBodyLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Call to action to Learn More",
+      "Id": "c3862fdd4c8b4c999542b992a38450a8"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfileSettingsSubview",
+      "KeyFilter": "NotificationSettingNotificationsStringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "c74643cd10cc4514806163247eeed206"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfileSettingsSubview",
+      "KeyFilter": "NotificationSettingArclightSurgeNotificationsStringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "cac406356d4c459bb72a0f0277d4bbea"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Base_TogglePopup_Var_PrivacySettings/DialogAnchor/DialogGroup/Option2/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Two words",
+      "Id": "cad7ecd8243d4d6d830f371aae36d0f4"
+    },
+    {
+      "ObjectName": "NotificationSettingChanged_ToastPopupModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "cb2d23c802024a6fadf41a3c2e3fab90"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfileSettingsSubview",
+      "KeyFilter": "NotificationSettingPvpNotificationsStringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "cb9382cfdf8b4ebea306d873f021d4df"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfileSettingsSubview",
+      "KeyFilter": "NotificationSettingActivityRewardNotificationsStringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "ce0efa0d9833411a8773f649afb5d370"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfileSettingsSubview",
+      "KeyFilter": "NotificationSettingPushNotificationsStringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "d7c511f412eb49de974e08798b9f7794"
+    },
+    {
+      "ObjectName": "PlayerProfileSettingsSubview",
+      "KeyFilter": "NotificationSettingWarcraftRumble",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "dd2920cc60aa4e35a1b2752afcb1b371"
+    },
+    {
+      "ObjectName": "OverIndulgenceMessage_Mission_ToastPopupModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Over indulgence toast title - Mission",
+      "Id": "f27f19a334fc4ba481fb51f7360827b5"
+    }
+  ],
+  "guid": "40c94b3f71e4aaa4cafd9fe55834a79c",
+  "name": "CompliancePopups_Strings"
+}

@@ -1,0 +1,49 @@
+{
+  "chunk_count": 2,
+  "chunks": [
+    {
+      "actual_compressed_size": 2383,
+      "actual_decompressed_size": 25576,
+      "chunk_index": 0,
+      "compressed_size": 2383,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 25576,
+      "offset": 0,
+      "parsed_subprogram_count": 12,
+      "platform": 9,
+      "platform_index": 0,
+      "platform_label": "gles3",
+      "program_parser_padding_bytes": 0,
+      "program_text": "recovered/shader/com.blizzard.arc__Shader__Shader_unity default resources_17__unity default resources_17.recovered_chunks/platform0_gles3_chunk0000.programs.txt"
+    },
+    {
+      "actual_compressed_size": 4852,
+      "actual_decompressed_size": 17244,
+      "chunk_index": 0,
+      "compressed_size": 4852,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 17244,
+      "offset": 2383,
+      "parsed_subprogram_count": 16,
+      "platform": 18,
+      "platform_index": 1,
+      "platform_label": "vulkan",
+      "program_parser_padding_bytes": 64,
+      "program_text": "recovered/shader/com.blizzard.arc__Shader__Shader_unity default resources_17__unity default resources_17.recovered_chunks/platform1_vulkan_chunk0000.programs.txt"
+    }
+  ],
+  "compressed_blob_size": 7235,
+  "decoded_string_count": 165,
+  "decoded_strings": "recovered/shader/com.blizzard.arc__Shader__Shader_unity default resources_17__unity default resources_17.decoded-strings.txt",
+  "decompressed_total_size": 42820,
+  "original_error": "error: unpack_from requires a buffer of at least 17248 bytes for unpacking 4 bytes at offset 17244 (actual buffer size is 17244)",
+  "program_text_chunk_count": 2,
+  "raw_omission_reason": "shader binary payload omitted from public dump",
+  "raw_omitted": true,
+  "raw_size": 16068,
+  "shader_binary_omission_reason": "raw and decompressed compiled shader binaries are intentionally omitted from the public dump",
+  "shader_binary_omitted": true,
+  "string_count": 107,
+  "strings": "recovered/shader/com.blizzard.arc__Shader__Shader_unity default resources_17__unity default resources_17.strings.txt",
+  "typetree": "recovered/shader/com.blizzard.arc__Shader__Shader_unity default resources_17__unity default resources_17.typetree.json"
+}

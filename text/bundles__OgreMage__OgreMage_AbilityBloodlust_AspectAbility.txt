@@ -1,0 +1,44 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Ally",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireStealthed": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_prioritizationChecks": [
+    "b78f7959b5113fa4695d95674fb9694c"
+  ],
+  "m_phases": [
+    {
+      "m_operations": [
+        "0a4de147e5945fd4aae334ee585971c1"
+      ]
+    },
+    {
+      "m_phasePeriodSeconds": "0.1",
+      "m_operations": [
+        "dbb28ecdee44c44aa9a53780283a7599",
+        "020b10c5d6cb261418361876f8943cec"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_rotateTowardsTarget": false,
+  "m_checks": [
+    "ee7f60e889488054eb6b50d44552ad86"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "10.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_lineOfSightRayHeight": "10",
+  "m_range": "9",
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityBloodlust",
+  "m_priority": 2,
+  "guid": "ac8f611a8fce5ae4c9e578b6d002b0c5",
+  "name": "OgreMage_AbilityBloodlust_AspectAbility"
+}

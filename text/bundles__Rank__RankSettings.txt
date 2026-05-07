@@ -1,0 +1,46 @@
+{
+  "$type": "Gryphon.Data.RankSettings, Assembly-CSharp",
+  "m_initialLevelAdjustment": "-2",
+  "m_ranks": [
+    {
+      "m_rankingRef": "1042d90d8a51b42589935109345cffc1",
+      "m_questRewardPercent": 100,
+      "m_levelModifierMinimum": "-2",
+      "m_levelModifierMaximum": "-2"
+    }
+  ],
+  "m_lossModifyAmount": {
+    "m_nonAbGroupValue": "-1",
+    "m_abGroupValues": [
+      {
+        "m_abGroup": "86be5fec1da5875479cec75bd2cd64e7",
+        "m_value": "-1"
+      },
+      {
+        "m_abGroup": "17bf3834b8747bd41a102332615d94d3",
+        "m_value": "-1"
+      },
+      {
+        "m_abGroup": "3b3d0ffdce39c1942b3f61c139f8cf5c",
+        "m_value": "-1"
+      },
+      {
+        "m_abGroup": "f2f6fa6b5ced43447b8dee1a06a21afa",
+        "m_value": "-1"
+      }
+    ]
+  },
+  "m_winModifyAmount": "0.25",
+  "m_confidenceGamesCap": 15,
+  "m_minConfidence": "0.699951",
+  "m_minElapsedTimeForSurrenderCredit": "40.0",
+  "m_matchTimeRemainingForWinToCountAsLoss": "50.0",
+  "m_cheatIncrements": [
+    "0.100098",
+    "0.5",
+    "1"
+  ],
+  "m_playerRankProfileKey": "54d78c745646ae4479e5017e08c38b2e",
+  "guid": "6e7e6b5e314724171ae26d651b6befad",
+  "name": "RankSettings"
+}

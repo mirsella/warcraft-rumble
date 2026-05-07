@@ -1,0 +1,64 @@
+{
+  "asset_file": "CAB-c2843698d02ce0a1a1c1b860c66be83d",
+  "container_paths": [
+    "0507ca23912ee164e8c8dc700dc342dd"
+  ],
+  "name": "Currency_Data_TweenCurve_Default",
+  "object_type": "MonoBehaviour",
+  "path_id": 4662025541578563311,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Currency_Data_TweenCurve_Default",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -3268575579976601234
+    },
+    "m_curve": {
+      "m_Curve": [
+        {
+          "inSlope": 0.0,
+          "inWeight": 0.0,
+          "outSlope": 0.0,
+          "outWeight": 0.0,
+          "time": 0.0,
+          "value": 0.0,
+          "weightedMode": 0
+        },
+        {
+          "inSlope": 0.0,
+          "inWeight": 0.3333333432674408,
+          "outSlope": 0.0,
+          "outWeight": 0.11014784127473831,
+          "time": 0.30000001192092896,
+          "value": 0.0,
+          "weightedMode": 0
+        },
+        {
+          "inSlope": 0.0,
+          "inWeight": 0.3333333432674408,
+          "outSlope": 0.0,
+          "outWeight": 0.3333333432674408,
+          "time": 0.6600000262260437,
+          "value": 0.0,
+          "weightedMode": 0
+        },
+        {
+          "inSlope": 8.799262046813965,
+          "inWeight": 0.04435458779335022,
+          "outSlope": 8.799262046813965,
+          "outWeight": 0.0,
+          "time": 1.0,
+          "value": 1.0,
+          "weightedMode": 0
+        }
+      ],
+      "m_PostInfinity": 2,
+      "m_PreInfinity": 2,
+      "m_RotationOrder": 4
+    }
+  }
+}

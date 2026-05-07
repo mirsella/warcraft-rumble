@@ -1,0 +1,95 @@
+{
+  "$type": "Gryphon.Data.ProgressionRewardTableValues, Assembly-CSharp",
+  "m_progressionType": "PlayerLevel",
+  "m_fullRewardTable": [
+    100,
+    200,
+    325,
+    450,
+    625,
+    800,
+    1000,
+    1225,
+    1450,
+    1700,
+    1950,
+    2201,
+    2500,
+    2774,
+    3100,
+    3450,
+    3850,
+    4225,
+    4675,
+    5125,
+    5650,
+    6150,
+    6724,
+    7300,
+    7950,
+    8575,
+    9300,
+    10000,
+    10775,
+    11575,
+    12375,
+    13200,
+    14250,
+    15125,
+    16225,
+    17100,
+    18250,
+    19400,
+    20575,
+    21775,
+    22500,
+    23000,
+    23250,
+    23500,
+    23750,
+    24000,
+    24250,
+    24500,
+    24750,
+    25000
+  ],
+  "m_sparseRewardTable": [
+    {
+      "m_rewardValue": 50
+    },
+    {
+      "m_progressionValue": 15,
+      "m_rewardValue": 100
+    },
+    {
+      "m_progressionValue": 20,
+      "m_rewardValue": 150
+    },
+    {
+      "m_progressionValue": 25,
+      "m_rewardValue": 250
+    },
+    {
+      "m_progressionValue": 30,
+      "m_rewardValue": 400
+    },
+    {
+      "m_progressionValue": 35,
+      "m_rewardValue": 600
+    },
+    {
+      "m_progressionValue": 40,
+      "m_rewardValue": 1250
+    },
+    {
+      "m_progressionValue": 45,
+      "m_rewardValue": 2500
+    },
+    {
+      "m_progressionValue": 50,
+      "m_rewardValue": 5000
+    }
+  ],
+  "guid": "2f3c00b35f9d045a1a3ea306586134ea",
+  "name": "GemBoostMega_RewardTable"
+}

@@ -1,0 +1,212 @@
+{
+  "asset_file": "CAB-aebb6f0da5c1982beb00c5af4f736739",
+  "container_paths": [
+    "b59bfee332aff4a5aa179d72bd58c2a6"
+  ],
+  "name": "StarPointTome_WelderLogic",
+  "object_type": "MonoBehaviour",
+  "path_id": -8234925367034777101,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "StarPointTome_WelderLogic",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 5798056210155189106
+    },
+    "m_contractGroup": {
+      "m_contracts": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 5947445192278913671
+        }
+      ]
+    },
+    "m_functionGroups": [
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Actions.WelderActionSendSignal, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'signal', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"a9ebe03d81734d3ba1b1e2073e31c73f\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          },
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.UI.RobustChoice.StarPointTomeRWPresenter'"
+            },
+            "m_functionType": "OnLeftChoiceTapped",
+            "m_parameterValues": [],
+            "m_source": 2
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventButtonClick, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'button', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"aa87c0c876f9436cb967e2e784274c30\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "OnLeftMiniClicked"
+      },
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Actions.WelderActionSendSignal, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'signal', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"3e0e8e6c2b934d3fa4d07261cfa89542\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          },
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.UI.RobustChoice.StarPointTomeRWPresenter'"
+            },
+            "m_functionType": "OnRightChoiceTapped",
+            "m_parameterValues": [],
+            "m_source": 2
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventButtonClick, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'button', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"01f8687f049a458ebf26fe1c87cc81e3\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "OnRightMiniClicked"
+      },
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Actions.WelderActionSendSignal, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'signal', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"50d7af5f02814ea8b2a3096285577414\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventValueChange, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'field', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"9475a0b99422451d97a092735ce70bf6\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "OnUpdateTomePage"
+      },
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Actions.WelderActionSendSignal, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'signal', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"33b014cefa42495c9fabc466cabcf47a\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventValueChange, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'field', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"61587a4663d34d72a299d1b18f5638ca\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "OnFinishFinalPage"
+      },
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.UI.RobustChoice.StarPointTomeRWPresenter'"
+            },
+            "m_functionType": "OnCheatRandomClaimTapped",
+            "m_parameterValues": [],
+            "m_source": 2
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventButtonClick, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'button', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"a9e955e01e744296a321c6738de4f105\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "OnCheatClicked"
+      },
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.UI.RobustChoice.StarPointTomeRWPresenter'"
+            },
+            "m_functionType": "RequestHide",
+            "m_parameterValues": [],
+            "m_source": 2
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventReactiveAnimatorSignal, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'reactiveanimator', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"d2027ed00e8e48f486026d569b7d1e37\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'reactiveanimatorsignalasset', 'm_parameterType': 'Gryphon.Client.WelderUnityObjectReference`1[[Gryphon.Client.UI.ReactiveAnimators.ReactiveAnimatorSignalAsset, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 3, 'm_literalType': 'Gryphon.Client.WelderUnityObjectReference`1[[Gryphon.Client.UI.ReactiveAnimators.ReactiveAnimatorSignalAsset, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_value': '{\"AssetGuid\":\"6a91e461e8515d24dba32564aa0568f5\"}', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "CloseAtEndOfOutroAnimation"
+      }
+    ]
+  }
+}

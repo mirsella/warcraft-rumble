@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.6",
+      "m_operations": [
+        "7987fa081f112e04fa3aa4cc1b417f92",
+        "f36143568a7b072449b93ec4395757ca"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.5",
+  "m_totalAbilityTime": "2.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityUnarmedHit",
+  "guid": "113dc55044f8e1a49aeb82544cdb2125",
+  "name": "Heroic_Knockback_HarvestGolem_AbilityUnarmedHit_AspectAbility"
+}

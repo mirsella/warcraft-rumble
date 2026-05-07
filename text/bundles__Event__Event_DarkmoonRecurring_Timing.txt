@@ -1,0 +1,23 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "Schedule",
+  "m_fixedDuration": {},
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {},
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleType": "Recurring",
+  "m_scheduleOffsetAmount": {},
+  "m_scheduleOfferDuration": {
+    "m_days": 7
+  },
+  "m_scheduleWindowDuration": {},
+  "m_scheduleMinimumRemainingTime": {
+    "m_hours": 1
+  },
+  "m_recurringSchedule": "fa94c4fc81ebe6f42b0fae05d68d2e4f",
+  "guid": "74676e34a61ae7b4d90d212ab918d833",
+  "name": "Event_DarkmoonRecurring_Timing"
+}

@@ -1,0 +1,41 @@
+{
+  "asset_file": "CAB-aebb6f0da5c1982beb00c5af4f736739",
+  "container_paths": [
+    "92d24b247e71cae40bb10629e1308bfd"
+  ],
+  "name": "StarPointTome_RaSequence_Popup_Enter",
+  "object_type": "MonoBehaviour",
+  "path_id": 3646633934992841536,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "StarPointTome_RaSequence_Popup_Enter",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 1705585135973706271
+    },
+    "m_sequencePairs": [
+      {
+        "m_baseReactiveAnimatorSequenceElement": {
+          "m_FileID": 0,
+          "m_PathID": -433591672199932914
+        },
+        "m_delayInSeconds": {
+          "m_milliseconds": 0
+        }
+      },
+      {
+        "m_baseReactiveAnimatorSequenceElement": {
+          "m_FileID": 0,
+          "m_PathID": 8300828330387985678
+        },
+        "m_delayInSeconds": {
+          "m_milliseconds": 100
+        }
+      }
+    ]
+  }
+}

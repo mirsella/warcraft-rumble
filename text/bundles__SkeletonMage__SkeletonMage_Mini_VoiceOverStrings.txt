@@ -1,0 +1,86 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "9d726a3b5e94abc49a7ff3d03df604af"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "4f85df083dbf46559a3bb75d56990232"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "a2160becd8db471f81eb6138e2f12e05"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "a0b71613382c4e2f8fdf9368c81fe6b5"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "3c43d9eb5759480aa4f9ae65fee4b624"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "fe3867e176064e56883cc75500d12a08"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "2d8c5cd11c11484f8a27dfb3179fccc8"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "ed47da95e60e472fa4609062fc3d772c"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "187ac2f07eaf455a80e3ec011a8f4d38"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "d5bbdd87ac624b6496d570a655ba8388"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "724de97806b7492fbb9bfbc8bef8133a"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "2e79f01205ca43c8991a3247e1d6197e"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "f7b6ef01a4c24ff5bee9f19213092253"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "6b4b824bff814843be89723b3ba7c053"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Skeleton Mage",
+      "Gender": "Male",
+      "AudioFileName": "DX_SkeletonMage_Ready_01.wav",
+      "ObjectName": "SkeletonMage_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "04fac6bb6d054c3187c9026e039969c3"
+    },
+    {
+      "Speaker": "Skeleton Mage",
+      "Gender": "Male",
+      "AudioFileName": "DX_SkeletonMage_Ready_01.wav",
+      "ObjectName": "SkeletonMage_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "9116f3214e61467a966de71d2dcdf270"
+    }
+  ],
+  "guid": "8eb6206fa9d9a994db23de01bea64e26",
+  "name": "SkeletonMage_Mini_VoiceOverStrings"
+}

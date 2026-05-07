@@ -1,0 +1,32 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "12",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.33",
+      "m_operations": [
+        "23242b4643b344c959b3c257d24505b5"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_attachmentPoints": [
+    "Ref_Weapon_B",
+    "Ref_Weapon_F",
+    "Ref_Weapon_L",
+    "Ref_Weapon_R"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.5",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8",
+  "m_turret": "d4f83108945a742c6b2ead6a22911701",
+  "m_animParamName": "AbilityGuard",
+  "guid": "839281904952ed04982f07ff4dd04bb6",
+  "name": "HumanBarracksStarter_AbilityRangedAttack_AspectAbility"
+}

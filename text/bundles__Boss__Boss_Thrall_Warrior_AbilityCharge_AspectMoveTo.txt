@@ -1,0 +1,24 @@
+{
+  "$type": "Gryphon.Data.AspectMoveTo, Assembly-CSharp",
+  "m_range": "1.600098",
+  "m_inRangeOperations": [
+    "087936cab0be0314fa77450bdb3ada47"
+  ],
+  "m_destinationProjectionData": {},
+  "m_retarget": {
+    "m_rings": [
+      {
+        "m_range": "5",
+        "m_locationExcluded": "Caster",
+        "m_teamAlignment": "Enemy",
+        "m_worldLayer": "Unit,Building"
+      }
+    ]
+  },
+  "m_movementPriority": "20",
+  "m_interruptChecks": [
+    "f5ad7be8b2ab36d47ada47a6d6a7f3f7"
+  ],
+  "guid": "51a0b3bd1c348304cb20bc302eb837af",
+  "name": "Boss_Thrall_Warrior_AbilityCharge_AspectMoveTo"
+}

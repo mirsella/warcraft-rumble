@@ -1,0 +1,23 @@
+{
+  "$type": "Gryphon.Data.AspectSet, Assembly-CSharp",
+  "m_aspects": [
+    {
+      "m_aspect": "8361db45531b39a479ad8cdca672101a",
+      "m_required": false
+    },
+    {
+      "m_aspect": "e2065e7fba4716b458cc6a2837f6875e",
+      "m_required": false
+    },
+    {
+      "m_aspect": "bfcbb0566b502de4f9dccfcfac7e57f2"
+    }
+  ],
+  "m_hasDuration": true,
+  "m_flags": "RemoveOnDeath,KeepOnMorph",
+  "m_initialDuration": "5.0",
+  "m_refreshEntireStackDuration": true,
+  "m_maxStackRule": "ReplaceLowestDuration",
+  "guid": "5d80f3b74cc5da240ab16c445a0e5bfc",
+  "name": "Shared_AbilityPoison_AspectSet"
+}

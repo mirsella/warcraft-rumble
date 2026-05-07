@@ -1,0 +1,27 @@
+{
+  "$type": "Gryphon.Data.AspectMissile, Assembly-CSharp",
+  "m_impactProjectionData": {},
+  "m_range": "0.050049",
+  "m_speedMax": "25",
+  "m_bounce": {
+    "m_bounceCount": 2,
+    "m_onlyNewUnits": true,
+    "m_rings": [
+      {
+        "m_range": "5.5",
+        "m_height": "10",
+        "m_teamAlignment": "Enemy",
+        "m_worldLayer": "Unit,Building",
+        "m_targetValidChecks": [
+          "bbbbdaa87ffd91649826fc4872e46943"
+        ]
+      }
+    ]
+  },
+  "m_retarget": {},
+  "m_impactOperations": [
+    "3489bb3fe71492a4abae3175e0ca716e"
+  ],
+  "guid": "79e1ba379771e4261a05913c0bdaf2fa",
+  "name": "Huntress_AbilityGlaiveSplash_Missile_AspectMissile"
+}

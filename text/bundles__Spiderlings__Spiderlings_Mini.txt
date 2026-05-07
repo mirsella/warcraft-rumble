@@ -1,0 +1,99 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "d0f8aa39b3886b74cae56e281bc520b2",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.4558661,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "102861da62ef78a46a71d38255b8f278"
+    }
+  ],
+  "m_gold": "2",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "7176dc7badad87348b0ab750f3b01a39",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "-0.800049, 0.5"
+    },
+    {
+      "m_assetReference": "7176dc7badad87348b0ab750f3b01a39",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "0.800049, 0.5"
+    },
+    {
+      "m_assetReference": "7176dc7badad87348b0ab750f3b01a39",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "0, -0.5"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "a2ed2c1bd490944529f6049c420f87ee",
+  "m_portraitImage": "1aa0199b3d8f25c49aca0239f752bc1a,Indicator_Spiderlings_Pose",
+  "m_collectionNameRef": "19117307b0a1465eae07c3e63165a401",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "5ccb2f5632e7c47d3846eead9eab9e13",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "416726cc00d34147bc8dd849bb819d04",
+  "m_shortSummaryRef": "84eb5472386a4e0e8829cde30d6510cf",
+  "m_rewardStringRef": "188afe3c7fcd48288063297a82ad0f8e",
+  "m_stats": "58e1df479359254408c5f4a9e2a7d5a6",
+  "m_traits": [
+    "6bec13104f77a0044a92730cea10aded",
+    "d8498d1bca67fc1408bcd0bd9beee6bb",
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "b62dd2542f2bd0f4f809d4fcb6ba2853",
+    "0b79d782d44f34249a3945f698feca15"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Spiderlings_MOS",
+  "m_equipPermission": "0b4e45e701298471b9f754c90bbbfec4",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchaseEvent": "0027adc59e92d4eac814b0e38164551e",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "9210809d3adf2b847a4fadc13b1430c0",
+    "2bbb827895618f24c8f88272c2576f0c",
+    "c35e57f3cc04db447a9ae06643d60b2b"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "2bbb827895618f24c8f88272c2576f0c",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "6bec13104f77a0044a92730cea10aded",
+        "d8498d1bca67fc1408bcd0bd9beee6bb",
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "b62dd2542f2bd0f4f809d4fcb6ba2853",
+        "21b862f819a45e24c88bf6b6916d2a03",
+        "11069c0a855df6940aca8f71b4a311a1",
+        "0b79d782d44f34249a3945f698feca15"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_Unit_Spiderlings_Celebration",
+    "m_bankName": "Unit_Spiderlings"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "7a069e4063a9d574688dc0afe06e5b85",
+  "name": "Spiderlings_Mini"
+}

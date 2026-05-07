@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "1",
+  "m_minimumAcquireHeight": "-7",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.3",
+      "m_phasePeriodSeconds": "1.0",
+      "m_operations": [
+        "3a36f1b2782773841a5a7fbd5634c3be",
+        "d616bd6dcb312bb48a037dae42c2dc45"
+      ]
+    }
+  ],
+  "m_checks": [
+    "40b8610551401004099b8196380e9132"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.7",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "2",
+  "m_animParamName": "AbilityUnarmedHit",
+  "guid": "08e5be3ad3f241b45a16bc2fc231a65d",
+  "name": "Gargoyle_AbilityUnarmedHit_AspectAbility"
+}

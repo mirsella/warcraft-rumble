@@ -1,0 +1,73 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "c1ac3179048b467479ab854cad6cc9e5",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.2866462,
+    "m_maximum": 0.9999999
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "e7c79527d292d0a409f02149b039b005"
+    }
+  ],
+  "m_gold": "5",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "dd921ee027ca43d4b92293c16bc2fc0e",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5",
+        "60d398f33339a43c0ad0ee7a7d57db7d"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "a2ed2c1bd490944529f6049c420f87ee",
+  "m_portraitImage": "4838a922bc7eb0e489ac928b8874bf5d,Indicator_Chimaera_Pose",
+  "m_collectionNameRef": "d973e5f9da564f108cb2dd183107032e",
+  "m_wildcardNameRef": "0438389048394a9783ff74779a889631",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "a3d031992f6d346c087452977d4d8070"
+  ],
+  "m_descriptionRef": "7e40e7bced5f4521b109884cfea93d04",
+  "m_shortSummaryRef": "d08e93c1f7244da391bfc61d7694e8ce",
+  "m_rewardStringRef": "96f62699d23c4166a48c62c34ba00f15",
+  "m_stats": "f9c15aaab13f5a946bfe60e22b4c243d",
+  "m_traits": [
+    "6bec13104f77a0044a92730cea10aded",
+    "d9069f90feff79d4b9db4604b4a88dcf"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Chimaera",
+  "m_equipPermission": "553d44f12e99ec642bff3f5dcfb4240e",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchaseEvent": "4b7652d8431c0654ab2c0d819ab73884",
+  "m_deployMethod": "Back",
+  "m_availableTalents": [
+    "c5c5a488b3582fb4faf2ea68a30dc7fc",
+    "0b5982dcb3b749b48997e3940082c814",
+    "124db22e545d46445afcc6cee5151c99"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "0b5982dcb3b749b48997e3940082c814",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "6bec13104f77a0044a92730cea10aded",
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "21b862f819a45e24c88bf6b6916d2a03"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_Unit_Chimaera_Celebration",
+    "m_bankName": "Unit_Chimaera"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "7f41c5daef0edd340bd22484b707587d",
+  "name": "Chimaera_Mini"
+}

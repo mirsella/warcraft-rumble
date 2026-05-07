@@ -1,0 +1,106 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "aa98ef2a1a6f68b408bebff76bbb11d0"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "2d66d80c782b4a1aaead5c2113a066f2"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "1b43c62363a64c278d25ce27404bb6c2"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "7a7ba3dbed494fd4ace8bf5878b35c18"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "1a9c2644b9d046edb4b1cbf1af88c4b4"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "314b2698fe204a0b8a67754e64437c4a"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "016be9ce2d2f406bba0da0e0caf16c21"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "df66dafa3c1e4751aee3f886970ceffb"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "3b859c7ffd3047c4b15f2fc3995dad18"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "d7ec7ef2d26040178d3587c634de6d5c"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "3b7c5286bf264119b15dafde326c3e1d"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "bdeb1cbae54b46609de86e0996deb2f4"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "17b1195f46d540bfab7ffa2c5053b2b7"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "6786559c597d4c76a9ea3bba2ad6f6dc"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Maiev Shadowsong",
+      "Gender": "Female",
+      "AudioFileName": "DX_MaievShadowsong_BossWin_01.wav",
+      "ObjectName": "Boss_Maiev_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "2f96c17092bf4a52b8d6050516d3d096"
+    },
+    {
+      "Speaker": "Maiev Shadowsong",
+      "Gender": "Female",
+      "AudioFileName": "DX_MaievShadowsong_Ready_01.wav",
+      "ObjectName": "Boss_Maiev_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "slyly",
+      "Id": "6a8cf172b5e54df6a9b2671daeba5a33"
+    },
+    {
+      "Speaker": "Maiev Shadowsong",
+      "Gender": "Female",
+      "AudioFileName": "DX_MaievShadowsong_Ready_02.wav",
+      "ObjectName": "Boss_Maiev_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "7b76803d6cb648158a147932d8346b62"
+    },
+    {
+      "Speaker": "Maiev Shadowsong",
+      "Gender": "Female",
+      "AudioFileName": "DX_MaievShadowsong_Intro_01.wav",
+      "ObjectName": "Boss_Maiev_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "9a18682085dc4d8fa3eed83817473dbb"
+    }
+  ],
+  "guid": "b6f1e8de0e2be21419b520323655f0ce",
+  "name": "MaievLeader_Mini_VoiceOverStrings"
+}

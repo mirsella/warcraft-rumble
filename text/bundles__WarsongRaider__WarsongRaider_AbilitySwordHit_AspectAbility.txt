@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.66",
+      "m_operations": [
+        "3a36f1b2782773841a5a7fbd5634c3be",
+        "30ed727d51f401d47ae09223b476584c",
+        "3abbd2e09facebf41b4305484f3ce8e1"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.5",
+  "m_totalAbilityTime": "1.7",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "2",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilitySwordHit",
+  "guid": "c37bcdda068183d4681da9431476589b",
+  "name": "WarsongRaider_AbilitySwordHit_AspectAbility"
+}

@@ -1,0 +1,41 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Ally",
+  "m_acquireStealthed": true,
+  "m_abilityAcquisition": "POI",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "10",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.4",
+      "m_phasePeriodSeconds": "1.0",
+      "m_operations": [
+        "91ea5d794a7fade45bcaffc7145d5520",
+        "f2be2f77b3cbf1443ae9a709b59cc550",
+        "ca349d2f8dd14dc4d85882a4774350eb"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_checks": [
+    "63a80c3552da5e349a74bc5092cc9935",
+    "56e5549952277f24ea944bfa2907bd04"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "10.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_losWorldMask": "Bounds",
+  "m_range": "10",
+  "m_ignorePathing": true,
+  "m_animParamName": "AbilitySeedsOfProtection",
+  "m_requiresCharges": true,
+  "m_initialCharges": 1,
+  "m_updateCooldownWithNoCharges": false,
+  "m_maximumCharges": 1,
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 5,
+  "guid": "0e4e6a00590173c47bb1042194784086",
+  "name": "MalfurionLeader_AbilitySeedsOfProtection_MeetingStone_AspectAbility_Implant"
+}

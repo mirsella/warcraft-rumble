@@ -1,0 +1,25 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "Schedule",
+  "m_fixedDuration": {},
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {},
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleOffsetAmount": {
+    "m_days": 12
+  },
+  "m_scheduleOfferDuration": {
+    "m_days": 4
+  },
+  "m_scheduleWindowDuration": {},
+  "m_scheduleMinimumRemainingTime": {
+    "m_hours": 1
+  },
+  "m_fixedSchedule": "2fa82d98058a5cb4a813ee4000b24d22",
+  "m_recurringSchedule": "c3616863d7bb74ba8ada101f5cc7259c",
+  "guid": "5a11d0cee98483c45a435a849741592b",
+  "name": "PvpSeason_10_TreantsVCTiming"
+}

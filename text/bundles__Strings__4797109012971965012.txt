@@ -1,0 +1,143 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "bcfb4e792d36d5546859d6cbc172d956"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "37e353e1b04c45a699135ec6980b11b3"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "dc709ba0fe464962a128922d4dd9474c"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "260eebcb9aa249a1a390d895ed1ffc3d"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "3895a39d998946b0a7b13f9ecc9ad1be"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "35ab85e9aba544ac993c64774013da9f"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "dc6bc85b001744e7ac0f0d2d6da0c721"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "02ae4cce2d8947279668a822f613637e"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "f82c8cabadd641a3a5cc0f2b5b2fdb98"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "85d08656550e4ae4b4d9929d78e35f1c"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "b2196eb9e1ae4e2fa6fce60a9405e95b"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "3d4a07c6d3b9491db91df3815b975434"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "8d8657f9417a447c8672443a6a38c432"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "c38c4299acbd4183928959d91c18454f"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Moonkin_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "01c0e980ec944816acf11ca30f66b3a6"
+    },
+    {
+      "ObjectName": "Moonkin_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "07b9aa3243ad40f1b46a7bdb4f26a0c8"
+    },
+    {
+      "ObjectName": "Moonkin_SingleTarget_DPS_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "14767a6973d94093a6f5dbf362418d55"
+    },
+    {
+      "ObjectName": "Moonkin_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "14dfa2ad78f848f2972a12808c232253"
+    },
+    {
+      "ObjectName": "Moonkin_AOE_Radius_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "1f5a2162b6a34c28add1f8cb801b084d"
+    },
+    {
+      "ObjectName": "Moonkin_AOE_Damage_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "67e621aed9e44c67a19707a2b38eddaf"
+    },
+    {
+      "ObjectName": "Moonkin_SingleTarget_Damage_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "6c87146f6ad24b9f84c9edd613415155"
+    },
+    {
+      "ObjectName": "Moonkin_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "ae66628524474bce9ff3a9b58949ccc3"
+    },
+    {
+      "ObjectName": "Moonkin_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "b24ea06c33bd40449968885c88c0dff6"
+    },
+    {
+      "ObjectName": "Moonkin_AOE_DPS_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "ca63db2353794aa3acb174144bf49518"
+    },
+    {
+      "ObjectName": "Moonkin_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "cd1728a312304f6e9b496d6fbff2e7e1"
+    }
+  ],
+  "guid": "8763252dd1896f345bbb82f2352bb7df",
+  "name": "Strings"
+}

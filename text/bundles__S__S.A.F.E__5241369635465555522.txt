@@ -1,0 +1,126 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "6e3deda5ba5f2ed4f8c6d401165e430e"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "950bd3e7f121467caaa3a02a4a79082d"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "fdf27ad1437247baa62022006b661921"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "7ec08ceb4d184fdcab700af40d3fa6bd"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "8ab3512d8ff244f38b0df29fa8da6bf4"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "c2811fd7f3914244ada12a1f29608af5"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "f549b2cdc07c4117a490e15b1e54af75"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "b8753049e5c343228670d402bd8f69f5"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "2b37bcc0f85643829b8cbc248d7f095b"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "591cfdca542d43c88ad8ae39c30e79d7"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "de21f5c6098d45989d8618b2a9f191bb"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "0e547c5ab08248ce802b61dff7b6d2c1"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "e9c90b6079954e3ca0040e00aac0ef55"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "3b6dbf4068eb49bab11444a257a119f0"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "S.A.F.E. Pilot",
+      "Gender": "Female",
+      "AudioFileName": "DX_SAFEPilot_FTUE_04.wav",
+      "ObjectName": "S.A.F.E.Pilot_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Excited, eager, already making a plan in her head",
+      "Id": "1362e2d858a64682a7c4dce134f06746"
+    },
+    {
+      "Speaker": "S.A.F.E. Pilot",
+      "Gender": "Female",
+      "AudioFileName": "DX_S.A.F.E.Pilot_Eject_01.wav",
+      "ObjectName": "S.A.F.E.Pilot_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "1e54391c1621415dbbab38d3ad720abf"
+    },
+    {
+      "Speaker": "S.A.F.E. Pilot",
+      "Gender": "Female",
+      "AudioFileName": "DX_SAFEPilot_FTUE_03.wav",
+      "ObjectName": "S.A.F.E.Pilot_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Says this after being interrupted by the primary villain. Disappointed, unamused, but quickly transitioning back to hopeful and helpful",
+      "Id": "58db09356b8f4e86a7aae72f2c16c845"
+    },
+    {
+      "Speaker": "S.A.F.E. Pilot",
+      "Gender": "Female",
+      "AudioFileName": "DX_SAFEPilot_FTUE_01.wav",
+      "ObjectName": "S.A.F.E.Pilot_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Delightfully surprised ",
+      "Id": "7cce5e3d51f446ef89da408e4ccbdcd7"
+    },
+    {
+      "Speaker": "S.A.F.E. Pilot",
+      "Gender": "Female",
+      "AudioFileName": "DX_S.A.F.E.Pilot_Ready_01.wav",
+      "ObjectName": "S.A.F.E.Pilot_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "very excited and not at all terrified / Manic",
+      "Id": "88dee7910e92422eaabfca7d87bcba60"
+    },
+    {
+      "Speaker": "S.A.F.E. Pilot",
+      "Gender": "Female",
+      "AudioFileName": "DX_SAFEPilot_FTUE_02.wav",
+      "ObjectName": "S.A.F.E.Pilot_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Cheerful, eager",
+      "Id": "915a21ec38f44893b90d7643b794dc63"
+    }
+  ],
+  "guid": "61e8aa91f9df2bf4982d7f5f2a8f2112",
+  "name": "S.A.F.E.Pilot_Mini_VoiceOverStrings"
+}

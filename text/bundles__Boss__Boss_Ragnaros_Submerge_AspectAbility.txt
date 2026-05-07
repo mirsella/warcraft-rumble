@@ -1,0 +1,40 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Self",
+  "m_canAcquireSelf": true,
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-10",
+  "m_ignoreTaunter": true,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestTurnAngle",
+  "m_acquireRadius": "10",
+  "m_phases": [
+    {
+      "m_operations": [
+        "d22ca44756dc934468dcf9402692517e",
+        "7a6af4f9785cfe848b7c00aeafb886f4",
+        "efd25ba1f380f004ca8db4ddf8284b60",
+        "08c949a990ef3e04fb1593a783356d30",
+        "e72ec56d9b0eab7458e605f51c2db9f5"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_rotateTowardsTarget": false,
+  "m_periodSeconds": "5.0",
+  "m_totalAbilityTime": "10.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_losWorldMask": "Unit,Bounds",
+  "m_range": "10",
+  "m_ignorePathing": true,
+  "m_retainTarget": false,
+  "m_async": true,
+  "m_animParamName": "AbilitySubmerge",
+  "m_requiresCharges": true,
+  "m_maximumCharges": 1,
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 10,
+  "guid": "7f74a13ec7db7d444a60fa7fdc48ab55",
+  "name": "Boss_Ragnaros_Submerge_AspectAbility"
+}

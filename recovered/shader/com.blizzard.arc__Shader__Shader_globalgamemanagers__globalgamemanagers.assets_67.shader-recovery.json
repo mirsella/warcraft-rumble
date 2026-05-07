@@ -1,0 +1,47 @@
+{
+  "chunk_count": 2,
+  "chunks": [
+    {
+      "actual_compressed_size": 13219,
+      "actual_decompressed_size": 327676,
+      "chunk_index": 0,
+      "compressed_size": 13219,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 327676,
+      "offset": 0,
+      "parsed_subprogram_count": 21,
+      "platform": 9,
+      "platform_index": 0,
+      "platform_label": "gles3",
+      "program_parser_padding_bytes": 0,
+      "program_text": "recovered/shader/com.blizzard.arc__Shader__Shader_globalgamemanagers__globalgamemanagers.assets_67.recovered_chunks/platform0_gles3_chunk0000.programs.txt"
+    },
+    {
+      "actual_compressed_size": 24749,
+      "actual_decompressed_size": 199336,
+      "chunk_index": 0,
+      "compressed_size": 24749,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 199336,
+      "offset": 13219,
+      "platform": 18,
+      "platform_index": 1,
+      "platform_label": "vulkan",
+      "program_parse_error": "error: unpack_from requires a buffer of at least 199596 bytes for unpacking 4 bytes at offset 199592 (actual buffer size is 199592)"
+    }
+  ],
+  "compressed_blob_size": 37968,
+  "decoded_string_count": 949,
+  "decoded_strings": "recovered/shader/com.blizzard.arc__Shader__Shader_globalgamemanagers__globalgamemanagers.assets_67.decoded-strings.txt",
+  "decompressed_total_size": 527012,
+  "original_error": "error: unpack_from requires a buffer of at least 199340 bytes for unpacking 4 bytes at offset 199336 (actual buffer size is 199336)",
+  "program_text_chunk_count": 1,
+  "raw_omission_reason": "shader binary payload omitted from public dump",
+  "raw_omitted": true,
+  "raw_size": 51572,
+  "shader_binary_omission_reason": "raw and decompressed compiled shader binaries are intentionally omitted from the public dump",
+  "shader_binary_omitted": true,
+  "string_count": 179,
+  "strings": "recovered/shader/com.blizzard.arc__Shader__Shader_globalgamemanagers__globalgamemanagers.assets_67.strings.txt",
+  "typetree": "recovered/shader/com.blizzard.arc__Shader__Shader_globalgamemanagers__globalgamemanagers.assets_67.typetree.json"
+}

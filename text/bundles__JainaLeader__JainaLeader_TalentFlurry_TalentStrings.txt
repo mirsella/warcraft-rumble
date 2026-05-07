@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "TalentStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "af245f780d0aa494b88365e5d9223508"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "0a7f038eec1449e2bbe95f4fc8285c5f"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "236e7cc654614a42937b8fb0fd5ba89e"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "4b605df529cd47e486f3994764231ed6"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "9b798bb1bd6c409f85d2cb50989324bf"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "6b9a83260ec84329a956f1b101fb162d"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "dd1bcd38e3a748998902e1e8799f8416"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "ecbb37cea78341b2837eaddbc7130633"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "5db14326e8ca47b0aea0772d532fa5d6"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "a080ef0f5a4d462281f39cb8f24a3655"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "705eeb9a19024522b5f7203f5a8926d9"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "d1f646d6fbb3495e973b3872c94f2532"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "f0d06e5c82424fab823c8877e39bc641"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "f7f05f29c15a499db989d0520632e390"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "JainaLeader_TalentFlurry_TalentStrings.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "27c93717c01546c5a7d0f9885e0f904b"
+    },
+    {
+      "ObjectName": "JainaLeader_TalentFlurry.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "9cde4cce6d874f179eb5947c094c9081"
+    }
+  ],
+  "guid": "70d1271199114ec41b300f3b8fa5a2ee",
+  "name": "JainaLeader_TalentFlurry_TalentStrings"
+}

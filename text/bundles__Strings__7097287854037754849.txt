@@ -1,0 +1,150 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "71e8d81e6fba4ee4da3615c67b6e576c"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "8ba776a6754e4eaa82c890ad7707e6f7"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "294a64909ce940a68c0afc375eac5e74"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "588444895b474df1a104db2300de689e"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "d08338042dbf4ccc9f1306aabef7c141"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "f0ce743c50054e49897b50b56ad83452"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "b9d9a0c036714cbdb5f6bf390649066d"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "56812a7bd8844b45ba1765546757e118"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "86af6d378c54428b8ed5a65beefb9e28"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "5c8bff1a882945bca75314925e6eebe1"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "51d1b235651d4349a8fb96a007c75298"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "80d6b9b138de4a77a8c7fc40470f45c6"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "63b2fc6b11384bb0bc7df60eb72e1bb9"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "1494d0576f9c4754ba7ae394df77e213"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Root_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "3559ea15aa744f0dad91fdad77fef2d3"
+    },
+    {
+      "ObjectName": "StarfallRoot_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "3700095b5f2e4d06aee410c73e80eeb5"
+    },
+    {
+      "ObjectName": "Root_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "53db98c0e38f4ef5b0da817794f1b316"
+    },
+    {
+      "ObjectName": "StarfallRoot_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "7eb76113a14f4d03b38e01832a300aa8"
+    },
+    {
+      "ObjectName": "Starfall_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "830f78bb577f488a8a0df380b419b1d2"
+    },
+    {
+      "ObjectName": "Starfall_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "8d74550ce23d466a8398a4faf25ef2c1"
+    },
+    {
+      "ObjectName": "StarfallRoot_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "9b78cbb953df48d988085ccc0166dd72"
+    },
+    {
+      "ObjectName": "Root_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "ae4470ff91884071bac378e7729f95f5"
+    },
+    {
+      "ObjectName": "Starfall_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "b028e933f0504d688343179d796b497f"
+    },
+    {
+      "ObjectName": "Starfall_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "d1d5e6c947bf4914ab07abe24b51b7ef"
+    },
+    {
+      "ObjectName": "StarfallRoot_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "d5fea109718746b483d3d99b4a0f4ef4"
+    },
+    {
+      "ObjectName": "Root_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "f707fe1ef6e9484eabef98aaa2c65581"
+    }
+  ],
+  "guid": "2179e8a4255c3c34b820448ac1695e1d",
+  "name": "Strings"
+}

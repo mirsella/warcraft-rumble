@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.35",
+      "m_operations": [
+        "e91f6ffe73dde4c4394bb4a6a58aa711"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "0.8",
+  "m_totalAbilityTime": "1.4",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "2",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityMaceCleave",
+  "m_globalCooldown": "0.6",
+  "guid": "08a77523fe29f47188042f56ddf42834",
+  "name": "Boss_Hogger_AbilityMaceCleave_AspectAbility"
+}

@@ -1,0 +1,20 @@
+{
+  "invalid_keywords": [
+    "_METALLICGLOSSMAP",
+    "_NORMALMAP"
+  ],
+  "name": "KingB_Mat_FX_WaterFall",
+  "saved_properties": "UnityPropertySheet(m_Colors=[('_BaseColor', ColorRGBA(r=0.2862744927406311, g=0.44705885648727417, b=0.2901960611343384, a=1.0)), ('_Color', ColorRGBA(r=1.0, g=1.0, b=1.0, a=1.0)), ('_ColorKey0', ColorRGBA(r=0.18039211630821228, g=0.3391028940677643, b=0.3686274290084839, a=1.0)), ('_ColorKey1', ColorRGBA(r=0.24705874919891357, g=0.403921514749527, b=0.38156387209892273, a=1.0)), ('_ColorKey2', ColorRGBA(r=0.3686274290084839, g=0.5176470279693604, b=0.4226483106613159, a=1.0)), ('_ColorKey3', ColorRGBA(r=1.0, g=1.0, b=1.0, a=1.0)), ('_ColorKey4', ColorRGBA(r=1.0, g=1.0, b=1.0, a=1.0)), ('_ColorKey5', ColorRGBA(r=1.0, g=1.0, b=1.0, a=1.0)), ('_ColorKey6', ColorRGBA(r=1.0, g=1.0, b=1.0, a=1.0)), ('_ColorKey7', ColorRGBA(r=1.0, g=1.0, b=1.0, a=1.0)), ('_DepthColor', ColorRGBA(r=0.40000003576278687, g=0.9137255549430847, b=0.8941177129745483, a=1.0)), ('_EmissionColor', ColorRGBA(r=0.0, g=0.0, b=0.0, a=1.0)), ('_FoamColor', ColorRGBA(r=0.32156863808631897, g=0.7490196228027344, b=0.9098039865493774, a=1.0)), ('_FoamColor1', ColorRGBA(r=0.0, g=0.4905660152435303, b=0.41391506791114807, a=1.0)), ('_FoamColor2', ColorRGBA(r=0.03203986957669258, g=0.3945026695728302, b=0.45283013582229614, a=1.0)), ('_HighlightAngle', ColorRGBA(r=0.0, g=6.0, b=8.0, a=0.0)), ('_HighlightColor', ColorRGBA(r=0.09184763580560684, g=0.44236692786216736, b=0.4528301954269409, a=0.0)), ('_SpecColor', ColorRGBA(r=0.18609824776649475, g=0.9622641801834106, b=0.7201486825942993, a=1.0)), ('_TintColor', ColorRGBA(r=0.09019606560468674, g=0.13333329558372498, b=0.176470547914505, a=1.0))], m_Floats=[('_BumpScale', 1.0), ('_Cutoff', 0.5), ('_DepthFadeDistance', 4.0), ('_DetailNormalMapScale', 1.0), ('_DstBlend', 0.0), ('_FlowSpeed', 0.019999999552965164), ('_FlowStrength', 1.0), ('_FoamErosion', 1.0), ('_FoamErosion1', 0.47600001096725464), ('_FoamSize', 2.1700000762939453), ('_FoamSize1', 3.0), ('_FoamSize2', 1.0), ('_GlossMapScale', 1.0), ('_Glossiness', 0.5), ('_GlossyReflections', 1.0), ('_Metallic', 0.0), ('_Mode', 0.0), ('_OcclusionStrength', 1.0), ('_Parallax', 0.019999999552965164), ('_ScrollSpeedx', 0.0), ('_ScrollSpeedy', 0.20000000298023224), ('_ShineThreshold', 0.7789999842643738), ('_SmoothnessTextureChannel', 0.0), ('_SpecIntensity', 0.30000001192092896), ('_SpecularHighlights', 1.0), ('_Specularity', 16.0), ('_SrcBlend', 1.0), ('_TimeKey0', 0.0), ('_TimeKey1', 0.5964904427528381), ('_TimeKey2', 1.0), ('_TimeKey3', -3.0), ('_TimeKey4', -4.0), ('_TimeKey5', -5.0), ('_TimeKey6', -6.0), ('_TimeKey7', -7.0), ('_UJump', 0.25), ('_UVSec', 0.0), ('_VJump', 0.25), ('_WaterStencilValue', 1.0), ('_WaveSize', 0.0), ('_ZWrite', 1.0)], m_TexEnvs=[('_BaseMap', UnityTexEnv(m_Offset=Vector2f(0.0, 0.0), m_Scale=Vector2f(1.0, 1.0), m_Texture=PPtr(m_FileID=0, m_PathID=0, assetsfile=<SerializedFile>))), ('_FlowTex', UnityTexEnv(m_Offset=Vector2f(0.0, 0.0), m_Scale=Vector2f(0.30000001192092896, 0.30000001192092896), m_Texture=PPtr(m_FileID=0, m_PathID=0, assetsfile=<SerializedFile>))), ('_FoamTex1', UnityTexEnv(m_Offset=Vector2f(0.0, 0.0), m_Scale=Vector2f(0.15000000596046448, 0.15000000596046448), m_Texture=PPtr(m_FileID=3, m_PathID=751148697266952342, assetsfile=<SerializedFile>))), ('_MainTex', UnityTexEnv(m_Offset=Vector2f(0.0, 0.0), m_Scale=Vector2f(0.10000000149011612, 0.10000000149011612), m_Texture=PPtr(m_FileID=0, m_PathID=0, assetsfile=<SerializedFile>))), ('_NormalTex', UnityTexEnv(m_Offset=Vector2f(0.0, 0.0), m_Scale=Vector2f(1.0, 1.0), m_Texture=PPtr(m_FileID=3, m_PathID=7375592169443979019, assetsfile=<SerializedFile>)))], m_Ints=[])",
+  "shader": {
+    "file_id": 2,
+    "path_id": 748857430033341990
+  },
+  "shader_keywords": null,
+  "valid_keywords": [
+    "_DEPTH_ENABLED",
+    "_FOAM_ENABLED",
+    "_HIGHLIGHT_ENABLED",
+    "_SPEC_ENABLED",
+    "_UV_SCROLL_ENABLED"
+  ]
+}

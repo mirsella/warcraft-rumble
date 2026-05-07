@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "d70b2f84d818cf5448fa7ac573508e8a",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.3375818,
+    "m_maximum": 1
+  },
+  "m_flags": "Spell",
+  "m_variableCostMax": "10",
+  "m_gold": "3",
+  "m_placementRange": "1024",
+  "m_spawns": [
+    {
+      "m_assetReference": "81a0080d05a10dd44b899bb8e1306cb0"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "02d5cf81f23b6a9498da61ca8541056e",
+  "m_portraitImage": "c784aed85b224c6429261b5630845d44,Indicator_Eclipse_Pose",
+  "m_collectionNameRef": "d12625995b2c4c18916b5c4c9c566b33",
+  "m_wildcardNameRef": "15dc5b15defe44c694973196ac8352d9",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "3e51512565ace461b8dbfb63df319f5f"
+  ],
+  "m_descriptionRef": "e0b0194fff924881bb3d41480cf411b0",
+  "m_shortSummaryRef": "c137ec68fdb0445eb0219581cb2a3f20",
+  "m_rewardStringRef": "6fa76ca4f8c342ca826d5c4facf738d4",
+  "m_stats": "48ef1c8bf43ef17489a3469a98e8a55a",
+  "m_traits": [
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "72661979dd2f41b49941107d40d6daa5"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Eclipse",
+  "m_equipPermission": "8a04f35bf95615348b02d2d13badf0ad",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchasePermission": "331f23fe0bb9d474e8a8d17f88ee6f28",
+  "m_usePurchasePermissionAfterSeason": "68b12d8f4ccba8743a4fad45c3352229",
+  "m_purchaseEvent": "45ae5de6e0ddaeb489bb5afc097ce51f",
+  "m_availableTalents": [
+    "67b0f0cfdd9a6af47bde11b581438e99",
+    "7ef98c8d9740b564691c482e60f5a098",
+    "7b4f3e9b9c884fe4384f74ad1e9c40b3"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "7ef98c8d9740b564691c482e60f5a098",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "72661979dd2f41b49941107d40d6daa5",
+        "21b9e401a040db14e9206760d350821a"
+      ]
+    },
+    {
+      "m_talent": "67b0f0cfdd9a6af47bde11b581438e99",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "72661979dd2f41b49941107d40d6daa5",
+        "4d379d78eaf808d46b0363677c35c8bd"
+      ]
+    }
+  ],
+  "m_armyBuffs": [
+    "dfd693c2587c7e04297b656add8ab0ac",
+    "e88d8c06ca070d4458a8a86c46b0a98b"
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_Spell_ArcaneBlast_Celebration",
+    "m_bankName": "Spell_ArcaneBlast"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "0c2fb278cb6e7944a8f420f7fd7ae890",
+  "name": "Eclipse_Mini"
+}

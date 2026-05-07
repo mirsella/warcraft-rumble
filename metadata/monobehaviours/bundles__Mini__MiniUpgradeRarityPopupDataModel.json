@@ -1,0 +1,89 @@
+{
+  "asset_file": "CAB-bdd0aab9304e950e88a75799b3998a58",
+  "container_paths": [
+    "d06388bae18ce8d4a9b0dd5d97c213ec"
+  ],
+  "name": "MiniUpgradeRarityPopupDataModel",
+  "object_type": "MonoBehaviour",
+  "path_id": -8857241712182684854,
+  "typetree": {
+    "<BypassQueue>k__BackingField": 1,
+    "<PermanentUIElement>k__BackingField": 0,
+    "<PopupParentLocation>k__BackingField": {
+      "m_FileID": 2,
+      "m_PathID": -8258227911061490503
+    },
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 2,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "OnHideEvent": {
+      "m_eventName": "OnHideEvent",
+      "m_id": "35c647be-5846-4f45-9a41-a05c83f55acd",
+      "m_requiredEvent": 1
+    },
+    "OnRequestShowEvent": {
+      "m_eventName": "OnRequestShowEvent",
+      "m_id": "4e9c68cc-eb9e-4470-b101-9038312ee4d9",
+      "m_requiredEvent": 1
+    },
+    "OnShowEvent": {
+      "m_eventName": "OnShowEvent",
+      "m_id": "e3038b3e-ed08-44e0-9d38-d07e98e6e1a6",
+      "m_requiredEvent": 1
+    },
+    "Preload": 0,
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "MiniUpgradeRarityPopupDataModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 7706607924139594158
+    },
+    "m_allowEarlyClose": 0,
+    "m_deprecatedPopupPrefab": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_disableDismissPopupOnTap": 0,
+    "m_disableFullScreenInputBlocker": 0,
+    "m_disableGlueScreenSelectorToggleFunctionality": 0,
+    "m_enforceUIStateModel": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_eventRegistry": {
+      "m_events": [],
+      "m_popupContext": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      }
+    },
+    "m_hideOverlaySocialBarVisibility": 0,
+    "m_isFullscreen": 0,
+    "m_isModal": 0,
+    "m_lockOverlaidSocialBar": 0,
+    "m_optOutOfRealtimeBlur": 0,
+    "m_optionalModules": [],
+    "m_overlayGlueScreenSelector": 0,
+    "m_overlaySocialBar": 0,
+    "m_popupPrefabReference": "1a2156584407bfd46b0202c98713bdaa",
+    "m_requiredConditionsToClose": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [],
+      "m_shouldCloseImmediatelyOnAllConditionsMet": 0
+    },
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": []
+    },
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

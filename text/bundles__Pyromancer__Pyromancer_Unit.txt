@@ -1,0 +1,71 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "3239ff1b46d5eaf4fb05a09b8d1ab392",
+    "7da8849f8d4a1674b9036af0677474a9",
+    "555c353ee75a7af45820c37332849b27",
+    "7bc0ef4bac9b3ca4581d49981892ba21",
+    "09c03e2e8ff1f0d46be361a1b39d0a67",
+    "ecc8e4e1f2db3234e9545875bd509126",
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "3edf66725c422014aa217d8d75e06f36",
+    "7fc890f8bd35bbf428e4267bc9820d89"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Hand_L",
+      "m_position": "-0.5, 2, 1.5",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_R",
+      "m_position": "0.5, 2, 1.5",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "fd4d76bd616e34e41b43114d2b6b5a7d",
+    "3508d2990afa00d49a6fa273e7bfaf6a",
+    "e3fa70ca0b165ad49ad3f9eb14111c24"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "49b3cfea73c863044935fd22705bce50"
+      ]
+    },
+    {
+      "m_talent": "76c650e1ff4b0a34f920f24b565cadb7",
+      "m_aspects": [
+        "49b3cfea73c863044935fd22705bce50",
+        "287c0649644fd2d4991d06d3589fd89f"
+      ]
+    },
+    {
+      "m_talent": "fcc5c64ae7d56af4886c6cba42a594c6",
+      "m_aspects": [
+        "49b3cfea73c863044935fd22705bce50",
+        "74e8b6662bdbe0e4dad9aa3a1131893e",
+        "00618b4bed08f874f9ff5f2bd9058e1d"
+      ]
+    },
+    {
+      "m_talent": "60e2a46328808bc41a62f09faf20e940",
+      "m_aspects": [
+        "5fff6c46679bc164e9f601318c5116b8"
+      ]
+    }
+  ],
+  "m_scriptLines": [
+    "2e620ba6e4bc49498f00f3c07818a91a",
+    "216b16cf80b24579aa61f74089ca096c"
+  ],
+  "guid": "41aec9a5da738fc40818962973535af6",
+  "name": "Pyromancer_Unit"
+}

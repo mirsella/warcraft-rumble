@@ -1,0 +1,21 @@
+{
+  "$type": "Gryphon.Data.CheckSearch, Assembly-CSharp",
+  "m_rings": [
+    {
+      "m_checks": [
+        "6cb13d2935c0cf44fbef52ca414208da",
+        "ed6ecca850785434bae3e3efc70f7f42",
+        "62ea1c353022501498346c49b35b3985"
+      ],
+      "m_worldLayerMask": "POI,Building",
+      "m_relativeHeight": "20",
+      "m_relativeRadius": "50",
+      "m_teamAlignment": "Ally",
+      "m_locationExcluded": "Target"
+    }
+  ],
+  "m_value": 1,
+  "m_compare": "GreaterThanOrEqualTo",
+  "guid": "5f5e161a74aa33147940e21901c8ff4b",
+  "name": "RagnarosLeader_Mini_CheckSearch"
+}

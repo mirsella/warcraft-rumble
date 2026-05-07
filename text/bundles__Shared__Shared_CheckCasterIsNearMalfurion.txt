@@ -1,0 +1,19 @@
+{
+  "$type": "Gryphon.Data.CheckSearch, Assembly-CSharp",
+  "m_locationSearch": "Caster",
+  "m_rings": [
+    {
+      "m_checks": [
+        "67daaaa4c53cf1f4685b6a2b1865f3ae"
+      ],
+      "m_worldLayerMask": "Unit",
+      "m_relativeHeight": "10",
+      "m_relativeRadius": "7.5",
+      "m_teamAlignment": "Ally"
+    }
+  ],
+  "m_value": 1,
+  "m_compare": "GreaterThanOrEqualTo",
+  "guid": "e6867a114337d4b45b10035eca078e2e",
+  "name": "Shared_CheckCasterIsNearMalfurion"
+}

@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "f56fd8cea71e33340ac6a885b2d691d9"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "4af353cc1e8245dbb7c786c4daa22ad3"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "04a4fe15984647659f6d6d4b561d3f46"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "be7d59833acf4f1598d243645e57fbad"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "f83cee9f97554ba987882894903f9439"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "088adff8af6b45829d87634bb1804bed"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "6a01755f9bd942c184492bb1d7f1c602"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "94f1617a6aff46f08abc77b0d1f8a03d"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "7063786d9ebd4f489a72cfd1d172aceb"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "360a5e3c530a45b6a4dc03774fdee9eb"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "bf49b7e2de80485487c91aa1c3344826"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "fe6732b6c09148c4bfc9cdba3ae5d2ae"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "b435a19a0e664fa8ad145e37c302cf56"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "80ccdc9132724d6abac834563fd8aa88"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Flamewaker_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "3510ef72fbde4f26901c146fc44e2507"
+    },
+    {
+      "ObjectName": "Flamewaker_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "3706e6545976408ba24b4f9e3dae0c1e"
+    },
+    {
+      "ObjectName": "Flamewaker_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "e67eeaa6f64844d1bf832575dcf7f4ed"
+    },
+    {
+      "ObjectName": "Flamewaker_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "bbb87031b6b041a0b0024ef2904ccd04"
+    },
+    {
+      "ObjectName": "Flamewaker_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "2cf735b72c7e4214b23f31c4ab095420"
+    },
+    {
+      "ObjectName": "Flamewaker_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "2103e29d9b6147efb275cd3937a637f6"
+    },
+    {
+      "ObjectName": "Flamewaker_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "804810fa84a34fa781611b2f86db300c"
+    }
+  ],
+  "guid": "1c2900683edd27f43ac6f83d2468ed5c",
+  "name": "Flamewaker_Mini_MiniStrings"
+}

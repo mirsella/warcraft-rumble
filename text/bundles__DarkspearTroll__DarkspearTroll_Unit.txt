@@ -1,0 +1,59 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspectSkin": "048dab3a3ccf0cf4baf7316f3519da2e",
+  "m_aspects": [
+    "a94153b7d06537748ad5d1a8773b77d9",
+    "a337c4bfcf16ff34ca82af87dfb516bb",
+    "a430e81bd042a3e43ad84e33c6a29cfc",
+    "a8924990d82aa014685174514ad70d84",
+    "4c6a375afb74c6f4dac683e8fbc9e5c1",
+    "2c8c2334c179adc46914d48ad0d99981",
+    "a67fce155764de74895cbc973f6b6311",
+    "07c5fe51ff0ae5a4eae3935af2595987"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "-0.600098, 3.5, 1.080078",
+      "m_rotation": "0, 0.008545, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "27589fd3c8d247e44a90096823aaf741",
+    "521e296f021a59244b20fcf244ecba8d",
+    "5fe849e2cb285c14db1392f942107771",
+    "0c18579523449e0479e4980ea0eb11b7"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "3b68bd5dfb032714db0ce2578cba21d2"
+      ]
+    },
+    {
+      "m_talent": "1f1ab816cf486f04393815a11a853894",
+      "m_aspects": [
+        "3b68bd5dfb032714db0ce2578cba21d2",
+        "8638b6d325d04ec44960b76dcfd07de7",
+        "dabc3e4d7bcf846489f501d70f04caff"
+      ]
+    },
+    {
+      "m_talent": "999be8b70ba4db94bb95ea673fb776ec",
+      "m_aspects": [
+        "78b906c3fe0c9c941bf9751996cae946"
+      ]
+    }
+  ],
+  "m_scriptLines": [
+    "fa00b24e372d4538915b41666a623501"
+  ],
+  "guid": "c2c842c5c600b344ca4cf399c9c07abf",
+  "name": "DarkspearTroll_Unit"
+}

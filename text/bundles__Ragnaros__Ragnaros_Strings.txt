@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "UnitStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "e9ae9cc52c58cac4082af2ef43fa85ee"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "93677befbfb64459b78ee3f917d8ab7b"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "ccbe1ac6061e4338b0ac998e45ba2a47"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "978ae39df13040de8feb5645b03c794c"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "29b61aece04b4f749df7a30320c0c454"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "7ea8992f098a448fb3b7565d3f2652d7"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "1af43155b71c4c6eb2192f0e93702685"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "9e36d72ea6ef4cb7b85d79923d38f0e2"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "e6e6e63cda0345f098b68e99490e1cc8"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "44dc8742655c41e48f450c60a03268b3"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "528a38f5a75f4a71976dce6dd2a16993"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "0afb3c8667d64882879c072a9f9fc45d"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "cc129930ff6447f4a50c8f1d06f0155d"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "d81be4a9a9ad46a996c1c8524c3c0bff"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Boss_Ragnaros_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "735cedcc82b046a2aefa788a43a868c6"
+    },
+    {
+      "ObjectName": "Boss_Ragnaros_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "75d662be059c4a7fb660c31cd4eb9745"
+    }
+  ],
+  "guid": "0a1fa4d3edca06344834d59db82fbe64",
+  "name": "Ragnaros_Strings"
+}

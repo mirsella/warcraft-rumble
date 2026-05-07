@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "b7c8f771f68717f40b78e40e379fce0b"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "e16c9d1d9fa142b4956105c143d8bd63"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "d1d4134c105941f295eab2d1740abf6e"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "66654baa52aa48d5b0ab15537675dd4c"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "263a4ddf7da6414198b21a910995abd7"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "176632ced9dd49a4afb0a91f08cf1246"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "c91b939c112842d8ae7e6c056ca3b268"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "1ffcb269eb5648bab573b5a17bc3ee0d"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "a8a183e5172742f5acf3d806fd5dd36f"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "113e9e71d8d74e7a802a759458f3cb54"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "b04c30e5bf1a440793d00c9fb449ffef"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "3bb3f14dd51d4d07acdea2c745f6e712"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "34ba9b448c204046b8fa33492479cc01"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "6203ac76c511444ba755274d03dc390b"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Vultures_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "35397567ada44d8c903b8da8c7304f2c"
+    },
+    {
+      "ObjectName": "Vultures_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "e866469df98942a0b0ecfcec4681daf2"
+    },
+    {
+      "ObjectName": "Vultures_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "51553805ce394b31b616340be47c9f2f"
+    },
+    {
+      "ObjectName": "Vultures_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "e36c316bf6484709a61af5cefb6132c7"
+    },
+    {
+      "ObjectName": "Vultures_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "c3406a08d122491cbfe46d9d75da72d6"
+    },
+    {
+      "ObjectName": "Vultures_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "41ee43927c5f451eb38b8afb5fbefadf"
+    },
+    {
+      "ObjectName": "Vultures_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "c75827f40eb14a36a391b40004090d1b"
+    }
+  ],
+  "guid": "447b01de6bbab3c448f8f5a7306fac5e",
+  "name": "Vultures_Mini_MiniStrings"
+}

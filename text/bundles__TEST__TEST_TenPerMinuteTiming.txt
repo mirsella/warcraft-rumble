@@ -1,0 +1,20 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "TimedRefresh",
+  "m_fixedDuration": {},
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {
+    "m_minutes": 1
+  },
+  "m_refreshCount": 10,
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleOffsetAmount": {},
+  "m_scheduleOfferDuration": {},
+  "m_scheduleWindowDuration": {},
+  "m_scheduleMinimumRemainingTime": {},
+  "guid": "3d360924a43914c0d8028cc463d87354",
+  "name": "TEST_TenPerMinuteTiming"
+}

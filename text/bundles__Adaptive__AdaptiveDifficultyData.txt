@@ -1,0 +1,117 @@
+{
+  "$type": "Gryphon.Data.AdaptiveDifficultyData, Assembly-CSharp",
+  "m_defaultDifficultyAdjustment": "3",
+  "m_minDifficultyAdjustment": "-2",
+  "m_maxDifficultyAdjustment": "4",
+  "m_levelDifferenceThreshold": "2",
+  "m_adjustmentSettings": [
+    {
+      "m_adjustment": "-1",
+      "m_timeRemainingCutoff": 5000,
+      "m_victoryState": "Victory"
+    },
+    {
+      "m_timeRemainingCutoff": 80,
+      "m_victoryState": "Victory"
+    },
+    {
+      "m_adjustment": "1",
+      "m_timeRemainingCutoff": 50,
+      "m_victoryState": "Victory"
+    },
+    {
+      "m_timeRemainingCutoff": 5000
+    },
+    {
+      "m_adjustment": "2",
+      "m_timeRemainingCutoff": 5000,
+      "m_minimumTimeElapsed": 30
+    },
+    {
+      "m_adjustment": "1",
+      "m_timeRemainingCutoff": 5000,
+      "m_victoryState": "Tie"
+    },
+    {
+      "m_timeRemainingCutoff": 5000,
+      "m_victoryState": "Surrender"
+    },
+    {
+      "m_adjustment": "1",
+      "m_timeRemainingCutoff": 5000,
+      "m_minimumTimeElapsed": 30,
+      "m_victoryState": "Surrender"
+    },
+    {
+      "m_adjustment": "2",
+      "m_timeRemainingCutoff": 5000,
+      "m_minimumTimeElapsed": 180,
+      "m_victoryState": "Surrender"
+    }
+  ],
+  "m_gameTypes": [
+    "Campaign",
+    "Quest"
+  ],
+  "m_reductionEntries": [
+    {
+      "m_goldReduction": "0.050049"
+    },
+    {
+      "m_skull": 5,
+      "m_goldReduction": "0.040039"
+    },
+    {
+      "m_skull": 10,
+      "m_goldReduction": "0.034912"
+    },
+    {
+      "m_skull": 15,
+      "m_goldReduction": "0.030029"
+    },
+    {
+      "m_skull": 20,
+      "m_goldReduction": "0.024902"
+    },
+    {
+      "m_skull": 25,
+      "m_goldReduction": "0.02002"
+    },
+    {
+      "m_skull": 30,
+      "m_goldReduction": "0.014893"
+    },
+    {
+      "m_skull": 35,
+      "m_goldReduction": "0.01001"
+    },
+    {
+      "m_skull": 40,
+      "m_goldReduction": "0.006104"
+    },
+    {
+      "m_skull": 45,
+      "m_goldReduction": "0.00293"
+    },
+    {
+      "m_skull": 50
+    }
+  ],
+  "m_profileKey": "34e4cc127e21d48f4bcfc99d4234e7d5",
+  "m_permissionReference": "22558b1f1f6dc4934987f127e8c40659",
+  "m_perTalentAdjustment": [
+    "0.003906",
+    "0.008057",
+    "0.011963",
+    "0.016113",
+    "0.02002",
+    "0.024902",
+    "0.030029"
+  ],
+  "m_surgeDefaultDifficultyAdjustment": "2",
+  "m_surgeMaxDifficultyAdjustment": "10",
+  "m_surgeGoldReduction": "0.00708",
+  "m_surgeAdjustmentProfileKey": "eb212c3da49c4416ab7f3bdb2cf4a5ad",
+  "guid": "b1cf37f3dd2484109b0e896ba2c61bdb",
+  "name": "AdaptiveDifficultyData"
+}

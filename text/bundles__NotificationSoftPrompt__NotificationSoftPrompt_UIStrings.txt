@@ -1,0 +1,94 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "NotificationSoftPrompt_UIStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "2bd04b22b537e9740b0b24891922eaf0"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "0147cf29b0af45658639e701aa7183b2"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "1a5d4564c8df40dbaeba5629543aaced"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "c30bfb545fe943cc817455bd39c7230d"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "b8a286808a0f4ef7b5d7a4b25c6f29f6"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "7a6b0d9505c2465686b88a88895ab06f"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "751c31fd2c6c4188869e5c617fe9264b"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "7e948b55acf748cc83d74d852e74b796"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "45fc462d2cc94adc8e03655112f6779a"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "38ab9128eebf4604be874e1437928204"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "124cbe1d8c55495ebad2ebbb3c63cc88"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "9a1f30d8c127402daae1b0855c40edad"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "3eb91decbc6c47189ca515f582982c3b"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "9169297f458c4fc194b568771642900e"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/NotificationSoftPromptPopup/DialogAnchor/DialogGroup/OptionsPanel/Option1ButtonGroup/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "Defer notification permission to a later point",
+      "Id": "7002c13b2be349c0a6fd2ee5a66c594b"
+    },
+    {
+      "ObjectName": "NotificationSoftPromptPopupDataModel",
+      "KeyFilter": "UI/TutorialPopups",
+      "Context": "Info popup title",
+      "ContentCreatorComment": "Title for notification soft prompt",
+      "Id": "94e91082c75b47409408d99116be56ba"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/NotificationSoftPromptPopup/DialogAnchor/DialogGroup/BodyLabel/BodyLabel_FirstAsk",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Body text for asking players to accept notification soft prompt.",
+      "Id": "acbc35140ece49e78e289dcc2033e924"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/NotificationSoftPromptPopup/DialogAnchor/DialogGroup/OptionsPanel/Option2ButtonGroup/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "Accepting Notification permission",
+      "Id": "ccf16d57e0ac45d19b31a396a95a8838"
+    }
+  ],
+  "guid": "3f07dc090744f0442957774716f5e500",
+  "name": "NotificationSoftPrompt_UIStrings"
+}

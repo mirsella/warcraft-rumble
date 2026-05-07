@@ -1,0 +1,68 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "52bdae946c30863419ca79a4d610a9e1",
+    "69b7d07e0fbbb48eba918161c7f84158",
+    "8c7cfe24e30da30418996965b743bfd7",
+    "247dd428b753c4f8ea8867de3ed957fc",
+    "808b428cf6df14550b77a2f3eb5e5507",
+    "bc7298a3009a5497a9b4e29fe17887c0",
+    "22004da91a3bd90459894c0020032ceb",
+    "369874ab876077745a2d6e31a0d2e151"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "f1d919fc24acea5428bea1f46232549d",
+    "cf45de47e0635d54f9a1604cf2ea0309",
+    "93d49bfe6c99d43c7a55f73c197fa73c"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "25bf9ee54a561427fb5dde1b675b09db",
+        "b34d440e6db504c20a8025e9eb69f0f1"
+      ]
+    },
+    {
+      "m_talent": "24d3360eab981b34c84727177f699fc5",
+      "m_aspects": [
+        "7191c5ca89741b44792a33292aaab8df",
+        "ce5281dff55ef06478899176d41609d1"
+      ],
+      "m_reactors": [
+        "5cb80b925564e2349bd1727dafd36d4e"
+      ]
+    },
+    {
+      "m_talent": "0a26f7907f573084d800f6abbca90480",
+      "m_aspects": [
+        "25bf9ee54a561427fb5dde1b675b09db",
+        "b34d440e6db504c20a8025e9eb69f0f1",
+        "4de84520436ae8a4e808d4c8f06c30e4"
+      ]
+    },
+    {
+      "m_talent": "dcba646f267128546971bae8cc517162",
+      "m_aspects": [
+        "b34d440e6db504c20a8025e9eb69f0f1",
+        "25bf9ee54a561427fb5dde1b675b09db"
+      ]
+    }
+  ],
+  "m_scriptLines": [
+    "c6e5a26c6205403f8a60e67b974a9a36",
+    "8da87c98101e45fb8fefb20f3cbed429",
+    "a82a6f8ddce241688944d7e2d69424e2",
+    "025cdd12f83f4c38ae61d6b8130472f7",
+    "d6a74144adfa43a3b172658a5bfeffb4"
+  ],
+  "guid": "011ad4aabcac54119b18989b7b11fb70",
+  "name": "GoblinSapper_Unit"
+}

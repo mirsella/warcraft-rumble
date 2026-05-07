@@ -1,0 +1,23 @@
+{
+  "$type": "Gryphon.Data.AspectMoveTo, Assembly-CSharp",
+  "m_range": "1.600098",
+  "m_inRangeOperations": [
+    "466284717481a1441b2700ec7e4cdc08"
+  ],
+  "m_destinationProjectionData": {},
+  "m_retarget": {
+    "m_rings": [
+      {
+        "m_range": "5",
+        "m_locationExcluded": "Caster",
+        "m_teamAlignment": "Enemy",
+        "m_worldLayer": "Unit,Building"
+      }
+    ]
+  },
+  "m_interruptChecks": [
+    "f5ad7be8b2ab36d47ada47a6d6a7f3f7"
+  ],
+  "guid": "a93eb8613a26faf449e86317a1244587",
+  "name": "RendLeader_AbilityCharge_AspectMoveTo"
+}

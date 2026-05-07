@@ -1,0 +1,40 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "d150ab60757fd314b907d6d3897e0275",
+    "e48315b73006e244585fe821ba84e6a7",
+    "b98bafc93fe1c7c4096354bfd163cd1c",
+    "008b9e1db6f9e274592ffd475df665d5",
+    "e00be629636499a4a87e61f260af8460",
+    "931e64c5773cfae4297fc50c2bf8b385",
+    "c6bd28a6264c161478b0f057f47526a9",
+    "1eb088fd7db2cb94197b860f224808f9",
+    "c763f7710e1f15340a59269827008a5b"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "0.427002, 1.28833, 1.199951",
+      "m_rotation": "0, 0.069824, 0, -0.997559"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "1d86425d12a8d574db88cb9725625b6a",
+    "1f4163a5cb35f1343a08b808eae053c3",
+    "153e4b97c9d9d9b4a9ae394115baf0e5"
+  ],
+  "m_unitFlags": "Creature",
+  "m_scriptLines": [
+    "04fac6bb6d054c3187c9026e039969c3"
+  ],
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "guid": "ba15d942ca48f74408e5133e3676ce90",
+  "name": "SkeletonMage_Unit"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "Schedule",
+  "m_fixedDuration": {},
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {},
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleOffsetAmount": {
+    "m_days": 28
+  },
+  "m_scheduleOfferDuration": {
+    "m_days": 4
+  },
+  "m_scheduleWindowDuration": {
+    "m_days": 9
+  },
+  "m_scheduleMinimumRemainingTime": {
+    "m_hours": 1
+  },
+  "m_fixedSchedule": "aed4d568e05094408936a6ba6344ca62",
+  "m_recurringSchedule": "c3616863d7bb74ba8ada101f5cc7259c",
+  "guid": "68a3ae1e906eec64ab243e76b3395b15",
+  "name": "Pvp_S3_RationsHorde2_Timing"
+}

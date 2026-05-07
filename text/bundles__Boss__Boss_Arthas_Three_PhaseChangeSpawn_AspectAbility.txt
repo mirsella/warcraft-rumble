@@ -1,0 +1,40 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Self",
+  "m_canAcquireSelf": true,
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-10",
+  "m_ignoreTaunter": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestTurnAngle",
+  "m_acquireRadius": "1",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.4",
+      "m_phasePeriodSeconds": "1.6",
+      "m_operations": [
+        "60b8fdfbc6fe7c74aa586cb3aa28f21b"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_rotateTowardsTarget": false,
+  "m_periodSeconds": "1.6",
+  "m_totalAbilityTime": "1.7",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_lineOfSightRayHeight": "10",
+  "m_range": "10",
+  "m_ignorePathing": true,
+  "m_retainTarget": false,
+  "m_animParamName": "PhaseSpawn",
+  "m_requiresCharges": true,
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 9,
+  "guid": "b4f26a77a30a70a4ea85bf29cb3bece2",
+  "name": "Boss_Arthas_Three_PhaseChangeSpawn_AspectAbility"
+}

@@ -1,0 +1,217 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "ed1f8ffab15ee7942b78017f36d2ba8a"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "d9381505cf1840608a6cfa785de1eb04"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "be64848a778d4c9aba18d076ce84d887"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "f970fe94cba743d1b09702d44e800192"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "9d2b330617bf4f5e819fbe0e7abd530a"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "2d0ad26c2f734550a9d5c94c238c10e8"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "9303b810fdcb4fdab71f6554297685c6"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "a29ee1a35c5e40e5b6546dc7150ebd46"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "9e076a14dcbf4584aca6e6e38a3578d8"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "4a4d7f7361e04d708db5a1e753ff66d7"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "3862fac0c0f844cd809bbba14915a55e"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "b3eb9179f088492a8e0a6e567be69fbc"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "8400a6eb469e445b9b3f80a839702188"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "e353b380e7fb438f9bf6914397b31c25"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Footmen_DefaultSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "",
+      "Id": "15dd669a1c3a4461a7c7fc2d8d83b60f"
+    },
+    {
+      "ObjectName": "Avatar_FootmenGold_Reward.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "167f8f852d414485a06133b9ff6c0b8b"
+    },
+    {
+      "ObjectName": "Footmen_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "2ac368df55f84ad09889be06e7938bca"
+    },
+    {
+      "ObjectName": "Footmen_DefaultSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": null,
+      "Id": "309f6ff95f024cada1da10bba45d44dc"
+    },
+    {
+      "ObjectName": "FootmenGold_Avatar.data",
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "3db5e1d75d874fa984b27abb563b89f6"
+    },
+    {
+      "ObjectName": "Footmen_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "5471fb21c07c414082e25f4d38638d42"
+    },
+    {
+      "ObjectName": "Footmen_DefaultSkin.data",
+      "KeyFilter": "Skin/Description",
+      "Context": "The description of what this skin.",
+      "ContentCreatorComment": null,
+      "Id": "70871f46f28e4dd48b1f73e9277ecf45"
+    },
+    {
+      "ObjectName": "Footmen_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "897f9d98ceaf42a9ac29668a1759addc"
+    },
+    {
+      "ObjectName": "Footmen_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "6bd5934cf7924e2eb1a7d924d0b1bb03"
+    },
+    {
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "c0348d18a3ee4b9fab997a9b5c8889eb"
+    },
+    {
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "43ca979cc72b4e1b9cf3f44f5349e553"
+    },
+    {
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "7471862351e24f76a71c766631a7128b"
+    },
+    {
+      "ObjectName": "Footmen_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "52622fd012b945268299fed5c984ca66"
+    },
+    {
+      "ObjectName": "Footmen_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "5d158904b8674b1b80eb81e0359cd340"
+    },
+    {
+      "ObjectName": "Footmen_RallyingBanner_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "4c02cefbc094492c83a6c3f7ecf62506"
+    },
+    {
+      "ObjectName": "Footmen_RallyingBanner_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "4b7064a9d0f14d9bb02a51782fce9aed"
+    },
+    {
+      "ObjectName": "Footmen_Undead_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "810cc3068d7c4e0b9496e9f92d51b381"
+    },
+    {
+      "ObjectName": "Footmen_Undead_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "854c3405e2da48f9a628be1e556181e8"
+    },
+    {
+      "ObjectName": "FootmenGold_Avatar.data",
+      "KeyFilter": "Avatar/UnlockName",
+      "Context": "A short name that may be displayed to players to say which portrait this is.",
+      "ContentCreatorComment": "",
+      "Id": "aa07b00c177b4faf85adcc663bf79deb"
+    },
+    {
+      "ObjectName": "Footmen_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "b3400c9f713a43e5b8497fc58077f9fa"
+    },
+    {
+      "ObjectName": "Footmen_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "b3e64408a2b8490fbc0f872a70fecfdb"
+    },
+    {
+      "ObjectName": "Footmen_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "d39d56eac0d44b2f8668c20e3e06daba"
+    }
+  ],
+  "guid": "f669e3babf7bfea4d98f980f80691706",
+  "name": "Footmen_Mini_MiniStrings"
+}

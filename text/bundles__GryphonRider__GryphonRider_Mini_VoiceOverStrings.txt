@@ -1,0 +1,86 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "7bb88cd420c8d404d86416d5d9853d9b"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "9e10914a19a748b4b9f89be7ac5cbcaf"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "1e0bb6b853bf44b2bec3b84cc8208865"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "48f05dacdcaf498696e1186c8c0339a3"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "df32deceecd14109b843b2e4c2bc9ad0"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "be63fcbe92f747dc9dc3f7d30a0b207a"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "a0225e45615a4989afff456d75395b0a"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "514baae8e5c44623b17bc9d23f8abb41"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "a223211ae3ac418a900618d2ff17d420"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "634831d7435c4719b043094fda97aa90"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "e88d0a25c21e476ea1fe7dfc4801c645"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "6b708043ab56469dacf9d5759a380223"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "d36bed562eac45b1bd2d269ecea585e4"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "1b73f3c6546e4ccf8fe1a61c702894b9"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Gryphon Rider",
+      "Gender": "Female",
+      "AudioFileName": "DX_GryphonRider_Ready_01.wav",
+      "ObjectName": "GryphonRider_ReadyReactorUnit_Ally.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "Jovial / Excited",
+      "Id": "16992a0f85104100bebc7e5cc78a46ef"
+    },
+    {
+      "Speaker": "Gryphon Rider",
+      "Gender": "Female",
+      "AudioFileName": "DX_GryphonRider_Ready_02.wav",
+      "ObjectName": "GryphonRider_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "186d723f0b874c099930309a2985eeb8"
+    }
+  ],
+  "guid": "6dbc4590d672a6d4da70906fa5649b44",
+  "name": "GryphonRider_Mini_VoiceOverStrings"
+}

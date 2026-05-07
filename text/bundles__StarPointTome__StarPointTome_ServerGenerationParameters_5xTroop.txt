@@ -1,0 +1,38 @@
+{
+  "$type": "Gryphon.Data.ServerRewardFunctionParameters, Assembly-CSharp",
+  "m_function": "615b1b1247b78f04bb580b056fd54a21",
+  "m_parameters": [
+    {
+      "m_key": "RewardCount",
+      "m_type": "Int",
+      "m_intValue": 2
+    },
+    {
+      "m_key": "MiniType",
+      "m_stringValue": "Troops"
+    },
+    {
+      "m_key": "BaseStarPointCount",
+      "m_type": "Int",
+      "m_intValue": 5
+    },
+    {
+      "m_key": "CriticalChancePercent",
+      "m_type": "Int",
+      "m_boolValue": true
+    },
+    {
+      "m_key": "CriticalMultiplier",
+      "m_type": "Int",
+      "m_intValue": 1,
+      "m_boolValue": true
+    },
+    {
+      "m_key": "AllowNewMinis",
+      "m_type": "Bool",
+      "m_boolValue": true
+    }
+  ],
+  "guid": "88783823f5a3dba4d97fc159a2a44da8",
+  "name": "StarPointTome_ServerGenerationParameters_5xTroop"
+}

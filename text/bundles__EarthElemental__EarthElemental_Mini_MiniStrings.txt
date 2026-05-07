@@ -1,0 +1,145 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "f1d64a9f076d46440bd1b6c6906fb042"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "d9a72c6064b3433fa5053f5e252e0a7d"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "9f0b64676bb44093ab5f51a4ee7b7767"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "bb7216ad53d6404abd88fa05f137710d"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "a3ba7eb4b5cb4b1083a5b4dbca27b335"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "cdea091e244348c8b837a224cd01b214"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "4632b8ce84b84ed0adfce7bee088b6ab"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "9732405827f24cedb3fc427cc79e1242"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "9e7183c95f064c5288c3a72f7ab0298d"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "b811985452324bfb819007ec9484d26e"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "7cbb89f35a9e47f2a6c686c7af28f9f2"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "30dfcb97917c4ab5a7808b1c55974fb1"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "fcde2212967a49a99e1eda87c8e7d748"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "9fbca76ba14848f5911f253e899400e4"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "EarthElemental_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "00c628f7928c4d57812d2da5367b81d4"
+    },
+    {
+      "ObjectName": "EarthElemental_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "2d733b51ff564c6998a5f1f2bdfba0c2"
+    },
+    {
+      "ObjectName": "EarthElemental_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "56c179a96a974f1ab804235c974d054c"
+    },
+    {
+      "ObjectName": "EarthElemental_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "f93fb4c7014b44a18e75815bfbad8522"
+    },
+    {
+      "ObjectName": "EarthElemental_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "abc3c223da4544ec82bcf5c93b6f27d1"
+    },
+    {
+      "ObjectName": "EarthElemental_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "9fe3b7f5c14c44cf999766a745038e7a"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "4299f5a6406043d1916b0d2a5b0844ca"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "94f05501909e45a19d473e323bc43da8"
+    },
+    {
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "5b5acd60ea77422b854a9ca2231e37bc"
+    },
+    {
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "34e952c2f6104c1c9a6ac1519ea9fd25"
+    },
+    {
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "3d68067a42af4f288b5dba4d9bc2586a"
+    },
+    {
+      "ObjectName": "EarthElemental_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "4baca42abe2f472fa946a7a66f1142f7"
+    }
+  ],
+  "guid": "e426f6aac5a0e8e4caf2b55a97785acc",
+  "name": "EarthElemental_Mini_MiniStrings"
+}

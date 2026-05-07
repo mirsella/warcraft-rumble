@@ -1,0 +1,48 @@
+{
+  "$type": "Gryphon.Data.Currencies.RealMoneyCurrencyType, Assembly-CSharp",
+  "m_devCurrencyCodes": [
+    "XVA"
+  ],
+  "m_prodCurrencyCodes": [
+    "XVB"
+  ],
+  "m_displayName": "dd642871734946a88a650a95cb0ed328",
+  "m_amountWithIconText": "b82a56bd84dc4779b6433bbacd14efb5",
+  "m_rewardAmountWithIconText": "1f9e1617203743fca47ebf18fd7d27fa",
+  "m_ownedVsCostWithIconText": "cf0b9d85247a4650a1a1cc64f8aa939b",
+  "m_iconText": "2abe1e419471469dabd04c1a09289b95",
+  "m_storeRewardDescription": "4f29b398153544c7a01745de127067f2",
+  "m_infoPopupData": {
+    "m_infoPopupDescription": "820dd55f557541f4b8654f5ba867942c"
+  },
+  "m_dailyDropTitle": "861b7cabaf114d3ab45ecd16cfbd8674",
+  "m_rarityUpgradeCostTooltipTitle": "16b366a644b24fe1801492d0adef2f06",
+  "m_rarityUpgradeCostTooltipDescription": "ee435366bd464ebda2cdf687156698b5",
+  "m_currencyNameAndAmount": "91c29fb1eb4d4dcabdeabb79c58487ef",
+  "m_icon": "2859ce45f35dab14d97e612727497fa2,Iconography_21",
+  "m_descriptionTokens": {
+    "m_currencyAmount": "energy"
+  },
+  "m_dynamicVisuals": {
+    "m_visuals": [
+      {
+        "m_maxCurrencyValue": 1000,
+        "m_sprite": "c41e2e5b848c6e3458cb10fe130e14c8,Store_Tex_ArcEnergy_1_IAP",
+        "m_variant": "5c7378d44a4ca4326b2d08dac55f66b6"
+      },
+      {
+        "m_maxCurrencyValue": 5000,
+        "m_sprite": "297a808779c4ade4d8f950741dde691e,Store_Tex_ArcEnergy_2_IAP",
+        "m_variant": "5c7378d44a4ca4326b2d08dac55f66b6"
+      },
+      {
+        "m_maxCurrencyValue": 100000,
+        "m_sprite": "e1cc821d3fc3a914ea36b836c7123562,Store_Tex_ArcEnergy_3_IAP",
+        "m_variant": "5c7378d44a4ca4326b2d08dac55f66b6"
+      }
+    ]
+  },
+  "guid": "85f8dc579c792453abcc2f9c900eb9d5",
+  "name": "ArcEnergy",
+  "IsRealMoneyCurrency": true
+}

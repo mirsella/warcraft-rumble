@@ -1,0 +1,129 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "b599bebdb81cb324988e390d09e24308"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "aa3a8a3c0375433abf55c6a2361c2735"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "db600f6e51504b908b239d0f09cf71ef"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "67f9e9a7ee8f4272a384b48863fad876"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "70f7a63c8f4e4c9bb343d2a06af3f2c5"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "cd954e21d11841bc92e94fff4b07b69f"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "cb16b0d82a054418b0264b39e94cfaac"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "9c56556fe9d146f29801e89976bb5916"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "84f0e26acc2f4ca892327b8b756a5033"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "7aeaeb6442e84eb095222df0010ee5d3"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "d18873ff4cc1465d8138a433ce7aaa3c"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "d8e9ccd5718349d785d44f0ff398aa8d"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "e806c6c8f26b4110ae71e4686234cf0b"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "d13655cd369a40caa894e80fec30999a"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "GoblinSapper_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "271654bfa14149f08f2338a4c879eb92"
+    },
+    {
+      "ObjectName": "GoblinSapper_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "daa45b5bd1c0488f937ac89a3d969428"
+    },
+    {
+      "ObjectName": "GoblinSapper_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "844965918f574a229877ded9504f36f4"
+    },
+    {
+      "ObjectName": "GoblinSapper_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "061d2b04cc854896806bf20256d1c1a8"
+    },
+    {
+      "ObjectName": "GoblinSapper_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "0daf13a5c3e446c4a8ca5e91162fcca7"
+    },
+    {
+      "ObjectName": "GoblinSapper_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "4756dabcf9934bcaa53cbba9ea0567c2"
+    },
+    {
+      "ObjectName": "GoblinSapper_RocketPowered_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "8245175353ab4031b533c22230faf9b1"
+    },
+    {
+      "ObjectName": "GoblinSapper_RocketPowered_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "75f9c15bfb1d49f6989b05ab4252a0a2"
+    },
+    {
+      "ObjectName": "GoblinSapper_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "dadf41f39c5b4018ab0062237ab1d036"
+    }
+  ],
+  "guid": "189d10a811eadea4aad294758cf624d9",
+  "name": "GoblinSapper_Mini_MiniStrings"
+}

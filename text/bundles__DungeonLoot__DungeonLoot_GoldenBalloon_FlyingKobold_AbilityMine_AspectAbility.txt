@@ -1,0 +1,46 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Everyone",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "POI",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.7",
+      "m_phasePeriodSeconds": "1.0",
+      "m_operations": [
+        "21f2c0c558cb56e4691fc8b1dcc69e95"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.75",
+      "m_phasePeriodSeconds": "1.0",
+      "m_operations": [
+        "21f2c0c558cb56e4691fc8b1dcc69e95"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.825",
+      "m_phasePeriodSeconds": "1.0",
+      "m_operations": [
+        "1faff59ca5315ee4f9df93e1ef3aa8aa"
+      ]
+    }
+  ],
+  "m_isCombatAbility": false,
+  "m_checks": [
+    "80751cad61b774f35987f70b335986b8"
+  ],
+  "m_periodSeconds": "3.0",
+  "m_totalAbilityTime": "3.0",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.5",
+  "m_acquirePathLimit": "10",
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityMine",
+  "m_priority": 2,
+  "guid": "7af9aea954233d142947db5c2fdcb642",
+  "name": "DungeonLoot_GoldenBalloon_FlyingKobold_AbilityMine_AspectAbility"
+}

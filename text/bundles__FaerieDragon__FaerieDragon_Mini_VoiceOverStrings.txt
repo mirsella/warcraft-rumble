@@ -1,0 +1,76 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "20225a4d7f0e08f4cb243766719ade12"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "7787285edfb04f36b91f8a0d5be9a18d"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "c99186ab531b48aeb53eecd67ffa8e7d"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "d5e30402baff47468836d9c225bf2497"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "290f8e265ea245779872277994f81d2b"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "07b656742c7c40159f4823c556c4b957"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "d5a08f44ee464f9ca0cc3fa589b4b3bf"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "381aba30a5524bdf90f466e3137609d0"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "3050bfe3539840baa73bbc3c88ae4b9b"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "c29b232e0697449a88a0f18a71cd8f41"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "7231073f976c4486a9781cc686aa0dec"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "09f0dfed15954365bb12e929bccbaee8"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "5a632d7eec9b456693ce5e68323653c4"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "307ef6be9a674fa4a31989a86414ea4d"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Faerie Dragon",
+      "Gender": "Female",
+      "AudioFileName": "DX_FaerieDragon_Ready_01.wav",
+      "ObjectName": "FaerieDragon_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "38d1fa26783e46068bad6cd57e2a29ca"
+    }
+  ],
+  "guid": "b7a9a8c029ccf06408e78e08613f5598",
+  "name": "FaerieDragon_Mini_VoiceOverStrings"
+}

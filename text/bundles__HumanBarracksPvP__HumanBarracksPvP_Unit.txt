@@ -1,0 +1,64 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspectSkin": "59f402378a09ae740849c7d2e1bfb0a5",
+  "m_aspects": [
+    "b449032591f254375a2caacd99732c70",
+    "f96551487a4635f488e02848d41618b1",
+    "68f7ef096f43dad41915491ec707d88e",
+    "91fe3accbeb6c4af3927c6a117ba882c",
+    "a9fb2e6c0e53e458b8cfa1737d9defea",
+    "d4f83108945a742c6b2ead6a22911701",
+    "6c737d1756b3a9d44884626cfa0ac16c",
+    "8297645f26f3cd541bc5c9ba35651752",
+    "962b321bf949e402a8e3101f583d00bd",
+    "5c1952a681c534f2da07ef656f2893eb",
+    "739ac125108394741955aad55e74295f",
+    "f6ffaaf3921104bf5b21cfcde4139e4a",
+    "cd719d71344d09842b37da02ab285337",
+    "c0eb155ca0ac06d4b813bc4ec6be1416"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Turret_Yaw",
+      "m_position": "0, 3.374023, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Weapon_B",
+      "m_parent": "Ref_Turret_Yaw",
+      "m_position": "0, 2.5, 2",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Weapon_F",
+      "m_parent": "Ref_Turret_Yaw",
+      "m_position": "0, 2.5, 2",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Weapon_L",
+      "m_parent": "Ref_Turret_Yaw",
+      "m_position": "0, 2.5, 2",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Weapon_R",
+      "m_parent": "Ref_Turret_Yaw",
+      "m_position": "0, 2.5, 2",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 5, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "7108d9ae276ef4e08a68c22524b657b2",
+    "2cc7e980379ae1c45b09aee78329a23a",
+    "43d9aa87d689d2b42bebe71fa6782e64"
+  ],
+  "m_unitFlags": "Building,Boss,Base,SkinnableStructure",
+  "guid": "edc0a7ccbee4b554896f02b7e68e4020",
+  "name": "HumanBarracksPvP_Unit"
+}

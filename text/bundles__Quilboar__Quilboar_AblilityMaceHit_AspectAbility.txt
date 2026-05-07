@@ -1,0 +1,28 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.48",
+      "m_operations": [
+        "cda1fe6bda6e35849a5f09493b5499ed"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.8",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.5",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityMaceHit",
+  "guid": "86d19e836951d59478233269340627ad",
+  "name": "Quilboar_AblilityMaceHit_AspectAbility"
+}

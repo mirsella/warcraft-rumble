@@ -1,0 +1,32 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.51",
+      "m_operations": [
+        "d1d51cd6baac04e4592e43de81f00a42",
+        "af7d31450031516439adbe351cbde63e",
+        "74405190f66e21d408bb141bb2414996"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.2",
+  "m_totalAbilityTime": "1.7",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.5",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityMeleeAttack",
+  "m_globalCooldown": "0.4",
+  "m_priority": 2,
+  "guid": "d12db7d372f448842a2cb56db4a458b3",
+  "name": "Ghoul_AbilityMeleeAttack1_AspectAbility"
+}

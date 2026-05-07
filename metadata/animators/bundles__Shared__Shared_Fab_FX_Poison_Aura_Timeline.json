@@ -1,0 +1,375 @@
+{
+  "asset_file": "CAB-949eeb9d531624e0a83572e37e4f7044",
+  "container_paths": [
+    "e8da0f38326d8114fab9fb2c20c74305"
+  ],
+  "name": "Shared_Fab_FX_Poison_Aura_Timeline",
+  "object_type": "AnimatorController",
+  "path_id": 4602666229626756600,
+  "typetree": {
+    "m_AnimationClips": [
+      {
+        "m_FileID": 0,
+        "m_PathID": -1033306906193990361
+      }
+    ],
+    "m_Controller": {
+      "m_DefaultValues": {
+        "data": {
+          "m_BoolValues": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "m_FloatValues": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "m_IntValues": [
+            0
+          ],
+          "m_PositionValues": [],
+          "m_QuaternionValues": [],
+          "m_ScaleValues": []
+        }
+      },
+      "m_LayerArray": [
+        {
+          "data": {
+            "(int&)m_LayerBlendingMode": 0,
+            "m_Binding": 756556552,
+            "m_BodyMask": {
+              "word0": "4294967295",
+              "word1": "4294967295",
+              "word2": "524287"
+            },
+            "m_DefaultWeight": 0.0,
+            "m_IKPass": false,
+            "m_SkeletonMask": {
+              "data": "{'m_Data': []}"
+            },
+            "m_StateMachineIndex": 0,
+            "m_StateMachineSynchronizedLayerIndex": 0,
+            "m_SyncedLayerAffectsTiming": false
+          }
+        }
+      ],
+      "m_StateMachineArray": [
+        {
+          "data": {
+            "m_AnyStateTransitionConstantArray": [],
+            "m_DefaultState": 0,
+            "m_SelectorStateConstantArray": [
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_Destination': 0, 'm_ConditionConstantArray': []}}], 'm_FullPathID': 756556552, 'm_IsEntry': True}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_Destination': 30000, 'm_ConditionConstantArray': []}}], 'm_FullPathID': 756556552, 'm_IsEntry': False}}"
+            ],
+            "m_StateConstantArray": [
+              "{'data': {'m_TransitionConstantArray': [], 'm_BlendTreeConstantIndexArray': [0], 'm_BlendTreeConstantArray': [{'data': {'m_NodeArray': [{'data': {'m_BlendType': 0, 'm_BlendEventID': 4294967295, 'm_BlendEventYID': 4294967295, 'm_ChildIndices': [], 'm_Blend1dData': {'data': {'m_ChildThresholdArray': []}}, 'm_Blend2dData': {'data': {'m_ChildPositionArray': [], 'm_ChildMagnitudeArray': [], 'm_ChildPairVectorArray': [], 'm_ChildPairAvgMagInvArray': [], 'm_ChildNeighborListArray': []}}, 'm_BlendDirectData': {'data': {'m_ChildBlendEventIDArray': [], 'm_NormalizedBlendValues': False}}, 'm_ClipID': 0, 'm_Duration': 1.0, 'm_CycleOffset': 0.0, 'm_Mirror': False}}]}}], 'm_NameID': 3463836359, 'm_PathID': 3983510115, 'm_FullPathID': 3983510115, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 0, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': False, 'm_Mirror': False}}"
+            ],
+            "m_SynchronizedLayerCount": 1
+          }
+        }
+      ],
+      "m_Values": {
+        "data": {
+          "m_ValueArray": [
+            {
+              "m_ID": "141251962",
+              "m_Index": "0",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "3750671240",
+              "m_Index": "1",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "869204141",
+              "m_Index": "2",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "2430846243",
+              "m_Index": "3",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "3845476485",
+              "m_Index": "4",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "3776727539",
+              "m_Index": "5",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "3168226779",
+              "m_Index": "6",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "1214816257",
+              "m_Index": "7",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "3599831793",
+              "m_Index": "8",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "891031693",
+              "m_Index": "9",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "3120533952",
+              "m_Index": "0",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "369017417",
+              "m_Index": "0",
+              "m_Type": "3"
+            },
+            {
+              "m_ID": "4144964170",
+              "m_Index": "1",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "3775812681",
+              "m_Index": "10",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "3471299058",
+              "m_Index": "2",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "1771316350",
+              "m_Index": "3",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "3727599524",
+              "m_Index": "11",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "4288652573",
+              "m_Index": "4",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "2926118247",
+              "m_Index": "5",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "2545464039",
+              "m_Index": "6",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "872920304",
+              "m_Index": "7",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "1449089101",
+              "m_Index": "8",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "1408255582",
+              "m_Index": "12",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "25714659",
+              "m_Index": "13",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "2395228634",
+              "m_Index": "14",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "2228473391",
+              "m_Index": "15",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "4003495347",
+              "m_Index": "16",
+              "m_Type": "9"
+            }
+          ]
+        }
+      }
+    },
+    "m_ControllerSize": 1273,
+    "m_MultiThreadedStateMachine": true,
+    "m_Name": "Shared_Fab_FX_Poison_Aura_Timeline",
+    "m_StateMachineBehaviourVectorDescription": {
+      "m_StateMachineBehaviourIndices": [],
+      "m_StateMachineBehaviourRanges": []
+    },
+    "m_StateMachineBehaviours": [],
+    "m_TOS": [
+      [
+        25714659,
+        "AbilityBiteHit_End"
+      ],
+      [
+        2430846243,
+        "EndGameSequenceDying"
+      ],
+      [
+        1214816257,
+        "InStealth"
+      ],
+      [
+        3120533952,
+        "Life"
+      ],
+      [
+        4288652573,
+        "AbilityBiteHit_Duration"
+      ],
+      [
+        2228473391,
+        "AbilityBiteHit_EndWarmup"
+      ],
+      [
+        3471299058,
+        "Speed"
+      ],
+      [
+        3599831793,
+        "IsAlive"
+      ],
+      [
+        2105523844,
+        "GravityWeight"
+      ],
+      [
+        2395228634,
+        "AbilityBiteHit_StartWarmup"
+      ],
+      [
+        3750671240,
+        "Orphaned"
+      ],
+      [
+        3845476485,
+        "Stunned"
+      ],
+      [
+        3983510115,
+        "Base Layer.FX_Anim_Boss_Geaulieu_Poison_Aura"
+      ],
+      [
+        3776727539,
+        "Possessed"
+      ],
+      [
+        2926118247,
+        "AbilityBiteHit_WarmupDuration"
+      ],
+      [
+        4144964170,
+        "WoundTime"
+      ],
+      [
+        1771316350,
+        "RotationSpeed"
+      ],
+      [
+        756556552,
+        "Base Layer"
+      ],
+      [
+        1408255582,
+        "AbilityBiteHit_Start"
+      ],
+      [
+        0,
+        ""
+      ],
+      [
+        369017417,
+        "WoundCount"
+      ],
+      [
+        869204141,
+        "OnScreenDeploy"
+      ],
+      [
+        3463836359,
+        "FX_Anim_Boss_Geaulieu_Poison_Aura"
+      ],
+      [
+        141251962,
+        "IsPlacing"
+      ],
+      [
+        872920304,
+        "AbilityBiteHit_WarmupElapsedTime"
+      ],
+      [
+        4003495347,
+        "PlayCompleted"
+      ],
+      [
+        891031693,
+        "CanResurrect"
+      ],
+      [
+        3727599524,
+        "AbilityBiteHit"
+      ],
+      [
+        2545464039,
+        "AbilityBiteHit_ElapsedTime"
+      ],
+      [
+        1449089101,
+        "AngleToTarget"
+      ],
+      [
+        3775812681,
+        "StartWound"
+      ],
+      [
+        3168226779,
+        "Asleep"
+      ]
+    ]
+  }
+}

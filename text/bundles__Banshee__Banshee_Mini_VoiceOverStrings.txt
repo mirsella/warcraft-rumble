@@ -1,0 +1,76 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "00fb73715fc1e1548a48d12683063de3"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "408310824ccc4eec9210e7d1c4584c3d"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "56d3f44522564888a12a810b0e795988"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "ad654af19edc46f2b20eb17d5c605dec"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "a841e5deca94480b99a17146078ab3e8"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "ea9bec2c1596431fbf919920bb9ba2bc"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "6436b5fe22244fcd9d81fd013d3a1f80"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "fcf1f9504c41457398711db1e485b7fa"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "ca61e2708a634cda86f43ee56bce136a"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "e5eea38adc1d48038a537df4fb8cc8f4"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "6dcf5a45d7544a438ccc86f908463567"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "b3c2f9f6d0bf413b9ff2413245534f94"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "2c83bab389ee4abf90bed16c26e555bd"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "dfc38bfe630448729e4a897910e6acbf"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Banshee",
+      "Gender": "Female",
+      "AudioFileName": "DX_Banshee_Ready_01.wav",
+      "ObjectName": "Banshee_ReadyReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "8a48e52de67a458893ad510863f917b5"
+    }
+  ],
+  "guid": "a4cc88fe88e7cad4fbf5d2290aed3416",
+  "name": "Banshee_Mini_VoiceOverStrings"
+}

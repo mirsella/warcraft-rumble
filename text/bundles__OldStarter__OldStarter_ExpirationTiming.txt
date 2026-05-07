@@ -1,0 +1,25 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "Schedule",
+  "m_fixedDuration": {},
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {},
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleOffset": "FromOfferSeen",
+  "m_scheduleOffsetAmount": {},
+  "m_scheduleOfferDuration": {
+    "m_days": 2
+  },
+  "m_scheduleWindowDuration": {
+    "m_days": 10
+  },
+  "m_scheduleMinimumRemainingTime": {
+    "m_hours": 1
+  },
+  "m_fixedSchedule": "9fe8f9bd9db0abc4b8f43d4e719670b7",
+  "guid": "be299f403e910014a84aad9a02f9e472",
+  "name": "OldStarter_ExpirationTiming"
+}

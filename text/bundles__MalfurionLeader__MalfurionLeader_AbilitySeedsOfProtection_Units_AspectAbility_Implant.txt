@@ -1,0 +1,40 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Ally",
+  "m_acquireStealthed": true,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "12",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.4",
+      "m_phasePeriodSeconds": "1.0",
+      "m_operations": [
+        "2a33bb4802f060441a95fbacdcbd2e25",
+        "f2be2f77b3cbf1443ae9a709b59cc550"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_checks": [
+    "4559ed8bfac6e2546be2da34e9184686",
+    "23bf0af480f08754ab9a42eb568c03eb",
+    "e64732b89b0ca5549a49f0cf9f58db08",
+    "01e2445b8b9337944ad3519bf3ba40b5"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "46546",
+  "m_losWorldMask": "Bounds",
+  "m_range": "12",
+  "m_ignorePathing": true,
+  "m_retainTarget": false,
+  "m_animParamName": "AbilitySeedsOfProtection",
+  "m_requiresCharges": true,
+  "m_maximumCharges": 999,
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 5,
+  "guid": "d719115ca7345b942a86255b17c56460",
+  "name": "MalfurionLeader_AbilitySeedsOfProtection_Units_AspectAbility_Implant"
+}

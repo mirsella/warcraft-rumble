@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "95dcc7d567929114085050611821f826"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "d717dccaa43f42f5a6a20e4e9c2ac447"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "613d37c66e6a4e9dad9864ef16d01f26"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "16f0558b56e2445f9fb1c2465e5543c2"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "75c655e11aa7483eb1f3ad2d594c763f"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "8358dbab469e4448b8835f830fde67f9"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "af8e351a8a7841a8bc93b04e12bed622"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "ab143bec87ee4ef68257200f7c79976c"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "fb6f015d698d4c5eb812145f9b01d661"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "729476d2767f462f9a2bb20e320bd8cd"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "7de6799c84e54e4d9c4c3e513f72e4d4"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "aefb4079783344d182e40c8f26554f2d"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "b27e9c38591848199f76fad61768885d"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "8461380f26c544afabf08480bee8f185"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Dryad_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "12692bcaccc4498f868b2fca88d7bb22"
+    },
+    {
+      "ObjectName": "Dryad_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "6d313af10c174adf8e3be8c4c93fc988"
+    },
+    {
+      "ObjectName": "Dryad_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "7a67c69575e4421ebe3270de3f215e70"
+    },
+    {
+      "ObjectName": "Dryad_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "82b095618492461c8e64d494556a5a22"
+    },
+    {
+      "ObjectName": "Dryad_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "89402d1cf9414c7caba3c33f1b1d10ff"
+    },
+    {
+      "ObjectName": "Dryad_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "8b564979548b4197a8a9800c9221958c"
+    },
+    {
+      "ObjectName": "Dryad_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "e35c3217bfca4c28a813b46901701ae4"
+    }
+  ],
+  "guid": "d5f2e524541f30c419bf959232aeb29c",
+  "name": "Strings"
+}

@@ -1,0 +1,108 @@
+{
+  "asset_file": "CAB-b80005ccdce42f13d137e10cea85ab42",
+  "container_paths": [
+    "d9b668cc3e97e42c6b5c2071c31a61f8"
+  ],
+  "name": "ListPrototype_ListItem_WelderLogic",
+  "object_type": "MonoBehaviour",
+  "path_id": 7259064971711451656,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "ListPrototype_ListItem_WelderLogic",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 5798056210155189106
+    },
+    "m_contractGroup": {
+      "m_contracts": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -8852307706176158720
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -3104348233621878705
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 1791416652436121947
+        }
+      ]
+    },
+    "m_functionGroups": [
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.Framework.RumbleWeld.Prototype.WelderListPrototypePresenter'"
+            },
+            "m_functionType": "OnReportMyIdButtonClicked",
+            "m_parameterValues": [
+              "{'m_parameterId': 'id', 'm_parameterType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"605ba0ccea084b5b8e970abe5cb1f78e\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 2
+          },
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.Framework.RumbleWeld.Prototype.WelderListPrototypePresenter'"
+            },
+            "m_functionType": "OnReportMyTransformButtonClicked",
+            "m_parameterValues": [
+              "{'m_parameterId': 'x', 'm_parameterType': 'System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"22ba4b6796c447199ef9f8cbd33a7c0a\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'y', 'm_parameterType': 'System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"c4f0b742027c4a0c8262cbc7b0113f2d\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'z', 'm_parameterType': 'System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"c414ff9d39f94b85a67072886a0da087\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 2
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventButtonClick, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'button', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"533e7ec7675f4c0e87766b01f2b31523\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "OnReportMyIdButtonPressed"
+      },
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.Framework.RumbleWeld.Prototype.WelderListPrototypePresenter'"
+            },
+            "m_functionType": "OnTestRaSignalFired",
+            "m_parameterValues": [
+              "{'m_parameterId': 'id', 'm_parameterType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 3, 'm_literalType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_value': '999999', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 2
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventReactiveAnimatorSignal, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'reactiveanimator', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"1285c061a7354895899096b4504518cf\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'reactiveanimatorsignalasset', 'm_parameterType': 'Gryphon.Client.WelderUnityObjectReference`1[[Gryphon.Client.UI.ReactiveAnimators.ReactiveAnimatorSignalAsset, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 3, 'm_literalType': 'Gryphon.Client.WelderUnityObjectReference`1[[Gryphon.Client.UI.ReactiveAnimators.ReactiveAnimatorSignalAsset, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_value': '{\"AssetGuid\":\"26b232575d60d44159c8bbdcf78caabc\"}', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "OnReactiveAnimatorSignalTest"
+      }
+    ]
+  }
+}

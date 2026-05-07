@@ -1,0 +1,87 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "22b12051abbd7494eaed43e0d13da7eb",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.1709459,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "e5a1ac34cb070554f971750ed11d3094",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_gold": "1",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "5f08b75b6bc9e4a45ba8f44ea2037826",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_offset": "1, -1.5",
+      "m_rotation": "0, 0.258789, 0, -0.96582"
+    },
+    {
+      "m_assetReference": "5f08b75b6bc9e4a45ba8f44ea2037826",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_offset": "-1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "27c24c99cf6e342fcab4504c82ad8998",
+  "m_portraitImage": "40df96c4f5bc897458c1c2637149929e,Indicator_DefiasBandits_Pose",
+  "m_collectionNameRef": "c6631b8dde8742dabadc97f915ea1bde",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "5ccb2f5632e7c47d3846eead9eab9e13",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "cf1dc1d5406d489882a086fa595b5eaf",
+  "m_shortSummaryRef": "532c054094164fc58cea1eec773c4744",
+  "m_rewardStringRef": "fb7b44f456e4431cb8ef44b4a7a1d7cc",
+  "m_stats": "97c63aeb787b6454eaac3e7416fc1185",
+  "m_traits": [
+    "11069c0a855df6940aca8f71b4a311a1",
+    "3e1d2ac9f74b8784599b8dacd24beba3",
+    "d8498d1bca67fc1408bcd0bd9beee6bb"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_DefiasBandits",
+  "m_equipPermission": "852bae5ee4fff48bb9cafafb1d27c6d2",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchasePermission": "737fcd90e06fa4e5798489e0f7d23255",
+  "m_purchaseEvent": "33207b29c08ba4852b513c3d2429a3b7",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "34e8a9f430edc3f469eca905f4a4788b",
+    "e6daaee1092311e46aa247d90095a9bf",
+    "21b811b531ad9364da1008021ba24c40"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "34e8a9f430edc3f469eca905f4a4788b",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "11069c0a855df6940aca8f71b4a311a1",
+        "3e1d2ac9f74b8784599b8dacd24beba3",
+        "d8498d1bca67fc1408bcd0bd9beee6bb",
+        "6bec13104f77a0044a92730cea10aded"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_DefiasBandits_Celebration",
+    "m_bankName": "DX_Unit_DefiasBandits"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "ddd9c76766fce4940afe7512cf2d8ced",
+  "name": "DefiasBandits_Mini"
+}

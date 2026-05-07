@@ -1,0 +1,225 @@
+LutBuilderHdr
+<noninit>
+unity_FogStart
+unity_FogEnd
+unity_FogDensity
+unity_FogColor
+RenderPipeline
+UniversalPipeline
+RenderType
+Opaque
+STEREO_INSTANCING_ON
+UNITY_SINGLE_PASS_STEREO
+STEREO_MULTIVIEW_ON
+STEREO_CUBEMAP_RENDER_ON
+_TONEMAP_ACES
+_TONEMAP_NEUTRAL
+HDR_COLORSPACE_CONVERSION
+Hidden/Universal Render Pipeline/LutBuilderHdr
+$Globals
+rMipBias,
+Lut_Params(
+ColorBalance
+oFilter(
+_ChannelMixerRed,
+_Green
+HueSatCoX
+Oamma$
+OGainH
+_Shadows$
+MidtonesL
+Highlight
+ShaHiLimitx
+WSplit
+surveMasD
+dHueVsH$
+#ifdef VERTEX
+#version 300 es
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+TUNITY
+ uniform
+#endif%
+SUPPORTSh
+LOCATION
+(x) layout(locat
+K= x)/
+wBINDING.
+pbinding-
+, std140)
+vec4 _B\
+out highp vec2 vs_TEXCOORD0;
+u_xlat0;
+int int_bitfieldInsert(
+bbase, !
+Soffse
+bits) {
+amask =
+R0) <<
+`returnW
+ase) & ~U
+void main()
+c.x =  K
+0, gl_VertexID, 1 &
+0x1F), 1)
+a0.xy =
+pgl_Posi~
+2.0, 2.0) +
+Hzw =q
+FRAGMENT]
+Qpreci
+mfloat;
+ mediump sampler2D x
+4 SV_TargetA
+efloor(
+_ + (-?
+Fyz *P
+3(-0.386036009, 
+13.6054821, 
+Wexp2(
+0479959995, 
+Q0.179
+Cdot(A
+3904049994
+549941003
+00892631989), 
+r0708416D
+963172019Q
+135775004Q
+d231081
+q2802100
+93624502P
+2.85846996
+Q62879
+248910002$
+-0.210181R
+u1.15820u
+0324280991%
+r1811998
+R11816
+1.06867003&
+073499783
+275523961, 
+212672904!
+r7151522
+@0721\
+J27 =^
+dclamp(
+greaterThanEqual
+J : 0b
+I2.zyj
+{$20.6
+J31 =9
+* 6.0 + 9.%
+o75e-05
+texture(
+E1.0<&
+Oy : n
+:x :=!
+jfract(
+ISat,r
+bO28 *
+-!b039062]
+TONEMAP_ACES
+:/14d9
+P43970
+U82977\
+89792296
+81342297
+`967615
+T17543
+`870703P
+Q65504
+`525878
+v119.7l-
++;s5707762
+3.0517570M
+hlslcc_movcTemp
+p&).xN"
+M"/.xH
+p4135884
+q0136987
+p4679963
+1.4514392
+236510754
+14928567
+0765537769
+996759236U
+0831614807I
+997716308W
+'q7222898
+536894985
+69545221
+/r1406787b
+163869068
+44794563
+85967111
+(P95534
+(B8282
+00150073k/
+_4.zyx2
+n* 1.758
+\XB0.47
+1.732050781
+0208350997
+0851330012>
+6J9637l
+14159274
+p:., '
+57.2957802
+<zyy 6
+24578599
+_}T43295
+c2380801
+t7464967
+R60733
+o103391
+wF1418
+r1340042I
+156187683O
+N5171X
+1.641023
+324803293.
+`366285
+.6153316
+167563483V
+s1721894<
+s0828444p
+98839485
+987223983R
+r1132698
+`007598
+307257008
+@5095a
+3.2409699
+DR37383
+96924364
+P15550
+55630080
+q0397695Q
+~0569715
+NEUTRAL
+435.1871f>
+a$P26267
+P1.313
+s8160001
+UnityDisplayOrientationPreTransform,
+Globals2966591898
+_ChannelMixerBlue
+_Green0
+olorBalanc
+OGainL
+vMipBias,
+HighlightsT
+ueSatCoD
+Lut_Paramt
+MidtonesP
+ShaHiLimits(
+ZSplit
+VCurve
+dHueVsHD
+4011303679
+596640782
+GLSL.std.450z
+vs_TEXCOORD*
+r 0$9%
+%\D/o$\D;

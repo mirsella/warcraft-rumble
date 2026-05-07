@@ -1,0 +1,49 @@
+{
+  "asset_file": "CAB-138b2d9055e87485f800c6073b3b21d8",
+  "container_paths": [
+    "0ee28f2a0220043969890d37dbcef636"
+  ],
+  "name": "Animate_1_Pips_ActivityTrackerForceChangePipsUINodeModel",
+  "object_type": "MonoBehaviour",
+  "path_id": -5558200662590620400,
+  "typetree": {
+    "<BlockForceClose>k__BackingField": 1,
+    "<BlockGlueScreenSelector>k__BackingField": 0,
+    "<BypassQueue>k__BackingField": 1,
+    "<PermanentUIElement>k__BackingField": 0,
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 1,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Animate_1_Pips_ActivityTrackerForceChangePipsUINodeModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -4854228932915400023
+    },
+    "m_doAnimate": 1,
+    "m_doPlayTutorialPipVfx": 1,
+    "m_endingPip": 1,
+    "m_enforceUIStateModel": {
+      "m_FileID": 14,
+      "m_PathID": -3679110492384052813
+    },
+    "m_engageGlobalButtonLock": 0,
+    "m_lockPipsForTutorial": 1,
+    "m_optionalModules": [],
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": []
+    },
+    "m_startingPip": 0,
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

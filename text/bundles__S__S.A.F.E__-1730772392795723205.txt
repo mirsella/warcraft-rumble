@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8.5",
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.6",
+      "m_phasePeriodSeconds": "2.2",
+      "m_operations": [
+        "ed089c82e2dc03241be88c543fb3f407",
+        "499cdf590ebd7644a8138316dbc971b9"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon"
+  ],
+  "m_periodSeconds": "2.2",
+  "m_totalAbilityTime": "2.4",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "7",
+  "m_animParamName": "Ability0",
+  "m_priority": 5,
+  "guid": "dd60ae550f7fa3743ab9dcace44e0d63",
+  "name": "S.A.F.E.Pilot_TalentMuttonizer_AspectAbility"
+}

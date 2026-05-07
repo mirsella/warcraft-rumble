@@ -1,0 +1,1470 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "UnitStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "03428527338b55a4eb4a6d6af18d3b40"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "e219a81a4b5e42e4833e29cc23be0c03"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "6abc3cd0783a41ccb8c46e0bb08f8e05"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "9d2c110f515741e19a5fadb760be38c7"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "72d993be84914f21b5ab5fc473c8f040"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "c1af8f4a25f04b718333e0ed884eaa0c"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "ef5ec0ec077e4d6ab54d1db75b9c7b59"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "6d607aeb5d8541e1966fe3757aaa91d0"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "b854a34e3e214d849625f33c1fb0fa04"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "2f9388575a1d4d2aa09fe53e61d0fee2"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "50975989925e4c38887c1c19bf00d21d"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "1bc1addd87904158a11c20daa072ba84"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "30fb5de9179c49bc9781217a1433a85f"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "1dc100f4470b4d5c821d6a3264c74e2b"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "ScaledDuration_StatData_Stun_1.2sec.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "0401e6786d2c45e195aa34fecb545061"
+    },
+    {
+      "ObjectName": "Gyth_Range_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "04a7023fa4884ec3af6c15c709efbc16"
+    },
+    {
+      "ObjectName": "ScaledDuration_StatData_Stun_1.5sec.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "0b0a1aa7195440d19ea553c21c4a332c"
+    },
+    {
+      "ObjectName": "Eclipse_Sunfire_DamagePerSec_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "0cf55052bd8e42f3936b46cd19a560ca"
+    },
+    {
+      "ObjectName": "SpecialRanged_BalanceRole.data",
+      "KeyFilter": "BalanceRole/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "0eba4d49b4264cf1abe72b8a66639a7c"
+    },
+    {
+      "ObjectName": "Eclipse_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "15dc5b15defe44c694973196ac8352d9"
+    },
+    {
+      "ObjectName": "SpecialArmored2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for SpecialArmored",
+      "ContentCreatorComment": null,
+      "Id": "21f239b663fd48b2b91a5f364d750969"
+    },
+    {
+      "ObjectName": "HeadlessHorseman_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "2e6b0aedeaea4ea1bd0927eeb78a436e"
+    },
+    {
+      "ObjectName": "PlagueBomber_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "41f16a3ef55b48d8af10a0c614f4184d"
+    },
+    {
+      "ObjectName": "PhysicalDamageType2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for PhysicalDamageType",
+      "ContentCreatorComment": null,
+      "Id": "430add031853439da87c369aa4fa0fcc"
+    },
+    {
+      "ObjectName": "SmokeBombSpell_Stat_Radius2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for SmokeBombSpell_Stat_Radius",
+      "ContentCreatorComment": null,
+      "Id": "4ca72fd3bc0e499d9b19c26637413563"
+    },
+    {
+      "ObjectName": "Specialist_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Tooltip",
+      "Context": "The description that is shown when pressing on the role panel for this role.",
+      "ContentCreatorComment": "",
+      "Id": "502c010a51d9434ca3a26aa0aea8b339"
+    },
+    {
+      "ObjectName": "Specialist_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Info",
+      "Context": "The name to display in the Unit Info screen.",
+      "ContentCreatorComment": "",
+      "Id": "55d22f828aa44198a4cddb2d572b0570"
+    },
+    {
+      "ObjectName": "Bombard_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Info",
+      "Context": "The name to display in the Unit Info screen.",
+      "ContentCreatorComment": "",
+      "Id": "cdfb13b84bf044d9a0ef6c49f9e27091"
+    },
+    {
+      "ObjectName": "Flying_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Info",
+      "Context": "The name to display in the Unit Info screen.",
+      "ContentCreatorComment": "",
+      "Id": "9e93c7afd32549bb8b407095f7c38a08"
+    },
+    {
+      "ObjectName": "Melee_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Info",
+      "Context": "The name to display in the Unit Info screen.",
+      "ContentCreatorComment": "",
+      "Id": "b14b4ac412954d0e9198cbc6d09bf17e"
+    },
+    {
+      "ObjectName": "Ranged_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Info",
+      "Context": "The name to display in the Unit Info screen.",
+      "ContentCreatorComment": "",
+      "Id": "b310d8f02fc3470299ebc147b660c7e0"
+    },
+    {
+      "ObjectName": "Siege_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Info",
+      "Context": "The name to display in the Unit Info screen.",
+      "ContentCreatorComment": "",
+      "Id": "29876c34f6674bbab43e7d369972eefe"
+    },
+    {
+      "ObjectName": "Spell_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Info",
+      "Context": "The name to display in the Unit Info screen.",
+      "ContentCreatorComment": "",
+      "Id": "a9c1fa259f254563948209691a8c62bc"
+    },
+    {
+      "ObjectName": "Ranged_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Tooltip",
+      "Context": "The description that is shown when pressing on the role panel for this role.",
+      "ContentCreatorComment": "",
+      "Id": "d19573fd317d46c98e8c609d7ba85a93"
+    },
+    {
+      "ObjectName": "Bombard_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Tooltip",
+      "Context": "The description that is shown when pressing on the role panel for this role.",
+      "ContentCreatorComment": "",
+      "Id": "f4a5ce5d56ef4b05a9a35f8e87369f12"
+    },
+    {
+      "ObjectName": "Flying_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Tooltip",
+      "Context": "The description that is shown when pressing on the role panel for this role.",
+      "ContentCreatorComment": "",
+      "Id": "eca89b76b6f642a38726df85040a3f9f"
+    },
+    {
+      "ObjectName": "Melee_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Tooltip",
+      "Context": "The description that is shown when pressing on the role panel for this role.",
+      "ContentCreatorComment": "",
+      "Id": "101aa5f8c3fd443fb9082c205828cb7d"
+    },
+    {
+      "ObjectName": "Siege_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Tooltip",
+      "Context": "The description that is shown when pressing on the role panel for this role.",
+      "ContentCreatorComment": "",
+      "Id": "10ad07ae6baf45a79e8a327be3f17bbb"
+    },
+    {
+      "ObjectName": "RaptorsMulti3_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "239cedd780b74fb5947543e612e368f0"
+    },
+    {
+      "ObjectName": "EarthAndMoon_Starfall_DamageTotal_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "43837c4ca296433883ecb9888ae69a4c"
+    },
+    {
+      "ObjectName": "Hibernate_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "46725ccd7ce041909adf19bf1c93df43"
+    },
+    {
+      "ObjectName": "AncientOfWar_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "4e28c90d4b0f49899099644c7c12f486"
+    },
+    {
+      "ObjectName": "Spell_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Tooltip",
+      "Context": "The description that is shown when pressing on the role panel for this role.",
+      "ContentCreatorComment": "",
+      "Id": "5078bcb35af141bb8835d894ba9ee22a"
+    },
+    {
+      "ObjectName": "AOE_BalanceType.data",
+      "KeyFilter": "Balance/Type/Info",
+      "Context": "The name to display in the Unit Info screen.",
+      "ContentCreatorComment": "",
+      "Id": "1c0e85df6ed443ed80e21a3130cbb798"
+    },
+    {
+      "ObjectName": "Delta_Duration_0.8Sec.data",
+      "KeyFilter": "UserFacingStringDataSource",
+      "Context": "Data",
+      "ContentCreatorComment": null,
+      "Id": "221feaa84b334d09b6e137f6970964bc"
+    },
+    {
+      "ObjectName": "zTest_TestingPurposePossess_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "46750471c0104853b696ac07b9faf77e"
+    },
+    {
+      "ObjectName": "Hibernate_RecurringDream_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "4d6c23dc1ac24030a4ed24a083a5aa95"
+    },
+    {
+      "ObjectName": "Moonkin_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "5703614f90ed4a4ab20d3734df18fe96"
+    },
+    {
+      "ObjectName": "BoneBomb_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "5a372621418e4b7681d00be93b3af8d8"
+    },
+    {
+      "ObjectName": "Range_Bear_Melee2.data",
+      "KeyFilter": "UserFacingStringDataSource",
+      "Context": "Data",
+      "ContentCreatorComment": null,
+      "Id": "5df8ea5ee1c54fbea242ffb8871ead14"
+    },
+    {
+      "ObjectName": "AOE_BalanceType.data",
+      "KeyFilter": "Balance/Type/Tooltip",
+      "Context": "The description that is shown when pressing on the role panel for this type.",
+      "ContentCreatorComment": "",
+      "Id": "f3ed5042cf3242d782226079428948be"
+    },
+    {
+      "ObjectName": "None_BalanceType.data",
+      "KeyFilter": "Balance/Type/Info",
+      "Context": "The name to display in the Unit Info screen.",
+      "ContentCreatorComment": "",
+      "Id": "105a5f9aa61a4363b3adf8c06dc42173"
+    },
+    {
+      "ObjectName": "ElementalDamage_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "1bb9759edb5d4b2483a76d68b8fbbada"
+    },
+    {
+      "ObjectName": "None_BalanceType.data",
+      "KeyFilter": "Balance/Type/Tooltip",
+      "Context": "The description that is shown when pressing on the role panel for this type.",
+      "ContentCreatorComment": "",
+      "Id": "7f51e0633bd542a38d98251aebbe8707"
+    },
+    {
+      "ObjectName": "OneTarget_BalanceType.data",
+      "KeyFilter": "Balance/Type/Info",
+      "Context": "The name to display in the Unit Info screen.",
+      "ContentCreatorComment": "",
+      "Id": "5abc81bd2a5a49b49d5d978affcbc0aa"
+    },
+    {
+      "ObjectName": "OneTarget_BalanceType.data",
+      "KeyFilter": "Balance/Type/Tooltip",
+      "Context": "The description that is shown when pressing on the role panel for this type.",
+      "ContentCreatorComment": "",
+      "Id": "0d5cb20a401348ef8d2c77dc2da07f60"
+    },
+    {
+      "ObjectName": "BearHealth_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "10d5420cbaf14db0998b8545e5e4c111"
+    },
+    {
+      "ObjectName": "SpeedMedium.data",
+      "KeyFilter": "StringDataSourceConstant/m_dataSource",
+      "Context": "Stats value for SpeedMedium",
+      "ContentCreatorComment": null,
+      "Id": "1afe478b10854e3596bed5fc6807f67e"
+    },
+    {
+      "ObjectName": "MountaineerBearDPS_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "1eddbe541ff040cab25342954198cc6f"
+    },
+    {
+      "ObjectName": "PolymorphSpell_Stat_Radius2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for PolymorphSpell_Stat_Radius",
+      "ContentCreatorComment": null,
+      "Id": "21e9342864c548e8bc24a99143df7756"
+    },
+    {
+      "ObjectName": "SpeedSlow2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for SpeedSlow",
+      "ContentCreatorComment": null,
+      "Id": "249d33f9c991468da8f64ef74142415f"
+    },
+    {
+      "ObjectName": "OhMyGourd_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "3447ce537ec3466a8a1a606528728b8e"
+    },
+    {
+      "ObjectName": "ArcaneBlast_Stat_Radius2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for ArcaneBlast_Stat_Radius",
+      "ContentCreatorComment": null,
+      "Id": "38aa8f2e939e45eb823f9244787f4369"
+    },
+    {
+      "ObjectName": "RoleRangedDPS2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for RoleRangedDPS",
+      "ContentCreatorComment": null,
+      "Id": "455aa392ebd24f9eb4045797577c798b"
+    },
+    {
+      "ObjectName": "MagicalDamageType2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for MagicalDamageType",
+      "ContentCreatorComment": null,
+      "Id": "51b76e3a4c2b438e969d7f4df87253aa"
+    },
+    {
+      "ObjectName": "Advantage_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "5ea67189816849f0a1dece26c637d3fb"
+    },
+    {
+      "ObjectName": "Innervate_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "7a765ff0150d45c398b468b80e2c5030"
+    },
+    {
+      "ObjectName": "EarthAndMoon_Root_DamageTotal_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "811cca8eda814600a6ef6a784ef24863"
+    },
+    {
+      "ObjectName": "Squad_BalanceType.data",
+      "KeyFilter": "Balance/Type/Info",
+      "Context": "The name to display in the Unit Info screen.",
+      "ContentCreatorComment": "",
+      "Id": "a123b1ac1c9c4ad89311dfffba4911af"
+    },
+    {
+      "ObjectName": "Squad_BalanceType.data",
+      "KeyFilter": "Balance/Type/Tooltip",
+      "Context": "The description that is shown when pressing on the role panel for this type.",
+      "ContentCreatorComment": "",
+      "Id": "acef3399a8a941779988a2f8f6d939a1"
+    },
+    {
+      "ObjectName": "FamilyAlliance.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "8cca75619f98413fa1759f009ce95d03"
+    },
+    {
+      "ObjectName": "FamilyBeasts.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "75947ecc68014115882afd0dea4dc049"
+    },
+    {
+      "ObjectName": "FamilyBlackrock.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "8f5de972d8674877bec91136e098cccd"
+    },
+    {
+      "ObjectName": "FamilyClash.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "2e9061a829a846c1922f073852bb244d"
+    },
+    {
+      "ObjectName": "FamilyHorde.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "a9d06fbf986540eba0f17b02e2b88dc2"
+    },
+    {
+      "ObjectName": "FamilyHumanoids.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "8eb0574e04a347a29fe501277126825f"
+    },
+    {
+      "ObjectName": "FamilyNeutral.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "f7daa3bec08e41f79903ae59c371ad7f"
+    },
+    {
+      "ObjectName": "FamilySpells.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "6a40cf71cce94f978ba729faf4a869f8"
+    },
+    {
+      "ObjectName": "FamilyScourge.data",
+      "KeyFilter": "Family/DisplayName",
+      "Context": "The value displayed when Family Data is shown. Ex: Collection Mini Previews.",
+      "ContentCreatorComment": "",
+      "Id": "3d7a46804aa44e0483b662727e8034b0"
+    },
+    {
+      "ObjectName": "SpeedFast.data",
+      "KeyFilter": "StringDataSourceConstant/m_dataSource",
+      "Context": "Stats value for SpeedFast",
+      "ContentCreatorComment": null,
+      "Id": "09035de75fc54067907f61a8feda7017"
+    },
+    {
+      "ObjectName": "SpeedMediumFast2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for SpeedMediumFast",
+      "ContentCreatorComment": null,
+      "Id": "0d080a6e27634ba89fae082b9bec7c50"
+    },
+    {
+      "ObjectName": "Charge_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "14d2a5bd7a8e40b79c08ebeed98ff87c"
+    },
+    {
+      "ObjectName": "RoleDPS2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for RoleDPS",
+      "ContentCreatorComment": null,
+      "Id": "2f1a6738ee9141dc89fe49c856f60323"
+    },
+    {
+      "ObjectName": "ScaledDurationNoLevelBonus_SmokeBomb_TalentMasterOfSubtletyStatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "308151e134814e6883fccec1b0500a95"
+    },
+    {
+      "ObjectName": "Blizzard_Stat_Radius2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for Blizzard_Stat_Radius",
+      "ContentCreatorComment": null,
+      "Id": "3535e0ca6e694bbcba536fd79e2ffb12"
+    },
+    {
+      "ObjectName": "Percent502.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for Percent50",
+      "ContentCreatorComment": null,
+      "Id": "40dedfa6542e479b90203d96c42d5da9"
+    },
+    {
+      "ObjectName": "SiegeDamageType2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for SiegeDamageType",
+      "ContentCreatorComment": null,
+      "Id": "422c40b192bf47a1a9fed2cc54c0dfc2"
+    },
+    {
+      "ObjectName": "RoleSupport2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for RoleSupport",
+      "ContentCreatorComment": null,
+      "Id": "45123a66f19043ecb76eeb69d1941421"
+    },
+    {
+      "ObjectName": "Delta_Duration_0.5Sec.data",
+      "KeyFilter": "UserFacingStringDataSource",
+      "Context": "Data",
+      "ContentCreatorComment": null,
+      "Id": "4c4976dad7354027a0d76f1458c1cd05"
+    },
+    {
+      "ObjectName": "Eclipse_Sunfire_Radius_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "51b0edccf49645dba562f650c8f08408"
+    },
+    {
+      "ObjectName": "CenariusLeader_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "52b4257e30844b75990b672bb2f1243f"
+    },
+    {
+      "ObjectName": "Delta_Duration_SmokeBombSpell_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "557ba5cb307d4a6aac19fb3e42fa8389"
+    },
+    {
+      "ObjectName": "Abomination_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "5695b667d81942e582f4026e994370cd"
+    },
+    {
+      "ObjectName": "Sunfire_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "5731450969754873878e24160667002d"
+    },
+    {
+      "ObjectName": "EarthAndMoon_Starfall_Radius_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "60765f2e29f04247a058a61c42c6b2fc"
+    },
+    {
+      "ObjectName": "Delta_Duration_0.8Sec.data",
+      "KeyFilter": "UserFacingStringDataSource",
+      "Context": "Data",
+      "ContentCreatorComment": "",
+      "Id": "616df62326f44dee87912afea6f4d1a2"
+    },
+    {
+      "ObjectName": "EarthAndMoon_Root_DamagePerSec_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "632b966a1aad4328890761575c5e604b"
+    },
+    {
+      "ObjectName": "Duration_StatData_EntanglingRoots.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "674f14ffeed4412daf319e4266fe7863"
+    },
+    {
+      "ObjectName": "None_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Tooltip",
+      "Context": "The description that is shown when pressing on the role panel for this role.",
+      "ContentCreatorComment": "",
+      "Id": "6afdb2c4f4424b0ea3cda8d41b6f24f2"
+    },
+    {
+      "ObjectName": "SpeedFast2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for SpeedFast",
+      "ContentCreatorComment": null,
+      "Id": "6d38dad064d548ceb8489014ed12b262"
+    },
+    {
+      "ObjectName": "ScaledDuration_StatData_Stun_5sec.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "72b0cea761874ea98675b639c602a408"
+    },
+    {
+      "ObjectName": "Eclipse_Sunfire_DamageTotal_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "7a5ae618798049e79002a9c291061d27"
+    },
+    {
+      "ObjectName": "Delta_PercentDamage_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "8165629b94fd4b7ca846b6c01e76d521"
+    },
+    {
+      "ObjectName": "None_BalanceRole.data",
+      "KeyFilter": "BalanceRole/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "865dcdc9c8984ca78e27805f389dad70"
+    },
+    {
+      "ObjectName": "EarthAndMoon_Starfall_DamagePerSec_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "90b2e2306c9649829d7daabde7fb83bd"
+    },
+    {
+      "ObjectName": "StarfallRoot_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "91b3f18395a24a42b15aee96292e0d8d"
+    },
+    {
+      "ObjectName": "WitchDoctor_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "8808a23db86240f0aebd17e2ecaceee8"
+    },
+    {
+      "ObjectName": "ScaledDuration_StatData_Stun_0.5sec.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "937ebe90819b4b46950528533ed62db7"
+    },
+    {
+      "ObjectName": "None_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Info",
+      "Context": "The name to display in the Unit Info screen.",
+      "ContentCreatorComment": null,
+      "Id": "98cabaa59c51437baec054cd512417e8"
+    },
+    {
+      "ObjectName": "Eclipse_Moonfire_Radius_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "9dfdb4dccc24423dadacc01eddc27ee1"
+    },
+    {
+      "ObjectName": "Innervate_RecurringDream_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "a29fe6ffd2c74295ba922aebee2e1436"
+    },
+    {
+      "ObjectName": "ScaledDuration_StatData_Stun_6sec.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "a475875fd86140c7869b02b1aa211ac3"
+    },
+    {
+      "ObjectName": "ScaledDuration_StatData_Stun_1.0sec.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "acb40523393f4adc948f363f4601a403"
+    },
+    {
+      "ObjectName": "Healer_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "b9a14e883c014480adb6cd6b513a4458"
+    },
+    {
+      "ObjectName": "Longshot_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "a14f96bfd2924e1096745522d9501403"
+    },
+    {
+      "ObjectName": "Longshot_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "9456c4c52f5245179291ab3b878a1d2d"
+    },
+    {
+      "ObjectName": "Miner_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "42173fc53f914be2809a93239c925d3e"
+    },
+    {
+      "ObjectName": "ScaledDuration_StatData_Stun_3sec.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "a54b44634a194467b41ef6c1b783f270"
+    },
+    {
+      "ObjectName": "Starfall_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "a7fd2b87a9e04fcd847cfe004b0ce718"
+    },
+    {
+      "ObjectName": "ScaledDuration_StatData_EntanglingRoots.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "aff294a9f8734ddfbf828ace4dbf54c7"
+    },
+    {
+      "ObjectName": "OldMurkEyeLeader_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "b3b939991e8c4f96b87f1f43d46f08d8"
+    },
+    {
+      "ObjectName": "BlastWave_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "bb4a47ae1a354bd78e89419b1d797144"
+    },
+    {
+      "ObjectName": "RaptorsMulti2_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "bc7d2a8e1ac743cca8f5824e4008f5c5"
+    },
+    {
+      "ObjectName": "HakkarLeader_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "c0392deb2d3741cb802e3d6b315c019c"
+    },
+    {
+      "ObjectName": "ScaledDuration_StatData_Stun_4sec.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "d41395e5fd3c4e94868e5a84146aa8ca"
+    },
+    {
+      "ObjectName": "Miner_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "e1016a9a075640ee85b05e6c8db0658a"
+    },
+    {
+      "ObjectName": "Poisonous_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "f28cdb9db54a4e11bca60c91e2fcd5de"
+    },
+    {
+      "ObjectName": "Poisonous_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "32fa47dc30f947ce93287098058594b5"
+    },
+    {
+      "ObjectName": "Possession_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "dac25a3c463e4e4595317b0a9cc61ecf"
+    },
+    {
+      "ObjectName": "Possession_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "55d4d88a70e74a7ebac7c957c93b0537"
+    },
+    {
+      "ObjectName": "Rebirth_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "2d7d5067cc2e416bae1432e507f99713"
+    },
+    {
+      "ObjectName": "Rebirth_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "786277f8499b43bf8536ba2609381f4d"
+    },
+    {
+      "ObjectName": "Resistant_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "197b4bb04eb14c29a7ec26fe34ec2afc"
+    },
+    {
+      "ObjectName": "Resistant_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "1bdc35f9527e4627aac5869c35af0bcb"
+    },
+    {
+      "ObjectName": "zTest_TestingPurpose_MostlyDead_Stat_Radius2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for zTest_TestingPurpose_MostlyDead_Stat_Radius",
+      "ContentCreatorComment": null,
+      "Id": "4a64f0d4eb0d489aaabd763642fea7e2"
+    },
+    {
+      "ObjectName": "Armor_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "413073901f844a5cac425922e76bd6d0"
+    },
+    {
+      "ObjectName": "AttackSpeed_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "14165b00644541e3b114a50272c8aa3c"
+    },
+    {
+      "ObjectName": "RagnarosLeader_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "43e9b47baf7e49c28ec926ec3ebc68c5"
+    },
+    {
+      "ObjectName": "Units32.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for Units3",
+      "ContentCreatorComment": null,
+      "Id": "5e263369fbd84de4927f6d9d7d192150"
+    },
+    {
+      "ObjectName": "Damage_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "658ff821ac4847258722119ab43c20e7"
+    },
+    {
+      "ObjectName": "Mountaineer_Stat_AttackInterval2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for Mountaineer_Stat_AttackInterval",
+      "ContentCreatorComment": null,
+      "Id": "9d4bc4bf1e754292b31fdd56d299a49f"
+    },
+    {
+      "ObjectName": "DamageSAFEPilotCrash_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "f3a6d5cb79d7410b85065c92fdfd1797"
+    },
+    {
+      "ObjectName": "DamageTotal_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "498fe2b2a763417080fb48c3ce50d137"
+    },
+    {
+      "ObjectName": "DamageType_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "5048debe48a84474bd1115bdff893104"
+    },
+    {
+      "ObjectName": "DPS_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "7a1f7b492c024ae6acfd682c33d7f5c0"
+    },
+    {
+      "ObjectName": "DPSTotal_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "5cf1883484ca40afa9b200c434ea5969"
+    },
+    {
+      "ObjectName": "RoleGoldMiner2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for RoleGoldMiner",
+      "ContentCreatorComment": null,
+      "Id": "9d749dbe085c4240b0db99a7935534ea"
+    },
+    {
+      "ObjectName": "SpecialArmored.data",
+      "KeyFilter": "StringDataSourceConstant/m_dataSource",
+      "Context": "Stats value for SpecialArmoed",
+      "ContentCreatorComment": null,
+      "Id": "a0180df1f56b4057b8b6ad5a86a5c06a"
+    },
+    {
+      "ObjectName": "Range_Bear_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "a2109a48099840e79e407c27fda9427b"
+    },
+    {
+      "ObjectName": "AreaElementalDamage_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "b179c20b4543499eb0d700093ee06db9"
+    },
+    {
+      "ObjectName": "Duration_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "b1c9525e7e044ac5a841f6bea7d421ad"
+    },
+    {
+      "ObjectName": "ElementalArmor_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "547320ba19d341899a629ccb525aa499"
+    },
+    {
+      "ObjectName": "GoldRespawnTime_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "dad76ff444674d49872d14778acec0c8"
+    },
+    {
+      "ObjectName": "HealAlly_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "c4c0ca8b2b534e01a05b07fda65a7da0"
+    },
+    {
+      "ObjectName": "Health_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "55b00f68da754fffac69dabe6e224cc3"
+    },
+    {
+      "ObjectName": "HealthTotal_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "2a2461e6b7fd4f909171c28afac7a5ab"
+    },
+    {
+      "ObjectName": "Radius_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "425468beee374acea211d22688de7c6a"
+    },
+    {
+      "ObjectName": "Range_Mountaineer_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "20cb94af216f4af6ad36fd12301c676d"
+    },
+    {
+      "ObjectName": "Range_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "233f31eed9c74654bfc009794535403b"
+    },
+    {
+      "ObjectName": "ScaledDuration_StatData_Stun_0.7sec.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "7bd02dcbbf884f039d173b9d7e06d10d"
+    },
+    {
+      "ObjectName": "Speed_Bear_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "8f5665af7b9b4c9e959d9d6456cbc49b"
+    },
+    {
+      "ObjectName": "AreaDamage_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "904527eac49d489da8319e25ee44741d"
+    },
+    {
+      "ObjectName": "zCheatDeath_Stat_Radius2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for zCheatDeath_Stat_Radius",
+      "ContentCreatorComment": null,
+      "Id": "b16c74139e844003bfbbbb5bda3e5490"
+    },
+    {
+      "ObjectName": "SpeedMedium2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for SpeedMedium",
+      "ContentCreatorComment": null,
+      "Id": "b34436c2ae7c4602bc3d25e96bc0d51c"
+    },
+    {
+      "ObjectName": "ScaledDuration_SmokeBomb_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "b678d6d8ff3b48b7ac9248d5382e85c2"
+    },
+    {
+      "ObjectName": "WitchingTree_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "bb8679c599924e03b52fe56cb8d12d21"
+    },
+    {
+      "ObjectName": "zHolyNova_Stat_Radius2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for zHolyNova_Stat_Radius",
+      "ContentCreatorComment": null,
+      "Id": "ccb691acfd1e4ac0b4740b860f98ced3"
+    },
+    {
+      "ObjectName": "Speed_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "ce3baa74b58a42a18bdeb52654bbb93a"
+    },
+    {
+      "ObjectName": "SquadSize_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "cfb583ffe38641ea80bab654f4144db9"
+    },
+    {
+      "ObjectName": "SwitchAspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "203635ae6fa34175beb4a16c228307f3"
+    },
+    {
+      "ObjectName": "SwitchAspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "6bf3eb89361a48f1adddb785b6d53128"
+    },
+    {
+      "ObjectName": "Rend_Range_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "675cd3bb4afc46dc92d207954a503427"
+    },
+    {
+      "ObjectName": "Range_Rend_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "9f2faf61217641ff84d4e6824b9790b2"
+    },
+    {
+      "ObjectName": "Bombard_BalanceRole.data",
+      "KeyFilter": "BalanceRole/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "9ffd5f017636405fbd6b74f771343306"
+    },
+    {
+      "ObjectName": "zTest_TestingPurpose_MostlyDead_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "",
+      "Id": "c1d90f5fa915466e9cdce7ec005e271d"
+    },
+    {
+      "ObjectName": "Flying_BalanceRole.data",
+      "KeyFilter": "BalanceRole/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "cdc64a57268c4d4a9aa7f20338555346"
+    },
+    {
+      "ObjectName": "Melee_BalanceRole.data",
+      "KeyFilter": "BalanceRole/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "8fee3c2c64c6437490b75d253d9bdc21"
+    },
+    {
+      "ObjectName": "Ranged_BalanceRole.data",
+      "KeyFilter": "BalanceRole/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "fa1baddfd4ed4d21b0db8359ca8921f6"
+    },
+    {
+      "ObjectName": "Siege_BalanceRole.data",
+      "KeyFilter": "BalanceRole/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "9f6864f3c64949e5af3b9abe1bad9b28"
+    },
+    {
+      "ObjectName": "Spell_BalanceRole.data",
+      "KeyFilter": "BalanceRole/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "645f42adda4b4206ab3b66719af0def5"
+    },
+    {
+      "ObjectName": "Fast_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "953645c6607649e7bcddd7edc548e7af"
+    },
+    {
+      "ObjectName": "KelThuzadLeader_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "be8d7ed8300e4db88b45e383e51a5c8e"
+    },
+    {
+      "ObjectName": "Fast_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "c0ef700ba9c447a29d79e7288874fd0f"
+    },
+    {
+      "ObjectName": "Cycle_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "3e15966163464a3a97c69f2f86fb58cd"
+    },
+    {
+      "ObjectName": "Eclipse_Moonfire_DamagePerSec_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "c4347ae29ba34d4ba6aa0f93888fc871"
+    },
+    {
+      "ObjectName": "None_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Info",
+      "Context": "The name to display in the Unit Info screen.",
+      "ContentCreatorComment": "",
+      "Id": "c49c318498924c9797801cc31c918351"
+    },
+    {
+      "ObjectName": "Cycle_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "cf50f06870e6454db8fb2c078b5b7f71"
+    },
+    {
+      "ObjectName": "Moonfire_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "d3c42f00c3414c8babb21190eec56526"
+    },
+    {
+      "ObjectName": "Eclipse_Moonfire_DamageTotal_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "d7ffcf37aef84966ae40a1fc5d680687"
+    },
+    {
+      "ObjectName": "Delta_Duration_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "db83bd46ed0346e9acb8f2a285df499d"
+    },
+    {
+      "ObjectName": "zExecute_Stat_Radius2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for zExecute_Stat_Radius",
+      "ContentCreatorComment": null,
+      "Id": "e246bee47ca040ed97c78be3d084148f"
+    },
+    {
+      "ObjectName": "Delta_PercentDamage_5Percent.data",
+      "KeyFilter": "UserFacingStringDataSource",
+      "Context": "Data",
+      "ContentCreatorComment": null,
+      "Id": "e619f0b8e5334e97828b9cbf52bab4e9"
+    },
+    {
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "67e4bc5b548c4e8389d64cf68d8d72d8"
+    },
+    {
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "37f65d08e68e4880a0076723359f6f3e"
+    },
+    {
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "5f7cae0ae57547449d165e7c6b182582"
+    },
+    {
+      "ObjectName": "SpecialRanged_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Info",
+      "Context": "The name to display in the Unit Info screen.",
+      "ContentCreatorComment": "",
+      "Id": "c72e24f2f21344118fccde17eb622c60"
+    },
+    {
+      "ObjectName": "Root_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "d508b5be87744c1d86baa8b98792c38e"
+    },
+    {
+      "ObjectName": "DeepBreath_Stat_Range2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for DeepBreath_Stat_Range",
+      "ContentCreatorComment": null,
+      "Id": "d7cdb8f5f05e4fc98e0fff86371aebab"
+    },
+    {
+      "ObjectName": "ChainLightning_Stat_Radius2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for ChainLightning_Stat_Radius",
+      "ContentCreatorComment": null,
+      "Id": "dc471c8edfd64ddc8c4792f411133557"
+    },
+    {
+      "ObjectName": "PumpkinSpice_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "dca365f9d5614f92970314b085e0a5a7"
+    },
+    {
+      "ObjectName": "ChargeImpactDamage_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "e20f432160c645529042cbcd95cd6ab3"
+    },
+    {
+      "ObjectName": "Mountaineer_Stat_UnitCount2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for Mountaineer_Stat_UnitCount",
+      "ContentCreatorComment": null,
+      "Id": "e54217b939b04de2a03d473d89c190a4"
+    },
+    {
+      "ObjectName": "ScaledDuration_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "721d9f1bf7364bbb851be2fb0d9ca8bd"
+    },
+    {
+      "ObjectName": "BearDamage_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "d922bf388fa744ecbce4c83516aba86d"
+    },
+    {
+      "ObjectName": "ScaledDuration_StatData_Stun_3.5sec.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "e560338e9ef44e65bf7af454b2483c0c"
+    },
+    {
+      "ObjectName": "ScaledDuration_StatData_Stun_2.0sec.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "e5db21ddbd84419a9b81f1cebb64ead7"
+    },
+    {
+      "ObjectName": "ScaledDuration_StatData_Stun_8sec.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "ea3bcdd3266f4369804880015dc041a1"
+    },
+    {
+      "ObjectName": "Specialist_BalanceRole.data",
+      "KeyFilter": "BalanceRole/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "ea49a1299ec343129152ee0569169e03"
+    },
+    {
+      "ObjectName": "EarthAndMoon_Root_Radius_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "eef6e78289cf430ba29fdfa3f4a9b3d8"
+    },
+    {
+      "ObjectName": "None_BalanceRole.data",
+      "KeyFilter": "Balance/Role/Tooltip",
+      "Context": "The description that is shown when pressing on the role panel for this role.",
+      "ContentCreatorComment": null,
+      "Id": "ef93bbd72cfa47439375e53ccd6bd1a6"
+    },
+    {
+      "ObjectName": "S.A.F.E.PilotFlyingMachine_Mini_AISpellVersion.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "Display name for a wildcard mini",
+      "Id": "f015e3bacce04e1998b9725d9dab2d67"
+    },
+    {
+      "ObjectName": "Speed_Mountaineer_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": "",
+      "Id": "f80320414139475fbd93fa04d0c9d11b"
+    },
+    {
+      "ObjectName": "AdvantagePercent52.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for AdvantagePercent5",
+      "ContentCreatorComment": null,
+      "Id": "f923beaf41304a19bbc8f620bc1b5285"
+    },
+    {
+      "ObjectName": "RoleTank2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for RoleTank",
+      "ContentCreatorComment": null,
+      "Id": "fb0993f9c1574085b4ab17166e8b5491"
+    },
+    {
+      "ObjectName": "ElementalArmored2.data",
+      "KeyFilter": "Stat/Value",
+      "Context": "Stats value for ElementalArmored",
+      "ContentCreatorComment": null,
+      "Id": "fef44493dd8645e8a8d88be326577ded"
+    }
+  ],
+  "guid": "3cac17e7ef7c52f4bb5e99f30dc78126",
+  "name": "Shared_UnitStrings"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Ally",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_phases": [
+    {
+      "m_operations": [
+        "41f917657a351374d9cb236a1f0f2b41"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_checks": [
+    "77e785372349c774a81613269e100dae",
+    "9508304bf90701d45a66fad3036ce71c",
+    "d59f316869d39f643ad57b132ba29d15"
+  ],
+  "m_totalAbilityTime": "3.0",
+  "m_range": "5",
+  "m_retainTarget": false,
+  "m_favorNewAbilities": true,
+  "m_priority": 6,
+  "m_flags": "RemoveOnDeath",
+  "m_maxStacks": 1,
+  "guid": "12aec1291cddfbf4aa156d356f5d4fca",
+  "name": "AngryChickens_TalentSnackrifice_AspectAbility"
+}

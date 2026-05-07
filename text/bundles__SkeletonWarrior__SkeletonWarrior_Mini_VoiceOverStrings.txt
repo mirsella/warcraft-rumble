@@ -1,0 +1,76 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "62ce2fb92110e96478c449fc9decb7b8"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "4fca987fdda64df3b0ca4254b606f84d"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "1892a91583f548358ddf5010b84c405b"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "d8cec6e8e0524c69a0bb410748219f3e"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "c841c5a85f854605989391c08714b5fc"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "54154eef208648fd88fa5b2cad18f91d"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "df4075618a994ad9a82e986724ca2f9f"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "b57a79e2ab36455199ca7504f91a8dd4"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "bde8c3c5c93f443b88256f6185da36b7"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "4506ae7fc1404eb29537c1a12bea3fa0"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "9f969960e31f43f884e767f49a487972"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "25c9bcb9c2d640cfb7af565074312605"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "277dfc2fe5aa464a862ae578f1b90747"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "0e8e347346254453a7c1da61b642f540"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Skeleton Warrior",
+      "Gender": "Male",
+      "AudioFileName": "DX_SkeletonWarrior_Ready_01.wav",
+      "ObjectName": "SkeletonWarrior_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "42f6f9ca1dc145c3961c128609879239"
+    }
+  ],
+  "guid": "e4837aba3b9800b44a1c1e04446aef57",
+  "name": "SkeletonWarrior_Mini_VoiceOverStrings"
+}

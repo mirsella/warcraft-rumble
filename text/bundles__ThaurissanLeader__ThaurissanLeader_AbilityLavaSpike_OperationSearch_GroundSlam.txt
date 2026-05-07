@@ -1,0 +1,23 @@
+{
+  "$type": "Gryphon.Data.OperationSearch, Assembly-CSharp",
+  "m_locationSearch": "Caster",
+  "m_radiusInclusionRule": "None",
+  "m_rings": [
+    {
+      "m_arc": "180",
+      "m_checks": [
+        "4b5d8b01916b2424991cf2ee549a2604"
+      ],
+      "m_operations": [
+        "b8d820c1039481a47a11879282f5d4e5"
+      ],
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "3.5",
+      "m_relativeRadius": "4",
+      "m_teamAlignment": "Enemy"
+    }
+  ],
+  "m_skipCleaveValidation": true,
+  "guid": "ff48fe671e20f5a4d9e4869b39897485",
+  "name": "ThaurissanLeader_AbilityLavaSpike_OperationSearch_GroundSlam"
+}

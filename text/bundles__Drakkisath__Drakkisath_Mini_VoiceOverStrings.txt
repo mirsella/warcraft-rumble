@@ -1,0 +1,136 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "dd8cf1c1819c02c428e1185703d203db"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "b51be6cd4a40406f807b67a4768a9de1"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "e789476fcddf4b0f9f990218b96265e8"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "c472910c7b5a4d3db1fbae7b8467c9a7"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "cd6651e579124564ac335c04a5788104"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "6d697616bfdd4cb2802eb7aab06d1be5"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "20aa180d908549a89a07c82b93b50e53"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "4381c9c91bfe470f985b9b2508c2ac3f"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "d6a88616747d43a2ace2492466ab71ca"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "2737b222403144f39955c2bd6348f3c2"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "9c6affa47b664b0fb7d1a00a704e8c58"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "ecc4511addf04e2881dc0730cd829d20"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "526e85f7428c424dbe2900daf97e3da3"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "b83e0789225c44539a80480341e98899"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "General Drakkisath",
+      "Gender": "Male",
+      "AudioFileName": "DX_GeneralDrakkisath_PlayerWin_01.wav",
+      "ObjectName": "Boss_Drakkisath_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "319aef6c556640f59edeabdd09d734b6"
+    },
+    {
+      "Speaker": "General Drakkisath",
+      "Gender": "Male",
+      "AudioFileName": "DX_GeneralDrakkisath_Intro_01.wav",
+      "ObjectName": "Boss_Drakkisath_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "431ae9cca2874bd78d728e9d93d51e08"
+    },
+    {
+      "Speaker": "General Drakkisath",
+      "Gender": "Male",
+      "AudioFileName": "DX_GeneralDrakkisath_Ready_01_03.wav",
+      "ObjectName": "Boss_Drakkisath_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "4fd262954bae46c290bf2989c08e03c6"
+    },
+    {
+      "Speaker": "General Drakkisath",
+      "Gender": "Male",
+      "AudioFileName": "DX_GeneralDrakkisath_Ready_01_01.wav",
+      "ObjectName": "Drakkisath_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "95db014fc07d44ecbb08a203ad9095d0"
+    },
+    {
+      "Speaker": "General Drakkisath",
+      "Gender": "Male",
+      "AudioFileName": "DX_GeneralDrakkisath_Death_01.wav",
+      "ObjectName": "Boss_Drakkisath_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "bbdc142847104cc7a0c547b4c9c2e1c0"
+    },
+    {
+      "Speaker": "General Drakkisath",
+      "Gender": "Male",
+      "AudioFileName": "DX_GeneralDrakkisath_BossCaptureTower_01.wav",
+      "ObjectName": "Boss_Drakkisath_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "eca4ab670a0642078edeade795b2ec92"
+    },
+    {
+      "Speaker": "General Drakkisath",
+      "Gender": "Male",
+      "AudioFileName": "DX_GeneralDrakkisath_BossWin_01.wav",
+      "ObjectName": "Boss_Drakkisath_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "fab6e1bde1444ef983df6894a933b295"
+    }
+  ],
+  "guid": "c9e5731be0050094999b77936fcc11af",
+  "name": "Drakkisath_Mini_VoiceOverStrings"
+}

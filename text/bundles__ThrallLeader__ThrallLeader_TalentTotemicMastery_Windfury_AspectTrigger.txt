@@ -1,0 +1,17 @@
+{
+  "$type": "Gryphon.Data.AspectTrigger, Assembly-CSharp",
+  "m_height": "20",
+  "m_radius": "500",
+  "m_teamAlignment": "Ally",
+  "m_acquireCaster": true,
+  "m_layerMask": "Unit",
+  "m_onEntrance": [
+    "c495dff7ddb7d534ca0ba153d6c96820"
+  ],
+  "m_onExit": [
+    "0d9cefc6b2246344489f0bced9385732"
+  ],
+  "m_resetOnCapture": true,
+  "guid": "e1a496c331f242b4096ccc610030764a",
+  "name": "ThrallLeader_TalentTotemicMastery_Windfury_AspectTrigger"
+}

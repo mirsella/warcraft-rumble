@@ -1,0 +1,27 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.7",
+      "m_operations": [
+        "767b9c89158a78541b4dda9fb174eca0"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Hand_L"
+  ],
+  "m_periodSeconds": "2.0",
+  "m_totalAbilityTime": "2.3",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "9",
+  "m_animParamName": "AbilityFireSplash",
+  "guid": "f67de26d5967f5b4f9dc3cc527111638",
+  "name": "Boss_BloodmageThalnos_AbilityShadowSplash_AspectAbility"
+}

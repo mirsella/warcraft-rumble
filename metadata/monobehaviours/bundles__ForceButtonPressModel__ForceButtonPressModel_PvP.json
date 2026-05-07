@@ -1,0 +1,56 @@
+{
+  "asset_file": "CAB-34133694e25f318722737eb5669b1112",
+  "container_paths": [
+    "c553a3f60a74b4d4883502ac6a286b8d"
+  ],
+  "name": "ForceButtonPressModel_PvP",
+  "object_type": "MonoBehaviour",
+  "path_id": -4010013943733812423,
+  "typetree": {
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "ForceButtonPressModel_PvP",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 7772123839514144043
+    },
+    "m_configurations": [
+      {
+        "<EffectPrefab>k__BackingField": {
+          "m_FileID": 6,
+          "m_PathID": 5405447682131841932
+        },
+        "<PopupDataModel>k__BackingField": {
+          "m_FileID": 6,
+          "m_PathID": -2305533233727393615
+        },
+        "<ReparentAndCenter>k__BackingField": 0,
+        "<SoftRefPopupDataModelGuid>k__BackingField": "",
+        "m_parentFeature": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    ],
+    "m_drawEffectsWaitTime": 0.20000000298023224,
+    "m_forceButtonPressWaitTime": 0.0,
+    "m_optionalModules": [],
+    "m_parentLocation": {
+      "m_FileID": 6,
+      "m_PathID": 1749755451336079182
+    },
+    "m_resumeWaitTime": 0.0,
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

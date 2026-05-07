@@ -1,0 +1,51 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "539ce8a9635707d46b529d33af3f4e50"
+  ],
+  "name": "SigilRoadTooltipSettings",
+  "object_type": "MonoBehaviour",
+  "path_id": 1600975509266942032,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "SigilRoadTooltipSettings",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -8909805601394979194
+    },
+    "m_autoDismissTimeInSeconds": 5.0,
+    "m_formatRewardsRef": {
+      "assetReference": {
+        "m_FileID": 7,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "e73a92a3511e4900bc43c9cf998c4308",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_formatUnlocksRef": {
+      "assetReference": {
+        "m_FileID": 7,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "dca54aa6f7c64668a3e762f9f656c503",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_maxSigilsToShowThreshold": 1000,
+    "m_milestoneBundleNameRef": {
+      "assetReference": {
+        "m_FileID": 7,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "0a4b513b8285496aa1ef6ce5dcc5d37d",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_minSigilsToShowThreshold": 6
+  }
+}

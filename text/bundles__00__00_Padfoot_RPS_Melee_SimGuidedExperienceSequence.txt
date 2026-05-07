@@ -1,0 +1,33 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_subExperiences": [
+    {
+      "m_subExperienceReference": "d138ac29f2d2a4cf7bbaecc09b54cd7e"
+    },
+    {
+      "m_subExperienceReference": "8d3a83778759e4121b863b9a8885ee16"
+    },
+    {
+      "m_subExperienceReference": "f391b24ec878b495db21855d70a9320a"
+    },
+    {
+      "m_subExperienceReference": "5f1d745d828fe4c0d923224a9e4296fe"
+    },
+    {
+      "m_subExperienceReference": "108f181050b264c8f9edcb03c3d69bf5"
+    },
+    {
+      "m_subExperienceReference": "a491d704ec9b14bb78cdaff920231654"
+    },
+    {
+      "m_subExperienceReference": "d17c9b8b170cd4d18b81899d04033e70"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "PlayerHasSpecificUnitAvailableToPlay",
+    "m_unitCheck": "79ddce490c54649a18ffbb7362c77a61"
+  },
+  "guid": "941e441086cd64075842cd61a367ed07",
+  "name": "00_Padfoot_RPS_Melee_SimGuidedExperienceSequence"
+}

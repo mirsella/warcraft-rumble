@@ -1,0 +1,19 @@
+{
+  "$type": "Gryphon.Data.AspectTrigger, Assembly-CSharp",
+  "m_height": "15",
+  "m_radius": "6",
+  "m_checks": [
+    "f380e6438a564ca498e3ac72fdf1ffc8"
+  ],
+  "m_layerMask": "Unit,Building",
+  "m_onEntrance": [
+    "08b1a8c1b1c1f1545b4ea9f0cb3f9016"
+  ],
+  "m_onExit": [
+    "b08e87e2eb422fc418ed9d78ac7a4ece"
+  ],
+  "m_resetOnCapture": true,
+  "m_flags": "KeepOnMorph,KeepOnTransform",
+  "guid": "7871032a0f263fa419f7ffaf27abf801",
+  "name": "Boss_Arthas_FrostAura_Alternate_AspectTrigger"
+}

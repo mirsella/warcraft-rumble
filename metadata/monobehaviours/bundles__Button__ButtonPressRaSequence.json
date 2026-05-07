@@ -1,0 +1,41 @@
+{
+  "asset_file": "CAB-d73b52062497761a7cc26a5343eb1dc0",
+  "container_paths": [
+    "a679a5f60d8de40a3a7556d0300bee11"
+  ],
+  "name": "ButtonPressRaSequence",
+  "object_type": "MonoBehaviour",
+  "path_id": -6210681184033566196,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "ButtonPressRaSequence",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 1705585135973706271
+    },
+    "m_sequencePairs": [
+      {
+        "m_baseReactiveAnimatorSequenceElement": {
+          "m_FileID": 0,
+          "m_PathID": 8794530441016693469
+        },
+        "m_delayInSeconds": {
+          "m_milliseconds": 0
+        }
+      },
+      {
+        "m_baseReactiveAnimatorSequenceElement": {
+          "m_FileID": 0,
+          "m_PathID": 3333793214261948468
+        },
+        "m_delayInSeconds": {
+          "m_milliseconds": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "asset_file": "CAB-10596abe3f0ceb1b6a2d071440dcc24a",
+  "container_paths": [
+    "1aa0e3d2844bfbd4499ee69e9af62d6e"
+  ],
+  "name": "SigilRoad_Multiple_Transform_LocalMonoBehaviourContainerContract",
+  "object_type": "MonoBehaviour",
+  "path_id": 1634354971587094291,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "SigilRoad_Multiple_Transform_LocalMonoBehaviourContainerContract",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 6244205544174755609
+    },
+    "m_containerType": {
+      "m_path": "Client.Glue.UI.SigilRoad.MilestoneBundleTransformLocalMonoBehaviourContainer"
+    },
+    "m_fieldDefinitions": [
+      {
+        "m_fieldId": {
+          "m_idString": "d8a7e119521f4d2481bbe5a96d350bb9"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RewardOneX",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TransformOne.position.x"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "660d1d0e5eb740c38b3701b1ff4e8457"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RewardOneY",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TransformOne.position.y"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "a45873db2deb4ee1abcff443c809a1b2"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RewardOneHeight",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "RectTransformOne.rect.height"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "2dfcfe69f2d44fea852ab1f1a1c0052c"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RewardTwoX",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TransformTwo.position.x"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "f10938c75ecd402382c930b496d689d0"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RewardTwoY",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TransformTwo.position.y"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "5f377e52e3aa49e8b57de749cdf03178"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RewardTwoHeight",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "RectTransformTwo.rect.height"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "6d40220483f04bab93e1a7a2e73103e8"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RewardThreeX",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TransformThree.position.x"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "5548857b24ca4e3a9c43649ddef00f35"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RewardThreeY",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TransformThree.position.y"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "4bc383ec94d343f7957fbc9d36275be0"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RewardThreeHeight",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "RectTransformThree.rect.height"
+        }
+      }
+    ],
+    "m_objectDefinitions": [],
+    "m_signalDefinitions": [],
+    "m_textDefinitions": []
+  }
+}

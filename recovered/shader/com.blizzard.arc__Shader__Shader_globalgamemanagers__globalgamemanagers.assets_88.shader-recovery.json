@@ -1,0 +1,73 @@
+{
+  "chunk_count": 4,
+  "chunks": [
+    {
+      "actual_compressed_size": 884,
+      "actual_decompressed_size": 1300,
+      "chunk_index": 0,
+      "compressed_size": 884,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 1300,
+      "offset": 0,
+      "platform": 9,
+      "platform_index": 0,
+      "platform_label": "gles3",
+      "program_parse_error": "error: unpack_from requires a buffer of at least 1560 bytes for unpacking 4 bytes at offset 1556 (actual buffer size is 1556)"
+    },
+    {
+      "actual_compressed_size": 27055,
+      "actual_decompressed_size": 1028884,
+      "chunk_index": 1,
+      "compressed_size": 27055,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 1028884,
+      "offset": 884,
+      "platform": 9,
+      "platform_index": 0,
+      "platform_label": "gles3",
+      "program_parse_error": "error: unpack_from requires a buffer of at least 1869367080 bytes for unpacking 4 bytes at offset 1869367076 (actual buffer size is 1029140)"
+    },
+    {
+      "actual_compressed_size": 21228,
+      "actual_decompressed_size": 498552,
+      "chunk_index": 2,
+      "compressed_size": 21228,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 498552,
+      "offset": 27939,
+      "platform": 9,
+      "platform_index": 0,
+      "platform_label": "gles3",
+      "program_parse_error": "error: unpack_from requires a buffer of at least 498812 bytes for unpacking 4 bytes at offset 498808 (actual buffer size is 498808)"
+    },
+    {
+      "actual_compressed_size": 79000,
+      "actual_decompressed_size": 824812,
+      "chunk_index": 0,
+      "compressed_size": 79000,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 824812,
+      "offset": 49167,
+      "parsed_subprogram_count": 112,
+      "platform": 18,
+      "platform_index": 1,
+      "platform_label": "vulkan",
+      "program_parser_padding_bytes": 0,
+      "program_text": "recovered/shader/com.blizzard.arc__Shader__Shader_globalgamemanagers__globalgamemanagers.assets_88.recovered_chunks/platform1_vulkan_chunk0000.programs.txt"
+    }
+  ],
+  "compressed_blob_size": 128167,
+  "decoded_string_count": 1771,
+  "decoded_strings": "recovered/shader/com.blizzard.arc__Shader__Shader_globalgamemanagers__globalgamemanagers.assets_88.decoded-strings.txt",
+  "decompressed_total_size": 2353548,
+  "original_error": "error: unpack_from requires a buffer of at least 1304 bytes for unpacking 4 bytes at offset 1300 (actual buffer size is 1300)",
+  "program_text_chunk_count": 1,
+  "raw_omission_reason": "shader binary payload omitted from public dump",
+  "raw_omitted": true,
+  "raw_size": 145088,
+  "shader_binary_omission_reason": "raw and decompressed compiled shader binaries are intentionally omitted from the public dump",
+  "shader_binary_omitted": true,
+  "string_count": 401,
+  "strings": "recovered/shader/com.blizzard.arc__Shader__Shader_globalgamemanagers__globalgamemanagers.assets_88.strings.txt",
+  "typetree": "recovered/shader/com.blizzard.arc__Shader__Shader_globalgamemanagers__globalgamemanagers.assets_88.typetree.json"
+}

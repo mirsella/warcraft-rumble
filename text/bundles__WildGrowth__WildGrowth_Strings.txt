@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "WildGrowth_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "ea4127c16dd8e8d41943a4ef3ce53b65"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "c34282c8cc3f4ab5afaff264a548a199"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "334682d432134d2dbc59094a3acf838c"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "121266d43a0c42d6a68528d94f2ce6e5"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "a9449b1364e24e249635fbad111a910c"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "2603bbc4cb8745f6852f4cbdaab68eb0"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "44f4ee7f0675499085c58931f75aadba"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "b5c13027e5ba462099a55528322d22ea"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "f6ca98448f314bf896ec0fd6fc648e8d"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "d3b24d78d6e644818d4c43e0dec88287"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "3753a8cf2c4343d1b4cf87098e416c2e"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "6ae07a9a93be47efaa0a8a442e8accf6"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "80a1c609d53e44d1a8e14af7829869c1"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "35677f26113e4c30957ce3cd976a468a"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "CenariusLeader_TalentWildGrowth.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": null,
+      "Id": "1e392293b7d140708b49b02c2e99ae12"
+    },
+    {
+      "ObjectName": "CenariusLeader_TalentWildGrowth.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "209d080fe86c4c929900355068dc20d6"
+    }
+  ],
+  "guid": "aff0266abc815854dbbdd6f3005b4c9f",
+  "name": "WildGrowth_Strings"
+}

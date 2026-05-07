@@ -1,0 +1,68 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_keyToTrackProgress": "27ea8b75432374abe8b8717945242a16",
+  "m_abortOnGameEnd": true,
+  "m_gameEndSaveBehaviour": "MarkCompleteOnlyOnVictory",
+  "m_subExperiences": [
+    {
+      "m_subExperienceReference": "d138ac29f2d2a4cf7bbaecc09b54cd7e"
+    },
+    {
+      "m_subExperienceReference": "bed38916a528a40f6a1e9c70e9740b29"
+    },
+    {
+      "m_subExperienceReference": "b5a97cc16a15d4d43bc9091cc74f9f0d"
+    },
+    {
+      "m_subExperienceReference": "01626b3b3874b304aa663acecde29b37"
+    },
+    {
+      "m_subExperienceReference": "9f94b84535d930943b7e5c6c0539de8d"
+    },
+    {
+      "m_subExperienceReference": "988af20acca4749cfb32874fa9e79b52"
+    },
+    {
+      "m_subExperienceReference": "5a952221a7a114ba9baa6d887782b6a9"
+    },
+    {
+      "m_subExperienceReference": "32c73f750377741fb87c6aacf06b4e33"
+    },
+    {
+      "m_subExperienceReference": "dc059a85b9dfb432fb024545483c4a9e"
+    },
+    {
+      "m_subExperienceReference": "9e6ee8228dc5441e18af3dc371798e66"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "cbbda7ff2d7c740ac81daf0381630857"
+    },
+    {
+      "m_subExperienceReference": "d4c83313bf8354d3798ce0844b09ff6c"
+    },
+    {
+      "m_subExperienceReference": "78791f28c8aacc045a5b2a30a7422bac"
+    },
+    {
+      "m_subExperienceReference": "01d87ef3254814ea995d38f1bc1ee7cc"
+    },
+    {
+      "m_subExperienceReference": "b3908c6d569a8488d8e37c2c1c657b6d"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "b5ce591f46b1643c09e8b31aa0164106"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "b5a9cf198150b4fbda345aa068fdeda5"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "GameplayStarted"
+  },
+  "guid": "4b129d7bbdb094fa59e88e69a1d94c04",
+  "name": "01_Goldtooth_Miner_Unit_SimGuidedExperienceSequence"
+}

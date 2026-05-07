@@ -1,0 +1,32 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_keyToTrackProgress": "55a8691cc680c4c26b3cf8374f9567c5",
+  "m_abortOnGameEnd": true,
+  "m_gameEndSaveBehaviour": "MarkCompleteOnlyOnVictory",
+  "m_subExperiences": [
+    {
+      "m_subExperienceReference": "d138ac29f2d2a4cf7bbaecc09b54cd7e"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "4f088aa25cbf3413388344389d8af8a3"
+    },
+    {
+      "m_subExperienceReference": "d4c83313bf8354d3798ce0844b09ff6c"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "0f7ca0b5a8b474948bfb31c225b96cae"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "b5a9cf198150b4fbda345aa068fdeda5"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "GameplayStarted"
+  },
+  "guid": "fb403eb862413409980c01bf831162a3",
+  "name": "02_Dockmaster_MinerTooltip__SimGuidedExperienceSequence"
+}

@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "1",
+  "m_minimumAcquireHeight": "-7",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.6",
+      "m_operations": [
+        "d37be3b13ef382143a17dcefc8866914",
+        "8c96c48687f1946b8a48c3ad826e371b",
+        "f4b041c9145bcbc4abd5673601d4796d"
+      ],
+      "m_animParamName": "Attack0"
+    }
+  ],
+  "m_checks": [
+    "73ed22f0abfe917428ee62bbc54f3cdf"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.6",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.5",
+  "m_animParamName": "AbilityBiteHit",
+  "guid": "c9b595339488747b3ae06f1fc8952ed9",
+  "name": "Vultures_AbilityBiteHit_AspectAbility"
+}

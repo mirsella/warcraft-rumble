@@ -1,0 +1,65 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "dbd6e021b242e3746b79c0fae62fbfc6",
+    "9e2389046210c7c4fb4ef9505f8785c2",
+    "3dd7c99ba76352e4f9add512c8a522db",
+    "7328007b58e4ef74185b7771f6e979fe",
+    "b0e5a1cfdb5a78f459e4c566c692519d",
+    "45bcc7ba1edeab545ad5b77fca4c0469",
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "d258aa5958d7a4d4a98e35cabe196057",
+    "14a951a110016ba46b3961c32d006e12",
+    "80097f10ffed1cb4e9878bdf606a1ac6",
+    "7dfa209c9337cb4438fe817c53de5b3e",
+    "102463e4241dfac448f9d72512f547c3"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Hand_L",
+      "m_position": "-0.5, 2, 1.5",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_R",
+      "m_position": "0.5, 2, 1.5",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "45e0ab9f7ac9371459dcce0340179b90",
+    "aa50afd40874d5e4a85348a67b6964d6",
+    "eb72f57c6e9801d4b8d36ceb76a83fd0",
+    "365e29de330280740afca4820a4c37f4"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_talent": "a0ecf4ec36be8854ca81dd32e88e971b",
+      "m_aspects": [
+        "df5baec3c4c17c94886db6154ad54917"
+      ]
+    },
+    {
+      "m_talent": "6a93c56744647ad49a6e8855bb2f8e50",
+      "m_aspects": [
+        "57ea804bcaceb264fb5c914a42c4b4e5"
+      ]
+    },
+    {
+      "m_talent": "c047ad07bd727994da7505c39159a223",
+      "m_aspects": [
+        "77553be15db6cfa47a21eecd4fd8b178",
+        "cda7d0a8230842444b5b6fbc2b68c23f",
+        "777792cbfa50d0945a42bc06ae302b22"
+      ]
+    }
+  ],
+  "guid": "3c38aefff4584d64aaec985a0621cc1e",
+  "name": "Moonkin_Unit"
+}

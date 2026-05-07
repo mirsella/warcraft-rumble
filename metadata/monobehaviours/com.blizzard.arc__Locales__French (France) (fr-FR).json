@@ -1,0 +1,54 @@
+{
+  "asset_file": "CAB-ea2fc7faea72f95c66120c39aa59f91f",
+  "container_paths": [
+    "Assets/AppLocalization/Locales/French (France) (fr-FR).asset"
+  ],
+  "name": "French (France) (fr-FR)",
+  "object_type": "MonoBehaviour",
+  "path_id": 4802182867587210409,
+  "typetree": {
+    "m_CustomFormatCultureCode": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Identifier": {
+      "m_Code": "fr-FR"
+    },
+    "m_LocaleName": "French (France) (fr-FR)",
+    "m_Metadata": {
+      "m_Items": [
+        {
+          "rid": 4476754469059297294
+        }
+      ]
+    },
+    "m_Name": "French (France) (fr-FR)",
+    "m_Script": {
+      "m_FileID": 1,
+      "m_PathID": -4806130755568216638
+    },
+    "m_SortOrder": 4,
+    "m_UseCustomFormatter": 0,
+    "references": {
+      "RefIds": [
+        {
+          "data": {
+            "m_Locale": {
+              "m_FileID": "0",
+              "m_PathID": "-5766703441167733928"
+            }
+          },
+          "rid": 4476754469059297294,
+          "type": {
+            "asm": "Unity.Localization",
+            "class": "FallbackLocale",
+            "ns": "UnityEngine.Localization.Metadata"
+          }
+        }
+      ],
+      "version": 2
+    }
+  }
+}

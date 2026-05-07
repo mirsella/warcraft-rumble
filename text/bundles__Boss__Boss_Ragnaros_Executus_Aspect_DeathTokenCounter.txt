@@ -1,0 +1,23 @@
+{
+  "$type": "Gryphon.Data.AspectTokenCounter, Assembly-CSharp",
+  "m_tokenThresholds": [
+    {
+      "m_tokenOpList": [
+        "2c06da534cadd974898df55240105e97",
+        "5131404a69f3167438d863e9d3191842",
+        "e3b946fb177b95043aba71a2418fea9d",
+        "566ae115e04342745b58b309b2bd91b0"
+      ],
+      "m_tokenThreshold": 1,
+      "m_resetToInitialValue": true
+    }
+  ],
+  "m_tokenChangeEvents": [
+    {
+      "m_tokenChange": 1,
+      "m_operation": "10f50881c8d679544bc88f06115f6cde"
+    }
+  ],
+  "guid": "4354c8fc0c3a0cd49b04e18dc3f2a8bf",
+  "name": "Boss_Ragnaros_Executus_Aspect_DeathTokenCounter"
+}

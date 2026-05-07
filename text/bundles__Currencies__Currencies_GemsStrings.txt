@@ -1,0 +1,1905 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "CurrencyStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "a5ec909d72337094e94de4cf40139f49"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "d635a9a81eab4996a9925a605e1a6758"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "d18e980880f94534a2d0dc7a6253c49e"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "5e36b8e7446e495bb750bb6584b1ee90"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "40e9546f1f254703bac169ed19941382"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "6b8fb1aeb2f34e54a9cce26f95ba756b"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "43408d3b72624dc88a243f58725dcb9b"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "24a47497c8ab48f9866064d065f42f40"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "a184b660a3d5461f83131975d441f2f6"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "f99c32f95c834c978118fcb45dc5e83e"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "d3514e202f304c728abadfb1f09dce9c"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "9cd8245c2da24b6da34dfbe69a3021cb"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "ac0c8d4734ea4733bbc09224a6f390fb"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "4ed1bb9fdeed4d6b8f41804590782e5f"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "09ValorFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "01f9f88f8ac64a6d8e07e10021482436"
+    },
+    {
+      "ObjectName": "GridOverrides_RareOverride.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "025743429feb4a4b909f2db660a9f68c"
+    },
+    {
+      "ObjectName": "RareOMatic_StoreGridSubPanelOverrideItemConfig",
+      "KeyFilter": "GridOverrideTrayDisplayName",
+      "Context": "Display name for the override when it's in the grid tray",
+      "ContentCreatorComment": "Rare o matic display name in tray",
+      "Id": "0370aaff537c4e7a9fa2e931ee874d48"
+    },
+    {
+      "ObjectName": "UpgradeCores_Legendary.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "0594b95afb7141c586cd54a8e6f28896"
+    },
+    {
+      "ObjectName": "ActivityTrackerDayReset_FTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "0662a5a9a0d749d8a45356820bb03772"
+    },
+    {
+      "ObjectName": "GridOverrides_Major_XpBoost.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "0690fab2b72644b08006823188b9b3d7"
+    },
+    {
+      "ObjectName": "EventTokens.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "06992b8ef03841bdb8e087eb6367244e"
+    },
+    {
+      "ObjectName": "EventTokens.data",
+      "KeyFilter": "Currency/InfoPopup description",
+      "Context": "The currency description in the information popup.",
+      "ContentCreatorComment": null,
+      "Id": "071475a7d69341b292dedadd91287aa9"
+    },
+    {
+      "ObjectName": "EventTokens_B.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "0a00f428f5da4873b1e98d090490631a"
+    },
+    {
+      "ObjectName": "UpgradeCores_Epic.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "Used for mini upgrades",
+      "Id": "0bd9b4f7440e494297af90bbd144fcd6"
+    },
+    {
+      "ObjectName": "UpgradeCores_Legendary.data",
+      "KeyFilter": "Currency/InfoPopup description",
+      "Context": "The currency description in the information popup.",
+      "ContentCreatorComment": null,
+      "Id": "0d7751b0194b4185848e8194ca0392f6"
+    },
+    {
+      "ObjectName": "FTUE_Sim_Goldtooth_TowerRanged_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "11eeed53a25f4ddcb9741d764ca5805e"
+    },
+    {
+      "ObjectName": "GridOverride_Rarity.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "12c5c4a514194688b1d1e941db8d1e4d"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "12e74576cc9d4e9086f84753770cb6ae"
+    },
+    {
+      "ObjectName": "GridResets.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": null,
+      "Id": "165a2c22e0424c1e991e559f35f52e18"
+    },
+    {
+      "ObjectName": "ArcEnergy.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "16b366a644b24fe1801492d0adef2f06"
+    },
+    {
+      "ObjectName": "GridOverrides_RareOverride.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "19ebd3702c9545a79c692c43aae9a0f6"
+    },
+    {
+      "ObjectName": "07ConquestFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "1a672ff709e141b58b020f0146d7d344"
+    },
+    {
+      "ObjectName": "12SignOffFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "1defa3ca557842c584efb58a67110e27"
+    },
+    {
+      "ObjectName": "05FirstLegendaryQuestFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "2a335d5621e140468a2288b945685973"
+    },
+    {
+      "ObjectName": "Conquest_SecondLeader_Reward_NoAlliance.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": null,
+      "Id": "040463bfca254c43b438cd19748e7362"
+    },
+    {
+      "ObjectName": "Conquest_SecondLeader_Reward_NoAlliance.data",
+      "KeyFilter": "Reward/Description",
+      "Context": "The description to display when the user is choosing the reward.",
+      "ContentCreatorComment": null,
+      "Id": "0b54d89724d14f98a49cec8bda05823e"
+    },
+    {
+      "ObjectName": "GridOverrides_Major_XpBoost.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "16b435b186a9495cb5a70d4008990087"
+    },
+    {
+      "ObjectName": "GridOverrides_Major_XpBoost.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "18794e94eab4452f94c3700dcc84146d"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/InfoPopup description",
+      "Context": "The currency description in the information popup.",
+      "ContentCreatorComment": "XP gem description in theinformation popup",
+      "Id": "19ea554b63af43ff97ff1fd347f623c4"
+    },
+    {
+      "ObjectName": "Conquest_SecondLeader_Reward_NoAlliance.data",
+      "KeyFilter": "Reward/ChoiceTitle",
+      "Context": "The dialog title to display when the user is choosing the reward.",
+      "ContentCreatorComment": null,
+      "Id": "1d05af59436d4297a4995d7b25b2fcfa"
+    },
+    {
+      "ObjectName": "UpgradeCores_Legendary.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "name+amount",
+      "Id": "1d644f6bd5cc4e3e9141381354c0206c"
+    },
+    {
+      "ObjectName": "UpgradeCores_Epic.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "1f81b6744e9649ac8e691e2c4b4324d4"
+    },
+    {
+      "ObjectName": "ArcEnergy.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "1f9e1617203743fca47ebf18fd7d27fa"
+    },
+    {
+      "ObjectName": "ValorMissionFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "1fcfb1dd30ca48318f6dfd1b888ea10f"
+    },
+    {
+      "ObjectName": "GridOverrides_Modest_XpBoost.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "21e604bc683e43c8a963103641638961"
+    },
+    {
+      "ObjectName": "GridOverrides_Modest_XpBoost.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "24d369eabfaa4ff09c4e2ea5c2bc96bd"
+    },
+    {
+      "ObjectName": "EventTokens_C.data",
+      "KeyFilter": "Currency/InfoPopup description",
+      "Context": "The currency description in the information popup.",
+      "ContentCreatorComment": null,
+      "Id": "24d7d5086f344475bcedcc0e9c6b16f6"
+    },
+    {
+      "ObjectName": "GridOverrides_Major_XpBoost.data",
+      "KeyFilter": "Currency/InfoPopup description",
+      "Context": "The currency description in the information popup.",
+      "ContentCreatorComment": "XP gem description in theinformation popup",
+      "Id": "24e97913a5144e1fad9ee6cf9be70abc"
+    },
+    {
+      "ObjectName": "GridOverride_Rarity.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "253766ffb876462dbaccd01bddc9674d"
+    },
+    {
+      "ObjectName": "EventTokens_C.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": "",
+      "Id": "29054661ecec4402918cedc38bf9555e"
+    },
+    {
+      "ObjectName": "UpgradeCores_Rare.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": null,
+      "Id": "299d5929d97c4019aca8313f32436848"
+    },
+    {
+      "ObjectName": "Coins.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": null,
+      "Id": "29b9dd3f1c8347ab94b57b4c5922b7dd"
+    },
+    {
+      "ObjectName": "ArcEnergy.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "2abe1e419471469dabd04c1a09289b95"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "2bc247d9506a4b899a9519fb1a19e891"
+    },
+    {
+      "ObjectName": "GridOverrides_Modest_XpBoost.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "name+amount",
+      "Id": "2be4028439f040298ce4f8bd1cd1306c"
+    },
+    {
+      "ObjectName": "FTUE_Sim_Padfoot_ShowDefeatEoG_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "2c3edbe40cd44137ba23f6f549351726"
+    },
+    {
+      "ObjectName": "GridOverrides_Major_XpBoost.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": null,
+      "Id": "2c77eb02e1324cdea45b5fd13aa45f94"
+    },
+    {
+      "ObjectName": "UpgradeCores_Epic.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "2d1a2b2efe5641969e23198ef918d024"
+    },
+    {
+      "ObjectName": "EventTokens.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "2d1dc75f99b6491e987748f109fa2c9c"
+    },
+    {
+      "ObjectName": "EventTokens_C.data",
+      "KeyFilter": "Currency/currencyNameAndAmount",
+      "Context": "The Currency Name and Amount",
+      "ContentCreatorComment": "name+amount",
+      "Id": "2e8eea66315248cd895e94fc537b23ce"
+    },
+    {
+      "ObjectName": "GridOverride_ExpBoost.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "30f7e0edd7d449f7a005839dd575afb8"
+    },
+    {
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "Currency that can be purchased in the store and earned through progression",
+      "Id": "3182abbe846348158693ae6a98a21c9d"
+    },
+    {
+      "ObjectName": "UpgradeCores_Legendary.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "32f58433680d4045a769441c790f66a0"
+    },
+    {
+      "ObjectName": "EventTokens_B.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "341d07c07d404a0faa42c2820164f70a"
+    },
+    {
+      "ObjectName": "07QuestsQuestsFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "354bb85c97c34faab35046c2758fea6f"
+    },
+    {
+      "ObjectName": "OnyxiaFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "366a78a25f4345f8b80ea2c502ea3e77"
+    },
+    {
+      "ObjectName": "GridOverride_Rarity.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": null,
+      "Id": "37085edf08f04445b705325279c57d16"
+    },
+    {
+      "ObjectName": "UpgradeCores_Legendary.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "3c3c926c269b4f658bbc29e1ab4d42f5"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "",
+      "Id": "3e345dd8b3f84be1aaf24e15d7cfd4ff"
+    },
+    {
+      "ObjectName": "GridOverrides_Modest_XpBoost.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "3ebc2f4577954f78b33a06fb2d4e52c3"
+    },
+    {
+      "ObjectName": "GridResets.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "3ed2d30d97204401a19d10432aa2aff2"
+    },
+    {
+      "ObjectName": "GridOverrides_RareOverride.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "name+amount",
+      "Id": "402f76afcd70473fbca0e1f3011180e3"
+    },
+    {
+      "ObjectName": "FTUECinematic_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "41302220640a473197a5096eef10c81d"
+    },
+    {
+      "ObjectName": "EventTokens_C.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "41ddf733d0c74eb0bbfcf217b439c1df"
+    },
+    {
+      "ObjectName": "GridOverrides_Major_XpBoost.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "421368e78ae04093aca8ec2b63da8257"
+    },
+    {
+      "ObjectName": "SecondLeaderConquestFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "4325877d0c8d4a3fa02cc1014e81be57"
+    },
+    {
+      "ObjectName": "UpgradeCores_Rare.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "435272f494d645959aabda68b67e4633"
+    },
+    {
+      "ObjectName": "GridOverrides_RareOverride.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "4720f4555b554bc897c6196852d6ce5d"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "4b1cb1f6bf454ff49e9039b6752118dd"
+    },
+    {
+      "ObjectName": "UpgradeCores_Epic.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "name+amount",
+      "Id": "4bc29f6f78854be6948667bf121db732"
+    },
+    {
+      "ObjectName": "GridOverrides_Modest_XpBoost.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "4e82f079dc8a4777a8ffa7c2cd02b8a7"
+    },
+    {
+      "ObjectName": "GridOverride_Rarity.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "55ce2eff17b744d38870c9b31e965361"
+    },
+    {
+      "ObjectName": "GridOverride_ExpBoost.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "5b86a7d05c624aa6990252cac5ed7a0f"
+    },
+    {
+      "ObjectName": "GridOverride_ExpBoost.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "",
+      "Id": "606a9935281e476d9c445e1a153e4a9d"
+    },
+    {
+      "ObjectName": "UpgradeCores_Epic.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "57cc7dd4a14641ac8ccc5e4e12e498af"
+    },
+    {
+      "ObjectName": "UpgradeCores_Legendary.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "61cac5763b5341a69049f0546b48d3af"
+    },
+    {
+      "ObjectName": "FTUE_Sim_Goldtooth_EoG_Defeat_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "66e82e54ebdc4676982afa37f0e32365"
+    },
+    {
+      "ObjectName": "EventTokens.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "69bac2e6aa1b4bf2a06618c52ff56289"
+    },
+    {
+      "ObjectName": "ArcEnergy.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "861b7cabaf114d3ab45ecd16cfbd8674"
+    },
+    {
+      "ObjectName": "FTUE_Sim_Hogger_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "87def41fba7e4ac4a296820c96875f2e"
+    },
+    {
+      "ObjectName": "EventTokens.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "ac60b7822ba14161948a2e600b9d539a"
+    },
+    {
+      "ObjectName": "11TalentsFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "ae8b90500ab14575bbdadd6c98c3c51a"
+    },
+    {
+      "ObjectName": "Conquest_SecondLeader_Reward_NoHorde.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": null,
+      "Id": "3b97a6b1aeec40b8979a86c00fd9732d"
+    },
+    {
+      "ObjectName": "MissionSelectRewardFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "47a903508d074e2192c6e45441a910ab"
+    },
+    {
+      "ObjectName": "GridResets.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "49e2bf66721647c6abda3f2835273c2c"
+    },
+    {
+      "ObjectName": "UpgradeCores_Rare.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "4c311fdf045e43a5b394690fa7af5a9f"
+    },
+    {
+      "ObjectName": "ChromaggusLeader_Avatar.data",
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "4fb8a74272884fee98e1382138c8580c"
+    },
+    {
+      "ObjectName": "GridOverrides_Major_XpBoost.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "name+amount",
+      "Id": "552f727a2cda44f7899274afb03555ec"
+    },
+    {
+      "ObjectName": "UpgradeCores_Rare.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "7b5e4d4496fa434f9869f407f2f47dfc"
+    },
+    {
+      "ObjectName": "Conquest_SecondLeader_Reward_NoBlackrock.data",
+      "KeyFilter": "Reward/ChoiceTitle",
+      "Context": "The dialog title to display when the user is choosing the reward.",
+      "ContentCreatorComment": null,
+      "Id": "8c386ccb8d004898ade56ad508ae21cc"
+    },
+    {
+      "ObjectName": "Gems.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "Used to purchase things in the store",
+      "Id": "c92a8a0206ed464da4f1e98551e282f8"
+    },
+    {
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "a3e1ac2810624c969134adba4900d911"
+    },
+    {
+      "ObjectName": "Charlga_Avatar.data",
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "50deca0ef0e64429bc58a2ca0cff9998"
+    },
+    {
+      "ObjectName": "Conquest_SecondLeader_Reward_NoHorde.data",
+      "KeyFilter": "Reward/Description",
+      "Context": "The description to display when the user is choosing the reward.",
+      "ContentCreatorComment": null,
+      "Id": "57c2b9c53035456081092648fc201891"
+    },
+    {
+      "ObjectName": "UpgradeCores_Rare.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "67626f98f7124295b27e215ddc2ee1de"
+    },
+    {
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "939c948431a74ee7b6a86904f447e66f"
+    },
+    {
+      "ObjectName": "Avatar_Cairne_Reward.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "d8a58825a22642129218af260808db36"
+    },
+    {
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "b5b0a14a087049b6bab75120d621fe51"
+    },
+    {
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "364e19eb6dc246ebbde89892f5a323cd"
+    },
+    {
+      "KeyFilter": "Reward/Description",
+      "Context": "The description to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "62ec6676af5942aba1d9824d8f1c7376"
+    },
+    {
+      "ObjectName": "Conquest_SecondLeader_Reward_NoBlackrock.data",
+      "KeyFilter": "Reward/Description",
+      "Context": "The description to display when the user is choosing the reward.",
+      "ContentCreatorComment": null,
+      "Id": "6feb58d3da47410bb20ca76fd68ae5c4"
+    },
+    {
+      "ObjectName": "UpgradeCores_Legendary.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "73e50ee91f42475d93f10865eba74f08"
+    },
+    {
+      "ObjectName": "QuestPvPRarity.data",
+      "KeyFilter": "QuestRarity/NameRef",
+      "Context": "Name as seen in quest UI",
+      "ContentCreatorComment": null,
+      "Id": "76943cc1619f48bdab6f4a583503c4d8"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "80fed0e46cc04481877907bac31bdede"
+    },
+    {
+      "ObjectName": "ArcEnergy.data",
+      "KeyFilter": "Currency/InfoPopup description",
+      "Context": "The currency description in the information popup.",
+      "ContentCreatorComment": null,
+      "Id": "820dd55f557541f4b8654f5ba867942c"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "865e75283223417e973c80f6be2d90b4"
+    },
+    {
+      "ObjectName": "GridOverrides_RareOverride.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "",
+      "Id": "887a2f61de0843439bd305af02921179"
+    },
+    {
+      "ObjectName": "GridOverrides_RareOverride.data",
+      "KeyFilter": "Currency/InfoPopup description",
+      "Context": "The currency description in the information popup.",
+      "ContentCreatorComment": "Rare-o-matic informatino popup description",
+      "Id": "8d708f045de64ef1b8ebe923d533d3cd"
+    },
+    {
+      "ObjectName": "ArcEnergy.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "Name + Amount ",
+      "Id": "91c29fb1eb4d4dcabdeabb79c58487ef"
+    },
+    {
+      "ObjectName": "UpgradeCores_Epic.data",
+      "KeyFilter": "Currency/InfoPopup description",
+      "Context": "The currency description in the information popup.",
+      "ContentCreatorComment": null,
+      "Id": "93f1801f4b874998b2e280faa58d8575"
+    },
+    {
+      "ObjectName": "UpgradeCores_Rare.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "Used for mini upgrades",
+      "Id": "945933aab39c449a891c80a26cbd9596"
+    },
+    {
+      "ObjectName": "Coins.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "a35d012c3de248ad8b033048c46d0735"
+    },
+    {
+      "ObjectName": "UpgradeCores_Epic.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": null,
+      "Id": "a57ab52867174e65a7cf1e8621df7009"
+    },
+    {
+      "ObjectName": "Coins.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "a6c0a84046b54b2285c95c4518e90f38"
+    },
+    {
+      "ObjectName": "EventTokens_B.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "ad61796d63234d5fa915b580d94a8709"
+    },
+    {
+      "ObjectName": "GridOverrides_Major_XpBoost.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "",
+      "Id": "adac954229394abeb2287e550efa9058"
+    },
+    {
+      "ObjectName": "Coins.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "aec2e59326604b1b9fba3570fd4b9a9a"
+    },
+    {
+      "ObjectName": "GridResets.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "b00775167dc74cc89539eba72bf28006"
+    },
+    {
+      "ObjectName": "00AzerothUnlocked_MissionList_FTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "b03002672ad644fb9df4a51c544b7eb9"
+    },
+    {
+      "ObjectName": "GridOverrides_RareOverride.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "b5db114508a04207a99644a92dc76822"
+    },
+    {
+      "ObjectName": "GridOverrides_RareOverride.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "b81f1f9e870746c9a51dd4f000da9194"
+    },
+    {
+      "ObjectName": "09PvPPopupExplainer_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "c3dfe4dda8b24f5ebd692448a2a2abce"
+    },
+    {
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "c79892d1e865428788b6ae5732bd6e81"
+    },
+    {
+      "ObjectName": "Avatar_Grommash_Reward.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "bd632f61c1194b6ba041c5c3cb29047f"
+    },
+    {
+      "ObjectName": "Grommash_Avatar.data",
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "a58a3ee0e9584f6b993e2203ab48434e"
+    },
+    {
+      "ObjectName": "Cairne_Avatar.data",
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "d6e1a0c91cf94275939997455a6073f4"
+    },
+    {
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "add384a72cd54ecc85a4c180ea3e940f"
+    },
+    {
+      "KeyFilter": "Reward/Description",
+      "Context": "The description to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "497001f34e6c4faba5cce4af3e828004"
+    },
+    {
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "10776dc0541c4c8caec191895dcfc2c9"
+    },
+    {
+      "ObjectName": "FTUE_Sim_Goldtooth_Miner_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "38cd2e9cb8594f549e4c82fbdafebd85"
+    },
+    {
+      "ObjectName": "01StoreUnlockedFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "43e48fb3840948518afdaee9e06aee8f"
+    },
+    {
+      "ObjectName": "GridOverride_ExpBoost.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": null,
+      "Id": "541244d9c6ab4b0f9d8be2710b0f372d"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "b6f6d83708e2455f9b3678b0eba948bd"
+    },
+    {
+      "ObjectName": "UpgradeCores_Rare.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "51d9abd981a04295b0a8e2bc1971e515"
+    },
+    {
+      "ObjectName": "GridOverrides_Modest_XpBoost.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "5697f56a3df747ee969ac83495cf3b52"
+    },
+    {
+      "ObjectName": "GridOverrides_Modest_XpBoost.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "590c0000077c42c9bdec47f192b6fe8b"
+    },
+    {
+      "ObjectName": "UpgradeCores_Epic.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "bccf3548966447d8b80496a46ec38b00"
+    },
+    {
+      "ObjectName": "UpgradeCores_Epic.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "bee3e36bbc284fbea8f2f914c13c5452"
+    },
+    {
+      "ObjectName": "Coins.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "c6142a33e7394c88a876100adf222c2f"
+    },
+    {
+      "ObjectName": "UpgradeCores_Epic.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "ce398fc10c204714b9a9c0fa6fdcb7b5"
+    },
+    {
+      "ObjectName": "Avatar_Maiev_Reward.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "d2917d01e9ae488794ab80eee55f94ab"
+    },
+    {
+      "ObjectName": "Avatar_Ragnaros_Reward.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "4e24c99b3fb74f7a8af4c19df7aaf3e0"
+    },
+    {
+      "ObjectName": "ArcEnergy.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": null,
+      "Id": "4f29b398153544c7a01745de127067f2"
+    },
+    {
+      "ObjectName": "05QuestFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "526afc4bd5524908b96ac400cedc8e85"
+    },
+    {
+      "ObjectName": "06ArmySlotFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "54ca3d9f0e48410c813be72bdf888d3c"
+    },
+    {
+      "ObjectName": "04GuildsUnlockedFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "5d70fce60d724e14b80e581531d8f6e1"
+    },
+    {
+      "ObjectName": "GridOverrides_Modest_XpBoost.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "",
+      "Id": "5e5add425f7d4be6890368a7bdbc74fa"
+    },
+    {
+      "ObjectName": "UpgradeCores_Legendary.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "5e708a3014ad4683a4e594fb45838684"
+    },
+    {
+      "ObjectName": "UpgradeCores_Legendary.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "Used for mini upgrades",
+      "Id": "60216535aa4744e09e449e552abc1632"
+    },
+    {
+      "ObjectName": "GridOverrides_RareOverride.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "65aec090d3194f9190b2b32ca215d829"
+    },
+    {
+      "ObjectName": "Conquest_FTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "66943f6b6cd34f6ba2540bd84a7f3026"
+    },
+    {
+      "ObjectName": "EventTokens_B.data",
+      "KeyFilter": "Currency/InfoPopup description",
+      "Context": "The currency description in the information popup.",
+      "ContentCreatorComment": null,
+      "Id": "66f5dfb9757a4a019c987a628ce1f809"
+    },
+    {
+      "ObjectName": "FTUE_Sim_Morgan_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "6b1142f921424d66b54c6e1476f6cb8d"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "6e49d55815004745aab149e16aecff19"
+    },
+    {
+      "ObjectName": "BnetSoftAccountWarning_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "706734d020b7453fab7673d7aae04fe3"
+    },
+    {
+      "ObjectName": "UpgradeCores_Rare.data",
+      "KeyFilter": "Currency/InfoPopup description",
+      "Context": "The currency description in the information popup.",
+      "ContentCreatorComment": null,
+      "Id": "768acd34e8494dc39d73649aa63f696b"
+    },
+    {
+      "ObjectName": "GridOverrides_Modest_XpBoost.data",
+      "KeyFilter": "Currency/InfoPopup description",
+      "Context": "The currency description in the information popup.",
+      "ContentCreatorComment": "XP gem description in theinformation popup",
+      "Id": "796b1737eaa24e5b8e8968330c31e80a"
+    },
+    {
+      "ObjectName": "EventTokens_C.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "798affb7357e4a8ca91de3f53ae43607"
+    },
+    {
+      "ObjectName": "GridResets.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "7af0cd290a9348e6a0ceda6bcac1ebe9"
+    },
+    {
+      "ObjectName": "MaievLeader_Avatar.data",
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "7d39a7bd6cc44a6c98826b27e2342d35"
+    },
+    {
+      "ObjectName": "FirstTalentFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "7eb310cb76c34a5b8582afa543ed6ab9"
+    },
+    {
+      "ObjectName": "GridOverrides_RareOverride.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "7f58c865b8c74b118f797de03c121ce3"
+    },
+    {
+      "ObjectName": "EventTokens_A.data",
+      "KeyFilter": "Currency/currencyNameAndAmount",
+      "Context": "The Currency Name and Amount",
+      "ContentCreatorComment": "name+amount",
+      "Id": "82b916499d9d400099ad56ab59ce8776"
+    },
+    {
+      "ObjectName": "FTUE_Sim_Padfoot_ArtOfWar_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "",
+      "Id": "86ddba38d7184fe5b002665ddac6c9cf"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "8a6b6fe745da43a3a9b91dd22b9fa912"
+    },
+    {
+      "ObjectName": "08PVPFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "8ab468cb17cf454e92a00fb993e978e2"
+    },
+    {
+      "ObjectName": "PlayerNamingFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "8b2506bf804943c6ba34c4547afe5289"
+    },
+    {
+      "ObjectName": "GridOverride_Rarity.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "8e61ac7742e244bf9d8b8d0e3e6786ff"
+    },
+    {
+      "ObjectName": "GridOverride_ExpBoost.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "931a2c103e4e4064809a60ea73b5302c"
+    },
+    {
+      "ObjectName": "GridOverrides_RareOverride.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": null,
+      "Id": "941e3cfe3707416c86e78f91a68fd8d2"
+    },
+    {
+      "ObjectName": "EventTokens_C.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "98865eb8e07e4eaea0deb2f98bba3469"
+    },
+    {
+      "ObjectName": "UpgradeCores_Epic.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "9988352b28874bb2bb685a801daede36"
+    },
+    {
+      "ObjectName": "Coins.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "9ec7ea0f3c5a481da339971f91fb271b"
+    },
+    {
+      "ObjectName": "HeroicsFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "9ad0c5e6bbd948a0873048b9fcdc9eb6"
+    },
+    {
+      "ObjectName": "EventTokens_B.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "9bffc982072a48e2940d042a443184c4"
+    },
+    {
+      "ObjectName": "FTUE_Sim_Goldtooth_EoG_Victory_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "a0552b080b6c4a72afbbff405c165ff4"
+    },
+    {
+      "ObjectName": "FTUENarrativeScene_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "a1477f8dd65345aeaaf145a1fb2d63d9"
+    },
+    {
+      "ObjectName": "GridOverride_ExpBoost.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "a25777804ac54df3be737de1c08c2c8d"
+    },
+    {
+      "ObjectName": "EventTokens_C.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "a3b1d68e815f4efba01f21d43f3eaf04"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "a4be02fca1494016abf449caa6cd552d"
+    },
+    {
+      "ObjectName": "GridOverride_Rarity.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "a67f109759d94e779d3b1221b10691f2"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "a8c3e237336c4908a161a349729eb52f"
+    },
+    {
+      "ObjectName": "GridOverride_Rarity.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "",
+      "Id": "aefe9720bf2545c9b08dfece378b45e0"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "",
+      "Id": "b4e3f2470bdb4267be1c864b23d7e6ee"
+    },
+    {
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "b502cfb24fda496e901b59f818d4e066"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": null,
+      "Id": "b9f024352ea64190b09c441ed25ced30"
+    },
+    {
+      "ObjectName": "Coins.data",
+      "KeyFilter": "Currency/InfoPopup description",
+      "Context": "The currency description in the information popup.",
+      "ContentCreatorComment": null,
+      "Id": "bea8a02353b94e7ab49478690c86f1c0"
+    },
+    {
+      "ObjectName": "ArclightSurgeFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "",
+      "Id": "beb85ce203994274a33223a6655df846"
+    },
+    {
+      "KeyFilter": "Reward/Description",
+      "Context": "The description to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "e41c7ab1989344b9bcc639b2bcacb9d3"
+    },
+    {
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "d4a3f6284dd64be183c4b735fe48b8ff"
+    },
+    {
+      "ObjectName": "Avatar_Rivendare_Reward.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "5ac3481757d740c6bce32b972020f03d"
+    },
+    {
+      "ObjectName": "FTUE_Sim_Goldtooth_Tower_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "86efebb751074db5aadb63c89048ebc2"
+    },
+    {
+      "ObjectName": "01SkullsFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "7c6b3d7282d44e0694e6141942c8e10f"
+    },
+    {
+      "ObjectName": "GridResets.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "Used to reset the store grid",
+      "Id": "a8ea7b677b1a444a8cd20721766fa478"
+    },
+    {
+      "ObjectName": "EventTokens_C.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "b79bc36e3dd94f478c8ed25e6b4f7c0e"
+    },
+    {
+      "ObjectName": "EventTokens.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "",
+      "Id": "bfb156bfd62e438ba4d35d6fd1b941f3"
+    },
+    {
+      "ObjectName": "UpgradeCores_Rare.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "bfd2bc3fd5934f1da27ffbecc26ba455"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "c29f1ac2a95c479dad873f42fafad9f4"
+    },
+    {
+      "ObjectName": "GridOverrides_Modest_XpBoost.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": null,
+      "Id": "c4151a5bad8c4297bf1b045caa60c54b"
+    },
+    {
+      "ObjectName": "UpgradeCores_Legendary.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": null,
+      "Id": "c6d8c1aba0c3455ca86e2f74ae103279"
+    },
+    {
+      "ObjectName": "GridResets.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "name+amount ",
+      "Id": "c8a71ed7a81d4eff81cbcf63a9591f18"
+    },
+    {
+      "ObjectName": "EventTokens_B.data",
+      "KeyFilter": "Currency/currencyNameAndAmount",
+      "Context": "The Currency Name and Amount",
+      "ContentCreatorComment": "name+amount",
+      "Id": "cc9569a8ae964a3b87e35896b3bda29f"
+    },
+    {
+      "ObjectName": "GridOverrides_Major_XpBoost.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "cd9e28d960db4ea7a07c49daf03b990d"
+    },
+    {
+      "ObjectName": "GridResets.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "d78033878ad840f69ca88490dc33c8a8"
+    },
+    {
+      "ObjectName": "FTUE_Sim_Goldtooth_EoG_Victory_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "e666e653b01d42d7830df7a740b8cb6b"
+    },
+    {
+      "ObjectName": "PVPRank_Milestone_Coin_Reward.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": null,
+      "Id": "e8a072da6d2149d984157cf3fde7638f"
+    },
+    {
+      "ObjectName": "Rivendare_Avatar.data",
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "e9f00b50891243a6bd88345a97891e7b"
+    },
+    {
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "95581a6dfb044093bea62db62a7e758e"
+    },
+    {
+      "KeyFilter": "Reward/Description",
+      "Context": "The description to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "a31b29d3eee342eaa414d7d7348bcc86"
+    },
+    {
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "df9c8586c717427c87645102d4f53ef1"
+    },
+    {
+      "ObjectName": "Avatar_Drakkisath_Reward.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "3484adfe2c8143d18e560a1a78216120"
+    },
+    {
+      "ObjectName": "Drakkisath_Avatar.data",
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "e0ef652f356b468eb3f0a318579f51a7"
+    },
+    {
+      "ObjectName": "Conquest_CoinMajorElwynn_Reward.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "46648be0a02640a190c642d4b182b948"
+    },
+    {
+      "ObjectName": "13EndOfContentFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "5cfeb08debb24238a8986067d74696c1"
+    },
+    {
+      "ObjectName": "00AzerothUnlockedFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "9c8d92d49759451186379d63ab3977b1"
+    },
+    {
+      "ObjectName": "GridOverrides_Major_XpBoost.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "a7d60dcb935f4f87817e985d9d3ebe02"
+    },
+    {
+      "ObjectName": "FTUE_Sim_Padfoot_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "af336224b43944f3b3a7709b40625238"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": null,
+      "Id": "b1e368ea28b24e1cb09885d6261f1cff"
+    },
+    {
+      "ObjectName": "ArcEnergy.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "b82a56bd84dc4779b6433bbacd14efb5"
+    },
+    {
+      "ObjectName": "GridResets.data",
+      "KeyFilter": "Currency/InfoPopup description",
+      "Context": "The currency description in the information popup.",
+      "ContentCreatorComment": null,
+      "Id": "c37d0ecd0e51450b8b78b554cf958d4d"
+    },
+    {
+      "ObjectName": "EventTokens_B.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": "",
+      "Id": "ca86c4739a0c464ca4de95eec5a6fddc"
+    },
+    {
+      "ObjectName": "EventTokens_B.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "cbba56ffd2e1494ba46ad38e5b085e88"
+    },
+    {
+      "ObjectName": "Mega_XpBoost_StoreGridSubPanelOverrideItemConfig",
+      "KeyFilter": "GridOverrideTrayDisplayName",
+      "Context": "Display name for the override when it's in the grid tray",
+      "ContentCreatorComment": "XP boost display name in grid tray",
+      "Id": "cc668a8080914e058325b9fc66b5291d"
+    },
+    {
+      "ObjectName": "EventTokens.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "cd708a88809e45139725b57261ec493f"
+    },
+    {
+      "ObjectName": "Coins.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "cd8777ebff8444eaa983155ea8a51fdc"
+    },
+    {
+      "ObjectName": "ArcEnergy.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "cf0b9d85247a4650a1a1cc64f8aa939b"
+    },
+    {
+      "ObjectName": "Coins.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "name+amount",
+      "Id": "d0618d18db664341935dae60de55bac9"
+    },
+    {
+      "ObjectName": "FirstArmySlotFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "d0a41845284d4d2e9ec17a1280c9c721"
+    },
+    {
+      "ObjectName": "EventTokens.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": "",
+      "Id": "d407aff4bf1c4b958e80868ffe659199"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "d547d6dd246641a1a6fe24cbd302b5f8"
+    },
+    {
+      "ObjectName": "GridResets.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "d65b2f010d1146788b4af27c3db24858"
+    },
+    {
+      "ObjectName": "GridOverride_ExpBoost.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "d6633ba9902a49f99f8e4a035c1d2db5"
+    },
+    {
+      "ObjectName": "UpgradeCores_Legendary.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "d839973f91ab4803ad8d145011c54911"
+    },
+    {
+      "ObjectName": "FTUE_Sim_Goldtooth_TowerMelee_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "d9c51a7fe31f45459b5a5b9bfed89f60"
+    },
+    {
+      "ObjectName": "EventTokens.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "dc1bc87947424adfb5dd858fa353e171"
+    },
+    {
+      "ObjectName": "ArcEnergy.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "Used for mini upgrades",
+      "Id": "dd642871734946a88a650a95cb0ed328"
+    },
+    {
+      "ObjectName": "UpgradeCores_Rare.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "de1e6463486b462d971ac612b0736591"
+    },
+    {
+      "ObjectName": "GridOverrides_Major_XpBoost.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "de5b0a7142b84631a9c6c5208f55cfae"
+    },
+    {
+      "ObjectName": "EventTokens_C.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "de9c2a4cc6fc41e5b7ad1497734be21e"
+    },
+    {
+      "ObjectName": "02InventoryUnlockedFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "e12f9366e6d4463a8b0f8ca21228980b"
+    },
+    {
+      "ObjectName": "GridOverride_Rarity.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "e28002c818cc4bf8b35302d9d1536c70"
+    },
+    {
+      "ObjectName": "GridOverrides_Modest_XpBoost.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "e7326bec475d4b0aa8cddbcca3b10093"
+    },
+    {
+      "ObjectName": "Coins.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "e7daf096546c4de1b2041822c9bfa82c"
+    },
+    {
+      "ObjectName": "Major_XpBoost_StoreGridSubPanelOverrideItemConfig",
+      "KeyFilter": "GridOverrideTrayDisplayName",
+      "Context": "Display name for the override when it's in the grid tray",
+      "ContentCreatorComment": "",
+      "Id": "e9ff312299ef4cb6a8f785c882a0c802"
+    },
+    {
+      "ObjectName": "FTUE_Sim_Padfoot_ShowVictoryEoG_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "ea3122b4d2584296b36308e8053b04da"
+    },
+    {
+      "ObjectName": "03FirstLeaderUnlockedFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "eb46d42d5c3349aeb674542f98d407d6"
+    },
+    {
+      "ObjectName": "EventTokens_C.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "",
+      "Id": "eb91cd77c8d94164b6b331153bd168cc"
+    },
+    {
+      "ObjectName": "UpgradeCores_Rare.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "name+amount",
+      "Id": "eb92be4120224b149c1b51868a3b2bec"
+    },
+    {
+      "ObjectName": "EventTokens_B.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "",
+      "Id": "edb50ec70e5c458586775578f8e09baf"
+    },
+    {
+      "ObjectName": "GridOverrides_RareOverride.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "ef5d59daef494feebc02dfbc627c426f"
+    },
+    {
+      "ObjectName": "Avatar_Chromaggus_Reward.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "f2b89d103c164333b20b5b220e79c991"
+    },
+    {
+      "ObjectName": "GridOverride_ExpBoost.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "f42d3ecc1fa64314993197780ee7d4c9"
+    },
+    {
+      "ObjectName": "10DungeonsFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "fa69da790c034464be0abd5cbc81607b"
+    },
+    {
+      "ObjectName": "Conquest_SecondLeader_Reward_NoBlackrock.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": null,
+      "Id": "b911ff40a9c042578630bb628a3b3962"
+    },
+    {
+      "ObjectName": "Conquest_SecondLeader_Reward_NoHorde.data",
+      "KeyFilter": "Reward/ChoiceTitle",
+      "Context": "The dialog title to display when the user is choosing the reward.",
+      "ContentCreatorComment": null,
+      "Id": "e452c17a1f8a441dbb3ef986af625707"
+    },
+    {
+      "ObjectName": "ValorFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "e479157ad8cd418285504b6c7f9eee97"
+    },
+    {
+      "ObjectName": "ArcEnergy.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "ee435366bd464ebda2cdf687156698b5"
+    },
+    {
+      "ObjectName": "ArclightSurgeToast_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "f18b3626e9f844669755b6168a8e1e6c"
+    },
+    {
+      "ObjectName": "Coins.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "f1d10795e9854f57afb100254085dc7f"
+    },
+    {
+      "ObjectName": "GridResets.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "f1ff4a27e3944c8080a3b6209fb1ac2e"
+    },
+    {
+      "ObjectName": "EventTokens_B.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "f47ef6a53cc0479e84e3e8383743c56d"
+    },
+    {
+      "ObjectName": "Modest_XpBoost_StoreGridSubPanelOverrideItemConfig",
+      "KeyFilter": "GridOverrideTrayDisplayName",
+      "Context": "Display name for the override when it's in the grid tray",
+      "ContentCreatorComment": "",
+      "Id": "f6a83b29617d4c9fbe3fd279e2b7c3d4"
+    },
+    {
+      "ObjectName": "EventTokens_B.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "f95652ab3b8444c393e01a53ddfc50f1"
+    },
+    {
+      "ObjectName": "GridOverrides_ExpBoost.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "f963bf741e784589b286116cc06d46a8"
+    },
+    {
+      "ObjectName": "ArcEnergyFTUE_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "fabb2d6212a44518b5cb7dfb91f1a3ab"
+    },
+    {
+      "ObjectName": "EventTokens_C.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "fb2811bd795e4c60b97fa9345a5d6f95"
+    },
+    {
+      "ObjectName": "EventTokens.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "fb63a1905fb74465907208ce96fc7fb5"
+    },
+    {
+      "ObjectName": "GridOverrides_Mega_XpBoost.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "name+amount",
+      "Id": "fe7753e1a1fb4a44a185989f235cd1cf"
+    },
+    {
+      "ObjectName": "FTUE_Sim_EchoRidge_ChainLightning_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "",
+      "Id": "fee6bd2310674c19919344bf39d708ff"
+    }
+  ],
+  "guid": "d10a6c840a5947c438e412e79648eaeb",
+  "name": "Currencies_GemsStrings"
+}

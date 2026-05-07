@@ -1,0 +1,150 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "767a7d4c91f59e547a8d4e5e4b9726ca"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "13bb5ef2bd0248d5988ddba25860ae00"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "cc523d0244384c089d1bee92deccdc5d"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "4ddb6d58c16044da84e2605c4c0d30a2"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "14d84abe58e144d2a650c46e6b9650da"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "5c8c390a7b094163a5229152c0139444"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "2f115f5b131b4c8ab1d55b87e9de0ce4"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "a8f744733b874035b0735acf1997aadb"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "5f60096cc59f496694e7fdaf9f7a6906"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "4e72d9c400ee4ad8a77cdc5831a86762"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "143ab2a1e4bb4bcc9ad4f681fecb875c"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "a862a456d27449af98cc24f9dba54a92"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "e62ed95c79d5466b9f6ff67bc495e24e"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "e0a6c0829cdb412da606cc9e0d160fc5"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "HakkarLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "4d778ca04e3c4f5a9f75cae80ee65ca1"
+    },
+    {
+      "ObjectName": "HakkarLeader_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "5b5a06f0e432486f84fbb1560f62ae98"
+    },
+    {
+      "ObjectName": "HakkarLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "5dadaf41d72245feb9f8bd9bcb6a1253"
+    },
+    {
+      "ObjectName": "HakkarLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": "",
+      "Id": "72977b3279b94d09bf421bbb6e0c1d53"
+    },
+    {
+      "ObjectName": "HoggerLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "d235d9b6cade4bb4bc4de05cb263ccfe"
+    },
+    {
+      "ObjectName": "HoggerLeader_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "8b0e25f6c76b45e083b7e3ce9cccc313"
+    },
+    {
+      "ObjectName": "HoggerLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "268336ea81fb43b2879addafff48da30"
+    },
+    {
+      "ObjectName": "HoggerLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "a4b293ed825a447faeb5983f6229f762"
+    },
+    {
+      "ObjectName": "HoggerLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "6f76a5300e424522b0832c088cc9eebe"
+    },
+    {
+      "ObjectName": "HakkarLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "8e8427d2793a428dba36b0666d472550"
+    },
+    {
+      "ObjectName": "HoggerLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": "",
+      "Id": "ab59d929273e4323a0eff2cb34a4433d"
+    },
+    {
+      "ObjectName": "HakkarLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "d06ffae9511442d39d763169761ec1c4"
+    }
+  ],
+  "guid": "fb2bbef02b54d3c4b9d7b8165b6f04fe",
+  "name": "HoggerUnit_Mini_MiniStrings"
+}

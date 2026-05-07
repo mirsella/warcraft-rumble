@@ -1,0 +1,43 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9.5",
+  "m_minimumAcquireRadius": "3",
+  "m_phases": [
+    {
+      "m_phasePeriodSeconds": "0.825",
+      "m_animParamName": "IsCasting"
+    },
+    {
+      "m_operations": [
+        "7dbc24b81e1564498ab9f156995bc263"
+      ],
+      "m_animParamName": "IsCharging"
+    },
+    {
+      "m_phasePeriodSeconds": "0.66",
+      "m_animParamName": "IsChargeHit"
+    }
+  ],
+  "m_arc": "180",
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.8",
+  "m_totalAbilityTime": "5.6",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "9.5",
+  "m_acquirePathLimit": "15",
+  "m_acquirePathConeOffset": "-6",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "Charge",
+  "m_priority": 3,
+  "guid": "2eb5d18c148884d92a3aedf72612c8cf",
+  "name": "StonehoofTauren_AbilityCharge_AspectAbility"
+}

@@ -1,0 +1,23 @@
+{
+  "$type": "Gryphon.Data.OperationSearch, Assembly-CSharp",
+  "m_locationSearch": "Caster",
+  "m_radiusInclusionRule": "None",
+  "m_rings": [
+    {
+      "m_arc": "120",
+      "m_checks": [
+        "4b5d8b01916b2424991cf2ee549a2604"
+      ],
+      "m_operations": [
+        "2ce100439b1445f4eb737afc5a20a08d",
+        "0a3576dc1aab93c43afbfffae8b6c87e"
+      ],
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "7",
+      "m_relativeRadius": "4",
+      "m_teamAlignment": "Enemy"
+    }
+  ],
+  "guid": "4b07179bdf895c94b9410aa99528d71d",
+  "name": "Boss_Arthas_Melee_Cleave_OperationSearch"
+}

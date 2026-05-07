@@ -1,0 +1,44 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "06d1e57506085418baa2da8acc4840a8"
+  ],
+  "name": "CloseAllActiveUI_ActionUINodeModel",
+  "object_type": "MonoBehaviour",
+  "path_id": 5763202435829240697,
+  "typetree": {
+    "<BlockForceClose>k__BackingField": 1,
+    "<BlockGlueScreenSelector>k__BackingField": 0,
+    "<BypassQueue>k__BackingField": 1,
+    "<PermanentUIElement>k__BackingField": 0,
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "CloseAllActiveUI_ActionUINodeModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 7215078899757756302
+    },
+    "m_enforceUIStateModel": {
+      "m_FileID": 0,
+      "m_PathID": -8447212926756851343
+    },
+    "m_engageGlobalButtonLock": 0,
+    "m_optionalModules": [],
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": []
+    },
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

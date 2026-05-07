@@ -1,0 +1,535 @@
+_WavingTint
+Fade Color
+_MainTex
+Base (RGB) Alpha (A)
+_WaveAndDistance
+Wave and distance
+@Afff@
+_Cutoff
+Cutoff
+TerrainGrass
+UnityPerDraw
+UnityPerMaterial
+_CameraPosition
+_CameraRight
+unity_LightData
+unity_LightIndices
+unity_ObjectToWorld
+unity_WorldToObject
+ForwardLit
+<noninit>
+unity_FogStart
+unity_FogEnd
+unity_FogDensity
+unity_FogColor
+DisableBatching
+IGNOREPROJECTOR
+LIGHTMODE
+UniversalForward
+Geometry+200
+RenderPipeline
+UniversalPipeline
+RenderType
+GrassBillboard
+UniversalMaterialType
+SimpleLit
+DepthOnly
+DepthNormals
+STEREO_INSTANCING_ON
+UNITY_SINGLE_PASS_STEREO
+STEREO_MULTIVIEW_ON
+STEREO_CUBEMAP_RENDER_ON
+_MAIN_LIGHT_SHADOWS
+_MAIN_LIGHT_SHADOWS_CASCADE
+_MAIN_LIGHT_SHADOWS_SCREEN
+_ADDITIONAL_LIGHTS_VERTEX
+_ADDITIONAL_LIGHTS
+LIGHTMAP_SHADOW_MIXING
+SHADOWS_SHADOWMASK
+_FORWARD_PLUS
+_FOVEATED_RENDERING_NON_UNIFORM_RASTER
+DIRLIGHTMAP_COMBINED
+LIGHTMAP_ON
+FOG_LINEAR
+FOG_EXP
+FOG_EXP2
+INSTANCING_ON
+_ADDITIONAL_LIGHT_SHADOWS
+_SHADOWS_SOFT
+_SHADOWS_SOFT_LOW
+_SHADOWS_SOFT_MEDIUM
+_SHADOWS_SOFT_HIGH
+DEBUG_DISPLAY
+_RENDER_PASS_ENABLED
+_GBUFFER_NORMALS_OCT
+_GLOSSINESS_FROM_BASE_ALPHA
+Hidden/TerrainEngine/Details/UniversalPipeline/BillboardWavingDoublePass
+$Globalsp
+rMipBias,
+AlphaToMaskAvailable
+MainLightPosition0
+_Color,
+osCount`
+tAttenuao
+SpotDir4
+WorldSpaceCameraPos0
+ShadowParams<
+GFade9
+TerrainGrassL
+UnityPerMaterialH 
+mapTexturet
+`Projecf
+_mapST4
+`Occlus,
+Orobe,
+Subtractive
+cCascadT
+SplitSpheres0
+_Radiit
+Offset0
+ADDITIONAL_LIGHTSP
+3[_MAIN
+#ifdef VERTEX
+% 300 es
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+TUNITY
+ uniform
+#endif%
+SUPPORTSh
+(x) layout(loc!
+[ = x)/
+wBINDING.
+pbinding-
+, std140)
+vec3 i
+4 hlslcc_mtx4x46
+MatrixVP[4].
+_[20];
+sUnusedX
+mediump:
+RenderingLayer
+OData<
+Indices[20
+SpecCube0_HDR@
+oBoxMax;
+~Dynamic<
+erBounds_p
+PreviousM
+Vectors
+aSprite
+_Props
+eAndDistance5
+sin high
+ain_POS
+NORMAL0;6
+rTANGENT
+in_COLOR6
+EXCOORD0;
+u_xlat0;
+void main()
+Y.xy =
+L.xy;'
+q1.xyz =
+d(0.0, 
+K+ (--
+w = dot(M
+6.yyyy *
+b2, 4.8
+6.40884876, 
+-3.14159274, 
+S-0.16
+833330024, 
+`840999
+@6741m
+26967993;
+134839967))X
+Tclamp
+17549435e-38.
+Eesqrd
+10351562e-056
+f-0.5, 
+return;
+FRAGMENT
+GL_EXT_shader_tK
+#exten3
+P : en
+preci5
+}ImmCB_0`
+O[32][
+t,?_ST
+ _utoff5
+hinines
+sampler2D {
+OzcmpY
+SV_Target0
+g"I6_10
+Aop_n[
+t value) {
+ - 1; }
+V1.0,0
+c%30xF
+@u : %
+c31, 9.0!
+J12 /`
+){discard;}
+dtxVec0:!
+OLod(W
+R_loop
+>> (2u &n
+N& 3u4
+ThanEqual(
+y.zzyz),
+z.xyxx))
+wb8.y &&w
+.zyzx),-
+<< (2 & 
+_+ 1)]h
+F31 :]
+FOG_LINEAR`P?/
+0#.18vP
+kQ+37/
+FragCoord/
+?26]US
+Ra/26.
+7b36%R
+SoMAP_ONhS>
+;Zlog2(
+^exp2(
+34.4932404qL
+P$/13S
+/33_R)/13
+_MIXINGd
+Ua/28.
+.U@Subt
+b-)10&"
+/13;T+
+Q*30aT
+Ta/23.
+_CASCADE
+cCascad
+SplitSpheres0+
+_Radii
+C?3.y;
+J=?yzw
+9yzzJ$
+[d)10OW
+7RW*)10
+/10TW"
+VW!)42
+XW'10YW/42YW
+/18]WM
+TV+14Y
+2nX+25
+AW.1)#
+J.25:X
+"YoMAP_ONpYF/MUpY
+/35IY(.35d@
+Zlog2("
+34.4932404
+V).3]&
+_MIXING
+1X.2)#
+N43, E
+N40, 0
+[@Subt0
+/35&\(.35
+^exp2(qY
+/40WYW/40WY
+/.x;Z).3]&
+/279Z.
+/27:Z:/14;Z
+8;Z%/38;Z
+2{Z.27;Z
+0$Y .35%
+8z6/28
+LO,.y0
+K?29)!
+/27mN*
+gN)/27gN
+3?'/33(D
+6AOffso9
+.OSizeYE
+GP*22p /61
+F:2 /p
+G>20)#
+0flomG
+$$yyF/"0.
+<xxz-I?xzz@
+0+H:zyw
+%_6.wyw
+40816001k
+o320032M
+O14.zO
+_13.yx
+O.wxyE
+%?4.x)
+~.,20c^
+-62UA/18
+?ioni~
+#/18ZG
+6YG./18
+g/203K
+/205K$
+AK!-20
+oMAP_ONh
+DYlog2(x
+34.493240
+/27=E+
+)279E.27
+6E+/276E
+aG=/62aG
+-62aG/62Q
+78~/70W
+FOG_LINEARP~//
+p"/18Y
+F./183
+=/32kF 
+]/10kF
+G+/32<
+{J/70{J
+6^yN63, f;
+&70@#/70
+FOG_LINEAR`
+5:1 /_
+GZlog2(
+Wexp2(
+tg)yz2
+/27~H+
+)27zH-27#
+3wH+/27wH
+$?9.wY
+2&1/21
+#/18_I
+5^I.)18x"
+?I</18?I
+>I+/12?I
+g/21*M
+/21,M$
+8M!-21
+cCascadk+
+_Radii`
+tlessTha
+2;?yzw
+:u11(B
+11) << (2 & IB
+ ?3)]~=
+eA(b4{
+?5.xEP
+K 2.,!
+_ADDITIONAL_
+_SHADOWS_CASCADE
+#version 300 es
+(x) layout(locat
+K= x)/
+vec3 _WorldSpaceCameraPos;$
+4 hlslcc_mtx4x4unity_MatrixVP[4];
+PerDraw {
+ObjectTo
+rUnusedX;
+}LODFade2
+oParamsy
+ightData<
+ProbesOcclu0
+@Posi]
+_mapSTw
+SpriteColor6
+_WavingTint_
+EXCOORD
+i.xyz =
+K+ (-U
+(0.0, 0.0) :
+P6.yyy
+Dfrac`
+LwwwwG
+GL_EXT_shader_texture_lod
+ : enablev
+qImmCB_0
+2 _GlobalMipBia-
+_AlphaToMaskAvail
+Q_MainN
+msCountw
+Attenuaj
+lSpotDil
+Shadow[20]
+rCascade"
+Offset0'
+Material
+sampler2D
+=0) U!qSV_Targ&
+t value) {P
+c67, 9.
+@67 +l
+lessThan3
+$36_48*
+53.00.
+u22) << (2 &K
+_x1F))
+M+ 1)j*
+Ylog2(
+O4.w),
+34.4932404_
+?.0<i!
+jtxVec0
+OLod(y
+Wfloor
+Gmin(D
+!1158&/ 
+$_8.wyw
+OyyzzY
+40816001J
+o320032U
+&?4.x=
+O.wxy,
+$?4.x'
+u%/11a
+n4?/28
+5&z>`7
+Z:/22[:
+hLt_loop_1u@[0u) ;
+>> (2u & u
+N& 3u3
+U66)],
+?1 *#b
+?D/85&
+:5 **O
+MF67 :
+4:3 /`
+/11SM./11
+SM,.11
+/35|M*/35
+wM./11wM
+tM</11tM
+/33tM\/33tM
+)33tM/33tM=/33tM
+8`//38qM
+6R2/38DN
+O+21ZO
+$m?9.y
+s7/65'z
+FOG_LINEAR(
+M 2.D!
+@Subt0
+P(+68D
+6Eg,16"
+'%Q/28T
++N 2.u!
+2 R+24
+S(+74D
+S?7.xU
+jARGET0&t
+AdditionalLights
+pAttenua
+DPosii
+Shadows
+FadeParams
+rWorldToB
+Globals1451650910
+lphaToMaskAvailable
+gMipBia(
+SpaceCameraPos0
+TerrainGrassL$
+MaterialH
+MatrixVPh
+mapTextur
+3742147646
+p_Projec)
+015486146P
+_mapSTt
+656717772
+`Occlus
+_robes<
+4154069093
+3635602156
+306927054d
+SubtractiveC
+-~3454460(
+SplitSphereRadii
+285237924
+4056796005
+2372091990,;
+1733561202H<
+079763191d=
+1135423043
+1680246179
+205913842
+968580882
+mo330947
+921959370
+710978033
+8738681H
+3296609775
+220384393
+489062108`
+725268166
+1722166358<X
+890050255
+2293425199
+655860222
+652297295
+30325589
+1825408587
+135588937
+3549575
+t^0773"M
+_20260D
+339215303Df
+2?]/41
+560454277|
+2790025824i
+66139017
+486632431
+982862305
+1186318161
+4202424530(
+1457531174
+3156266886
+ADDITIONAL_LIGHTSD
+SjzZ7z
+GLSL.std.45
+vs_TEXCOORD1
++k0i"N
+FOG_LINEAR0(?"
+&)oMAP_ONt)>"$&t)SB
+A_Q2AT
+9|^Q |
+^Q/cd^Q
+2l0j^Q
+ 7&=+G!
+_MIXINGxx?
+&MrnSj
+BTI7F=
+<*/dg(
+|*r"1+|*&
+M@SOFT
++9N3fU
+2@J&qh
+df2"!B
+[Hg/<E
+5T#/,5T#;
+,E9"w$
+N/@"-6
+"vIf5#0
+PjO"5F8%&
+`("9N'
+EH$&_6H$/
+8 $/M8 $;
+l:"uG<&&g:<&/
+)!\<&9
+GoMAP_ON$H&"E"
+"CGx%&5:x%/
+hI/ONxIB"
+$0+9'g
+"K$0+9
+"9)P$pg
+9MZY+&
+PGlobals3363630944
+lphaToMaskAvailable4H
+vMipBias,
+_MatrixVP
+IdainTex
+C5%9&?
+:C0;9<
+2675411249
+_WorldSpaceCameraPos
+DEF"NL
+PNOL"`

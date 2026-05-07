@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nlog>
+    <targets>
+        <target name="LoadingEvents" type="Memory"
+                layout="${time} ${color-level}[${level}]${color-level:end=true} ${color-logger}[${logger}]${color-logger:end=true} ${message} ${simpleException}"/>
+        <target name="SplitGroup" type="SplitGroup">
+            <target name="UnityConsole" type="GryphonUnityConsole"
+                    layout="[${level}] [${logger}] ${message} ${simpleException}"
+                    nSLogLayout="[${level}] [${logger}] ${message} ${simpleException}"/>
+        </target>
+    </targets>
+    <rules>
+        <!-- Special loggers for GRY-107433: [Prod][M7] Missions fail to load due to asset loading errors -->
+        <logger name="BundleLoading" target="LoadingEvents" namespace="*" levels="Error, Warn, Info, Debug" final="True"/>
+        <logger name="SimMessages" target="LoadingEvents" namespace="*" levels="Error, Warn, Info, Debug" final="True"/>
+
+        <!-- Default logger for message not caught above. -->
+        <logger name="*" namespace="*" target="SplitGroup" levels="Error, Warn"/>
+    </rules>
+</nlog>

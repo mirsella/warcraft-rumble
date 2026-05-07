@@ -1,0 +1,492 @@
+{
+  "asset_file": "CAB-aebb6f0da5c1982beb00c5af4f736739",
+  "container_paths": [
+    "7f4b4ae1d3c044776adbb216236a4230"
+  ],
+  "name": "StarPointTome_WelderContract",
+  "object_type": "MonoBehaviour",
+  "path_id": 5947445192278913671,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "StarPointTome_WelderContract",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 6244205544174755609
+    },
+    "m_containerType": {
+      "m_path": "Gryphon.Client.UI.RobustChoice.StarPointTomeRWPresenter"
+    },
+    "m_fieldDefinitions": [
+      {
+        "m_fieldId": {
+          "m_idString": "61799de2114a4f5cb1ce67a55283a8ce"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "LeftMini",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "MiniLeft"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "6ea4147139024ae8abde94eedef48c09"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "RightMini",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "MiniRight"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "485a86acc90945e0bef09605be9f295b"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "LeftMini_RarityPoint_Int",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "RarityPointsCurrentLeft"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "bc4330af64344fcd91d2a4200b729368"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RightMini_RarityPoint_Int",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "RarityPointsCurrentRight"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "ee78bd3a5dc74638a1dedcfd0bb65e0c"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.Rarity+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "LeftMini_Rarity",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "RarityLeft"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "024a91efb9ab40fa8f96c226d83f2412"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.Rarity+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "RightMini_Rarity",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "RarityRight"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "2aef3842a77a41c4b5740660b662994f"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Client.WelderUnityObjectReference`1[[UnityEngine.Material, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "LeftMini_Rarity_Color_Material",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "RarityLeft.m_appearance.m_material.m_material"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "d21ce546582a43c89b9634b1261232b7"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Client.WelderUnityObjectReference`1[[UnityEngine.Material, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "RightMini_Rarity_Color_Material",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "RarityRight.m_appearance.m_material.m_material"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "133e82ac54ae49bf99ca3c29b22a3390"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "StarPoint_Amount_Int",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "StarPointAmountGranted"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "a6ed45981cf549b2ae8649a2b09e262b"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "StarPoint_Amount_Loc",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "StarPointAmountLocString"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "d728343bae1d48bb954c07efd934741f"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "TomePage_Loc",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TomePageLocString"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "9475a0b99422451d97a092735ce70bf6"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "TomePage_Current_Int",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TomePageCurrent"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "66c4fd5adf6c4a2a9267d7561e0c1d7a"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "TomePage_Total_Int",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TomePageTotal"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "89112d2e1943496c8cbbbdcc30f93af4"
+        },
+        "m_fieldType": {
+          "m_path": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "ShowCrit_Bool",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TomePageIsCrit"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "5bd2fca5feee4acfb6018f62aedfc038"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "LeftMini_Upgradable_Bool_Float",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "UpgradeableArrowAlphaLeft"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "61de89859ca64129b3f3d3efa1ebca93"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RightMini_Upgradable_Bool_Float",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "UpgradeableArrowAlphaRight"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "6e754bb064404c9a8a030c1d16ddb5a5"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "SelectLeft_Right_Index",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "ViewSelectedIndex"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "83517bd4d49740b9806ec487d50e8e80"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "LeftMini_RarityPoint_Final_Int",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "RarityPointsIfClaimedLeft"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "9a7ba7e2044b446bb44086eb255929c8"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RightMini_RarityPoint_Final_Int",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "RarityPointsIfClaimedRight"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "50786b863d944629bc5cf6d37aa74407"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "LeftMini_Level_Int",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "MiniLevelLeft"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "4f6ce10583f5498684918bb5d9894e7e"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RightMini_Level_Int",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "MiniLevelRight"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "c85cdf13727f49648f2962560b07ef75"
+        },
+        "m_fieldType": {
+          "m_path": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "Cheat_Button_Enabled_Bool",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "ShowCheatRandomClaimButton"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "61587a4663d34d72a299d1b18f5638ca"
+        },
+        "m_fieldType": {
+          "m_path": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "ShowOutro_Bool",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "ShowOutro"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "08e8b0d247304cf48ebd8435c633f915"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "LeftMini_MeterGroup_CanvasGroup_Alpha",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "MeterGroupAlphaLeft"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "0b8213c328d647d68f659ca89ec37495"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RightMini_MeterGroup_CanvasGroup_Alpha",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "MeterGroupAlphaRight"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "d752baf8e35d4d9ea426f9f795d08765"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "LeftMini_NewLabelGroup_CanvasGroup_Alpha",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "NewLabelGroupAlphaLeft"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "ce6ace3985984295966b82f8e416fa08"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "RightMini_NewLabelGroup_CanvasGroup_Alpha",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "NewLabelGroupAlphaRight"
+        }
+      }
+    ],
+    "m_objectDefinitions": [
+      {
+        "m_name": "LeftMiniButton",
+        "m_objectId": {
+          "m_idString": "aa87c0c876f9436cb967e2e784274c30"
+        },
+        "m_objectType": 1
+      },
+      {
+        "m_name": "RightMiniButton",
+        "m_objectId": {
+          "m_idString": "01f8687f049a458ebf26fe1c87cc81e3"
+        },
+        "m_objectType": 1
+      },
+      {
+        "m_name": "CheatButton",
+        "m_objectId": {
+          "m_idString": "a9e955e01e744296a321c6738de4f105"
+        },
+        "m_objectType": 1
+      },
+      {
+        "m_name": "MainReactiveAnimator",
+        "m_objectId": {
+          "m_idString": "d2027ed00e8e48f486026d569b7d1e37"
+        },
+        "m_objectType": 4
+      }
+    ],
+    "m_signalDefinitions": [
+      {
+        "m_name": "UpdateLeftMiniStarPoint",
+        "m_path": "",
+        "m_signalId": {
+          "m_idString": "a9ebe03d81734d3ba1b1e2073e31c73f"
+        }
+      },
+      {
+        "m_name": "UpdateRightMiniStarPoint",
+        "m_path": "",
+        "m_signalId": {
+          "m_idString": "3e0e8e6c2b934d3fa4d07261cfa89542"
+        }
+      },
+      {
+        "m_name": "UpdateTomePage",
+        "m_path": "",
+        "m_signalId": {
+          "m_idString": "50d7af5f02814ea8b2a3096285577414"
+        }
+      },
+      {
+        "m_name": "FinishStarTome",
+        "m_path": "",
+        "m_signalId": {
+          "m_idString": "33b014cefa42495c9fabc466cabcf47a"
+        }
+      }
+    ],
+    "m_textDefinitions": []
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "b946f1c9282fc884c9acd32abc3cfb87"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "0ed47560184446689f3ea64845daf95c"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "3e74bbe2f8194cbb9b1b1a3bdfec4170"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "39cdbb1eb8994f25a842dd975b6c580f"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "8bf9d653105347bc8d09b920cf11e82d"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "a2dfec2cfa774868bdfc775fefad7948"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "1ad13996e2684ff993e9af8ae78c6122"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "3ad5ba17074d4e369d609cf5b3a16c17"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "c4c32f2a1e0b49359bb8cb04f029c521"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "3aef68981b434c64b417722629c71912"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "5048a261cacc4c9cb7427a88ce0a5ecc"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "126f5e93336f4384a38668b99daabf6f"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "6f450dadc8c6432a87843d92ffe3d7f8"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "4235df9ade7c4ea592853c43a207913c"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Boss_Cenarius_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "27f3965faf7a4be794fb6861437a71a7"
+    },
+    {
+      "ObjectName": "CenariusLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "2ced8b708b0141ab83320210d327714c"
+    },
+    {
+      "ObjectName": "CenariusLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "33a83bd099014e8eab04ad30d879fc06"
+    },
+    {
+      "ObjectName": "Cenarion_D_CenariusLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "5765c36a18ec4b31a0e7eab06c706b9f"
+    },
+    {
+      "ObjectName": "Boss_Cenarius_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "58320a2cb01a42169a2dfa11569cd82b"
+    },
+    {
+      "ObjectName": "Cenarion_D_CenariusLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "6c3546a4577c4f07a0267db51b8a5179"
+    },
+    {
+      "ObjectName": "CenariusLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "75526bce2c984935ade1931e8a5eedea"
+    },
+    {
+      "ObjectName": "CenariusLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "a4ce4b6648fc45f9b831dc40e532d0c9"
+    },
+    {
+      "ObjectName": "CenariusLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "b782c863ac394fbd80e0d401b64f1e57"
+    },
+    {
+      "ObjectName": "CenariusLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "bb3adb437ab94da49de2251fd1e29a9f"
+    },
+    {
+      "ObjectName": "CenariusLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": null,
+      "Id": "d31b81ce72a64dcca52a32c121d82594"
+    },
+    {
+      "ObjectName": "CenariusLeader_AuraRange_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "ff407e5a1c754b8ca939a372622416ab"
+    }
+  ],
+  "guid": "ba62256e54b1f6841b3dcfcac108eccc",
+  "name": "Strings"
+}

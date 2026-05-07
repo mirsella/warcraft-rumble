@@ -1,0 +1,94 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Boss_Thrall_Warrior_Mini_MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "7fd9667adb32a6348b0b4c2a30750076"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "8603957a74734febb605c1eec5d2a896"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "27e75873bc8844049673b597b81600fd"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "68478619f9c0435f8035f497fa9b50ff"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "59760d57e5504b3cbb8627a46f70b86f"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "e7db116d535c487a9e7054fafe02cfab"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "6cf004c6808345a6a86273e13874b59f"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "c79feca0a4e14efca290bf8a410b6b3f"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "c6d1f1686279444ebe2f0735855f26f1"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "06fffca20442469fb7bed11237a03268"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "36034df6d0f44bb5849638a3e47d69df"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "6f2316cb36f34a72ae8d5783db3bfdc3"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "f0a7ec3fe2034a1ca2f2e5e88e878014"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "f963b24eb23c4372bb7cd16fb7e4136b"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Boss_Thrall_Warrior_AspectTooltip_Raid.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "3013cb6f6e8c4c3d957ef7f7c6a9a69a"
+    },
+    {
+      "ObjectName": "Boss_Thrall_Warrior_AspectTooltip_Raid.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "3eab7fb0559e4cfe87a358b200462fa8"
+    },
+    {
+      "ObjectName": "Boss_Thrall_Warrior_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "5dc673bd450f4740bfd0bb6979f1e835"
+    },
+    {
+      "ObjectName": "Boss_Thrall_Warrior_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "60a350db5cc74b28968072926a2b6a93"
+    }
+  ],
+  "guid": "e2a66938b8bac8d40bbe86a267b07b49",
+  "name": "Boss_Thrall_Warrior_Mini_MiniStrings"
+}

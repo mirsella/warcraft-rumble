@@ -1,0 +1,33 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.48",
+      "m_operations": [
+        "c83cec0850e0f4e49ad549cfeac233ee"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon_R"
+  ],
+  "m_checks": [
+    "ea07f2840ff821c40b080aaf0e2a958f"
+  ],
+  "m_periodSeconds": "0.7",
+  "m_totalAbilityTime": "2.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "9",
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityPoisonSpit",
+  "m_favorNewAbilities": true,
+  "m_priority": 2,
+  "guid": "2c43d0a30d935ea48af3eec33a7079a5",
+  "name": "Boss_Chimera_Ability_Poison_AspectAbility"
+}

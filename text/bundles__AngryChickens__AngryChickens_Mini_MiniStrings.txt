@@ -1,0 +1,154 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "431629caafafe9d47a63af03a7af4b56"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "19f50094b8aa4c55bde5a3e414c6791d"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "6b346b73e09a4ea78059232dc7192432"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "7fabb7b936b44e14bdc6fc6a99d761a2"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "0464eec70d954281bf3af88a9cb43476"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "d5524060cd8d42c8bf6326ed5443e3b9"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "760b4127bb8f4abf9569d18d69aa25ea"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "554e1edaae634b2ba24530ca2fcfe728"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "0df7a1086dfa41d4a6a70a716e19f385"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "7d90bfc38bd04ffea1cc9a6b62dfeb96"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "6828e34eb30a488f91ce5d2637ad8ce6"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "2fb3b313e72d4c5bb88b698ebd82377b"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "42a20eea7a0d4255b5fa3fe40381b82d"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "27e07b96ebd7409aa622cbef474f1e7d"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "AngryChickens_TalentBossChicken_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "0bfa4fe5adcb42f787077d5270dd7ef3"
+    },
+    {
+      "ObjectName": "AngryChickens_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "307b8fc18bcd47758a09ba0dcf2e363e"
+    },
+    {
+      "ObjectName": "AngryChickens_TalentBossChicken_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "6d03b25e69524c069d689672c20f8bc8"
+    },
+    {
+      "ObjectName": "AngryChickens_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "6d424e9ec55b4e82a3f8b898e9e43843"
+    },
+    {
+      "ObjectName": "AngryChickens_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "12f8147d32294171b286b2ed52f9a140"
+    },
+    {
+      "ObjectName": "AngryChickens_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "437bcc1e3e45418ba5b6d94e74fe0ce9"
+    },
+    {
+      "ObjectName": "AngryChickens_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "8f86e2ce90b541aa9a165715bb487a61"
+    },
+    {
+      "ObjectName": "AngryChickens_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "7c81618ede8140938b876e4dafc434b9"
+    },
+    {
+      "ObjectName": "AngryChicken_Avatar.data",
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": "",
+      "Id": "9a409a5b8d684c3f92ee3a87d844ee01"
+    },
+    {
+      "KeyFilter": "SpeechBubble",
+      "Context": "The string shown in a speech bubble (Commonly used in FTUE).",
+      "ContentCreatorComment": "",
+      "Id": "f9f6bbf9849f4348ba3f4d7073d58c17"
+    },
+    {
+      "KeyFilter": "SpeechBubble",
+      "Context": "The string shown in a speech bubble (Commonly used in FTUE).",
+      "ContentCreatorComment": "",
+      "Id": "70b5f6f9143e498188bd0b90d8aecbc4"
+    },
+    {
+      "KeyFilter": "SpeechBubble",
+      "Context": "The string shown in a speech bubble (Commonly used in FTUE).",
+      "ContentCreatorComment": "",
+      "Id": "c092884f63304d48b239261f1b84629c"
+    },
+    {
+      "ObjectName": "AngryChickens_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "d4ca4c888c0b491fa1cc7bbabe193623"
+    }
+  ],
+  "guid": "18a56780f3c727c4e9cd5bd14294b241",
+  "name": "AngryChickens_Mini_MiniStrings"
+}

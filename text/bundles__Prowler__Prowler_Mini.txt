@@ -1,0 +1,76 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "9fac38d71d39fd34b9841b6cabce2ab1",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.6001843,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "66c39843d806514439db92d68e3d60bb"
+    }
+  ],
+  "m_gold": "3",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "3956b7efe7c6e488899ff8b014d44b17",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "0, 2"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "a2ed2c1bd490944529f6049c420f87ee",
+  "m_portraitImage": "9ce0f2ef881ec9040982002a28f2d4d8,Indicator_Prowler_Pose",
+  "m_collectionNameRef": "5bce4f7a23b94577a6a2249519b9fc72",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "27abf625c024e44dab45d2de69c69614",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "e24c40dbaae4479a97d4e628652b917a",
+  "m_shortSummaryRef": "f5c79b061e4d41b0a9619534b7b58bf6",
+  "m_rewardStringRef": "649e3ce1e747439fbd7587ed86fb793e",
+  "m_stats": "6d05d9fa4aa1445bea924dbbbbd551d6",
+  "m_traits": [
+    "0b79d782d44f34249a3945f698feca15",
+    "6190bce9bf4db024d9a3748ff119128e",
+    "dc550281015ef4e4c9de58392e762044"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Prowler_MOS",
+  "m_equipPermission": "b9a3675ffeca848eca43d72f43c0859d",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchaseEvent": "5421b03db6f044ab4a7504d1808915a5",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "a7562a08ec021cb4eb8367c83a3b885a",
+    "2bc03d6410ea74e4cb9b6166a90e5190",
+    "906bf0f651033fe4e89f7c4d0a80c7fe"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "a7562a08ec021cb4eb8367c83a3b885a",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "0b79d782d44f34249a3945f698feca15",
+        "6190bce9bf4db024d9a3748ff119128e",
+        "dc550281015ef4e4c9de58392e762044",
+        "11069c0a855df6940aca8f71b4a311a1"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_Unit_Prowler_Celebration",
+    "m_bankName": "Unit_Prowler"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "f6379dec39f4447b483eb7b6a672597e",
+  "name": "Prowler_Mini"
+}

@@ -1,0 +1,82 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "0ff9beaf4f75caa44ba971b141084dff",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.15,
+    "m_maximum": 0.8
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "d3950f5544d598e4488cbf41fcb71b57"
+    }
+  ],
+  "m_variableCostMax": "10",
+  "m_gold": "3",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "7d1498535cfa5a547944b3c9610aa8da"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "02d5cf81f23b6a9498da61ca8541056e",
+  "m_isLeader": true,
+  "m_portraitImage": "574d61928f0b8ac43a54941586b5201f,Portrait_Leader_Ysera",
+  "m_leaderSelectImage": "c5a82a464f3b29f4e9618d8dea561acb,Indicator_YseraLeader_Pose",
+  "m_collectionNameRef": "03f203e58a164f9a97a0e577ad9113d0",
+  "m_wildcardNameRef": "9e752a8365024ac29e4b53cc25de49ac",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "a3d031992f6d346c087452977d4d8070",
+    "3e51512565ace461b8dbfb63df319f5f"
+  ],
+  "m_descriptionRef": "c8d24642aefe4c728982e8957725054a",
+  "m_abilityDescriptionRef": "083e0585e4cc4621869d77e9d2f9503a",
+  "m_shortSummaryRef": "f858f548ee824415bf8a7519590c3234",
+  "m_rewardStringRef": "31bf03303cc04fdcada48135ace264a0",
+  "m_stats": "27970d09c52e87b49b5818209a62d300",
+  "m_traits": [
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "d8498d1bca67fc1408bcd0bd9beee6bb",
+    "6bec13104f77a0044a92730cea10aded",
+    "654b871902472a34b918a33b8ddd47c9",
+    "b907dbf0b2e10b14ebba1de7c51b38da",
+    "96344aa7ac5b0f341a063c0d35e28109"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Ysera",
+  "m_equipPermission": "ad1f5b95d4eb3284ba436654d2e8a7e0",
+  "m_purchaseGoldCostRef": "590f30630f3a74e73982f9c7913fdce3",
+  "m_wildcardPurchaseGoldCostRef": "e442ea9559a8b4365b9dca66794feb50",
+  "m_purchasePermission": "331f23fe0bb9d474e8a8d17f88ee6f28",
+  "m_usePurchasePermissionAfterSeason": "d9e2ba83b0adf5a42b8cfb368f25e2e7",
+  "m_purchasePermissionAfterSeason": "e9f268f56dca40c47b0c701364d9c0f8",
+  "m_purchaseEvent": "be371d83441c30c468d269201a3a199a",
+  "m_availableTalents": [
+    "c23983662dd5bb14da7d0665d120d17a",
+    "23a7f3c84145a6f4ea098e5dcd93ca85",
+    "afdc814da278af04382bcf711971b66c"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "c23983662dd5bb14da7d0665d120d17a",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideArmyBuffs": true,
+      "m_armyBuffs": [
+        "f65fa2a36eeb1fc4e91315c3cfb99112",
+        "487a75a6d340b8c439ffac84e99ce88f",
+        "ccb62166e2354f9439d8dad87744650a"
+      ]
+    }
+  ],
+  "m_ownedRewards": [
+    "4a457bc80358cd346bf1a5f7b943f290"
+  ],
+  "m_armyBuffs": [
+    "f65fa2a36eeb1fc4e91315c3cfb99112",
+    "487a75a6d340b8c439ffac84e99ce88f"
+  ],
+  "m_celebrationVoiceOver": {},
+  "m_progressionRarityTable": "ed5df580fad4c00449eb61a8c2b7520b",
+  "guid": "061e6e3ffd3b2b542bc6e6f495656e47",
+  "name": "YseraLeader_Mini"
+}

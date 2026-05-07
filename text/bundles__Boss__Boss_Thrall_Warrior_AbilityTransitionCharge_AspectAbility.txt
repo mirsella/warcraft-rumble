@@ -1,0 +1,42 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Everyone",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_ignoreTaunter": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,SpecialPrototype",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "100",
+  "m_minimumAcquireRadius": "3",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operations": [
+        "14699a2a9ae136d46bd79141f174fd7d",
+        "da1ae74d51c895d428b74a7cb49da99c"
+      ],
+      "m_animParamName": "isCharging"
+    }
+  ],
+  "m_arc": "360",
+  "m_checks": [
+    "67b6f4e1948bd7845a9eb67afe2a1cb3"
+  ],
+  "m_periodSeconds": "3.5",
+  "m_totalAbilityTime": "999.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_lineOfSightRayHeight": "3",
+  "m_range": "100",
+  "m_ignorePathing": true,
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityCharge",
+  "m_initialCharges": 1,
+  "m_maximumCharges": 1,
+  "m_priority": 6,
+  "guid": "4202f82e9560918408c7d6bc715aa2b6",
+  "name": "Boss_Thrall_Warrior_AbilityTransitionCharge_AspectAbility"
+}

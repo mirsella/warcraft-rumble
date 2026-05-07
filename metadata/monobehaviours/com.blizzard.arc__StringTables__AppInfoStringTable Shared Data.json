@@ -1,0 +1,68 @@
+{
+  "asset_file": "CAB-4c259a9eacff6294166fb45d00987b89",
+  "container_paths": [
+    "Assets/AppLocalization/StringTables/AppInfoStringTable Shared Data.asset"
+  ],
+  "name": "AppInfoStringTable Shared Data",
+  "object_type": "MonoBehaviour",
+  "path_id": 4564197988063414720,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_Entries": [
+      {
+        "m_Id": 524063965184,
+        "m_Key": "UserTrackingUsageDescription",
+        "m_Metadata": {
+          "m_Items": []
+        }
+      },
+      {
+        "m_Id": 69216000539615232,
+        "m_Key": "DisplayName",
+        "m_Metadata": {
+          "m_Items": []
+        }
+      },
+      {
+        "m_Id": 86478794255228928,
+        "m_Key": "BundleName",
+        "m_Metadata": {
+          "m_Items": []
+        }
+      }
+    ],
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_KeyGenerator": {
+      "rid": 7423560074059579417
+    },
+    "m_Metadata": {
+      "m_Items": []
+    },
+    "m_Name": "AppInfoStringTable Shared Data",
+    "m_Script": {
+      "m_FileID": 1,
+      "m_PathID": 7442561414784416887
+    },
+    "m_TableCollectionName": "AppInfoStringTable",
+    "m_TableCollectionNameGuidString": "23e1d1a30c8511a49b1b85cbc6837781",
+    "references": {
+      "RefIds": [
+        {
+          "data": {
+            "m_CustomEpoch": 1695771020970
+          },
+          "rid": 7423560074059579417,
+          "type": {
+            "asm": "Unity.Localization",
+            "class": "DistributedUIDGenerator",
+            "ns": "UnityEngine.Localization.Tables"
+          }
+        }
+      ],
+      "version": 2
+    }
+  }
+}

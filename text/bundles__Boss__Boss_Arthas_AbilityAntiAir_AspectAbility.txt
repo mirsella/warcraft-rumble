@@ -1,0 +1,31 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.63",
+      "m_operations": [
+        "c831c96f2ecb2844d952663f9f98ba0f"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Hand_L"
+  ],
+  "m_checks": [
+    "06f754a280234b742ad0b551834d037d"
+  ],
+  "m_periodSeconds": "1.5",
+  "m_totalAbilityTime": "2.2",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "7",
+  "m_animParamName": "AbilityRanged",
+  "guid": "7ac5b0f65133d0047ae63be936733990",
+  "name": "Boss_Arthas_AbilityAntiAir_AspectAbility"
+}

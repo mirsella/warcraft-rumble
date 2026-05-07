@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.39",
+      "m_operations": [
+        "f0770b03c58adaa4ba00424cbfc24d5d"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604",
+    "0ff9e9eaafedf124495eaebbd8885ee7"
+  ],
+  "m_periodSeconds": "1.2",
+  "m_totalAbilityTime": "1.6",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityAxeHit",
+  "guid": "e4bb063c781d09743ab5c112834768bf",
+  "name": "WarsongGrunts_Duelist_AxeHit_AspectAbility"
+}

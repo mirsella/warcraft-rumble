@@ -1,0 +1,31 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.6",
+      "m_operations": [
+        "b1c07955c9bcaf748afed9b87af25925",
+        "9bde55c5008120b48ab17086bb1fcab2"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon"
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.33",
+  "m_totalAbilityTime": "2.3",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "9",
+  "m_animParamName": "AbilityBombThrow",
+  "guid": "bcccb9b6bf9efae4194bb98ac9e2c571",
+  "name": "PlagueFarmer_AbilityBombThrow_AspectAbility"
+}

@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-9",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.5",
+      "m_operations": [
+        "6a279ac4c31f847d9afc8eaf60c215b9"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon"
+  ],
+  "m_checks": [
+    "73ed22f0abfe917428ee62bbc54f3cdf"
+  ],
+  "m_periodSeconds": "1.1",
+  "m_totalAbilityTime": "1.1",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "5",
+  "m_animParamName": "AbilityHammerThrow",
+  "guid": "dbce44e618464430799ab7d486363839",
+  "name": "GryphonRider_AbilityHammerThrow_AspectAbility"
+}

@@ -1,0 +1,21 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "TimedRefresh",
+  "m_fixedDuration": {},
+  "m_refreshReference": "SlotUnlock",
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {
+    "m_days": 1
+  },
+  "m_refreshCount": 1,
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleOffsetAmount": {},
+  "m_scheduleOfferDuration": {},
+  "m_scheduleWindowDuration": {},
+  "m_scheduleMinimumRemainingTime": {},
+  "guid": "5d37c0a83bbfdc64d86d3a7aca2e5c4d",
+  "name": "OnePerDayTiming"
+}

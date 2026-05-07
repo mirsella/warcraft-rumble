@@ -1,0 +1,97 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "5946c1f385dbfd74cbfcbf3b9ff33463"
+  ],
+  "name": "Quests_FTUE_UIDisplaySequence",
+  "object_type": "MonoBehaviour",
+  "path_id": 3819170023737277199,
+  "typetree": {
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Quests_FTUE_UIDisplaySequence",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -5245919444507963373
+    },
+    "m_autoCompleteConditions": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": -7377191656359959543
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "m_background": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_bypassQueue": 0,
+    "m_clientProgressionTrackingModule": {
+      "<HasBeenCompleted>k__BackingField": 0,
+      "<PlayerProfileKey>k__BackingField": {
+        "assetReference": {
+          "m_FileID": 22,
+          "m_PathID": -245403501185032532
+        },
+        "m_assetGuid": "66e8d73f9db7e98418150f0aae9402f4",
+        "m_dataType": 1,
+        "m_serializedVersion": 1
+      },
+      "<ShouldSavePartialProgress>k__BackingField": 0
+    },
+    "m_keysToMarkCompleted": [],
+    "m_localPrefKey": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_optionalModules": [],
+    "m_trackedQueueables": [
+      {
+        "m_millisecondTimeout": 45000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 5585022172858445237
+        },
+        "m_saveBehavior": 0
+      },
+      {
+        "m_millisecondTimeout": 45000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 4260165546936829965
+        },
+        "m_saveBehavior": 0
+      },
+      {
+        "m_millisecondTimeout": 45000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 2267658052456754688
+        },
+        "m_saveBehavior": 0
+      }
+    ],
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "623636f54759d584db112f217e993450"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "aa4f171a241740959aac363fa86750c0"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "e05e0486d95e4f96a8c542df70b85973"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "42413faef7b143f9a282ea8d25236982"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "cc935cd3a952406a99d0c84ba06b499e"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "b93d39ac5b8042179b266988091ac023"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "da950c2df71f49abb92c525c5bf4092b"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "68f99d8f30224f9faa8e0f285044b803"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "403e9bb17df3427e9a656be802202902"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "0ab5826b35704c19b8de68b9e246d8ba"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "0930005ac5374862bc7fd791f86d536b"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "874dac438e8444119276c790b3938263"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "8e10cc5803d24ff78a0eb103a49c66e4"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "f78a7a993b474467939833385c9f446a"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Bloodmage Thalnos",
+      "Gender": "Male",
+      "AudioFileName": "DX_BloodmageThalnos_BossCaptureTower_01.wav",
+      "ObjectName": "BloodmageThalnos_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "4400909e2f7144d5aa0566564e43d84a"
+    },
+    {
+      "Speaker": "Bloodmage Thalnos",
+      "Gender": "Male",
+      "AudioFileName": "DX_BloodmageThalnos_Intro_01.wav",
+      "ObjectName": "BloodmageThalnos_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "444b04da48834a90b9d4cc032603de58"
+    },
+    {
+      "Speaker": "Bloodmage Thalnos",
+      "Gender": "Male",
+      "AudioFileName": "DX_BloodmageThalnos_BossWin_01.wav",
+      "ObjectName": "BloodmageThalnos_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "79f914e9456240aba13d30efb89d20fa"
+    },
+    {
+      "Speaker": "Bloodmage Thalnos",
+      "Gender": "Male",
+      "AudioFileName": "DX_BloodmageThalnos_PlayerWin_01.wav",
+      "ObjectName": "BloodmageThalnos_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "86c1871d5c2249e2b91f3522ffb8fd3f"
+    },
+    {
+      "Speaker": "Bloodmage Thalnos",
+      "Gender": "Male",
+      "AudioFileName": "DX_BloodmageThalnos_Ready_01.wav",
+      "ObjectName": "BloodmageThalnos_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "97d9e7f1f4424c57816f10727af2fd3b"
+    },
+    {
+      "Speaker": "Bloodmage Thalnos",
+      "Gender": "Male",
+      "AudioFileName": "DX_BloodmageThalnos_Ready_01.wav",
+      "ObjectName": "BloodmageThalnos_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "d1ae9374f6f542d1a607851ccab0852e"
+    }
+  ],
+  "guid": "1bf34a407fda6fd459f7f9defeb07779",
+  "name": "BloodmageThalnos_Mini_VoiceOverStrings"
+}

@@ -1,0 +1,67 @@
+{
+  "$type": "Gryphon.Data.MatchmakerData, Assembly-CSharp",
+  "m_missionPoolPvp": [
+    "6194136b0735e574dbc34a1f88bcb303",
+    "743adf8a7483edc47bb3332d3c4a956c",
+    "26d32043902ec5e4e973f6cc5adb7926",
+    "69ca122b6353f084d8430a67496d6f4d",
+    "2f65ef9e54eff114bb2d5a0ec5077c79"
+  ],
+  "m_aiFallbackQueueTime": {
+    "m_minSeconds": 16,
+    "m_maxSeconds": 24
+  },
+  "m_aiFallbackEnabled": true,
+  "m_lossStreakBreakingEnabled": true,
+  "m_lossStreakThreshold": 5,
+  "m_lossStreakMmrAdjustment": -500,
+  "m_buckets": [
+    {
+      "m_lowerBound": -1,
+      "m_upperBound": 1000
+    },
+    {
+      "m_lowerBound": 1000,
+      "m_upperBound": 2000
+    },
+    {
+      "m_lowerBound": 2000,
+      "m_upperBound": 3000
+    },
+    {
+      "m_lowerBound": 3000,
+      "m_upperBound": 3500
+    },
+    {
+      "m_lowerBound": 3500,
+      "m_upperBound": 4000
+    },
+    {
+      "m_lowerBound": 4000,
+      "m_upperBound": 4500
+    },
+    {
+      "m_lowerBound": 4500,
+      "m_upperBound": 10000
+    },
+    {
+      "m_lowerBound": 10000,
+      "m_upperBound": -1,
+      "m_disableAiFallback": true
+    }
+  ],
+  "m_bucketRatingFuzziness": 50,
+  "m_mmrRangeInitial": 300,
+  "m_mmrRangeIncreasePerSecond": 100,
+  "m_initialBotGameCount": {
+    "m_nonAbGroupValue": 30
+  },
+  "m_initialBotGameQueueTime": {
+    "m_minSeconds": 2,
+    "m_maxSeconds": 6
+  },
+  "m_profileKeyCollection": "75b1693bdb1024a48b0156424c8f83c3",
+  "m_pvpPrioritizeMmrExtremesDelaySeconds": 60,
+  "guid": "39439154b1eb64e3ca809190d7ad8ecd",
+  "name": "MatchmakerData"
+}

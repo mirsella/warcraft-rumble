@@ -1,0 +1,72 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "bdc4d8edc55f425499fdb792d236a05e",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.1875921,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "d8ebc664895241945ab65878684dffa7"
+    }
+  ],
+  "m_gold": "4",
+  "m_spawns": [
+    {
+      "m_assetReference": "ba0f39b19d1beb44fb42054406cf8601"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "a2ed2c1bd490944529f6049c420f87ee",
+  "m_isLeader": true,
+  "m_portraitImage": "0caaa179c1855064d9fd055df4a71a6b,Portrait_Leader_Hogger",
+  "m_leaderSelectImage": "c91e029046af36046a63048fbd309ed9,Indicator_Hogger_Pose",
+  "m_collectionNameRef": "d235d9b6cade4bb4bc4de05cb263ccfe",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "268336ea81fb43b2879addafff48da30",
+  "m_abilityDescriptionRef": "ab59d929273e4323a0eff2cb34a4433d",
+  "m_shortSummaryRef": "a4b293ed825a447faeb5983f6229f762",
+  "m_rewardStringRef": "6f76a5300e424522b0832c088cc9eebe",
+  "m_stats": "51280f2364976824daa500690eec914f",
+  "m_traits": [
+    "6190bce9bf4db024d9a3748ff119128e"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Hogger_MOS",
+  "m_equipPermission": "073dd796c0a314e02b60fe693c386de0",
+  "m_purchaseGoldCostRef": "590f30630f3a74e73982f9c7913fdce3",
+  "m_wildcardPurchaseGoldCostRef": "e442ea9559a8b4365b9dca66794feb50",
+  "m_purchasePermission": "e9f268f56dca40c47b0c701364d9c0f8",
+  "m_purchaseEvent": "da2616f340bad714aa0c614efde74259",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "3afbcbf64f518cf45a7da1cabd74fe5a",
+    "21181fe41613e9d4897d01720478b840",
+    "73ab7abaedf062c4ba3678fb4b0881a5"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "21181fe41613e9d4897d01720478b840",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "6190bce9bf4db024d9a3748ff119128e",
+        "6bec13104f77a0044a92730cea10aded"
+      ]
+    }
+  ],
+  "m_ownedRewards": [
+    "2a22c827e1b9c45f3b4d0bbc088e5dc0"
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_Hogger_Celebration",
+    "m_bankName": "DX_Unit_Hogger"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "ed5df580fad4c00449eb61a8c2b7520b",
+  "guid": "6f5550cc788df4d12aa1b4abd1224cbb",
+  "name": "HoggerLeader_Mini"
+}

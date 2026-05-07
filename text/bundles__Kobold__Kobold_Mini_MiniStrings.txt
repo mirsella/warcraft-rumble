@@ -1,0 +1,358 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "31ce4f5d13bfae5418aeaedec9f2a255"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "68550d78231c4108b54ab9c66bd68b28"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "c0a6a8e1ff0345e8a25d3c68bac32862"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "47cb22601e374e538515890189326a5e"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "7137af1fc1e44998bf85cda5b9b874f2"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "98465e6b8cbd404dacc585d527637c5b"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "984ae61935e7434ca01a05c23cad63aa"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "55d83fc3e3144459bb607c189a461c58"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "1ef9457ceb19486cbba77f3076b9b5dc"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "15f1756923a2459fbff732f7124bc6cb"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "ad4b284a977c42daa22e2c8444b46a57"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "1b656f612a6443a7909702b4ebd48cf5"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "61a1808d988b4a4eb33a4aa4ca8affd1"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "286166385ad6497d95d2ab9b314ccc31"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "KoboldUndeadSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "Skin name",
+      "Id": "00534a1dcd1f4999a3b7249d5d517ab0"
+    },
+    {
+      "ObjectName": "KoboldBlackRockSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "Skin name",
+      "Id": "049384799b74443dab09ffd1950b8db8"
+    },
+    {
+      "ObjectName": "KoboldHordeSkin.data",
+      "KeyFilter": "Skin/Description",
+      "Context": "The description of what this skin.",
+      "ContentCreatorComment": null,
+      "Id": "05478fd21ef743629a74bfd814120086"
+    },
+    {
+      "ObjectName": "Cenarion_DamageInstances_OnGoal_WithAncientOfWar.data",
+      "KeyFilter": "SeasonalEvents/ChallengeData",
+      "Context": "Description of a seasonal event challenge",
+      "ContentCreatorComment": null,
+      "Id": "0d8547c19d674062b73cb695bc1c432c"
+    },
+    {
+      "ObjectName": "KoboldCenarionSkin.data",
+      "KeyFilter": "Skin/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "15b4bce1f3fa43439041386ed3a5ffb6"
+    },
+    {
+      "ObjectName": "Kobold_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "17167b9396fb4a4d8b7179d9668caef4"
+    },
+    {
+      "ObjectName": "DungeonLoot_ReallyBigCandle_SwoleKobold_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "18cf5ff4cc094ab2823949713e0fb1e7"
+    },
+    {
+      "ObjectName": "Cenarion_DamageInstances_OnGoal_WithAncientOfWar_15.data",
+      "KeyFilter": "SeasonalEvents/ChallengeData",
+      "Context": "Description of a seasonal event challenge",
+      "ContentCreatorComment": null,
+      "Id": "1be91d5383734b59823f983b8f70e34b"
+    },
+    {
+      "ObjectName": "KoboldUndeadSkin.data",
+      "KeyFilter": "Skin/Description",
+      "Context": "The description of what this skin.",
+      "ContentCreatorComment": null,
+      "Id": "2c32f649aa9d441a983a6f26a6b53bab"
+    },
+    {
+      "ObjectName": "KoboldUndeadSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": null,
+      "Id": "2f8e0a64624b43ee8a9f7080fee57d48"
+    },
+    {
+      "ObjectName": "KoboldAllianceSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "Skin name",
+      "Id": "305d1d8007254dfab852671f6e033c7b"
+    },
+    {
+      "ObjectName": "Kobold_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "3bb0be101b21461a82145f930a0cb43a"
+    },
+    {
+      "ObjectName": "Kobold_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "07b3087783dd4b0fa9587f35082b4277"
+    },
+    {
+      "ObjectName": "Kobold_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "2f5231afaec44c3b95f2a5a4fb466160"
+    },
+    {
+      "ObjectName": "KoboldLichKingSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "Skin name",
+      "Id": "31261434771043e1a93a71a3aea4fa54"
+    },
+    {
+      "ObjectName": "DungeonLoot_ReallyBigCandle_SwoleKobold_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "40d9baa629344ad9b33c8e28a501e595"
+    },
+    {
+      "ObjectName": "KoboldBlackRockSkin.data",
+      "KeyFilter": "Skin/Description",
+      "Context": "The description of what this skin.",
+      "ContentCreatorComment": null,
+      "Id": "4df69b2951c4404b8e4c97175cf77f99"
+    },
+    {
+      "ObjectName": "KoboldMechSkin.data",
+      "KeyFilter": "Skin/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "6b1c93c9a10d46bb841a8e39908aada5"
+    },
+    {
+      "ObjectName": "KoboldCenarionSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "Skin name",
+      "Id": "761466f1e8834698bddf88fb0cf7753d"
+    },
+    {
+      "ObjectName": "KoboldLichKingSkin.data",
+      "KeyFilter": "Skin/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "7a379f42c4d2444ebd70ed99181c9be6"
+    },
+    {
+      "ObjectName": "KoboldMechSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": null,
+      "Id": "8ae24f4e93ce40d6a8bd8d0c3d7a2146"
+    },
+    {
+      "ObjectName": "KoboldDefaultSkin.data",
+      "KeyFilter": "Skin/Description",
+      "Context": "The description of what this skin.",
+      "ContentCreatorComment": null,
+      "Id": "8d2d118a3c1941819dbac442c23692af"
+    },
+    {
+      "ObjectName": "KoboldBeastSkin.data",
+      "KeyFilter": "Skin/Description",
+      "Context": "The description of what this skin.",
+      "ContentCreatorComment": null,
+      "Id": "ddbedc4f3c8144f798ba3766f1845a2f"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "e19c8b8b32574defa9810a4f14fe3111"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "18cf248a89884b83b921897b8ddfcbf2"
+    },
+    {
+      "ObjectName": "KoboldAllianceSkin.data",
+      "KeyFilter": "Skin/Description",
+      "Context": "The description of what this skin.",
+      "ContentCreatorComment": null,
+      "Id": "4a85323508ef4a9995cdaa88ecde4717"
+    },
+    {
+      "ObjectName": "Kobold_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "6adc0036ce3b4cf3955963a00b6ae22f"
+    },
+    {
+      "ObjectName": "KoboldHordeSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "Skin Name",
+      "Id": "a10bb9824a274760b77eaf7f3f6a73a1"
+    },
+    {
+      "ObjectName": "KoboldWinterVeilSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "Skin name",
+      "Id": "8a11cd2b3ccb4cc3958490e22c7531b1"
+    },
+    {
+      "ObjectName": "KoboldDefaultSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": null,
+      "Id": "a1170b5e03c34e2a9934c926235e9ef5"
+    },
+    {
+      "ObjectName": "KoboldCenarionSkin.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "a6b3eed6292045a9b4c247a4c7040b18"
+    },
+    {
+      "ObjectName": "KoboldMechSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "Skin name",
+      "Id": "a7373353911d40a5a7ad3186dd16d39d"
+    },
+    {
+      "ObjectName": "KoboldLichKingSkin.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "aaa541e9ca844ed18189fc90983ce3f1"
+    },
+    {
+      "ObjectName": "KoboldLichKingSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": null,
+      "Id": "b719681c06ae4c87a5d77d2b4796d835"
+    },
+    {
+      "ObjectName": "Kobold_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "c34bba32e3ca4163a2363641bd3a5a32"
+    },
+    {
+      "ObjectName": "KoboldBeastSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "Skin name",
+      "Id": "cafdc7b3bc4e4a2b96b94a18bcc880da"
+    },
+    {
+      "ObjectName": "KoboldUndeadSkin.data",
+      "KeyFilter": "Skin/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "d5bfb0e84f694c7f947de018907f38f5"
+    },
+    {
+      "ObjectName": "DungeonLoot_ReallyBigCandle_SwoleKobold_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "e0d3005a10e9447b90cea0b296d8bc08"
+    },
+    {
+      "ObjectName": "Kobold_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "eba47bf4136846a0b0c304d2cb751ed5"
+    },
+    {
+      "ObjectName": "KoboldWinterVeilSkin.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "f0b82d82c2f64f0a97c5cc4910c8a260"
+    },
+    {
+      "ObjectName": "KoboldCenarionSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": null,
+      "Id": "f797476c3d9742b58b8124a9770cb392"
+    },
+    {
+      "ObjectName": "KoboldMechSkin.data",
+      "KeyFilter": "Skin/Description",
+      "Context": "The description of what this skin.",
+      "ContentCreatorComment": null,
+      "Id": "f91399bb2622453fa5a3f4a2b34c1c3b"
+    }
+  ],
+  "guid": "1ceaa3aed39ce3d45a2b26aea0476996",
+  "name": "Kobold_Mini_MiniStrings"
+}

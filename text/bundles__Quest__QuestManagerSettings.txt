@@ -1,0 +1,71 @@
+{
+  "$type": "Gryphon.Data.QuestManagerSettings, Assembly-CSharp",
+  "m_historyCompletedSkullsPercentage": 50,
+  "m_historyMiniCount": 0,
+  "m_rerollExpiredMaxHours": 48,
+  "m_unlockPermission": "06ad40b4f73b64af685552e9d612fa43",
+  "m_deckList": {
+    "m_numberOfNonRandomDeals": 1,
+    "m_deckCounts": [
+      {
+        "m_deck": "941d9dd31a8e74211941138bc98cd86f"
+      },
+      {
+        "m_deck": "c1b285f16233140a3aa3cda9fae4906a"
+      },
+      {
+        "m_deck": "b3e933a355f64498fb2951e4a99165ea"
+      },
+      {
+        "m_deck": "5a7b072f3c3b94d13a452d817f953013"
+      },
+      {
+        "m_deck": "c1b285f16233140a3aa3cda9fae4906a"
+      },
+      {
+        "m_deck": "b3e933a355f64498fb2951e4a99165ea"
+      },
+      {
+        "m_deck": "941d9dd31a8e74211941138bc98cd86f"
+      },
+      {
+        "m_deck": "b3e933a355f64498fb2951e4a99165ea"
+      }
+    ]
+  },
+  "m_warmupMissions": {},
+  "m_expirationTimeToHideAboveHours": 12,
+  "m_questStoreAddPerDay": 300,
+  "m_maximumStoredQuestsDoNotChange": 300,
+  "m_firstQuestMissions": [
+    {
+      "m_missionReference": "9a1ee75b5d312bb41a931b4fb204da05"
+    },
+    {
+      "m_missionReference": "0b94c2da13f155a4fa9448e49b590727"
+    },
+    {
+      "m_missionReference": "edb9612398e4c3c49a20a5e6655135fe"
+    }
+  ],
+  "m_expiredRaritiesForPvpWin": [
+    "38e46b203118b4502b42df0d45f4971a"
+  ],
+  "m_preferredQuestTargetLeaders": 0,
+  "m_questBuckets": [
+    {
+      "m_questFilters": [
+        "ActiveArmy"
+      ],
+      "m_questMiniSelection": "LowestExp"
+    },
+    {
+      "m_questFilters": [
+        "ActiveArmy"
+      ]
+    },
+    {}
+  ],
+  "guid": "cd3c1c315b9e341f2ab85a89a1d9aac1",
+  "name": "QuestManagerSettings"
+}

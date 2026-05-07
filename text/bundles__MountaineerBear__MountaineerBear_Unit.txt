@@ -1,0 +1,52 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "52bdae946c30863419ca79a4d610a9e1",
+    "b32629a1930d84f3aa016f16387b8ce5",
+    "2c80786574e214c68b50b542703fb482",
+    "e7e245a11d55c1444aebe8317c70de3a",
+    "80443caa240ed4dbd9d719c6b055e8c6",
+    "e2f742cd4484b4ff48e3ecfa2c28a3e1",
+    "2fd82c88d1623412d82c33bfcff379f7",
+    "9551ebdf6246340bbb8405842708221a",
+    "6ee32902958dc884f94d5f85d2985ab4",
+    "172bc91393dde9548bacc5eda68758d4",
+    "ca352d92a0d15dc428c0157508d80b72"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "01df33d0979944444981b71f04438686",
+    "00092ac71b3d942d1a6234956776a13b",
+    "ef773e2b1b77673408cc7d5b099f56d5",
+    "3318c679b81cbdc43b1770208fc137ac"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_talent": "43f65a5f961a7464782f11700d1e5fa1",
+      "m_aspects": [
+        "b4414bef34aa698429fe091a575aa376"
+      ]
+    },
+    {
+      "m_talent": "5c2479076d22c4142b11c04250fb21a8",
+      "m_aspects": [
+        "a16530152c49a94408705633544244d5"
+      ],
+      "m_reactors": [
+        "f1c92340646d35e4a9ef8f9717a0b811"
+      ]
+    }
+  ],
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "guid": "c17c450bb5fd24d89b42c2f01a775211",
+  "name": "MountaineerBear_Unit"
+}

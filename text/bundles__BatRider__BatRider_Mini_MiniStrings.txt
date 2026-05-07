@@ -1,0 +1,157 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "85fb403845f174944a9af0c9cfb53915"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "1b4116c4e14346f1bea7c1d7c07b9400"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "66c7c2b8bf874d96b35ed82b0d95f8d8"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "12e65a077b7d44d3b7b6ffa1e29f54a4"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "2b13ebe723fb4c8dacaad604bcc1dca1"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "5f1b07553a5f4a3295f2e0bfc4ef2875"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "bffe3077ab8f4b2eb9e10792b8d4b234"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "e65fca5b03c14246b782ce3576e53556"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "f56ee3d14eae4045966a9c31afe0ec67"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "a50578e0606c4347ba180f04d92587d9"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "c194a02fc67b4f569414c2a04e1dc77f"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "2ea4eeafa1d24789a247c84db78db986"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "4072b9a5372f43f9a3181142dfcd7f94"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "0b0718b2734747c48b678b76c0edecb1"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "BatRider_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "479503a94a9846a6b76f63e962d1082b"
+    },
+    {
+      "ObjectName": "BatRider_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "02c5415342fd4b479b5b37795b57c738"
+    },
+    {
+      "ObjectName": "BatRider_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "9f74a94fb61c454096a225f6ff80d42a"
+    },
+    {
+      "ObjectName": "BatRider_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c6e7bc2c15b0416c9f29591bbf9ec141"
+    },
+    {
+      "ObjectName": "BatRider_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "67e5bae0cf7b4285aafa6dbf4037ecd1"
+    },
+    {
+      "ObjectName": "BatRider_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "5aa1961c33d14fc594ca3ca86b8b8d43"
+    },
+    {
+      "ObjectName": "BatRider_IchorInfusion_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "c0ba6394ad104a52b776fd0ee91555cb"
+    },
+    {
+      "ObjectName": "BatRider_StickyTar_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "0184177505494517920c4dd7e301c948"
+    },
+    {
+      "ObjectName": "BatRider_VolatileConcoction_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "7c497a8191ce4445871e50226ad8595b"
+    },
+    {
+      "ObjectName": "BatRider_IchorInfusion_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "0ae10c8e45d44328a2840aa82a591e02"
+    },
+    {
+      "ObjectName": "BatRider_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "cc12d833d53e4b6cb2f5f4c4bb1d5ede"
+    },
+    {
+      "ObjectName": "BatRider_StickyTar_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "ea546774d0a44980bebd25a8513dc8e3"
+    },
+    {
+      "ObjectName": "BatRider_VolatileConcoction_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "ebf6197afd444be4b4a79ab5802d5bc5"
+    }
+  ],
+  "guid": "c75583e499a93d54d83aa1a6f55d0180",
+  "name": "BatRider_Mini_MiniStrings"
+}

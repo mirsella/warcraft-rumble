@@ -1,0 +1,89 @@
+{
+  "asset_file": "CAB-fde54bccfecb74993d7b0089644f6e81",
+  "container_paths": [
+    "9c14edc1387392144ad281b2e7dbad02"
+  ],
+  "name": "ArmyBoardUpgradeUIConfig",
+  "object_type": "MonoBehaviour",
+  "path_id": 303131254359370238,
+  "typetree": {
+    "<PopupParentLocation>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 3220085697206229132
+    },
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "63532f80ea0286643ae7c87472d84fd8",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "ArmyBoardUpgradeUIConfig",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -5607202743796040708
+    },
+    "m_blockForceClose": 0,
+    "m_bypassQueue": 1,
+    "m_disableDismissPopupOnTap": 0,
+    "m_disableFullScreenInputBlocker": 0,
+    "m_disableGlueScreenSelectorToggleFunctionality": 0,
+    "m_enforceUIStateModel": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_hideOverlaySocialBarVisibility": 0,
+    "m_isFocused": {
+      "value": 0
+    },
+    "m_isFullscreen": 0,
+    "m_isModal": 0,
+    "m_isRendering": {
+      "value": 0
+    },
+    "m_lockOverlaidSocialBar": 0,
+    "m_optOutOfRealtimeBlur": 0,
+    "m_optionalModules": [
+      {
+        "rid": 7475640054158458880
+      }
+    ],
+    "m_overlayGlueScreenSelector": 0,
+    "m_overlaySocialBar": 1,
+    "m_permanentUIElement": 0,
+    "m_popupPrefab": {
+      "m_FileID": 0,
+      "m_PathID": -1332288453001508452
+    },
+    "m_preload": 0,
+    "m_requiredConditionsToClose": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [],
+      "m_shouldCloseImmediatelyOnAllConditionsMet": 0
+    },
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": []
+    },
+    "m_useDynamicPresenter": 0,
+    "references": {
+      "RefIds": [
+        {
+          "data": {
+            "m_walletCurrencyOverride": 2
+          },
+          "rid": 7475640054158458880,
+          "type": {
+            "asm": "Assembly-CSharp",
+            "class": "SocialBarCurrencyOverrideModule",
+            "ns": "Gryphon.Client.UI"
+          }
+        }
+      ],
+      "version": 2
+    }
+  }
+}

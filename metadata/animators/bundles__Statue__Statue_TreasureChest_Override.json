@@ -1,0 +1,38 @@
+{
+  "asset_file": "CAB-e089ee03c2e909f0ae25bfd827cf45cf",
+  "container_paths": [
+    "78a5d1bedcbd2784cbf4d0f7cb1223db"
+  ],
+  "name": "Statue_TreasureChest_Override",
+  "object_type": "AnimatorOverrideController",
+  "path_id": -137826337115582576,
+  "typetree": {
+    "m_Clips": [
+      {
+        "m_OriginalClip": {
+          "m_FileID": 15,
+          "m_PathID": 2003353654198487378
+        },
+        "m_OverrideClip": {
+          "m_FileID": 15,
+          "m_PathID": -8817788675723662760
+        }
+      },
+      {
+        "m_OriginalClip": {
+          "m_FileID": 15,
+          "m_PathID": -8817788675723662760
+        },
+        "m_OverrideClip": {
+          "m_FileID": 15,
+          "m_PathID": -8817788675723662760
+        }
+      }
+    ],
+    "m_Controller": {
+      "m_FileID": 15,
+      "m_PathID": -673315057614104636
+    },
+    "m_Name": "Statue_TreasureChest_Override"
+  }
+}

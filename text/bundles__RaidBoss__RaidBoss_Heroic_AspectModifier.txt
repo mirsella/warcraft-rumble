@@ -1,0 +1,15 @@
+{
+  "$type": "Gryphon.Data.AspectModifier, Assembly-CSharp",
+  "m_modifierList": [
+    {
+      "m_unifiedMultiplier": "0.25",
+      "m_modType": "MaxHealth"
+    },
+    {
+      "m_unifiedMultiplier": "0.25",
+      "m_modType": "DamageDealt"
+    }
+  ],
+  "guid": "e41333c7fc44b4febb93f53364224f0a",
+  "name": "RaidBoss_Heroic_AspectModifier"
+}

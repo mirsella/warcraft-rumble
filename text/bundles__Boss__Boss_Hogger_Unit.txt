@@ -1,0 +1,44 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "647a6e86de4e97d4980783587c26f724",
+    "c3a5e66adcdd64ea293ce6e8d27aa791",
+    "891ff7130cfa8fc4ab61ab4244ca3fa3",
+    "f9fb4b3af9c694164860a8bf17791f07",
+    "08a77523fe29f47188042f56ddf42834",
+    "8067aae89854445749b270678d41ca76",
+    "5d4a134bcfb7945bdbd0b00713f2813f",
+    "caba53d8eb1834957b2e484b7030ec52",
+    "91091cc4f172b564383ac474efba3b6d",
+    "2e24548669c47ba408b00aeba9870490",
+    "962b321bf949e402a8e3101f583d00bd",
+    "5c1952a681c534f2da07ef656f2893eb",
+    "e0be8c45063b01241bbaa571d98e8115"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "-1.300049, 2, 1.5",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 3, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "8e9ff42f2060b41739caaea40a602d80",
+    "29c06db58a6cf6f4b8b06e5897d7dc78",
+    "f4f16e7c3b7501043a31cbe472b93476"
+  ],
+  "m_unitFlags": "Creature,Boss",
+  "m_scriptLines": [
+    "a5c6b34091624273be90146446ff16dc"
+  ],
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "guid": "faf70cddace884be5bb009dc865bf70b",
+  "name": "Boss_Hogger_Unit"
+}

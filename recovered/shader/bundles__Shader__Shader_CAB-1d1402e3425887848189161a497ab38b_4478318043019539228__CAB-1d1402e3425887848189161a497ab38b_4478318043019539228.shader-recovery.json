@@ -1,0 +1,47 @@
+{
+  "chunk_count": 2,
+  "chunks": [
+    {
+      "actual_compressed_size": 1810,
+      "actual_decompressed_size": 14264,
+      "chunk_index": 0,
+      "compressed_size": 1810,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 14264,
+      "offset": 0,
+      "parsed_subprogram_count": 6,
+      "platform": 9,
+      "platform_index": 0,
+      "platform_label": "gles3",
+      "program_parser_padding_bytes": 0,
+      "program_text": "recovered/shader/bundles__Shader__Shader_CAB-1d1402e3425887848189161a497ab38b_4478318043019539228__CAB-1d1402e3425887848189161a497ab38b_4478318043019539228.recovered_chunks/platform0_gles3_chunk0000.programs.txt"
+    },
+    {
+      "actual_compressed_size": 3616,
+      "actual_decompressed_size": 11828,
+      "chunk_index": 0,
+      "compressed_size": 3616,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 11828,
+      "offset": 1810,
+      "platform": 18,
+      "platform_index": 1,
+      "platform_label": "vulkan",
+      "program_parse_error": "error: unpack_from requires a buffer of at least 12088 bytes for unpacking 4 bytes at offset 12084 (actual buffer size is 12084)"
+    }
+  ],
+  "compressed_blob_size": 5426,
+  "decoded_string_count": 131,
+  "decoded_strings": "recovered/shader/bundles__Shader__Shader_CAB-1d1402e3425887848189161a497ab38b_4478318043019539228__CAB-1d1402e3425887848189161a497ab38b_4478318043019539228.decoded-strings.txt",
+  "decompressed_total_size": 26092,
+  "original_error": "error: unpack_from requires a buffer of at least 11832 bytes for unpacking 4 bytes at offset 11828 (actual buffer size is 11828)",
+  "program_text_chunk_count": 1,
+  "raw_omission_reason": "shader binary payload omitted from public dump",
+  "raw_omitted": true,
+  "raw_size": 9108,
+  "shader_binary_omission_reason": "raw and decompressed compiled shader binaries are intentionally omitted from the public dump",
+  "shader_binary_omitted": true,
+  "string_count": 104,
+  "strings": "recovered/shader/bundles__Shader__Shader_CAB-1d1402e3425887848189161a497ab38b_4478318043019539228__CAB-1d1402e3425887848189161a497ab38b_4478318043019539228.strings.txt",
+  "typetree": "recovered/shader/bundles__Shader__Shader_CAB-1d1402e3425887848189161a497ab38b_4478318043019539228__CAB-1d1402e3425887848189161a497ab38b_4478318043019539228.typetree.json"
+}

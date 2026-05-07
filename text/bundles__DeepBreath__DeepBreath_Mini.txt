@@ -1,0 +1,83 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "9a4701e7d882ece46b22a48eaeacc374",
+  "m_statueIconProgressInset": {
+    "m_maximum": 1
+  },
+  "m_flags": "Spell,Directional",
+  "m_deploys": [
+    {
+      "m_assetReference": "ab2844564ac34f940bfb65888d6fbeda"
+    }
+  ],
+  "m_gold": "4",
+  "m_placementRange": "1024",
+  "m_spawns": [
+    {
+      "m_assetReference": "08b2d0d0e44b7e44f80e71d516d72894"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "1b3604c4818d44915aa937baed7169fd",
+  "m_portraitImage": "0c4d0b46b6fbbe74d870aad81c128572,Indicator_DeepBreath_Pose",
+  "m_collectionNameRef": "43ebd146775742dd9f89351d0b768fb9",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "3e51512565ace461b8dbfb63df319f5f"
+  ],
+  "m_descriptionRef": "ba8df0497f4d47eabac7100c6dbc8779",
+  "m_shortSummaryRef": "241fbca1090f499f8bca67712164c862",
+  "m_rewardStringRef": "1715e85eaf94463088e404c7cc0e21e5",
+  "m_stats": "7c34c960ac8e90042824676894e3a9ca",
+  "m_traits": [
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "4d379d78eaf808d46b0363677c35c8bd"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_DeepBreath",
+  "m_equipPermission": "39d49724217244f479b43df8c161c705",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchasePermission": "34fc7716a7a798540a4f06075819850e",
+  "m_purchaseEvent": "4a75c52cc3c518340871be12f20ba821",
+  "m_availableTalents": [
+    "c9a2f90e4742cff47bd8ffa76ca8c19b",
+    "9f5e1d9b70f85ab40842949237cfe50a",
+    "6d0d3d468494956429b5929a7add8183"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "6d0d3d468494956429b5929a7add8183",
+      "m_deploys": [
+        {
+          "m_assetReference": "ab2844564ac34f940bfb65888d6fbeda"
+        }
+      ],
+      "m_spawns": [
+        {
+          "m_assetReference": "08b2d0d0e44b7e44f80e71d516d72894",
+          "m_modifications": [
+            "1a6a7b1bfb8f4144a8e909272d28d23d"
+          ]
+        },
+        {
+          "m_assetReference": "65a9a2a262587b04ca7824003586fd3c",
+          "m_modifications": [
+            "1a6a7b1bfb8f4144a8e909272d28d23d"
+          ]
+        }
+      ],
+      "m_overrideGold": true,
+      "m_gold": "5"
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_Spell_DeepBreath_Celebration",
+    "m_bankName": "Spell_DeepBreath"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "m_directionalPlaySettings": "c4493d763289b6e499d955e57b5af699",
+  "guid": "4a587c88483e48d42869f766eb08123b",
+  "name": "DeepBreath_Mini"
+}

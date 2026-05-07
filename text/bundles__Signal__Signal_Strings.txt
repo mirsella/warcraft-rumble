@@ -1,0 +1,108 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Signal_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "a70a2e32c7a36df49a6d87ea475337b6"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "531c2d24e20fe154f8ffbded322ea1f1"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "262ac943fcd07a6439f64470090fb073"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "3d6913160b6ffea4094c8adf5b557f6d"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "a2ff44387a775634696cba5b2be93ec7"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "b58a917aea019f64499427df638ba7d8"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "e143700a9df93304ea4b36211bb08e03"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "5aaf1551c45f11847a789518f4e605ba"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "414bee92cf9616441b917cb0d41d4294"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "2110a1e1a340c6749a38b7a2766c1c61"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "040d1b3343940e7478e3e00bf6e09188"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "e097238b5137cf7458f5185c30d8e162"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "ed5b20e1001d14545b9acd2195211a4f"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "ac05d896abe0a70409c0e5c824552953"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Attack_Signal.data",
+      "KeyFilter": "Signal/Name",
+      "Context": "The name of this signal.",
+      "ContentCreatorComment": "Test Signal",
+      "Id": "738c58c897dc44e9941acaa723973f61"
+    },
+    {
+      "ObjectName": "zTest_Signal.data",
+      "KeyFilter": "Signal/Name",
+      "Context": "The name of this signal.",
+      "ContentCreatorComment": "Test Signal",
+      "Id": "9d5fcbcb66f7423ca74a8f10e05c4b15"
+    },
+    {
+      "ObjectName": "Halt_Signal.data",
+      "KeyFilter": "Signal/Name",
+      "Context": "The name of this signal.",
+      "ContentCreatorComment": "Test Signal",
+      "Id": "a0b5e509ab3a44668c545a5b45e79cde"
+    },
+    {
+      "ObjectName": "Gold_Signal.data",
+      "KeyFilter": "Signal/Name",
+      "Context": "The name of this signal.",
+      "ContentCreatorComment": "Test Signal",
+      "Id": "ae1cd2d188e54597a06f0df4b2b33b97"
+    },
+    {
+      "ObjectName": "Help_Signal.data",
+      "KeyFilter": "Signal/Name",
+      "Context": "The name of this signal.",
+      "ContentCreatorComment": "Test Signal",
+      "Id": "c45bd1e10eed4b0dab06772cefef88eb"
+    },
+    {
+      "ObjectName": "PointRight_Signal.data",
+      "KeyFilter": "Signal/Name",
+      "Context": "The name of this signal.",
+      "ContentCreatorComment": "Test Signal",
+      "Id": "e8d03f76b1b147fcb97068be8aec628c"
+    }
+  ],
+  "guid": "cb5f1da4a922a934c9d09545ac2c0bc4",
+  "name": "Signal_Strings"
+}

@@ -1,0 +1,597 @@
+{
+  "asset_file": "CAB-b80005ccdce42f13d137e10cea85ab42",
+  "container_paths": [
+    "b3efce6d0aada4d2787be5a943b88494"
+  ],
+  "name": "Prototype_WelderContract",
+  "object_type": "MonoBehaviour",
+  "path_id": 8519545520340950547,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Prototype_WelderContract",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 6244205544174755609
+    },
+    "m_containerType": {
+      "m_path": "Gryphon.Client.Framework.RumbleWeld.Prototype.WelderPrototypePresenter"
+    },
+    "m_fieldDefinitions": [
+      {
+        "m_fieldId": {
+          "m_idString": "1686717df5bf420b87673a43d74f701a"
+        },
+        "m_fieldType": {
+          "m_path": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "test_string",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "DynamicString"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "95e299a9cd8b4977a48bf804d1f65369"
+        },
+        "m_fieldType": {
+          "m_path": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "simple_format",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "SimpleFormatString"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "1d8d6929a4244eeb878fe51ba182ffb7"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "int_1",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestInt1"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "66dbcaf8de7145608d1718b25e7e9df8"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "int_2",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestInt2"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "c92f4774e2c349fbb4e206ab870b32ac"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "int_3",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestInt3"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "0421002bb01b48dab6b6b9680c3cb13e"
+        },
+        "m_fieldType": {
+          "m_path": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "string_1",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestString1"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "ae2a8ca5f5c5497785171455515d925f"
+        },
+        "m_fieldType": {
+          "m_path": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "string_2",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestString2"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "6a62ece5143f46159c7c8a136731152f"
+        },
+        "m_fieldType": {
+          "m_path": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "string_3",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestString3"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "949480b2030a4219b6ebac9b406ca41e"
+        },
+        "m_fieldType": {
+          "m_path": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "string_4",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestString4"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "dc833110f2584954bba822e1160208ad"
+        },
+        "m_fieldType": {
+          "m_path": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "bool_1",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestBool1"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "95fb9318dde2469a80ddd0adf555d586"
+        },
+        "m_fieldType": {
+          "m_path": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "bool_2",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestBool2"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "92da496c38064adda48d699087fa40c9"
+        },
+        "m_fieldType": {
+          "m_path": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "bool_3",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestBool3"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "43985dee1b884187a153ff3bd9ec4cad"
+        },
+        "m_fieldType": {
+          "m_path": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "data_string",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData.DataString"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "e0b7cb7d31db487097c1995ff6f4eedb"
+        },
+        "m_fieldType": {
+          "m_path": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "data_bool",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData.DataBool"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "a32a7f465ba546d0a29ae0c263c82182"
+        },
+        "m_fieldType": {
+          "m_path": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "nested_string",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData.DataNested.NestedString"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "579b15c2de7f4702bbd3aec11d1daa05"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "nested_int",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData.DataNested.NestedInt"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "68e61d34916a45df8cff4701f8d3c505"
+        },
+        "m_fieldType": {
+          "m_path": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "nopath_string",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": ""
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "7a446e06307c4d79976794f77a370c4c"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.SpriteReference"
+        },
+        "m_name": "test_sprite",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": ""
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "96e45e3764864deab1f0f55aa77090c0"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "test_mini",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData.DataNested.NestedMini"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "ff4a319a0b8b42ceb061c639a7b8a42d"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "mini_name",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData.DataNested.NestedMini.m_collectionNameRef"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "f9e3e419b3584385b791b7a8eaadac7c"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "loc_text",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": ""
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "0d9612cadcdb4145ba98348c3c3a2f6a"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.SpriteReference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "mini_sprite",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData.DataNested.NestedMini.m_statue.m_image"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "8efb3f0c79a94e969ab9149374f0bbaa"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Client.WelderUnityObjectReference`1[[UnityEngine.Material, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "rarity_material",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData.DataRarity.m_appearance.m_material.m_material"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "9aac694f03064cf3b951b75b3b002963"
+        },
+        "m_fieldType": {
+          "m_path": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "cheats_enabled",
+        "m_path": {
+          "m_containerType": {
+            "m_path": "Gryphon.Client.Framework.RumbleWeld.WelderGlobalData"
+          },
+          "m_path": "CheatsEnabled"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "e0bdbce5086e4a4292e2292b718303fb"
+        },
+        "m_fieldType": {
+          "m_path": "System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "list_int",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestList"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "b8893fa5be22476aad5a03cf6d59d385"
+        },
+        "m_fieldType": {
+          "m_path": "System.Collections.Generic.List`1[[Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "list_mini",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData.ListMini"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "23a78ff6baed4e50b7864d744a187088"
+        },
+        "m_fieldType": {
+          "m_path": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "dictionary_string_mini",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData.DictionaryStringMini"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "7a71c8eac1304d288f01fdfec7d24155"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "complex_list",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData.ListNested.NestedMini"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "6f3a69fe5ffe4bce9e13573c67860117"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.WorldZone+Reference[], Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "test_array",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData.DataContinent.m_zones"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "abee940e4de247139d4f04343252af3f"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Client.Framework.RumbleWeld.Prototype.WelderPrototypeData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "reference_data",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "9bad6fcd7248473bbd998e855315d3e5"
+        },
+        "m_fieldType": {
+          "m_path": "System.Collections.Generic.List`1[[Gryphon.Client.Framework.RumbleWeld.Prototype.WelderPrototypeData+NestedClass, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "reference_list",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData.ListNested"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "498402f048a5444c873ea4a214983444"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Client.Framework.RumbleWeld.Prototype.WelderPrototypeData+NestedClass, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "reference_list_element",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TestData.ListNested.(element)"
+        }
+      }
+    ],
+    "m_objectDefinitions": [
+      {
+        "m_name": "logic_text",
+        "m_objectId": {
+          "m_idString": "caf27e5a8eb94135a6d9b97ea947a4f7"
+        },
+        "m_objectType": 3
+      },
+      {
+        "m_name": "binding_text",
+        "m_objectId": {
+          "m_idString": "d3db1532fbf842ab9202b2f1c5f3fae9"
+        },
+        "m_objectType": 3
+      },
+      {
+        "m_name": "button_1",
+        "m_objectId": {
+          "m_idString": "2bbc32d7b8e847158eee6af5d41608ca"
+        },
+        "m_objectType": 1
+      },
+      {
+        "m_name": "button_2",
+        "m_objectId": {
+          "m_idString": "0517d6973b134d50bd0f3f98445faf4b"
+        },
+        "m_objectType": 1
+      },
+      {
+        "m_name": "button_3",
+        "m_objectId": {
+          "m_idString": "39a70ed91c674297b4ad7ad452ce982c"
+        },
+        "m_objectType": 1
+      },
+      {
+        "m_name": "coin_amount",
+        "m_objectId": {
+          "m_idString": "469adbe175004332b1f0917a9b3d62ac"
+        },
+        "m_objectType": 3
+      },
+      {
+        "m_name": "energy_amount",
+        "m_objectId": {
+          "m_idString": "ca6c9d656a2d4437ac57c3210e194e07"
+        },
+        "m_objectType": 3
+      }
+    ],
+    "m_signalDefinitions": [
+      {
+        "m_name": "test_signal_01",
+        "m_path": "",
+        "m_signalId": {
+          "m_idString": "cfccb532d92d47c99bd4d82fcb7691ec"
+        }
+      },
+      {
+        "m_name": "test_signal_02",
+        "m_path": "",
+        "m_signalId": {
+          "m_idString": "8909d64472574d0b8573a038da7b63f4"
+        }
+      },
+      {
+        "m_name": "test_signal_03",
+        "m_path": "",
+        "m_signalId": {
+          "m_idString": "0bdd7bc308c246acafab2b385b3b3c14"
+        }
+      }
+    ],
+    "m_textDefinitions": [
+      {
+        "m_name": "test_text_value",
+        "m_textId": {
+          "m_idString": "27ca6e40663545a0a27410cd1237711e"
+        },
+        "m_textValue": {
+          "assetReference": {
+            "m_FileID": 7,
+            "m_PathID": 2742784690139248060
+          },
+          "m_assetGuid": "84c98a11307340d1afb7752395ba55d4",
+          "m_dataType": 0,
+          "m_serializedVersion": 1
+        }
+      }
+    ]
+  }
+}

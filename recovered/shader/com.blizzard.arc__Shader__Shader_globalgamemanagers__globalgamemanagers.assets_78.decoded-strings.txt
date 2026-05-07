@@ -1,0 +1,55 @@
+$Globals
+_BlitMipLevel
+_BlitTexture
+#ifdef VERTEX
+#version 300 es
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+#if HLSLCC_ENABLE_UNIFORM_BUFFERS
+#define UNITY_UNIFORM
+#define UNITY_UNIFORM uniform
+#endif
+#define UNITY_SUPPORTS_UNIFORM_LOCATION 1
+#if UNITY_SUPPORTS_UNIFORM_LOCATION
+#define UNITY_LOCATION(x) layout(location = x)
+#define UNITY_BINDING(x) layout(binding = x, std140)
+#define UNITY_LOCATION(x)
+#define UNITY_BINDING(x) layout(std140)
+uniform 
+vec4 _BlitScaleBias;
+out highp vec2 vs_TEXCOORD0;
+vec2 u_xlat0;
+uvec3 u_xlatu0;
+int int_bitfieldInsert(int base, int insert, int offset, int bits) {
+    uint mask = uint(~(int(~0) << uint(bits)) << uint(offset));
+    return int((uint(base) & ~mask) | ((uint(insert) << uint(offset)) & mask));
+void main()
+    u_xlatu0.x =  uint(int(int_bitfieldInsert(0, gl_VertexID, 1 & int(0x1F), 1)));
+    u_xlatu0.z = uint(uint(gl_VertexID) & 2u);
+    u_xlat0.xy = vec2(u_xlatu0.xz);
+    gl_Position.xy = u_xlat0.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    vs_TEXCOORD0.xy = u_xlat0.xy * _BlitScaleBias.xy + _BlitScaleBias.zw;
+    gl_Position.zw = vec2(-1.0, 1.0);
+    return;
+#ifdef FRAGMENT
+#ifdef GL_EXT_shader_texture_lod
+#extension GL_EXT_shader_texture_lod : enable
+precision highp float;
+precision highp int;
+float _BlitMipLevel;
+UNITY_LOCATION(0) uniform mediump sampler2D _BlitTexture;
+in highp  vec2 vs_TEXCOORD0;
+layout(location = 0) out highp vec4 SV_Target0;
+    SV_Target0 = textureLod(_BlitTexture, vs_TEXCOORD0.xy, _BlitMipLevel);
+_InputDepthTexture
+UNITY_LOCATION(1) uniform mediump sampler2D _InputDepthTexture;
+mediump float u_xlat16_0;
+    u_xlat16_0 = textureLod(_InputDepthTexture, vs_TEXCOORD0.xy, _BlitMipLevel).x;
+    gl_FragDepth = u_xlat16_0;
+UnityDisplayOrientationPreTransform
+PGlobals3660747406
+VGlobals3660747406
+_BlitScaleBias
+GLSL.std.450
+vs_TEXCOORD0
+PGlobals472396127
+VGlobals472396127

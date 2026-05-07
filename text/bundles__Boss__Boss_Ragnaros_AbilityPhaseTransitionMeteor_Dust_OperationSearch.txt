@@ -1,0 +1,21 @@
+{
+  "$type": "Gryphon.Data.OperationSearch, Assembly-CSharp",
+  "m_locationSearch": "Caster",
+  "m_radiusInclusionRule": "IncludeCasterRadius",
+  "m_rings": [
+    {
+      "m_checks": [
+        "896a615149a8c994cb08c401a9ba781b"
+      ],
+      "m_operations": [
+        "11a63b64c92cf7546b977d47956ee084"
+      ],
+      "m_worldLayerMask": "Unit,POI,Building",
+      "m_relativeHeight": "30",
+      "m_relativeRadius": "300"
+    }
+  ],
+  "m_skipCleaveValidation": true,
+  "guid": "727a989127698294abbe26bb87bcb44a",
+  "name": "Boss_Ragnaros_AbilityPhaseTransitionMeteor_Dust_OperationSearch"
+}

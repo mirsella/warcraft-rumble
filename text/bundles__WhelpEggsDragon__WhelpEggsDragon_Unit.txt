@@ -1,0 +1,39 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "1d96b853da77f44348be2071d0d27d60",
+    "7fc1e1aaf30a44bf8897e2ebf1e45ee6",
+    "ec12e8f536008004bb7e515ea935edaa",
+    "ea8221dd28fb145d48697a50e4729890",
+    "afa733c2226764d83bbe1733cbce1b36",
+    "70d87ce5cb3e847cd874f19b3edc09c9",
+    "e49da5ff7027e43159c6f3a90e335d24",
+    "a943426df79de4e4eb1bb9c084f121f4",
+    "43f25d8d9a6feac40bee5b1d543c416a"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Head",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "2182e293f0a1dd54fab57a4ebef3286c",
+    "8b26a8fd79b6d6743917e3f762911645",
+    "e5a73aeef66e95a4ab532ad3458ed6c7"
+  ],
+  "m_unitFlags": "Creature,FlyingUnit",
+  "m_prepoolCount": 1,
+  "m_balanceRoles": [
+    "a3d031992f6d346c087452977d4d8070"
+  ],
+  "guid": "6155adb135aea4b9a9d42a2c4ca11b5f",
+  "name": "WhelpEggsDragon_Unit"
+}

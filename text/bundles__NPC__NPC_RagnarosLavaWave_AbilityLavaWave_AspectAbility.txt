@@ -1,0 +1,36 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Everyone",
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-10",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "SpecialPrototype",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "100",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.5",
+      "m_phasePeriodSeconds": "1.5",
+      "m_operations": [
+        "44486ee534e4db548a2c8ddcc23584b4",
+        "25d4ba9d6ad3b294fa5882bd7b87fc63"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_rotateTowardsTarget": false,
+  "m_checks": [
+    "a2057da669ede7344825219209051ea8"
+  ],
+  "m_periodSeconds": "1.5",
+  "m_totalAbilityTime": "5.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_losWorldMask": "Bounds",
+  "m_range": "100",
+  "m_ignorePathing": true,
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 1,
+  "guid": "7baf0f6424fdb9a4e8dd41a6329a10b2",
+  "name": "NPC_RagnarosLavaWave_AbilityLavaWave_AspectAbility"
+}

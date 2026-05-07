@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "QueensReach_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "61bb4ab0b5bfbeb47ae3945c6ec6d866"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "cc21dae16bf647028868716d7448c432"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "dd03b628cee241cf8d95e08695a05562"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "62dee7b91fb8421da1f6e4c30964078d"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "a4606fcdf67f4062b0c1f8774507c00b"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "07290186ce35411a91c651e718682239"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "144e3e77294f4a968453923a064a0e9d"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "e401c00171b04a83876233915a09be64"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "66ccdf80637b47868f5c29c5759a2c52"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "6e83f05a06444634a130c372dfaee52c"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "81ad671a3edc45a98f6819892d6372e8"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "5a3b0a06e2944c7d94289ff353d049b4"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "09e2737b115c4204b8cc279c24e6853b"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "a2d95d31a436493898d31bbe2c892f46"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "SylvanasLeader_TalentQueensReach.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": null,
+      "Id": "58b3f0660b0c4da19a0a03df4550822d"
+    },
+    {
+      "ObjectName": "SylvanasLeader_TalentQueensReach.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "7ac858ae25fe4fd2b945bcc329bbd499"
+    }
+  ],
+  "guid": "1893a8f142c84824587f21f802ccfd72",
+  "name": "QueensReach_Strings"
+}

@@ -1,0 +1,89 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "f298bd6a2e3724128aea7fb07bc9ca83"
+  ],
+  "name": "Dungeons_FTUE_UIDisplaySequence",
+  "object_type": "MonoBehaviour",
+  "path_id": 7248578545463440580,
+  "typetree": {
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Dungeons_FTUE_UIDisplaySequence",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -5245919444507963373
+    },
+    "m_autoCompleteConditions": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": 8434919178681910437
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "m_background": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_bypassQueue": 0,
+    "m_clientProgressionTrackingModule": {
+      "<HasBeenCompleted>k__BackingField": 0,
+      "<PlayerProfileKey>k__BackingField": {
+        "assetReference": {
+          "m_FileID": 22,
+          "m_PathID": -4264323217109485308
+        },
+        "m_assetGuid": "172fb4548abb11c4bb75f6bbae5b0505",
+        "m_dataType": 1,
+        "m_serializedVersion": 1
+      },
+      "<ShouldSavePartialProgress>k__BackingField": 0
+    },
+    "m_keysToMarkCompleted": [],
+    "m_localPrefKey": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_optionalModules": [],
+    "m_trackedQueueables": [
+      {
+        "m_millisecondTimeout": 45000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": -5708638880373223113
+        },
+        "m_saveBehavior": 0
+      },
+      {
+        "m_millisecondTimeout": 45000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 8838044776010713689
+        },
+        "m_saveBehavior": 0
+      }
+    ],
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "asset_file": "CAB-afd1b6db1e6351fbfa22d7e90cf4c6ce",
+  "container_paths": [
+    "74868bd6495dd3b47a729d2b1f027c21"
+  ],
+  "name": "JeremyTimeScaleCurve",
+  "object_type": "MonoBehaviour",
+  "path_id": 1399873337162952035,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "JeremyTimeScaleCurve",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 8679604133984465439
+    },
+    "m_curve": {
+      "m_Curve": [
+        {
+          "inSlope": 0.0,
+          "inWeight": 0.0,
+          "outSlope": 0.0,
+          "outWeight": 0.0,
+          "time": 0.0,
+          "value": 0.0,
+          "weightedMode": 0
+        },
+        {
+          "inSlope": 0.0009151635458692908,
+          "inWeight": 0.3333333432674408,
+          "outSlope": 19.40890121459961,
+          "outWeight": 0.5293011665344238,
+          "time": 0.949999988079071,
+          "value": 0.0,
+          "weightedMode": 0
+        },
+        {
+          "inSlope": 19.40890121459961,
+          "inWeight": 0.04093104228377342,
+          "outSlope": 28.99945640563965,
+          "outWeight": 0.0,
+          "time": 1.0,
+          "value": 1.0,
+          "weightedMode": 0
+        }
+      ],
+      "m_PostInfinity": 2,
+      "m_PreInfinity": 2,
+      "m_RotationOrder": 4
+    }
+  }
+}

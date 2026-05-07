@@ -1,0 +1,49 @@
+{
+  "$type": "Gryphon.Data.StoreOffer, Assembly-CSharp",
+  "m_costType": "RealMoney",
+  "m_product": {
+    "m_nonAbGroupValue": "fa86dfd9dbb5946d1bbd4158d26c1585",
+    "m_abGroupValues": [
+      {
+        "m_abGroup": "7444483da3c45364abcf9fbceb21e93a",
+        "m_value": "fa86dfd9dbb5946d1bbd4158d26c1585"
+      },
+      {
+        "m_abGroup": "c4b966607affd83418a6b226e38dc2db"
+      }
+    ]
+  },
+  "m_enableGridLockout": true,
+  "m_chainOfferConfig": {
+    "m_delayAfterParentOffer": {}
+  },
+  "m_timing": "be299f403e910014a84aad9a02f9e472",
+  "m_productionStatus": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_bannerImage": "060de1f7e7e39fa4898227713d3031a3,Store_Tex_StarterBundleBackground",
+  "m_offerTitle": "7a5659c323ba488c9d298960fa6c9fbd",
+  "m_toastText": "355a3a7603b546a288beece682d2525d",
+  "m_offerTitleColor": "1, 1, 1, 0.9019608",
+  "m_subtitleConfig": {
+    "m_subtitleColorConfig": {}
+  },
+  "m_descriptionColorConfig": {},
+  "m_bestOfferBannerText": "30d42901fe134b2ab7f4e29a22bb3b60",
+  "m_bestOfferBannerUIGradient": "35ff355473eef044fb2fe8bc183a7979",
+  "m_backgroundConfig": {
+    "m_bgImageGlowColorConfig": {},
+    "m_bgShelfColorConfig": {},
+    "m_bgVfxConfig": {},
+    "m_doorOpeningConfig": {},
+    "m_doorOpeningBackConfig": {},
+    "m_limitedOfferFrameColor": "0.2078432, 0.4470589, 0.9058824, 1"
+  },
+  "m_offerPrefab": "3ce14c01da5ed364dac6f0334388babe",
+  "m_bundleTemplatePrefab": "07f7800226bc94f4dbce2d4de88e3847",
+  "m_infoPopupAction": "739c0734fdf068b4badeb2c0c149a0d0",
+  "m_toastPopupModel": "155484225c54a4b23aef5a9febc717ab",
+  "m_purchaseButtonBehaviour": "DetailPopup_Purchase",
+  "m_limitedOfferDetailPopupDataModel": "9e39f6e3a5ca14740b0df917ef362340",
+  "m_complianceRegionFilter": {},
+  "guid": "17d1d946fd04e8048b82e94196909fe7",
+  "name": "Basic_StarterAlliance_StoreOffer"
+}

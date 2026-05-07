@@ -1,0 +1,52 @@
+{
+  "asset_file": "CAB-138b2d9055e87485f800c6073b3b21d8",
+  "container_paths": [
+    "24c5818c8177142d9b3eb951a9bff354"
+  ],
+  "name": "ActivityTrackerChangePipsUINodeModel",
+  "object_type": "MonoBehaviour",
+  "path_id": 3454962276578666986,
+  "typetree": {
+    "<BlockForceClose>k__BackingField": 1,
+    "<BlockGlueScreenSelector>k__BackingField": 0,
+    "<BypassQueue>k__BackingField": 1,
+    "<PermanentUIElement>k__BackingField": 0,
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 16,
+      "m_PathID": -6988736541686638132
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "ActivityTrackerChangePipsUINodeModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 6728996784856658254
+    },
+    "m_enforceUIStateModel": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_engageGlobalButtonLock": 0,
+    "m_optionalModules": [],
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 14,
+            "m_PathID": -7149211591823004427
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

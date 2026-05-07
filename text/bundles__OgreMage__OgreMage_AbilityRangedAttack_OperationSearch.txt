@@ -1,0 +1,28 @@
+{
+  "$type": "Gryphon.Data.OperationSearch, Assembly-CSharp",
+  "m_rings": [
+    {
+      "m_operations": [
+        "e729fc9d3e5299741b8ad5d09a2778dc"
+      ],
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "10",
+      "m_relativeRadius": "3",
+      "m_teamAlignment": "Enemy"
+    },
+    {
+      "m_checks": [
+        "050422488a011824bbe76d482794a9ca"
+      ],
+      "m_operations": [
+        "b02b8bf70767a534eadb5e50bf519a42"
+      ],
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "10",
+      "m_relativeRadius": "3",
+      "m_teamAlignment": "Enemy"
+    }
+  ],
+  "guid": "f34c1843e72bfde4ea45443f9c5a01e9",
+  "name": "OgreMage_AbilityRangedAttack_OperationSearch"
+}

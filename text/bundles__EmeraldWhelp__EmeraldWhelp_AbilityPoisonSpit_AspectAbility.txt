@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-9",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "7",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.4",
+      "m_operations": [
+        "7674ce9e1ed53414b86b1b1c9ac44762"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Head"
+  ],
+  "m_checks": [
+    "73ed22f0abfe917428ee62bbc54f3cdf"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.8",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "3.5",
+  "m_animParamName": "AbilityRangedAttack",
+  "guid": "5d5b86523dba2054a84e2969d2ac83e6",
+  "name": "EmeraldWhelp_AbilityPoisonSpit_AspectAbility"
+}

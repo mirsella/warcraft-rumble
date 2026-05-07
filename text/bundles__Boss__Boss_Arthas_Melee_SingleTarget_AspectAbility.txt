@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.65",
+      "m_operations": [
+        "77833a7b214dcfa4ebe84e2d92755619",
+        "2ce100439b1445f4eb737afc5a20a08d"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.8",
+  "m_totalAbilityTime": "2.3",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.800049",
+  "m_animParamName": "AbilityMelee",
+  "m_priority": 2,
+  "guid": "e11ed90d327e1804f93d267af3e90d9e",
+  "name": "Boss_Arthas_Melee_SingleTarget_AspectAbility"
+}

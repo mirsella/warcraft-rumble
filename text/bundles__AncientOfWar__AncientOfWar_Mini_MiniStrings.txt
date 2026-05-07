@@ -1,0 +1,136 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "AncientOfWar_Mini_MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "1fedf2ee85c5a6d4e81dbb4fd0301c34"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "d38406afc4b54527a1c913e7e975524e"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "14e43c50a5e14179a86161d8b34e5563"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "ef38be9c76ad4098911e60bc0ce2cf90"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "3b212810a7e948fdb5ac1ad9acd8811e"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "af45629c7ea144c99d0bd313fb49e1a6"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "54b5a972ecc240ed9d4190e14e9bfff6"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "641af6403b334b409caecaeb324c4e5b"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "818229a01d4b43bc8c063f9781e539f0"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "42176b44547644e0a0294585248d2c4f"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "395c53cb0bcf46edb05f5ee3a7ddac6c"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "517e75787d6f4291879ce47575f1379d"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "a222ee917fd2465ab549eb1b049c1d77"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "a36045545b66401c9e6862713ebb894a"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "AncientOfWar_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "08dca4b4f6d945abb06b7d0ac204448a"
+    },
+    {
+      "ObjectName": "AncientOfWar_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "177de3172aaa4ad8b716e11a61f84edd"
+    },
+    {
+      "ObjectName": "AncientOfWar_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "3c940a06c099425cb1aa7c7d2c7653b6"
+    },
+    {
+      "ObjectName": "AncientOfWar_ModifierAmount_Health.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "51038c226c414b2ba19b76eabb294f79"
+    },
+    {
+      "ObjectName": "AncientOfWar_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "65105f9560eb49edafa7e7b3e48f6322"
+    },
+    {
+      "ObjectName": "AncientOfWar_ModifierAmount_Damage.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "6a82d4b75b4d400fb9b248da4eef827f"
+    },
+    {
+      "ObjectName": "AncientOfWar_ModifierAmount.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "7688ce12b5894e18a28c78217b73ae24"
+    },
+    {
+      "ObjectName": "AncientOfWar_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": null,
+      "Id": "93082b8ad648466e964cec466df58227"
+    },
+    {
+      "ObjectName": "AncientOfWar_ModifierAmount.data",
+      "KeyFilter": "UserFacingStringDataSource",
+      "Context": "Data",
+      "ContentCreatorComment": null,
+      "Id": "df6da22ea0274d3a9eaf2fd66d7befde"
+    },
+    {
+      "ObjectName": "AncientOfWar_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "e7d5bf57ad0549b789c3f3c12037be49"
+    }
+  ],
+  "guid": "91b0247d42c2368479e24d9d809afc7d",
+  "name": "AncientOfWar_Mini_MiniStrings"
+}

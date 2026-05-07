@@ -1,0 +1,86 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "35be0d42f3707b743bbcd1996ffc7744"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "761015e4fb1c4d86a72966b310f88065"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "ff7c458699374b2a8ce6f7bfbfab326b"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "ded65097e86a451db561ffa97d3d7d83"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "6e734da8a4ad48f99ba5ed4703383536"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "855784b143c04616b2da1c3998bd089e"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "6cf88872e75a40c784de4251b07d413b"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "96ff7f3e3e8049139154b4101797a0ed"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "1042c2b877d54843a960e3626ff80ddf"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "f07e5d66a1334de79457fe9eeeea9f7b"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "d54600cd5549430f8c7e3da4f862a133"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "3f1fcd8973944714a2be61b72e44eb80"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "e0211bc232f2496dbdf844d921073ef8"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "97124a503f604f7fb12e01e57432efdc"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Defias Bandits",
+      "Gender": "Male",
+      "AudioFileName": "DX_DefiasBandits_Ready_01.wav",
+      "ObjectName": "DefiasBandits_SoundReady_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "Cocky / arrogant. About to beat you up",
+      "Id": "056abc874ba44f0f9ef26d2cb3ede731"
+    },
+    {
+      "Speaker": "Defias Bandits",
+      "Gender": "Male",
+      "AudioFileName": "DX_DefiasBandits_Ready_02.wav",
+      "ObjectName": "DefiasBandits_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Cocky / arrogant. About to beat you up",
+      "Id": "aa7210b99fc54fca99b91959a3307dc5"
+    }
+  ],
+  "guid": "a3800bf7a73969a408a37df845e92003",
+  "name": "DefiasBandits_Mini_VoiceOverStrings"
+}

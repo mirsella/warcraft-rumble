@@ -1,0 +1,28 @@
+{
+  "$type": "Gryphon.Data.OperationSpawn, Assembly-CSharp",
+  "m_locationSpawn": "Caster",
+  "m_useTeamDirection": true,
+  "m_projectionData": {},
+  "m_spawns": [
+    {
+      "m_assetReference": "0e060676f00c10242aa11202fdf9451c",
+      "m_offset": "-4, 4"
+    },
+    {
+      "m_assetReference": "c5960e19f79cc7f4889521aa78e259c5",
+      "m_offset": "4, 4"
+    },
+    {
+      "m_assetReference": "3728e2b8aa3b9e14fa91bd728e4736e3",
+      "m_offset": "-4, -4"
+    },
+    {
+      "m_assetReference": "a8c9c7fa20b58174999d9de3673e4600",
+      "m_offset": "4, -4"
+    }
+  ],
+  "m_applyArmyBoardModifications": true,
+  "m_evaluateArmyBuffs": true,
+  "guid": "c5693a615e148014694e9599cc679835",
+  "name": "Boss_Thrall_Shaman_PhaseTransition_Totems_OperationSpawn"
+}

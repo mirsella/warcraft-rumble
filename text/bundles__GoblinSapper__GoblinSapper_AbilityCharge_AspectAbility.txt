@@ -1,0 +1,43 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "10.5",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.0",
+      "m_animParamName": "IsCasting"
+    },
+    {
+      "m_operations": [
+        "7b2036cac94834200a05307cdd34fca7"
+      ],
+      "m_animParamName": "IsCharging"
+    },
+    {
+      "m_operations": [
+        "9979a624d64cb9844b4ab375d9f5e402"
+      ],
+      "m_animParamName": "IsJumping"
+    }
+  ],
+  "m_checks": [
+    "40b8610551401004099b8196380e9132"
+  ],
+  "m_periodSeconds": "0.0",
+  "m_totalAbilityTime": "0.5",
+  "m_addIncomingDamageToTarget": false,
+  "m_losWorldMask": "Bounds",
+  "m_range": "10.5",
+  "m_acquirePathLimit": "15",
+  "m_acquirePathConeOffset": "-6",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_retainTarget": false,
+  "m_animParamName": "Charge",
+  "guid": "bc7298a3009a5497a9b4e29fe17887c0",
+  "name": "GoblinSapper_AbilityCharge_AspectAbility"
+}

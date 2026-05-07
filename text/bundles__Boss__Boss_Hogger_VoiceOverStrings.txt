@@ -1,0 +1,76 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "9812ebc649ffd744eaf8cbcf3074869a"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "ed82c85653b24b03a0ae9d3fbbcdc82b"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "20c097264cb84d599071c073e273d9b6"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "62001aa15d244a309de5f6d66249631d"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "b2623f39d4814260a35ba33d9bf66c40"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "135fc518670646aa95a063ddea68dcd5"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "5b59d1de62f3439aa90c582c31b6a093"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "c2c650c6bcc54778a845efe57a7e3695"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "f818617729f74a9a8042c9465037be5a"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "e8b040bd1dfe4bfe93a3fdf065ace13e"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "4507787932ab4f50a302ca6b1b455e39"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "4c9248b7f03a4ea78ea99df6574164c8"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "40eb8a919a544edea9a9208f180d41c6"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "ca8a69bdefdd470c9b08c5b48364f1b6"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Hogger",
+      "Gender": "Male",
+      "AudioFileName": "DX_Hogger_Intro_01.wav",
+      "ObjectName": "Boss_Hogger_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "a5c6b34091624273be90146446ff16dc"
+    }
+  ],
+  "guid": "8c0572c4356bd9a4dab8f2511dcd028e",
+  "name": "Boss_Hogger_VoiceOverStrings"
+}

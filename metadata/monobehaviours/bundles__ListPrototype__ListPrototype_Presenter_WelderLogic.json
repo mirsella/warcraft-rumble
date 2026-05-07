@@ -1,0 +1,57 @@
+{
+  "asset_file": "CAB-b80005ccdce42f13d137e10cea85ab42",
+  "container_paths": [
+    "b46136208c46a4eeb96b2d436ec3d454"
+  ],
+  "name": "ListPrototype_Presenter_WelderLogic",
+  "object_type": "MonoBehaviour",
+  "path_id": 8774165952164040814,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "ListPrototype_Presenter_WelderLogic",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 5798056210155189106
+    },
+    "m_contractGroup": {
+      "m_contracts": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -3104348233621878705
+        }
+      ]
+    },
+    "m_functionGroups": [
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.Framework.RumbleWeld.Prototype.WelderListPrototypePresenter'"
+            },
+            "m_functionType": "AddWhite",
+            "m_parameterValues": [],
+            "m_source": 2
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventButtonClick, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'button', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"ca081c2307704e46b4b99d5e79cbdc93\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "AddWhiteButtonClicked"
+      }
+    ]
+  }
+}

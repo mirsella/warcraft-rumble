@@ -1,0 +1,14 @@
+{
+  "$type": "Gryphon.Data.AspectLifeThresholdResponse, Assembly-CSharp",
+  "m_ignoreThresholdWhileDisabled": true,
+  "m_amount": "0.5",
+  "m_singleValueCompare": "LessThanOrEqualTo",
+  "m_quantity": "Normalized",
+  "m_forceLatestOwnerArmy": true,
+  "m_onEnterThresholdOperations": [
+    "4c6cda865848cc941a0f4caba404f32c",
+    "f680e7ff4793a5741a923418574fe5e6"
+  ],
+  "guid": "fdc579613933e1e40b3ca8f177f68a39",
+  "name": "ThrallLeader_TalentFeralSpirit_AspectLifeThresholdResponse"
+}

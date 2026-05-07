@@ -1,0 +1,613 @@
+_MainTex
+Sprite Texture
+_ColorMask
+Color Mask
+_BaseSaturation
+Saturation
+_MirrorHorizontal
+Mirror Horizontal
+MaterialToggle
+_MirrorVertical
+Mirror Vertical
+_Stencil
+Stencil Reference Value
+_StencilComp
+Stencil Comparison Operation
+KeywordEnum(Never, Less, Equal, LEqual, Greater, NotEqual, GEqual, Always)
+_StencilOp
+Stencil Pass Operation
+KeywordEnum(Keep, Zero, Replace, IncrSat, DecrSat, Invert, IncrWrap, DecrWrap)
+_StencilWriteMask
+Stencil Write Mask
+_StencilReadMask
+Stencil Read Mask
+_OverlayTex
+Overlay Texture
+_OverlayRGBBlendMode
+RGB Blend Mode
+KeywordEnum(Add, Multiply, TransparencyStd)
+_OverlayAlphaBlendMode
+Alpha Blend Mode
+KeywordEnum(Add, Multiply, Max, Min, Base)
+_OverlayRotate
+Enum(Rot 0,0, Rot 90,1, Rot 180,2, Rot 270,3)
+_OverlayTintColor
+_OverlaySpeed
+Overlay Speed
+_ColorKey0
+Gradient Color Key 0
+_ColorKey1
+Gradient Color Key 1
+_ColorKey2
+Gradient Color Key 2
+_ColorKey3
+Gradient Color Key 3
+_ColorKey4
+Gradient Color Key 4
+_ColorKey5
+Gradient Color Key 5
+_ColorKey6
+Gradient Color Key 6
+_ColorKey7
+Gradient Color Key 7
+_TimeKey0
+Gradient Time Key 0
+_TimeKey1
+Gradient Time Key 1
+_TimeKey2
+Gradient Time Key 2
+_TimeKey3
+Gradient Time Key 3
+_TimeKey4
+Gradient Time Key 4
+_TimeKey5
+Gradient Time Key 5
+_TimeKey6
+Gradient Time Key 6
+_TimeKey7
+Gradient Time Key 7
+_SrcBlend
+Alpha Blend Source
+_DestBlend
+Alpha Blend Destination
+_DissolveLevel
+Material Dissolve
+_DissolveThickness
+Dissolve Thickness
+_DissolveTex
+Dissolve
+_DissolveUV
+Dissolve UV
+Enum(UV0,0, UV1,1)
+_DissolveRotate
+_DissolveOffset
+Dissolve Particle Offset
+Enum(Off,0, U,1, V,2, UV,3)
+_DissolveSpeed
+Dissolve Speed
+_DissolveColorMult
+Dissolve Color Mult
+_DissolveColorAdd
+Dissolve Color Add
+_DissolveAlphaMult
+Dissolve Alpha Mult
+_DissolveAlphaAdd
+Dissolve Alpha Add
+_DistortTex
+Distort
+_DistortStrength
+Distort Strength
+_DistortUV
+Distort UV
+_DistortRotate
+Distort Rotate
+_DistortOffset
+Distort Particle Offset
+_DistortSpeed
+Distort Speed
+_BlendMode
+Blend Mode
+Enum(Normal,1, Add,6, Multiply,4)
+UnityPerDraw
+UnityPerMaterial
+_MainTex_ST
+unity_ObjectToWorld
+<noninit>
+unity_GUIZTestMode
+unity_FogStart
+unity_FogEnd
+unity_FogDensity
+unity_FogColor
+CanUseSpriteAtlas
+IGNOREPROJECTOR
+PreviewType
+Transparent
+RenderType
+STEREO_INSTANCING_ON
+UNITY_SINGLE_PASS_STEREO
+STEREO_MULTIVIEW_ON
+STEREO_CUBEMAP_RENDER_ON
+UNITY_UI_CLIP_RECT
+UNITY_UI_ALPHACLIP
+_BASE_TEXTURE_ON
+_BASE_ALPHA_ON
+_COLOR_RAMP_ON
+_OVERLAY_ON
+_DISSOLVE_ON
+_DISTORT_ON
+_PREMULTIPLY_ALPHA_ON
+_OVERLAYRGBBLENDMODE_ADD
+_OVERLAYRGBBLENDMODE_MULTIPLY
+_OVERLAYRGBBLENDMODE_TRANSPARENCYSTD
+_OVERLAYALPHABLENDMODE_ADD
+_OVERLAYALPHABLENDMODE_MULTIPLY
+_OVERLAYALPHABLENDMODE_MAX
+_OVERLAYALPHABLENDMODE_MIN
+_OVERLAYALPHABLENDMODE_BASE
+Gryphon/UI Overlay Dissolve
+Gryphon.Editor.UIShaderGUI
+$Globals
+_ScreenParams,
+ClipRect(
+UIMaskSoftnessX,
+glstate_matrix_projection(
+unity_M6
+PerMaterial,
+vMipBias
+extureSampleAdd0
+DistortRo{
+oSpeed
+MirrorHorizontal0
+Vertical,
+oTex_ST
+trength
+_MainTexh
+olorKey0<
+SsolveQ
+ZAlpha(
+OverlayT
+_Level
+@hickk
+OMult0
+VERLAYALPHABLENDMODE_ADD
+#ifdef VERTEX
+#version 310 es
+#define HLSLCC_EN`
+_UNIFORM_BUFFERS 1
+TUNITY
+ uniform
+#endif%
+SUPPORTSh
+LOCATION
+(x) layout(loca
+<[ = x)/
+wBINDING.
+pbinding-
+, std140)
+hlslcc_mtx4x4
+lfloat /
+qToWorld
+UnusedX:
+LODFade;
+mediump ,
+RenderingLayerd
+LightData.
+Indices[2
+ProbesOcclu$
+SpecCube0_HDR2
+oBoxMax-
+@Posi0
+_mapST'
+yDynamic.
+erBounds_
+PreviousM
+Vectors
+RSprit
+Props;
+QSatur
+sin higho
+pin_POSI
+[COLOR
+TEXCOORD0;
+h0) outK
+yu_xlat0
+void main()
+.yyyy *
+J0] *m
+fxxxx +
+OzzzzQ
+LwwwwG
+Z5.x =
+J0].xO
+u / abs(
+`0.25, 
+^.zw =:
+(-2e+10, 
+return;
+FRAGMENT
+Qpreci
+SV_Target0
+u = dot(
+A.xyz=
+12672904
+r7151522
+0721750036I
+rTURE_ON
+ISTORT_ON 
+cOffset$
+`-0.5, 
+ffract(
+i) & 3u/
+qequal(iJ
+1, 2, 3, 0))
+Dz) ?N
+q = notE
+|ovcTemp0
+P_RAMP+
+pMULTIPL
+[>=0.0
+L17.y<
+Vlog2(
+O24))(
+p* 0.416
+Iexp2C
+1.05499995 +;"
+Yclampf
+$36_69
+essThan(
+b5 = gre
+30530601(
+0.682171106, 
+0125228781, 
+0V@SOLV
+`*)10B
+w*_5/13
+4af)37U
+*N/b5<&t
+5?&,/37
+L/34,f
+2fd?4.xB
+/3).fA
+J/29$K)
+E)-19N
+TRANSPARENCYSTDJ
+?xx)H`'
+z%/30;
+8=p/6.mj
+z//12~z
+Strength'
+Y$|ovcTemp
+MULTIPLY
+0}9f/15L
+I(*/10J(6/10B
+-"%/16L
+/160";/161"6/162"_
+/164"./165"
+/.x7"a
+1/11/#8
+E7.21K
+?3.xMi
+/9)`i+
+(@TORTT(
+Otort-
+|ovcTemp
+Q_RAMP 
+TRANSPARENCYSTDt6
+OKey0"
+^>=0.0eG
+2zH*24wH
+P1.054)
+lessThan(
+^/#01'
+<R3%if
+){discard;:
+j/b2xn
+Oyyyx@)'
+]/6.OW
+\!?8.z
+Z/12^g//12]g
+/b2]gZ
+8vH/30vH)
+/10}H/
+TRANSPARENCYSTD
+2i&(/20
+B/207,
+@TORT}B
+wovcTemp
+wG/12A
+#%.zwy{
+/156D!
+C)-10N
+%* +8%
+/115)&
+9`$3/23;
+(@TORT
+/b1N+n${
+-'/10#-
+?10)4QV
+Q_RAMP
+Ylog2(X
+P0.416
+Iexp2G
+P1.054
+S0grep
+0.68217110Ye
+jzzzw, Z
+Kxxy){
+8{e/6.
+7vd!?8.z
+oR?6.w@
+Dd*/10
+1Zc8.138f
+3Rn.339
+0>4.x*
+i?3.xB
+N/28?O)
+_4.yzw9
+TRANSPARENCYSTDW
+@q3/@$p
+pD5/J+pD
+$|ovcTemp
+d =/W*d 
+%).zwI
+|E;?4.w
+?3.xLM
+/9)`KV
+$%/14}
+ 3/@$| 
+s/11-%8
+/11;pA
+DI/12d'!
+?21)$%7
+'/xx3J
+*@TORT
+OtortL
+/b1z,n${
+1L{2/8),TU
+Q_RAMPP
+DIS1.0 :
+Vlog2(-
+O27))(
+Iexp2"
+0ess!)
+12522878
+`3#014!
+){discard;}
+:)b1K"
+/b8$tu
+wp/24gu&
+/b7huU
+7)k/5.
+a/10\e+
+puz?5.wlp
+4<e)-10N
+Oyyyx$e%
+1G.8/11H.
+/11gkY
+/11okH
+F/11wk
+?X(R0.xzw
+J)16d(/27
+K29 *4
+pDISSOLV
+TORT_ON
+qOVERLAYc
+BLENDMODE_ADD
+4TRANSPARENCYSTD=,
+#define HLSLCC_ENl
+(x) layout(locat
+K= x)/
+vec4 _ScreenParams;
+hlslcc_mtx4x4glstate_matrix_projec
+qunity_M7
+_ClipRect
+float _UIMaskSoftnessX!
+PerDraw {
+SpriteColor(
+Material
+_MainTex_
+cTint;
+MirrorHorizontal)
+Verticall
+DissolveLevel;
+_Speedy
+PThick
+OMult2
+^Alphac
+cOffset%
+_Curve
+in highG
+2 _GlobalMipBia
+^_Time
+extureSample,
+gfract(
+i) & 3u0
+b1.xyz = equal(i
+1, 2, 3, 0))1
+g = dotF
++86_1p
+lzwzz, 
+212672904
+0721750036)
+8){discard;}
+Vclamp?
+P_RAMP
+?3.x"#
+?0.x##
+S1.0 :
+Vlog2(x
+036_69
+C2@less
+zOverlay
+4h\)-10N
+/133&!
+4&%.zwI
+|+-/L!l+
+/18]H!
+_0.yzw
+Oyyyx{r
+('-?6.x
+'* +:'
+/113+&
+Mk/22z
+ 1/.wz 
+|/.x$'
++@TORT
+Otortt
+,c?b14A0
+yA0/y)"
+'14K0-14h%
+<S123)
+/".11z
+P+:b24
+012522878e:
+Material,<
+VGlobals3615119725
+_ClipRect4
+_UIMaskSoftnessX,
+2793763382
+_TextureSampleAdd
+MirrorHorizontall
+DistortRo
+trength,
+Vertical
+3491188959
+olorKey0
+51892953
+Overlay
+solveAlpha
+_Level,
+2057394731
+p8642397<
+1254946346
+352319769`
+67211619
+558533849
+812192878
+7294795
+193212408
+550709553
+34520021
+777426060p@
+0758082
+4082763812
+85621268
+2342523756
+1064385609
+509206915
+94439557
+39148085
+677091391
+462760947
+4165228047
+~7319349L`
+200547170
+20254344d*
+1866269
+33903829<
+5107121H`
+18531864
+9616034
+2907349
+139024371
+69529368
+07304420
+680791273t
+85289763
+70688069X_
+o958145
+989030675
+524365574%
+93657450
+7000364
+q6824588
+881121719
+24500241P1
+_59630
+a050696
+8447290308
+5302793
+73264980
+70877356
+41735518(
+443206099
+o317398
+99614654
+827584171
+392479049
+57412290
+o185995
+p6181263P
+76650435
+48960474
+12394791
+58917821
+o345877
+44548867
+21586786
+590410569
+`568759
+53321531
+88276130T
+88728768
+7809259
+9161888
+GLSL.std.45
+X\]acp
+vs_TEXCOORD,
+ISTORT_OND
+COLOR_RAMP
+pMULTIPL)
+/@SOLV
+9.:0 9
+/0y9za
+0GHI*6B
+a"$$9v
+R<z/x!
+niu "LX
+nWT/?nh
+Y%T$J&C9
+<% ~~:%
+TRANSPARENCYSTDR
+UNITY_UIO
+J91#9$Z
+%AU9M<
+'AU918
+XY0U9`
+Q#i*XQ
+}&>"~\
+1v9wul 
+;=@ZR>
+=lxZsB
+"JlGZAZ
+A&/__h
+bT'Vnk
+,.9K*{&
+TRANSPARENCYSTDI L
+~,1#9$l
+!Q_RECT
+!D-1$b#
+=#g=1!
+J#5=0#
+3&K#"=
+9.S4 9
+l*x!=w
+i$-gz('9
+%T$g;Q9
+x((/<#((
+tP/<5tP
+D:?i9jT
+i'7$Ddi
+59T$#)C9
+b( ~~`(
+:f>!T0r
+3&Kpw;
+3(Kpn;
+Xc@4J=
+C&aAC8
+;=O`R>
+$=jWfon
+a%09(.
+`p)4R=
+,z{\;s
+eY/!tt

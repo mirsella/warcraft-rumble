@@ -1,0 +1,61 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "8d1efa83b7b32ec42b93ab3d84d02691",
+    "41158183d9106b5479e407cc8e96e8fe",
+    "9a48ee78c43686943b4a9d0b60dfbdb7",
+    "2f224f6d13db7404c8afdc5ca16250e2",
+    "d6bf0c09c94c1cc4d917d143edc5ae68",
+    "b7270f1002df59846b68c76614e84b38",
+    "11de0c7a5ced2bb449a0c53b862e0b9c",
+    "1197d3842de701048926d6787249f727",
+    "0a4a90e466cf3c6408eefa5abf8fdff9",
+    "384026885ca1b3745a8f3d95894ef7e5"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "6a385c20bb6390e46b643116d45e506c",
+    "caef4db96341dba4d81fe423e1c34b9e",
+    "d802a88318efa3c458517758165adef8"
+  ],
+  "m_unitFlags": "Creature,Leader",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "c62f9d3bbe934b84daea1b9a48611b2c"
+      ]
+    },
+    {
+      "m_talent": "77f69e80854b8cb478c02250f996a5bc",
+      "m_aspects": [
+        "3814be003d7a76241bd2d9264fe2b0e3",
+        "c62f9d3bbe934b84daea1b9a48611b2c"
+      ]
+    },
+    {
+      "m_talent": "9d83605098d959d41a86aff955d52b17",
+      "m_aspects": [
+        "c62f9d3bbe934b84daea1b9a48611b2c"
+      ]
+    },
+    {
+      "m_talent": "2c25599d5ebdf6646b2efe72f119e2c7",
+      "m_aspects": [
+        "af81b7f9a542a1340bd1123bf2705e7c"
+      ]
+    }
+  ],
+  "guid": "8035bd7434055724db98d20732c78001",
+  "name": "CairneLeader_Unit"
+}

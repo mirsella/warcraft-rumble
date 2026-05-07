@@ -1,0 +1,28 @@
+{
+  "$type": "Gryphon.Data.OperationSearch, Assembly-CSharp",
+  "m_locationSearch": "Source",
+  "m_radiusInclusionRule": "None",
+  "m_rings": [
+    {
+      "m_arc": "90",
+      "m_offsetArc": "90",
+      "m_operations": [
+        "9da8f8ba1de9d15449dd261176480a93"
+      ],
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "20",
+      "m_relativeRadius": "16",
+      "m_teamAlignment": "Enemy"
+    },
+    {
+      "m_arc": "90",
+      "m_offsetArc": "90",
+      "m_worldLayerMask": "SpecialPrototype",
+      "m_relativeHeight": "1",
+      "m_relativeRadius": "7",
+      "m_teamAlignment": "Enemy"
+    }
+  ],
+  "guid": "4eedae10f5f1a424ab94d070e2a31500",
+  "name": "Boss_Ragnaros_AbilityMeleeSweepLeftFist_OpSearch"
+}

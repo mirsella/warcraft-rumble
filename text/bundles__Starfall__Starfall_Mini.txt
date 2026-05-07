@@ -1,0 +1,79 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "189a8cc0367dbf340be5f5e3b820a663",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.3375818,
+    "m_maximum": 1
+  },
+  "m_flags": "Spell",
+  "m_deploys": [
+    {
+      "m_assetReference": "2ce95d60a4ca1924f83b476b6d35f52c"
+    }
+  ],
+  "m_gold": "5",
+  "m_placementRange": "1024",
+  "m_spawns": [
+    {
+      "m_assetReference": "0690314d4d3ac6445a62b190968805f4"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "02d5cf81f23b6a9498da61ca8541056e",
+  "m_portraitImage": "fc73d77f4313f8a4fbdd8334c9fca4e5,Indicator_Blizzard_Pose",
+  "m_collectionNameRef": "830f78bb577f488a8a0df380b419b1d2",
+  "m_wildcardNameRef": "a7fd2b87a9e04fcd847cfe004b0ce718",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "3e51512565ace461b8dbfb63df319f5f"
+  ],
+  "m_descriptionRef": "b028e933f0504d688343179d796b497f",
+  "m_shortSummaryRef": "8d74550ce23d466a8398a4faf25ef2c1",
+  "m_rewardStringRef": "d1d5e6c947bf4914ab07abe24b51b7ef",
+  "m_stats": "f1efc44a1f409a24dae4a1eb4680bc96",
+  "m_traits": [
+    "d9069f90feff79d4b9db4604b4a88dcf"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Blizzard",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchaseEvent": "4dbddecb228be584b95d8aa6f08d39de",
+  "m_talentOverrides": [
+    {
+      "m_talent": "64ae33380a1cfd84d8771df330008d54",
+      "m_deploys": [
+        {
+          "m_assetReference": "2ce95d60a4ca1924f83b476b6d35f52c"
+        }
+      ],
+      "m_spawns": [
+        {
+          "m_assetReference": "82502e7e56d4fda41b16d928f986411b"
+        }
+      ]
+    },
+    {
+      "m_talent": "970636455300c64478d05ac1b1ba6b77",
+      "m_deploys": [
+        {
+          "m_assetReference": "2ce95d60a4ca1924f83b476b6d35f52c"
+        }
+      ],
+      "m_spawns": [
+        {
+          "m_assetReference": "0690314d4d3ac6445a62b190968805f4"
+        }
+      ],
+      "m_overrideMultiplay": true,
+      "m_multiPlayCount": 2
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_Spell_Blizzard_Celebration",
+    "m_bankName": "Spell_Blizzard"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "917a177e3151a4c4a95385f3cf4296d1",
+  "name": "Starfall_Mini"
+}

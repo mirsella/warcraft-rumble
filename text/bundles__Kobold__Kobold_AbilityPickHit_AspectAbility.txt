@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.66",
+      "m_operations": [
+        "5b329cc955901477188a0e5ed0d75934"
+      ]
+    }
+  ],
+  "m_checks": [
+    "6bf1e9678f97cdb4b8f0d3cb761b9484"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityPickHit",
+  "m_priority": 1,
+  "guid": "3e1654463985247cc9470543b41626f9",
+  "name": "Kobold_AbilityPickHit_AspectAbility"
+}

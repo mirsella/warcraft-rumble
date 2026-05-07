@@ -1,0 +1,53 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_subExperiences": [
+    {
+      "m_subExperienceReference": "d138ac29f2d2a4cf7bbaecc09b54cd7e"
+    },
+    {
+      "m_subExperienceReference": "32c73f750377741fb87c6aacf06b4e33"
+    },
+    {
+      "m_subExperienceReference": "7e8547898def14e488b021d77a033d8e"
+    },
+    {
+      "m_subExperienceReference": "aa281f7b7d88a4d5ea824efd64cc3eef"
+    },
+    {
+      "m_subExperienceReference": "f4e2079bdab374c6a895e5668569ebd0"
+    },
+    {
+      "m_subExperienceReference": "af88e72de8ba64a6cbcaa32450d4c08e"
+    },
+    {
+      "m_subExperienceReference": "17135d38512784701841ddf4b7c6bcd2"
+    },
+    {
+      "m_subExperienceReference": "85e1aefb7c2db4b6291b3095c11a5405"
+    },
+    {
+      "m_subExperienceReference": "81047f13f96774909b9cc4bc8b90b705"
+    },
+    {
+      "m_subExperienceReference": "74bdfb16f15524250abd6753989cf4ad"
+    },
+    {
+      "m_subExperienceReference": "774cade5ffce74ff8a8db2590889f3ef"
+    },
+    {
+      "m_subExperienceReference": "cbbda7ff2d7c740ac81daf0381630857"
+    },
+    {
+      "m_subExperienceReference": "808a7d088b8e242d7a9e08f5975d0e3b"
+    },
+    {
+      "m_subExperienceReference": "9e6ee8228dc5441e18af3dc371798e66"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "GameplayStarted"
+  },
+  "guid": "236f3ddc345874c39b8c8926606d4f55",
+  "name": "00_Padfoot_RPS_Ranged_SimGuidedExperienceSequence"
+}

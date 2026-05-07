@@ -1,0 +1,86 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "d2faab5f4e2993e48b76aff92f8f4530"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "065facf7a22c4e469cf3f0d7324eedf2"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "a9bef9c81b764849ab785e395d1ec014"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "122fa8b797804c06911a3b71bed5bfc8"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "9bec5fb927c44b0c9fab9f2720a7ff96"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "63239733de444748945ddaa80e719e32"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "df8a6c1d6d2046be83278ef8f5d1c9c8"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "3905b6ae9c5f4d15943b2737353610a6"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "947e380f50624e13a73b6de66570dd68"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "5e46a68ddef44f51b4532e13cf179410"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "750ab1fd95a1446cbede540be1616739"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "7b59a11db5ad4382bd5a57c3e9a9a7f8"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "83ca9d6987884084a43db1736a070e3a"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "1f1d0ff3bb3241bfb78298bb7765c16b"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Huntress",
+      "Gender": "Female",
+      "AudioFileName": "DX_Huntress_Ready_02.wav",
+      "ObjectName": "Huntress_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Determined, confident",
+      "Id": "60b27076e3244f68b121e660c1f0bb00"
+    },
+    {
+      "Speaker": "Huntress",
+      "Gender": "Female",
+      "AudioFileName": "DX_Huntress_Ready_01.wav",
+      "ObjectName": "Huntress_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "Determined, confident",
+      "Id": "d7abca6b930443cfa017d64e65b67554"
+    }
+  ],
+  "guid": "c9c716f5017706347ae10d2343323bcd",
+  "name": "Huntress_Mini_VoiceOverStrings"
+}

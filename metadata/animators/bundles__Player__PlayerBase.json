@@ -1,0 +1,876 @@
+{
+  "asset_file": "CAB-cf53e9456cb021f1eba10de263d0c7f8",
+  "container_paths": [
+    "6db62d3a389be7b4597a952f2bb482ee"
+  ],
+  "name": "PlayerBase",
+  "object_type": "AnimatorController",
+  "path_id": 3911298627263628658,
+  "typetree": {
+    "m_AnimationClips": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 4043458825638419287
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 461486006001299313
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 7688729359511471149
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -6452345668055081985
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 9087905007061405187
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -6452345668055081985
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 462969623531931451
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -1318521611287668579
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 4968795839900146161
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -4374405346204769640
+      }
+    ],
+    "m_Controller": {
+      "m_DefaultValues": {
+        "data": {
+          "m_BoolValues": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "m_FloatValues": [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "m_IntValues": [
+            0
+          ],
+          "m_PositionValues": [],
+          "m_QuaternionValues": [],
+          "m_ScaleValues": []
+        }
+      },
+      "m_LayerArray": [
+        {
+          "data": {
+            "(int&)m_LayerBlendingMode": 0,
+            "m_Binding": 756556552,
+            "m_BodyMask": {
+              "word0": "4294967295",
+              "word1": "4294967295",
+              "word2": "524287"
+            },
+            "m_DefaultWeight": 0.0,
+            "m_IKPass": false,
+            "m_SkeletonMask": {
+              "data": "{'m_Data': []}"
+            },
+            "m_StateMachineIndex": 0,
+            "m_StateMachineSynchronizedLayerIndex": 0,
+            "m_SyncedLayerAffectsTiming": false
+          }
+        },
+        {
+          "data": {
+            "(int&)m_LayerBlendingMode": 1,
+            "m_Binding": 2059922364,
+            "m_BodyMask": {
+              "word0": "4294967295",
+              "word1": "4294967295",
+              "word2": "524287"
+            },
+            "m_DefaultWeight": 0.0,
+            "m_IKPass": false,
+            "m_SkeletonMask": {
+              "data": "{'m_Data': []}"
+            },
+            "m_StateMachineIndex": 1,
+            "m_StateMachineSynchronizedLayerIndex": 0,
+            "m_SyncedLayerAffectsTiming": false
+          }
+        },
+        {
+          "data": {
+            "(int&)m_LayerBlendingMode": 0,
+            "m_Binding": 2362081631,
+            "m_BodyMask": {
+              "word0": "4294967295",
+              "word1": "4294967295",
+              "word2": "524287"
+            },
+            "m_DefaultWeight": 0.0,
+            "m_IKPass": false,
+            "m_SkeletonMask": {
+              "data": "{'m_Data': []}"
+            },
+            "m_StateMachineIndex": 2,
+            "m_StateMachineSynchronizedLayerIndex": 0,
+            "m_SyncedLayerAffectsTiming": false
+          }
+        }
+      ],
+      "m_StateMachineArray": [
+        {
+          "data": {
+            "m_AnyStateTransitionConstantArray": [
+              "{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 2, 'm_EventID': 3599831793, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 1, 'm_FullPathID': 3879033275, 'm_ID': 1859255481, 'm_UserID': 0, 'm_TransitionDuration': 0.0, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.7500000596046448, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 3, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': False}}"
+            ],
+            "m_DefaultState": 0,
+            "m_SelectorStateConstantArray": [
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_Destination': 0, 'm_ConditionConstantArray': []}}], 'm_FullPathID': 756556552, 'm_IsEntry': True}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_Destination': 30000, 'm_ConditionConstantArray': []}}], 'm_FullPathID': 756556552, 'm_IsEntry': False}}"
+            ],
+            "m_StateConstantArray": [
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 1, 'm_EventID': 4252019995, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 2, 'm_FullPathID': 279102128, 'm_ID': 3753466217, 'm_UserID': 0, 'm_TransitionDuration': 0.0, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.5089942812919617, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [0], 'm_BlendTreeConstantArray': [{'data': {'m_NodeArray': [{'data': {'m_BlendType': 0, 'm_BlendEventID': 4294967295, 'm_BlendEventYID': 4294967295, 'm_ChildIndices': [], 'm_Blend1dData': {'data': {'m_ChildThresholdArray': []}}, 'm_Blend2dData': {'data': {'m_ChildPositionArray': [], 'm_ChildMagnitudeArray': [], 'm_ChildPairVectorArray': [], 'm_ChildPairAvgMagInvArray': [], 'm_ChildNeighborListArray': []}}, 'm_BlendDirectData': {'data': {'m_ChildBlendEventIDArray': [], 'm_NormalizedBlendValues': False}}, 'm_ClipID': 3, 'm_Duration': 1.0, 'm_CycleOffset': 0.0, 'm_Mirror': False}}]}}], 'm_NameID': 2414996619, 'm_PathID': 2361541320, 'm_FullPathID': 2361541320, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 0, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': True, 'm_Mirror': False}}",
+              "{'data': {'m_TransitionConstantArray': [], 'm_BlendTreeConstantIndexArray': [0], 'm_BlendTreeConstantArray': [{'data': {'m_NodeArray': [{'data': {'m_BlendType': 0, 'm_BlendEventID': 4294967295, 'm_BlendEventYID': 4294967295, 'm_ChildIndices': [], 'm_Blend1dData': {'data': {'m_ChildThresholdArray': []}}, 'm_Blend2dData': {'data': {'m_ChildPositionArray': [], 'm_ChildMagnitudeArray': [], 'm_ChildPairVectorArray': [], 'm_ChildPairAvgMagInvArray': [], 'm_ChildNeighborListArray': []}}, 'm_BlendDirectData': {'data': {'m_ChildBlendEventIDArray': [], 'm_NormalizedBlendValues': False}}, 'm_ClipID': 1, 'm_Duration': 1.0, 'm_CycleOffset': 0.0, 'm_Mirror': False}}]}}], 'm_NameID': 646380074, 'm_PathID': 2747970984, 'm_FullPathID': 2747970984, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 0, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': False, 'm_Mirror': False}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [], 'm_DestinationState': 3, 'm_FullPathID': 3679721765, 'm_ID': 2360644376, 'm_UserID': 0, 'm_TransitionDuration': 0.12441015243530273, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.9342077374458313, 'm_HasExitTime': True, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [0], 'm_BlendTreeConstantArray': [{'data': {'m_NodeArray': [{'data': {'m_BlendType': 0, 'm_BlendEventID': 4294967295, 'm_BlendEventYID': 4294967295, 'm_ChildIndices': [], 'm_Blend1dData': {'data': {'m_ChildThresholdArray': []}}, 'm_Blend2dData': {'data': {'m_ChildPositionArray': [], 'm_ChildMagnitudeArray': [], 'm_ChildPairVectorArray': [], 'm_ChildPairAvgMagInvArray': [], 'm_ChildNeighborListArray': []}}, 'm_BlendDirectData': {'data': {'m_ChildBlendEventIDArray': [], 'm_NormalizedBlendValues': False}}, 'm_ClipID': 2, 'm_Duration': 1.0, 'm_CycleOffset': 0.0, 'm_Mirror': False}}]}}], 'm_NameID': 4252019995, 'm_PathID': 2017256089, 'm_FullPathID': 2017256089, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 0, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': False, 'm_Mirror': False}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 1, 'm_EventID': 3008119386, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 4, 'm_FullPathID': 3496058668, 'm_ID': 2411151007, 'm_UserID': 0, 'm_TransitionDuration': 0.0, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.2499999701976776, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [0], 'm_BlendTreeConstantArray': [{'data': {'m_NodeArray': [{'data': {'m_BlendType': 0, 'm_BlendEventID': 4294967295, 'm_BlendEventYID': 4294967295, 'm_ChildIndices': [], 'm_Blend1dData': {'data': {'m_ChildThresholdArray': []}}, 'm_Blend2dData': {'data': {'m_ChildPositionArray': [], 'm_ChildMagnitudeArray': [], 'm_ChildPairVectorArray': [], 'm_ChildPairAvgMagInvArray': [], 'm_ChildNeighborListArray': []}}, 'm_BlendDirectData': {'data': {'m_ChildBlendEventIDArray': [], 'm_NormalizedBlendValues': False}}, 'm_ClipID': 0, 'm_Duration': 1.0, 'm_CycleOffset': 0.0, 'm_Mirror': False}}]}}], 'm_NameID': 3914640043, 'm_PathID': 1813570857, 'm_FullPathID': 1813570857, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 0, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': True, 'm_Mirror': False}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 1, 'm_EventID': 3931155312, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 3, 'm_FullPathID': 1033181518, 'm_ID': 3653891953, 'm_UserID': 0, 'm_TransitionDuration': 0.0, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.9991626143455505, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}, {'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 3, 'm_EventID': 996777435, 'm_EventThreshold': 0.8999999761581421, 'm_ExitTime': 0.0}}], 'm_DestinationState': 3, 'm_FullPathID': 1033181518, 'm_ID': 3653891953, 'm_UserID': 0, 'm_TransitionDuration': 0.0, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.9989472031593323, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [0], 'm_BlendTreeConstantArray': [{'data': {'m_NodeArray': [{'data': {'m_BlendType': 0, 'm_BlendEventID': 4294967295, 'm_BlendEventYID': 4294967295, 'm_ChildIndices': [], 'm_Blend1dData': {'data': {'m_ChildThresholdArray': []}}, 'm_Blend2dData': {'data': {'m_ChildPositionArray': [], 'm_ChildMagnitudeArray': [], 'm_ChildPairVectorArray': [], 'm_ChildPairAvgMagInvArray': [], 'm_ChildNeighborListArray': []}}, 'm_BlendDirectData': {'data': {'m_ChildBlendEventIDArray': [], 'm_NormalizedBlendValues': False}}, 'm_ClipID': 4, 'm_Duration': 1.0, 'm_CycleOffset': 0.0, 'm_Mirror': False}}]}}], 'm_NameID': 1950976428, 'm_PathID': 3212215761, 'm_FullPathID': 3212215761, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 996777435, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': False, 'm_Mirror': False}}",
+              "{'data': {'m_TransitionConstantArray': [], 'm_BlendTreeConstantIndexArray': [0], 'm_BlendTreeConstantArray': [{'data': {'m_NodeArray': [{'data': {'m_BlendType': 0, 'm_BlendEventID': 4294967295, 'm_BlendEventYID': 4294967295, 'm_ChildIndices': [], 'm_Blend1dData': {'data': {'m_ChildThresholdArray': []}}, 'm_Blend2dData': {'data': {'m_ChildPositionArray': [], 'm_ChildMagnitudeArray': [], 'm_ChildPairVectorArray': [], 'm_ChildPairAvgMagInvArray': [], 'm_ChildNeighborListArray': []}}, 'm_BlendDirectData': {'data': {'m_ChildBlendEventIDArray': [], 'm_NormalizedBlendValues': False}}, 'm_ClipID': 3, 'm_Duration': 1.0, 'm_CycleOffset': 0.0, 'm_Mirror': False}}]}}], 'm_NameID': 1067749052, 'm_PathID': 142687631, 'm_FullPathID': 142687631, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 0, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': True, 'm_Mirror': False}}"
+            ],
+            "m_SynchronizedLayerCount": 1
+          }
+        },
+        {
+          "data": {
+            "m_AnyStateTransitionConstantArray": [],
+            "m_DefaultState": 0,
+            "m_SelectorStateConstantArray": [
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_Destination': 0, 'm_ConditionConstantArray': []}}], 'm_FullPathID': 2059922364, 'm_IsEntry': True}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_Destination': 30000, 'm_ConditionConstantArray': []}}], 'm_FullPathID': 2059922364, 'm_IsEntry': False}}"
+            ],
+            "m_StateConstantArray": [
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 1, 'm_EventID': 3008119386, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}, {'data': {'m_ConditionMode': 1, 'm_EventID': 2724591054, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 1, 'm_FullPathID': 2412291399, 'm_ID': 4091895241, 'm_UserID': 0, 'm_TransitionDuration': 0.0, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.7500000596046448, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}, {'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 1, 'm_EventID': 3008119386, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}, {'data': {'m_ConditionMode': 1, 'm_EventID': 1483393197, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 2, 'm_FullPathID': 4163231532, 'm_ID': 154330850, 'm_UserID': 0, 'm_TransitionDuration': 0.0, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.7500000596046448, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}, {'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 1, 'm_EventID': 3008119386, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}, {'data': {'m_ConditionMode': 1, 'm_EventID': 3218269610, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 4, 'm_FullPathID': 4018993523, 'm_ID': 513523901, 'm_UserID': 0, 'm_TransitionDuration': 0.0, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.7500001788139343, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}, {'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 1, 'm_EventID': 3008119386, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}, {'data': {'m_ConditionMode': 1, 'm_EventID': 2724591054, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 3, 'm_FullPathID': 3321475749, 'm_ID': 3117697579, 'm_UserID': 0, 'm_TransitionDuration': 0.0, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.7500000596046448, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [-1], 'm_BlendTreeConstantArray': [], 'm_NameID': 1805245548, 'm_PathID': 1079659384, 'm_FullPathID': 1079659384, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 0, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': True, 'm_Mirror': False}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 1, 'm_EventID': 3931155312, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 0, 'm_FullPathID': 3572672581, 'm_ID': 3822163327, 'm_UserID': 0, 'm_TransitionDuration': 0.10000000149011612, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.989046573638916, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 3, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}, {'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 3, 'm_EventID': 996777435, 'm_EventThreshold': 0.8999999761581421, 'm_ExitTime': 0.0}}], 'm_DestinationState': 0, 'm_FullPathID': 3572672581, 'm_ID': 3822163327, 'm_UserID': 0, 'm_TransitionDuration': 0.10000000149011612, 'm_TransitionOffset': 0.0, 'm_ExitTime': 1.0, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [0], 'm_BlendTreeConstantArray': [{'data': {'m_NodeArray': [{'data': {'m_BlendType': 0, 'm_BlendEventID': 4294967295, 'm_BlendEventYID': 4294967295, 'm_ChildIndices': [], 'm_Blend1dData': {'data': {'m_ChildThresholdArray': []}}, 'm_Blend2dData': {'data': {'m_ChildPositionArray': [], 'm_ChildMagnitudeArray': [], 'm_ChildPairVectorArray': [], 'm_ChildPairAvgMagInvArray': [], 'm_ChildNeighborListArray': []}}, 'm_BlendDirectData': {'data': {'m_ChildBlendEventIDArray': [], 'm_NormalizedBlendValues': False}}, 'm_ClipID': 6, 'm_Duration': 1.0, 'm_CycleOffset': 0.0, 'm_Mirror': False}}]}}], 'm_NameID': 1060785650, 'm_PathID': 4119618035, 'm_FullPathID': 4119618035, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 996777435, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': False, 'm_Mirror': False}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 1, 'm_EventID': 3931155312, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 0, 'm_FullPathID': 3999093531, 'm_ID': 213316225, 'm_UserID': 0, 'm_TransitionDuration': 0.10000000149011612, 'm_TransitionOffset': 0.0, 'm_ExitTime': 1.0, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 3, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}, {'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 3, 'm_EventID': 996777435, 'm_EventThreshold': 0.8999999761581421, 'm_ExitTime': 0.0}}], 'm_DestinationState': 0, 'm_FullPathID': 3999093531, 'm_ID': 213316225, 'm_UserID': 0, 'm_TransitionDuration': 0.10000000149011612, 'm_TransitionOffset': 0.0, 'm_ExitTime': 1.0, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 3, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [0], 'm_BlendTreeConstantArray': [{'data': {'m_NodeArray': [{'data': {'m_BlendType': 0, 'm_BlendEventID': 4294967295, 'm_BlendEventYID': 4294967295, 'm_ChildIndices': [], 'm_Blend1dData': {'data': {'m_ChildThresholdArray': []}}, 'm_Blend2dData': {'data': {'m_ChildPositionArray': [], 'm_ChildMagnitudeArray': [], 'm_ChildPairVectorArray': [], 'm_ChildPairAvgMagInvArray': [], 'm_ChildNeighborListArray': []}}, 'm_BlendDirectData': {'data': {'m_ChildBlendEventIDArray': [], 'm_NormalizedBlendValues': False}}, 'm_ClipID': 7, 'm_Duration': 1.0, 'm_CycleOffset': 0.0, 'm_Mirror': False}}]}}], 'm_NameID': 3663022166, 'm_PathID': 3602629543, 'm_FullPathID': 3602629543, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 996777435, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': False, 'm_Mirror': False}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 1, 'm_EventID': 3931155312, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 0, 'm_FullPathID': 855455477, 'm_ID': 3639418684, 'm_UserID': 0, 'm_TransitionDuration': 0.10000000149011612, 'm_TransitionOffset': 0.0, 'm_ExitTime': 1.0, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 3, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}, {'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 3, 'm_EventID': 996777435, 'm_EventThreshold': 0.8999999761581421, 'm_ExitTime': 0.0}}], 'm_DestinationState': 0, 'm_FullPathID': 855455477, 'm_ID': 3639418684, 'm_UserID': 0, 'm_TransitionDuration': 0.10000000149011612, 'm_TransitionOffset': 0.0, 'm_ExitTime': 1.0, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 3, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [0], 'm_BlendTreeConstantArray': [{'data': {'m_NodeArray': [{'data': {'m_BlendType': 0, 'm_BlendEventID': 4294967295, 'm_BlendEventYID': 4294967295, 'm_ChildIndices': [], 'm_Blend1dData': {'data': {'m_ChildThresholdArray': []}}, 'm_Blend2dData': {'data': {'m_ChildPositionArray': [], 'm_ChildMagnitudeArray': [], 'm_ChildPairVectorArray': [], 'm_ChildPairAvgMagInvArray': [], 'm_ChildNeighborListArray': []}}, 'm_BlendDirectData': {'data': {'m_ChildBlendEventIDArray': [], 'm_NormalizedBlendValues': False}}, 'm_ClipID': 8, 'm_Duration': 1.0, 'm_CycleOffset': 0.0, 'm_Mirror': False}}]}}], 'm_NameID': 1963678224, 'm_PathID': 3216864785, 'm_FullPathID': 3216864785, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 996777435, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': False, 'm_Mirror': False}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 1, 'm_EventID': 3931155312, 'm_EventThreshold': 0.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 0, 'm_FullPathID': 3983257534, 'm_ID': 2613748849, 'm_UserID': 0, 'm_TransitionDuration': 0.10000000149011612, 'm_TransitionOffset': 0.0, 'm_ExitTime': 1.0, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 3, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}, {'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 3, 'm_EventID': 996777435, 'm_EventThreshold': 0.8999999761581421, 'm_ExitTime': 0.0}}], 'm_DestinationState': 0, 'm_FullPathID': 3983257534, 'm_ID': 2613748849, 'm_UserID': 0, 'm_TransitionDuration': 0.10000000149011612, 'm_TransitionOffset': 0.0, 'm_ExitTime': 1.0, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 3, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [0], 'm_BlendTreeConstantArray': [{'data': {'m_NodeArray': [{'data': {'m_BlendType': 0, 'm_BlendEventID': 4294967295, 'm_BlendEventYID': 4294967295, 'm_ChildIndices': [], 'm_Blend1dData': {'data': {'m_ChildThresholdArray': []}}, 'm_Blend2dData': {'data': {'m_ChildPositionArray': [], 'm_ChildMagnitudeArray': [], 'm_ChildPairVectorArray': [], 'm_ChildPairAvgMagInvArray': [], 'm_ChildNeighborListArray': []}}, 'm_BlendDirectData': {'data': {'m_ChildBlendEventIDArray': [], 'm_NormalizedBlendValues': False}}, 'm_ClipID': 9, 'm_Duration': 1.0, 'm_CycleOffset': 0.0, 'm_Mirror': False}}]}}], 'm_NameID': 3455872521, 'm_PathID': 3239241208, 'm_FullPathID': 3239241208, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 996777435, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': False, 'm_Mirror': False}}"
+            ],
+            "m_SynchronizedLayerCount": 1
+          }
+        },
+        {
+          "data": {
+            "m_AnyStateTransitionConstantArray": [],
+            "m_DefaultState": 0,
+            "m_SelectorStateConstantArray": [
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_Destination': 0, 'm_ConditionConstantArray': []}}], 'm_FullPathID': 2362081631, 'm_IsEntry': True}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_Destination': 30000, 'm_ConditionConstantArray': []}}], 'm_FullPathID': 2362081631, 'm_IsEntry': False}}"
+            ],
+            "m_StateConstantArray": [
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 4, 'm_EventID': 3120533952, 'm_EventThreshold': 0.5, 'm_ExitTime': 0.0}}], 'm_DestinationState': 1, 'm_FullPathID': 2022042251, 'm_ID': 498611493, 'm_UserID': 0, 'm_TransitionDuration': 0.0, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.75, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [-1], 'm_BlendTreeConstantArray': [], 'm_NameID': 753088835, 'm_PathID': 1582508381, 'm_FullPathID': 1582508381, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 0, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': True, 'm_Mirror': False}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 4, 'm_EventID': 3120533952, 'm_EventThreshold': 0.25, 'm_ExitTime': 0.0}}], 'm_DestinationState': 2, 'm_FullPathID': 2145630770, 'm_ID': 875941451, 'm_UserID': 0, 'm_TransitionDuration': 0.0, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.75, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}, {'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 3, 'm_EventID': 3120533952, 'm_EventThreshold': 0.5, 'm_ExitTime': 0.0}}], 'm_DestinationState': 0, 'm_FullPathID': 2623820346, 'm_ID': 1321495583, 'm_UserID': 0, 'm_TransitionDuration': 0.0, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.75, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}, {'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 4, 'm_EventID': 369017417, 'm_EventThreshold': 1.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 0, 'm_FullPathID': 2623820346, 'm_ID': 1321495583, 'm_UserID': 0, 'm_TransitionDuration': 0.25, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.75, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [-1], 'm_BlendTreeConstantArray': [], 'm_NameID': 242733695, 'm_PathID': 4094320396, 'm_FullPathID': 4094320396, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 0, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': True, 'm_Mirror': False}}",
+              "{'data': {'m_TransitionConstantArray': [{'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 3, 'm_EventID': 3120533952, 'm_EventThreshold': 0.25, 'm_ExitTime': 0.0}}], 'm_DestinationState': 1, 'm_FullPathID': 900331569, 'm_ID': 3003565020, 'm_UserID': 0, 'm_TransitionDuration': 0.0, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.75, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}, {'data': {'m_ConditionConstantArray': [{'data': {'m_ConditionMode': 4, 'm_EventID': 369017417, 'm_EventThreshold': 1.0, 'm_ExitTime': 0.0}}], 'm_DestinationState': 0, 'm_FullPathID': 2632564579, 'm_ID': 3758130867, 'm_UserID': 0, 'm_TransitionDuration': 0.25, 'm_TransitionOffset': 0.0, 'm_ExitTime': 0.75, 'm_HasExitTime': False, 'm_HasFixedDuration': True, 'm_InterruptionSource': 0, 'm_OrderedInterruption': True, 'm_CanTransitionToSelf': True}}], 'm_BlendTreeConstantIndexArray': [-1], 'm_BlendTreeConstantArray': [], 'm_NameID': 1451947201, 'm_PathID': 2901899698, 'm_FullPathID': 2901899698, 'm_TagID': 0, 'm_SpeedParamID': 0, 'm_MirrorParamID': 0, 'm_CycleOffsetParamID': 0, 'm_TimeParamID': 0, 'm_Speed': 1.0, 'm_CycleOffset': 0.0, 'm_IKOnFeet': False, 'm_WriteDefaultValues': True, 'm_Loop': True, 'm_Mirror': False}}"
+            ],
+            "m_SynchronizedLayerCount": 1
+          }
+        }
+      ],
+      "m_Values": {
+        "data": {
+          "m_ValueArray": [
+            {
+              "m_ID": "3599831793",
+              "m_Index": "0",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "1950976428",
+              "m_Index": "1",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "1580021634",
+              "m_Index": "0",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "996777435",
+              "m_Index": "1",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "133134259",
+              "m_Index": "2",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "3120533952",
+              "m_Index": "3",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "3218269610",
+              "m_Index": "2",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "3099533747",
+              "m_Index": "3",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "1483393197",
+              "m_Index": "4",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "2724591054",
+              "m_Index": "5",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "369017417",
+              "m_Index": "0",
+              "m_Type": "3"
+            },
+            {
+              "m_ID": "4144964170",
+              "m_Index": "4",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "4252019995",
+              "m_Index": "6",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "3008119386",
+              "m_Index": "7",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "3931155312",
+              "m_Index": "8",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "891031693",
+              "m_Index": "9",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "3775812681",
+              "m_Index": "10",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "2254333127",
+              "m_Index": "5",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "690230865",
+              "m_Index": "6",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "1449089101",
+              "m_Index": "7",
+              "m_Type": "1"
+            },
+            {
+              "m_ID": "512986254",
+              "m_Index": "11",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "3837981288",
+              "m_Index": "12",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "141251962",
+              "m_Index": "13",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "3750671240",
+              "m_Index": "14",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "869204141",
+              "m_Index": "15",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "2430846243",
+              "m_Index": "16",
+              "m_Type": "4"
+            },
+            {
+              "m_ID": "4003495347",
+              "m_Index": "17",
+              "m_Type": "9"
+            },
+            {
+              "m_ID": "3845476485",
+              "m_Index": "18",
+              "m_Type": "4"
+            }
+          ]
+        }
+      }
+    },
+    "m_ControllerSize": 7991,
+    "m_MultiThreadedStateMachine": true,
+    "m_Name": "PlayerBase",
+    "m_StateMachineBehaviourVectorDescription": {
+      "m_StateMachineBehaviourIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "m_StateMachineBehaviourRanges": [
+        [
+          {
+            "m_LayerIndex": 0,
+            "m_StateID": 2747970984
+          },
+          {
+            "m_Count": 1,
+            "m_StartIndex": 0
+          }
+        ],
+        [
+          {
+            "m_LayerIndex": 2,
+            "m_StateID": 2901899698
+          },
+          {
+            "m_Count": 1,
+            "m_StartIndex": 8
+          }
+        ],
+        [
+          {
+            "m_LayerIndex": 0,
+            "m_StateID": 3212215761
+          },
+          {
+            "m_Count": 2,
+            "m_StartIndex": 1
+          }
+        ],
+        [
+          {
+            "m_LayerIndex": 1,
+            "m_StateID": 3216864785
+          },
+          {
+            "m_Count": 1,
+            "m_StartIndex": 5
+          }
+        ],
+        [
+          {
+            "m_LayerIndex": 1,
+            "m_StateID": 3239241208
+          },
+          {
+            "m_Count": 1,
+            "m_StartIndex": 6
+          }
+        ],
+        [
+          {
+            "m_LayerIndex": 1,
+            "m_StateID": 3602629543
+          },
+          {
+            "m_Count": 1,
+            "m_StartIndex": 4
+          }
+        ],
+        [
+          {
+            "m_LayerIndex": 2,
+            "m_StateID": 4094320396
+          },
+          {
+            "m_Count": 1,
+            "m_StartIndex": 7
+          }
+        ],
+        [
+          {
+            "m_LayerIndex": 1,
+            "m_StateID": 4119618035
+          },
+          {
+            "m_Count": 1,
+            "m_StartIndex": 3
+          }
+        ]
+      ]
+    },
+    "m_StateMachineBehaviours": [
+      {
+        "m_FileID": 0,
+        "m_PathID": -2500811859862674204
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -5350446669571444657
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -4166361931318127742
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -8947019049867452994
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -5123223886933874027
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 5730325036927374116
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -1589730138471976743
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 6210802042811581325
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -532435139171068732
+      }
+    ],
+    "m_TOS": [
+      [
+        3496058668,
+        "Base Layer.Ready -> Base Layer.AbilityRangedAttack"
+      ],
+      [
+        2901899698,
+        "Damage States.25% Life"
+      ],
+      [
+        4119618035,
+        "AbilityRangedAttackDirectional.Front"
+      ],
+      [
+        3003565020,
+        "25% Life -> 50% Life"
+      ],
+      [
+        753088835,
+        "Default"
+      ],
+      [
+        3599831793,
+        "IsAlive"
+      ],
+      [
+        2059922364,
+        "AbilityRangedAttackDirectional"
+      ],
+      [
+        3999093531,
+        "AbilityRangedAttackDirectional.Left -> AbilityRangedAttackDirectional.Neutral"
+      ],
+      [
+        2623820346,
+        "Damage States.50% Life -> Damage States.Default"
+      ],
+      [
+        3845476485,
+        "Stunned"
+      ],
+      [
+        3008119386,
+        "AbilityRangedAttack_Start"
+      ],
+      [
+        3679721765,
+        "Base Layer.Birth -> Base Layer.Ready"
+      ],
+      [
+        1079659384,
+        "AbilityRangedAttackDirectional.Neutral"
+      ],
+      [
+        0,
+        ""
+      ],
+      [
+        4252019995,
+        "Birth"
+      ],
+      [
+        141251962,
+        "IsPlacing"
+      ],
+      [
+        512986254,
+        "AbilityRangedAttack_StartWarmup"
+      ],
+      [
+        2411151007,
+        "Ready -> AbilityRangedAttack"
+      ],
+      [
+        4094320396,
+        "Damage States.50% Life"
+      ],
+      [
+        1321495583,
+        "50% Life -> Default"
+      ],
+      [
+        3753466217,
+        "Hidden -> Birth"
+      ],
+      [
+        4163231532,
+        "AbilityRangedAttackDirectional.Neutral -> AbilityRangedAttackDirectional.Left"
+      ],
+      [
+        2017256089,
+        "Base Layer.Birth"
+      ],
+      [
+        3931155312,
+        "AbilityRangedAttack_End"
+      ],
+      [
+        3602629543,
+        "AbilityRangedAttackDirectional.Left"
+      ],
+      [
+        3758130867,
+        "25% Life -> Default"
+      ],
+      [
+        242733695,
+        "50% Life"
+      ],
+      [
+        3837981288,
+        "AbilityRangedAttack_EndWarmup"
+      ],
+      [
+        3455872521,
+        "Back"
+      ],
+      [
+        2430846243,
+        "EndGameSequenceDying"
+      ],
+      [
+        3879033275,
+        "Entry -> Base Layer.Death"
+      ],
+      [
+        2747970984,
+        "Base Layer.Death"
+      ],
+      [
+        3099533747,
+        "AbilityRangedAttack_Ref_Weapon_F"
+      ],
+      [
+        2361541320,
+        "Base Layer.Hidden"
+      ],
+      [
+        133134259,
+        "AbilityRangedAttack_ElapsedTime"
+      ],
+      [
+        1950976428,
+        "AbilityRangedAttack"
+      ],
+      [
+        3216864785,
+        "AbilityRangedAttackDirectional.Right"
+      ],
+      [
+        2412291399,
+        "AbilityRangedAttackDirectional.Neutral -> AbilityRangedAttackDirectional.Front"
+      ],
+      [
+        1805245548,
+        "Neutral"
+      ],
+      [
+        869204141,
+        "OnScreenDeploy"
+      ],
+      [
+        3212215761,
+        "Base Layer.AbilityRangedAttack"
+      ],
+      [
+        900331569,
+        "Damage States.25% Life -> Damage States.50% Life"
+      ],
+      [
+        1580021634,
+        "AbilityRangedAttack_Duration"
+      ],
+      [
+        875941451,
+        "50% Life -> 25% Life"
+      ],
+      [
+        996777435,
+        "AbilityRangedAttack_Synchronize"
+      ],
+      [
+        2360644376,
+        "Birth -> Ready"
+      ],
+      [
+        4018993523,
+        "AbilityRangedAttackDirectional.Neutral -> AbilityRangedAttackDirectional.Back"
+      ],
+      [
+        1813570857,
+        "Base Layer.Ready"
+      ],
+      [
+        1067749052,
+        "DeadHidden"
+      ],
+      [
+        1060785650,
+        "Front"
+      ],
+      [
+        2105523844,
+        "GravityWeight"
+      ],
+      [
+        142687631,
+        "Base Layer.DeadHidden"
+      ],
+      [
+        3983257534,
+        "AbilityRangedAttackDirectional.Back -> AbilityRangedAttackDirectional.Neutral"
+      ],
+      [
+        690230865,
+        "AbilityRangedAttack_WarmupElapsedTime"
+      ],
+      [
+        3914640043,
+        "Ready"
+      ],
+      [
+        3572672581,
+        "AbilityRangedAttackDirectional.Front -> AbilityRangedAttackDirectional.Neutral"
+      ],
+      [
+        855455477,
+        "AbilityRangedAttackDirectional.Right -> AbilityRangedAttackDirectional.Neutral"
+      ],
+      [
+        646380074,
+        "Death"
+      ],
+      [
+        369017417,
+        "WoundCount"
+      ],
+      [
+        1859255481,
+        "AnyState -> Death"
+      ],
+      [
+        3117697579,
+        "Neutral -> Right"
+      ],
+      [
+        1483393197,
+        "AbilityRangedAttack_Ref_Weapon_L"
+      ],
+      [
+        2632564579,
+        "Damage States.25% Life -> Damage States.Default"
+      ],
+      [
+        3663022166,
+        "Left"
+      ],
+      [
+        1582508381,
+        "Damage States.Default"
+      ],
+      [
+        2022042251,
+        "Damage States.Default -> Damage States.50% Life"
+      ],
+      [
+        1449089101,
+        "AngleToTarget"
+      ],
+      [
+        3639418684,
+        "Right -> Neutral"
+      ],
+      [
+        3120533952,
+        "Life"
+      ],
+      [
+        1033181518,
+        "Base Layer.AbilityRangedAttack -> Base Layer.Ready"
+      ],
+      [
+        154330850,
+        "Neutral -> Left"
+      ],
+      [
+        2414996619,
+        "Hidden"
+      ],
+      [
+        2724591054,
+        "AbilityRangedAttack_Ref_Weapon_R"
+      ],
+      [
+        3653891953,
+        "AbilityRangedAttack -> Ready"
+      ],
+      [
+        3750671240,
+        "Orphaned"
+      ],
+      [
+        1451947201,
+        "25% Life"
+      ],
+      [
+        4091895241,
+        "Neutral -> Front"
+      ],
+      [
+        4144964170,
+        "WoundTime"
+      ],
+      [
+        3321475749,
+        "AbilityRangedAttackDirectional.Neutral -> AbilityRangedAttackDirectional.Right"
+      ],
+      [
+        756556552,
+        "Base Layer"
+      ],
+      [
+        2145630770,
+        "Damage States.50% Life -> Damage States.25% Life"
+      ],
+      [
+        3218269610,
+        "AbilityRangedAttack_Ref_Weapon_B"
+      ],
+      [
+        1963678224,
+        "Right"
+      ],
+      [
+        513523901,
+        "Neutral -> Back"
+      ],
+      [
+        498611493,
+        "Default -> 50% Life"
+      ],
+      [
+        3822163327,
+        "Front -> Neutral"
+      ],
+      [
+        279102128,
+        "Base Layer.Hidden -> Base Layer.Birth"
+      ],
+      [
+        2613748849,
+        "Back -> Neutral"
+      ],
+      [
+        3239241208,
+        "AbilityRangedAttackDirectional.Back"
+      ],
+      [
+        891031693,
+        "CanResurrect"
+      ],
+      [
+        2362081631,
+        "Damage States"
+      ],
+      [
+        4003495347,
+        "PlayCompleted"
+      ],
+      [
+        213316225,
+        "Left -> Neutral"
+      ],
+      [
+        3775812681,
+        "StartWound"
+      ],
+      [
+        2254333127,
+        "AbilityRangedAttack_WarmupDuration"
+      ]
+    ]
+  }
+}

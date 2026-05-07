@@ -1,0 +1,52 @@
+{
+  "$type": "Gryphon.Data.StoreOffer, Assembly-CSharp",
+  "m_costType": "RealMoney",
+  "m_product": {
+    "m_nonAbGroupValue": "ff1155b6d0906d84faea30702bca4cd7",
+    "m_abGroupValues": [
+      {
+        "m_abGroup": "5530adc01977c044d97ae7dcd5236282",
+        "m_value": "ff1155b6d0906d84faea30702bca4cd7"
+      },
+      {
+        "m_abGroup": "832d8bdeab99f41458d876bd1620e551",
+        "m_value": "be31510e520f1664da1a1d9f94b82817"
+      }
+    ]
+  },
+  "m_chainOfferConfig": {
+    "m_delayAfterParentOffer": {}
+  },
+  "m_timing": "b0461f8052a36be45bc54ab7a2c25ccb",
+  "m_productionStatus": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_bannerImage": "91fdc5f4d2a6002448e733fe0789c5e9,Store_Tex_ZoneBundleAzeroth",
+  "m_offerTitle": "48f335ec82734d9e9a4eb7207cbb3a4c",
+  "m_toastText": "57417075b6d64a84b6269be521f042b5",
+  "m_offerTitleColor": "1, 1, 1, 0.9019608",
+  "m_subtitleConfig": {
+    "m_subtitleColorConfig": {}
+  },
+  "m_descriptions": [
+    "21d058bb021c459a89247b60e6c80665"
+  ],
+  "m_descriptionColorConfig": {},
+  "m_bestOfferBannerText": "f0dcb65d8d7b48da84a3bbc4f69b5c6d",
+  "m_bestOfferBannerUIGradient": "24722511a99216a43a1fa2ff524c02ac",
+  "m_backgroundConfig": {
+    "m_bgImageGlowColorConfig": {},
+    "m_bgShelfColorConfig": {},
+    "m_bgVfxConfig": {},
+    "m_doorOpeningConfig": {},
+    "m_doorOpeningBackConfig": {},
+    "m_limitedOfferFrameColor": "0.427451, 0.3137255, 0.2941177, 1"
+  },
+  "m_offerPrefab": "297b3f346abb7c849bf7037839915c0b",
+  "m_bundleTemplatePrefab": "07f7800226bc94f4dbce2d4de88e3847",
+  "m_infoPopupAction": "739c0734fdf068b4badeb2c0c149a0d0",
+  "m_toastPopupModel": "155484225c54a4b23aef5a9febc717ab",
+  "m_purchaseButtonBehaviour": "DetailPopup_Purchase",
+  "m_limitedOfferDetailPopupDataModel": "9e39f6e3a5ca14740b0df917ef362340",
+  "m_complianceRegionFilter": {},
+  "guid": "2fc4e830d013227479914b1ee7a100eb",
+  "name": "Campaign_Azeroth_StoreOffer"
+}

@@ -1,0 +1,59 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "4ccaa6f6998089f458e97ad628136c6e",
+    "46ba33477751d7b439fdfed65cad89e0",
+    "5147f9786e9f9a548aa13125e95da9fc",
+    "7f3bfe42314e01948aea74d2416412a8",
+    "a0a70c5c349e532449c24e0b2bd9b55e",
+    "87d62226e32bc824691329bc197c240a",
+    "c6220c1042b198640b4fdc0e98637f86",
+    "6a5c372e043b4bd498ca7ef01f3ce73e",
+    "5528a775b0d084146921f813f164251b",
+    "f4cb1ac1378a37b478da673953b40d5c",
+    "0e4e6a00590173c47bb1042194784086",
+    "d719115ca7345b942a86255b17c56460",
+    "195b588bbb141ab4786c6b2ed8cfc5e8",
+    "f0879c1c644422e4cbc3afb5265404e2"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_L",
+      "m_position": "-0.26001, 2.48999, 2.360107",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_R",
+      "m_position": "0.912109, 3.870117, 1.889893",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "225baf85402967f43aa8feeb4f9d07a2",
+    "850e8593f443151439fa111c5283beac"
+  ],
+  "m_unitFlags": "Creature,Leader",
+  "m_talents": [
+    {
+      "m_talent": "1caa4d5ed84b3b04894ac6aac6810e0b",
+      "m_aspects": [
+        "2189f4080d653ac4fa53b0b239f132b3"
+      ]
+    },
+    {
+      "m_talent": "d37939fc4e4dd9043bc0e8b5e527aa71",
+      "m_aspects": [
+        "8b03b0fc5dc0b5c4baccc254c880bd0d",
+        "54f262bf9169b3a438e10f5c659e3766",
+        "8b09f5de52cb20248be8c536dd88a544"
+      ]
+    }
+  ],
+  "guid": "3bbabc484ccf109408b6f63c70338808",
+  "name": "MalfurionLeader_Unit"
+}

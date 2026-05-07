@@ -1,0 +1,193 @@
+{
+  "asset_file": "CAB-2a172c9d9fc521c5726d695264d8fae8",
+  "container_paths": [
+    "2e93b717412b137439e973d1d6263e40"
+  ],
+  "name": "LevelDeltaDisplay",
+  "object_type": "MonoBehaviour",
+  "path_id": -6860053970187412311,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "LevelDeltaDisplay",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -1689627274548877961
+    },
+    "m_colorGradients": [
+      {
+        "m_colorGradient": {
+          "m_FileID": 2,
+          "m_PathID": 8046378174766867072
+        },
+        "m_maxLevelDelta": {
+          "m_raw": -4096
+        }
+      },
+      {
+        "m_colorGradient": {
+          "m_FileID": 2,
+          "m_PathID": -3973867143241795189
+        },
+        "m_maxLevelDelta": {
+          "m_raw": 0
+        }
+      },
+      {
+        "m_colorGradient": {
+          "m_FileID": 2,
+          "m_PathID": 5762730967527123503
+        },
+        "m_maxLevelDelta": {
+          "m_raw": 4096
+        }
+      },
+      {
+        "m_colorGradient": {
+          "m_FileID": 2,
+          "m_PathID": 3812697102334448977
+        },
+        "m_maxLevelDelta": {
+          "m_raw": 8192
+        }
+      }
+    ],
+    "m_colors": [
+      {
+        "m_color": {
+          "a": 1.0,
+          "b": 0.0,
+          "g": 0.7300000190734863,
+          "r": 0.0
+        },
+        "m_maxLevelDelta": {
+          "m_raw": -4096
+        }
+      },
+      {
+        "m_color": {
+          "a": 1.0,
+          "b": 0.0,
+          "g": 0.728559136390686,
+          "r": 0.9010000228881836
+        },
+        "m_maxLevelDelta": {
+          "m_raw": 0
+        }
+      },
+      {
+        "m_color": {
+          "a": 1.0,
+          "b": 0.026165902614593506,
+          "g": 0.4797857999801636,
+          "r": 0.9245283007621765
+        },
+        "m_maxLevelDelta": {
+          "m_raw": 4096
+        }
+      },
+      {
+        "m_color": {
+          "a": 1.0,
+          "b": 0.0,
+          "g": 0.0,
+          "r": 0.7870000004768372
+        },
+        "m_maxLevelDelta": {
+          "m_raw": 8192
+        }
+      }
+    ],
+    "m_defaultEventSprite": {
+      "m_FileID": 4,
+      "m_PathID": 4558496630545776089
+    },
+    "m_defaultMapSprite": {
+      "m_FileID": 4,
+      "m_PathID": 4558496630545776089
+    },
+    "m_eventSprites": [
+      {
+        "m_maxLevelDelta": {
+          "m_raw": -4096
+        },
+        "m_sprite": {
+          "m_FileID": 5,
+          "m_PathID": 2121181023380755755
+        }
+      },
+      {
+        "m_maxLevelDelta": {
+          "m_raw": 0
+        },
+        "m_sprite": {
+          "m_FileID": 5,
+          "m_PathID": 8399510690100797415
+        }
+      },
+      {
+        "m_maxLevelDelta": {
+          "m_raw": 4096
+        },
+        "m_sprite": {
+          "m_FileID": 5,
+          "m_PathID": 5649527171424407118
+        }
+      },
+      {
+        "m_maxLevelDelta": {
+          "m_raw": 8192
+        },
+        "m_sprite": {
+          "m_FileID": 5,
+          "m_PathID": -2749800283888742983
+        }
+      }
+    ],
+    "m_heroicCompleteMapSprite": {
+      "m_FileID": 4,
+      "m_PathID": 5065921733137430101
+    },
+    "m_mapSprites": [
+      {
+        "m_maxLevelDelta": {
+          "m_raw": -4096
+        },
+        "m_sprite": {
+          "m_FileID": 3,
+          "m_PathID": -8440345063329442743
+        }
+      },
+      {
+        "m_maxLevelDelta": {
+          "m_raw": 0
+        },
+        "m_sprite": {
+          "m_FileID": 3,
+          "m_PathID": 1465933964551104925
+        }
+      },
+      {
+        "m_maxLevelDelta": {
+          "m_raw": 4096
+        },
+        "m_sprite": {
+          "m_FileID": 3,
+          "m_PathID": -2170921676887260251
+        }
+      },
+      {
+        "m_maxLevelDelta": {
+          "m_raw": 8192
+        },
+        "m_sprite": {
+          "m_FileID": 3,
+          "m_PathID": -8116941662719291807
+        }
+      }
+    ]
+  }
+}

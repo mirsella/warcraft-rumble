@@ -1,0 +1,96 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "8be90e092c182614285cf50878667a8b"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "d261be1d536544abbff129c714f61e8f"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "aa6887ed64c247419fef9a83da416df9"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "816f8879b7e948fc999a4a3d1c10b6fd"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "fcb7e7ad60394cd882f0b0b9bdeb7767"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "867dd6e57356465fa3bd2ea5fe337f9e"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "656f158c1322407fbf83b5ec05aa119f"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "6b2d1ee0f0dd4bf989fd95fe45e5f7f4"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "fb6e29525e284340a2642c8cb5cab4d2"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "c4b2552039be48a7b8e741288d0cdcaf"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "dc4d24b586d64bcf84c8a40c97237b0b"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "17760486087244b79d73174a95e1da02"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "83fcbab2af994b4189ad8002b4c7caaa"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "87c9b2a53c2047cba8cc6b361f7cf1db"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Mountaineer",
+      "Gender": "Male",
+      "AudioFileName": "DX_Mountaineer_Ready_01.wav",
+      "ObjectName": "MountaineerDwarf_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "Hard emphasis on the \"re\"",
+      "Id": "0d6dcd49573443a3adb34b77003843d4"
+    },
+    {
+      "Speaker": "Dark Iron Miner",
+      "Gender": "Male",
+      "AudioFileName": "DX_DarkIronDwarf_Ready_03.wav",
+      "ObjectName": "MountaineerDwarf_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "c11c8dadb446484393606ada3bf42507"
+    },
+    {
+      "Speaker": "Dark Iron Miner",
+      "Gender": "Male",
+      "AudioFileName": "DX_DarkIronDwarf_Ready_02.wav",
+      "ObjectName": "MountaineerDwarf_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "stretching his legs",
+      "Id": "f9742d35ac2641c5be86bc462926e318"
+    }
+  ],
+  "guid": "d5f1ec149c2b7c54fa6165efb00a8668",
+  "name": "Mountaineer_Mini_VoiceOverStrings"
+}

@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MissionStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "fb924b53d1c54c048bc9bad1e674c7dd"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "32b425514ad44604b038c6c610162b75"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "46bf2bdf7f4c4177a13f99794e146316"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "c5fc358e05ff45429bc3e25bf42ca463"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "39fb86b585424dbda0d16eae8407eacb"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "121bc21bd4634978ae867d5e9a3f6c8f"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "83e5b9155c0542408c5ece5686cd96f6"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "a5bb9877504f41e4a77cfa9a84238961"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "04983d6b43f94357a878cb5fea73ee08"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "cf2c3436b15a41b993dd23212156c5a2"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "37e86c2b917c4f2d9da6aa05f1fbc2a5"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "90da76acc14e477b9fcd894689f9c1e9"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "e39773e8aa2b431a82cae8bc682ac7ed"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "6212c10568e944eda0ced0096af50f78"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Ragnaros.mission",
+      "KeyFilter": "Mission/Glue/Description",
+      "Context": "Shown in mission select and describes the boss and setting of the mission.",
+      "ContentCreatorComment": "",
+      "Id": "15e1913c02e443cd9241f7d94e580441"
+    },
+    {
+      "ObjectName": "Ragnaros.mission",
+      "KeyFilter": "Mission/Glue/TypeDescriptor",
+      "Context": "(TEMP) Shown in mission select and describes what type of mission it is (Ex: Solo, Co-Op, Heroic)",
+      "ContentCreatorComment": "",
+      "Id": "191a8ee9e4ee4eb0aad5ddbbebb75d2f"
+    },
+    {
+      "ObjectName": "Ragnaros.mission",
+      "KeyFilter": "Mission/Glue/Title",
+      "Context": "Shown in mission select and identifies the mission (Sometimes by Quest Name in WoW).",
+      "ContentCreatorComment": "",
+      "Id": "1f41474cc99243dca472738af595af08"
+    },
+    {
+      "ObjectName": "Ragnaros.mission",
+      "KeyFilter": "Mission/Glue/WorldPointOfInterest",
+      "Context": "Shown in mission select and indicates where in Azeroth this mission takes place (Specific area in Zone).",
+      "ContentCreatorComment": "",
+      "Id": "2929dd6551c444788a02e536d3b2d998"
+    },
+    {
+      "ObjectName": "Ragnaros.mission",
+      "KeyFilter": "Mission/Glue/Objective",
+      "Context": "Shown in mission select and provides information on mission mechanics to expect.",
+      "ContentCreatorComment": "",
+      "Id": "3f55d1a125cc4cc2a55aa2058b62084d"
+    },
+    {
+      "ObjectName": "Ragnaros.mission",
+      "KeyFilter": "Mission/Glue/Enemy",
+      "Context": "Shown in mission select and identifies the name for the enemy leader of the mission",
+      "ContentCreatorComment": "",
+      "Id": "474b5841630f452c8d005c660aa9b105"
+    },
+    {
+      "ObjectName": "Ragnaros.mission",
+      "KeyFilter": "Mission/Glue/Title",
+      "Context": "Shown in mission select and identifies the mission (Sometimes by Quest Name in WoW).",
+      "ContentCreatorComment": "",
+      "Id": "75bef88084a34c6393cbae190886524f"
+    }
+  ],
+  "guid": "cc00684b06ac23b4ab7aaa5f95637815",
+  "name": "Ragnaros_MissionStrings"
+}

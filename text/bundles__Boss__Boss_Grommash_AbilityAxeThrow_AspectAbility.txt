@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.33",
+      "m_operations": [
+        "eb31981bfd1c2994e8335f8f6b81018d"
+      ]
+    }
+  ],
+  "m_checks": [
+    "06f754a280234b742ad0b551834d037d"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.8",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "5",
+  "m_animParamName": "AbilityAxeThrow",
+  "m_globalCooldown": "0.5",
+  "m_favorNewAbilities": true,
+  "guid": "68b1e63e307588b4986196fe85648960",
+  "name": "Boss_Grommash_AbilityAxeThrow_AspectAbility"
+}

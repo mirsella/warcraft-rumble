@@ -1,0 +1,60 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "68c2a5a3911726a41a11d664c89f08f7",
+    "e476bb5ba79be0c4284e49ebaea5e3df",
+    "043ea9bcf5191124888c2ea3333e67c0",
+    "13c3d40a97edf31438a182913218fd7c",
+    "3e7365c4f00c0cd419f3a3eec55d63d6",
+    "fd02e7c0bc91bf9448e7870a5efda4fa",
+    "54f9debbc46eaff428031be65d24d8a5",
+    "e856f8f7ca5da454eb53aa8dace367c9",
+    "b41e9192083c3454881b53243391b9a3",
+    "fb1129b3ad6a85e4489034f00532173e"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "7cf64584f71090f43b68172882abdf84",
+    "12c2a7340b73cf24e814f653e458714e",
+    "ec98227402200e64ca51a4c6a12818a6"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "07d9f622d1d6a4f4a894bf2d5168fa7f"
+      ]
+    },
+    {
+      "m_talent": "7102bce3c17cea249b4a93c2865dcc36",
+      "m_aspects": [
+        "a7fefba9ab14e3e4ca868f8c3ce97290",
+        "07d9f622d1d6a4f4a894bf2d5168fa7f"
+      ]
+    },
+    {
+      "m_talent": "832016daf97d7344f90db348e810b9f6",
+      "m_aspects": [
+        "a9e9dff2a72b55546ad727a6fa3cdbe9",
+        "f2ef9cc118188c44cb57c2247e851186",
+        "655813a91a1b687478369d3a179692fb",
+        "841c7e0da6204ac4f9b8bb6cbb462b95"
+      ],
+      "m_reactors": [
+        "449ef8f3e066e5c409ccd5c4a03d6454",
+        "81c1211de960a3a44a683538b8f1f675"
+      ]
+    }
+  ],
+  "m_scriptLines": [
+    "91158e68f8804c1a97408df996b17997"
+  ],
+  "guid": "c3438b5794613a2418ca1f290bc27f6f",
+  "name": "Abomination_Unit"
+}

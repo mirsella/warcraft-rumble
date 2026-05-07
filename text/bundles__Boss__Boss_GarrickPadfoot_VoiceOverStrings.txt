@@ -1,0 +1,136 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "2c03487fc5cfbca4c802c1b643e37da3"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "23f1345755a34aa591faf3e1e486a117"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "a0332e6461964c4ca8fb35d9cb1e1618"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "da070bb2bb8c4a4ebae76e3607c50dbf"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "454aefa3ed6e4429a901752c9abb4d1b"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "4ff78a71bfef4c448cca924460851475"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "972d1bb9616e4709aa6c855fd82627d6"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "00da7028259d4c7292ab3d8d43a654bf"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "6527f8d8961c47b687ff21f1ecad45df"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "af521cae0c3b4b07866700e727f96934"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "5857e91b965e443bace90505a0c0a599"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "d4f425c55cf048aa9f0ad8538cbe7099"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "672c1731c5d14cfdabbb2ff05c5d27ab"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "1674798b27b94c4cbf1699abc508d562"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Garrick Padfoot",
+      "Gender": "Male",
+      "AudioFileName": "DX_GarrickPadfoot_BossCaptureTower_01.wav",
+      "ObjectName": "Boss_GarrickPadfoot_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "01c3f90554694018b24a9a3be91204d0"
+    },
+    {
+      "Speaker": "Garrick Padfoot",
+      "Gender": "Male",
+      "AudioFileName": "DX_GarrickPadfoot_Intro_01.wav",
+      "ObjectName": "Boss_GarrickPadfoot_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "2dc02da204314a9f83319841c3978983"
+    },
+    {
+      "Speaker": "Garrick Padfoot",
+      "Gender": "Male",
+      "AudioFileName": "DX_GarrickPadfoot_BossWin_02.wav",
+      "ObjectName": "Boss_GarrickPadfoot_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "2f0f9dc4820b4a6290c908de3979fad5"
+    },
+    {
+      "Speaker": "Garrick Padfoot",
+      "Gender": "Male",
+      "AudioFileName": "DX_GarrickPadfoot_Death_01_13.wav",
+      "ObjectName": "Boss_GarrickPadfoot_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "369ca0ff314d42b39b7c425b78afaa86"
+    },
+    {
+      "Speaker": "Garrick Padfoot",
+      "Gender": "Male",
+      "AudioFileName": "DX_GarrickPadfoot_PlayerWin_01.wav",
+      "ObjectName": "Boss_GarrickPadfoot_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "bff0239963b0423c8212b9cf5de1dced"
+    },
+    {
+      "Speaker": "Garrick Padfoot",
+      "Gender": "Male",
+      "AudioFileName": "DX_GarrickPadfoot_PlayerWin_02.wav",
+      "ObjectName": "Boss_GarrickPadfoot_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "e4bd3f7dfae5481b91336964661c58d2"
+    },
+    {
+      "Speaker": "Garrick Padfoot",
+      "Gender": "Male",
+      "AudioFileName": "DX_GarrickPadfoot_BossWin_01.wav",
+      "ObjectName": "Boss_GarrickPadfoot_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "e6b6ef82bdd545779594de7bfb60ce60"
+    }
+  ],
+  "guid": "4dbf70ae01d806f40bb049bdd670cc55",
+  "name": "Boss_GarrickPadfoot_VoiceOverStrings"
+}

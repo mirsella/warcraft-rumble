@@ -1,0 +1,150 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "CurrencyStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "81a2342b790de2143bfc2564054e8e40"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "05413c0bc9bd4507a8d537a450e669d6"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "80e6aae2589847e2bdcdd5c7b39d3c5a"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "037d9bb1b871461cb52f713613dd886c"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "91f9b9177333497b84e1de8b6feeda20"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "50f536e7ec1c47a9ac02a7dbf8de2584"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "dd6e1a09465f40179f61a4d1a62c2240"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "6e4beee408ab4b37acb2b4a2b0d1aaee"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "2c15ecb8d31244019178fa037014a5dc"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "51321d560d024725886aa6a31dd5030e"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "3633f0d125af472ca953bb73d4174416"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "145ae084644847eabe8a9a218d0bd538"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "bdcb5a07ac0348bc9633b99332e917f8"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "735db108a2234fe7972615abb6b13240"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Valor.data",
+      "KeyFilter": "Currency/rewardAmountWithIconText",
+      "Context": "Format string with reward amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "4d821f9ae6c2434db44b7fc440d1bee3"
+    },
+    {
+      "ObjectName": "Valor.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": "name+amount",
+      "Id": "535b734169fc4e5a8c2c179d8fa7562c"
+    },
+    {
+      "ObjectName": "Valor.data",
+      "KeyFilter": "Currency/CurrencyName",
+      "Context": "The currency name as it should be displayed to the user.",
+      "ContentCreatorComment": "Valor is earned by doing dungeons",
+      "Id": "7aec5fa76814407b8189ad76c217c1de"
+    },
+    {
+      "ObjectName": "Raid_50Valor_Reward.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "50 Valor",
+      "Id": "83f177c2723246beaec895c9fbab688c"
+    },
+    {
+      "ObjectName": "Valor.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoTtile",
+      "Context": "The Title in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "a3f9c721e375489c9335c2733c0d1913"
+    },
+    {
+      "ObjectName": "Valor.data",
+      "KeyFilter": "Currency/IconText",
+      "Context": "Format string with currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "acfdc3d937344276927c36903858ef22"
+    },
+    {
+      "ObjectName": "Valor.data",
+      "KeyFilter": "Currency/OwnedVsCostWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": null,
+      "Id": "c5c84db5b2214d87aec26ec6064d6be9"
+    },
+    {
+      "ObjectName": "Valor.data",
+      "KeyFilter": "Currency/CurrencyStoreDescription",
+      "Context": "The currency description in store offers.",
+      "ContentCreatorComment": null,
+      "Id": "ca3060a293114f5dbfa8e8f0ea294526"
+    },
+    {
+      "ObjectName": "Valor.data",
+      "KeyFilter": "Currency/DailyDropTitle",
+      "Context": "The currency title in daily drop offers.",
+      "ContentCreatorComment": null,
+      "Id": "cf2ce94ad4a444de915a0c012510bfea"
+    },
+    {
+      "ObjectName": "Valor.data",
+      "KeyFilter": "Currency/AmountWithIcon",
+      "Context": "Format string with amount value and currency icon.",
+      "ContentCreatorComment": "",
+      "Id": "f0f3d755d5584989936c0479c803ff07"
+    },
+    {
+      "ObjectName": "Valor.data",
+      "KeyFilter": "Currency/miniUpgradeCostInfoDescription",
+      "Context": "The description in the mini upgrade cost info tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "f3ce3b214a8e4aa4839ece00efb2d07d"
+    },
+    {
+      "ObjectName": "Valor.data",
+      "KeyFilter": "Currency/InfoPopup description",
+      "Context": "The currency description in the information popup.",
+      "ContentCreatorComment": null,
+      "Id": "f958a383ef2d4459bd84ad124d046c4d"
+    }
+  ],
+  "guid": "4c6f76628ef609d4aaac808adb06247e",
+  "name": "Currencies_ValorStrings"
+}

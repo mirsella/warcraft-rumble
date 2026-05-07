@@ -1,0 +1,19 @@
+{
+  "$type": "Gryphon.Data.AspectTrigger, Assembly-CSharp",
+  "m_height": "50",
+  "m_radius": "300",
+  "m_teamAlignment": "Ally",
+  "m_checks": [
+    "e60f86004da16074b8d91491f69a601c"
+  ],
+  "m_layerMask": "Unit",
+  "m_onEntrance": [
+    "818b8f5d3da5f7d4a9227458971d7834"
+  ],
+  "m_onExit": [
+    "c3e16bf779414834b89f49c43627ca2a"
+  ],
+  "m_resetOnCapture": true,
+  "guid": "195b588bbb141ab4786c6b2ed8cfc5e8",
+  "name": "MalfurionLeader_Regeneration_Aura_AspectTrigger"
+}

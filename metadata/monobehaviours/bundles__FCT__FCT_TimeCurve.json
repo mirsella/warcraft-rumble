@@ -1,0 +1,55 @@
+{
+  "asset_file": "CAB-d10c149721a59c2a215fb215d2180320",
+  "container_paths": [
+    "81e6540e7affe504c93812772756de9a"
+  ],
+  "name": "FCT_TimeCurve",
+  "object_type": "MonoBehaviour",
+  "path_id": -8701767286605169713,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "FCT_TimeCurve",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -3268575579976601234
+    },
+    "m_curve": {
+      "m_Curve": [
+        {
+          "inSlope": 0.41812872886657715,
+          "inWeight": 0.0,
+          "outSlope": 0.41812872886657715,
+          "outWeight": 0.3333333432674408,
+          "time": 0.0,
+          "value": 0.0,
+          "weightedMode": 0
+        },
+        {
+          "inSlope": 0.7215437889099121,
+          "inWeight": 0.17949752509593964,
+          "outSlope": 0.7215437889099121,
+          "outWeight": 0.3333333432674408,
+          "time": 0.7109464406967163,
+          "value": 0.2972671389579773,
+          "weightedMode": 0
+        },
+        {
+          "inSlope": 2.4311511516571045,
+          "inWeight": 0.3333333432674408,
+          "outSlope": 2.4311511516571045,
+          "outWeight": 0.0,
+          "time": 1.0,
+          "value": 1.0,
+          "weightedMode": 0
+        }
+      ],
+      "m_PostInfinity": 2,
+      "m_PreInfinity": 2,
+      "m_RotationOrder": 4
+    }
+  }
+}

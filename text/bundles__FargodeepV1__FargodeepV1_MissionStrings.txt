@@ -1,0 +1,122 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MissionStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "91dd0b95bc3aab440bb441c7b37291df"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "7f4c9bf4a4674ac789eb25ce85668af1"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "2b6af35c6e4b4c82b5623d88fb91d8fc"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "59aaec8ab800481ebe385dd2bc84e09b"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "02a69e2f5c6444da9eaf1d71d312cf11"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "2232786b25a6460f851183b37df1caf7"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "f55bf744d46a4628b26c01aaaffd0b54"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "8daf02c878db49e380b50b702b0b5513"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "d6f3316566b94b8b8b0abedd5b4b4cb1"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "81e18bc8f8f9421599890a02b050ebf5"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "0052010a30fd4329bcd679ecd75e45f4"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "a74b597ff89a466189975ecb1262dec4"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "377333cc3b6d4bacb665bc1f1b0861de"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "89273c6e99ef4fa2b21dc072459bed50"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "0030_ElwynnFTUE_EchoRidgeV1_MissionGlueInfo.data",
+      "KeyFilter": "Mission/Glue/HeroicObjective",
+      "Context": "Shown for heroic variants in mission select and provides information on mission mechanics to expect.",
+      "ContentCreatorComment": null,
+      "Id": "2334d6b5b4104c34942e2fba475e544d"
+    },
+    {
+      "ObjectName": "0030_ElwynnFTUE_EchoRidgeV1_MissionGlueInfo.data",
+      "KeyFilter": "Mission/Glue/Title",
+      "Context": "Shown in mission select and identifies the mission (Sometimes by Quest Name in WoW).",
+      "ContentCreatorComment": "",
+      "Id": "c2f96bc949144736bedc23c328cfc393"
+    },
+    {
+      "ObjectName": "0030_ElwynnFTUE_EchoRidgeV1_MissionGlueInfo.data",
+      "KeyFilter": "Mission/Glue/Description",
+      "Context": "Shown in mission select and describes the boss and setting of the mission.",
+      "ContentCreatorComment": "",
+      "Id": "5a6134905e664d5aa6930c4fbd4c27c4"
+    },
+    {
+      "ObjectName": "0030_ElwynnFTUE_EchoRidgeV1_MissionGlueInfo.data",
+      "KeyFilter": "Mission/Glue/Objective",
+      "Context": "Shown in mission select and provides information on mission mechanics to expect.",
+      "ContentCreatorComment": "",
+      "Id": "10beb106dba94b6a9006fb913143fe38"
+    },
+    {
+      "ObjectName": "0030_ElwynnFTUE_EchoRidgeV1_MissionGlueInfo.data",
+      "KeyFilter": "Mission/Glue/WorldPointOfInterest",
+      "Context": "Shown in mission select and indicates where in Azeroth this mission takes place (Specific area in Zone).",
+      "ContentCreatorComment": "",
+      "Id": "b1dec8efe91a4e7f8af75ffb08362c88"
+    },
+    {
+      "ObjectName": "0030_ElwynnFTUE_EchoRidgeV1_MissionGlueInfo.data",
+      "KeyFilter": "Mission/Glue/TypeDescriptor",
+      "Context": "(TEMP) Shown in mission select and describes what type of mission it is (Ex: Solo, Co-Op, Heroic)",
+      "ContentCreatorComment": "",
+      "Id": "80e3447fbd584b9aa1255976c4ed2c00"
+    },
+    {
+      "ObjectName": "0030_ElwynnFTUE_EchoRidgeV1_MissionVictoryInfo.data",
+      "KeyFilter": "Mission/Glue/Title",
+      "Context": "Shown in mission select and identifies the mission (Sometimes by Quest Name in WoW).",
+      "ContentCreatorComment": "",
+      "Id": "a356e4464ad445f09a2546bd734f8bfc"
+    },
+    {
+      "ObjectName": "0030_ElwynnFTUE_EchoRidgeV1_MissionGlueInfo.data",
+      "KeyFilter": "Mission/Glue/Enemy",
+      "Context": "Shown in mission select and identifies the name for the enemy leader of the mission",
+      "ContentCreatorComment": "",
+      "Id": "dd227d54c12746a7bf1c9619939a93b4"
+    }
+  ],
+  "guid": "cd634ca18b9d7a747a54e5f573381f6d",
+  "name": "FargodeepV1_MissionStrings"
+}

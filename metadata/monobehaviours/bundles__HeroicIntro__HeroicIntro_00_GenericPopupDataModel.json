@@ -1,0 +1,158 @@
+{
+  "asset_file": "CAB-3c2dcbe17ea66f1d081a5c93e13b11e1",
+  "container_paths": [
+    "9a6c84fb840f1c14799f0011969fceb8"
+  ],
+  "name": "HeroicIntro_00_GenericPopupDataModel",
+  "object_type": "MonoBehaviour",
+  "path_id": 5498650098377485815,
+  "typetree": {
+    "<BypassQueue>k__BackingField": 0,
+    "<PermanentUIElement>k__BackingField": 0,
+    "<PopupParentLocation>k__BackingField": {
+      "m_FileID": 8,
+      "m_PathID": -8258227911061490503
+    },
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 9,
+      "m_PathID": -6988736541686638132
+    },
+    "LibraryOverride": "",
+    "OnHideEvent": {
+      "m_eventName": "OnHideEvent",
+      "m_id": "35c647be-5846-4f45-9a41-a05c83f55acd",
+      "m_requiredEvent": 1
+    },
+    "OnRequestShowEvent": {
+      "m_eventName": "OnRequestShowEvent",
+      "m_id": "4e9c68cc-eb9e-4470-b101-9038312ee4d9",
+      "m_requiredEvent": 1
+    },
+    "OnShowEvent": {
+      "m_eventName": "OnShowEvent",
+      "m_id": "e3038b3e-ed08-44e0-9d38-d07e98e6e1a6",
+      "m_requiredEvent": 1
+    },
+    "Preload": 0,
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "HeroicIntro_00_GenericPopupDataModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -8836714259958833312
+    },
+    "m_allowEarlyClose": 0,
+    "m_blockForceClose": 1,
+    "m_completeOnce": 0,
+    "m_deprecatedPopupPrefab": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_disableDismissPopupOnTap": 0,
+    "m_disableFullScreenInputBlocker": 0,
+    "m_disableGlueScreenSelectorToggleFunctionality": 0,
+    "m_enforceUIStateModel": {
+      "m_FileID": 2,
+      "m_PathID": -6222786858253505478
+    },
+    "m_eventRegistry": {
+      "m_events": [],
+      "m_popupContext": {
+        "m_FileID": 0,
+        "m_PathID": 5498650098377485815
+      }
+    },
+    "m_hideOverlaySocialBarVisibility": 0,
+    "m_isFullscreen": 0,
+    "m_isModal": 0,
+    "m_lockOverlaidSocialBar": 0,
+    "m_optOutOfRealtimeBlur": 0,
+    "m_optionalModules": [
+      {
+        "rid": 2945708901877153793
+      }
+    ],
+    "m_overlayGlueScreenSelector": 0,
+    "m_overlaySocialBar": 0,
+    "m_popupPrefabReference": "d692a64cba1472b48bb0177b20b62eff",
+    "m_requiredConditionsToClose": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [],
+      "m_shouldCloseImmediatelyOnAllConditionsMet": 0
+    },
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": 3158890233572420439
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "m_textRefs": [
+      {
+        "m_userFacingStringRef": {
+          "assetReference": {
+            "m_FileID": 10,
+            "m_PathID": -8495916282742771679
+          },
+          "m_assetGuid": "2ade9a5d6a64439eb80160deded93577",
+          "m_dataType": 0,
+          "m_serializedVersion": 1
+        }
+      },
+      {
+        "m_userFacingStringRef": {
+          "assetReference": {
+            "m_FileID": 10,
+            "m_PathID": -8495916282742771679
+          },
+          "m_assetGuid": "418dabd2f46f4a789418378c6dc45f54",
+          "m_dataType": 0,
+          "m_serializedVersion": 1
+        }
+      }
+    ],
+    "m_usesStaticLocalizedText": 1,
+    "m_usesTextInjection": 0,
+    "references": {
+      "RefIds": [
+        {
+          "data": {
+            "m_assetType": 10,
+            "m_clientInteractionSection": 1,
+            "m_event": {
+              "m_backingFieldGuid": "'9a6c84fb840f1c14799f0011969fceb8'",
+              "m_backingFieldHardRef": "{'m_FileID': 0, 'm_PathID': 5498650098377485815}",
+              "m_eventType": "0",
+              "m_onActionUnityEvent": "{'m_PersistentCalls': {'m_Calls': []}}",
+              "m_onPostActionUnityEvent": "{'m_PersistentCalls': {'m_Calls': []}}",
+              "m_onPreActionUnityEvent": "{'m_PersistentCalls': {'m_Calls': []}}",
+              "m_popupFeature": "{'m_FileID': 0, 'm_PathID': 0}",
+              "m_serializedEvent": "{'m_eventName': 'OnShowEvent', 'm_id': 'e3038b3e-ed08-44e0-9d38-d07e98e6e1a6', 'm_requiredEvent': 0}"
+            },
+            "m_userInteractionRef": {
+              "assetReference": "{'m_FileID': 0, 'm_PathID': 5045827866820360337}",
+              "m_assetGuid": "'46da6c76162b48a40ac29ca8c807061d'",
+              "m_dataType": "1",
+              "m_serializedVersion": "1"
+            }
+          },
+          "rid": 2945708901877153793,
+          "type": {
+            "asm": "Assembly-CSharp",
+            "class": "UserInteractionTelemetryModule",
+            "ns": "Gryphon.Client.UI"
+          }
+        }
+      ],
+      "version": 2
+    }
+  }
+}

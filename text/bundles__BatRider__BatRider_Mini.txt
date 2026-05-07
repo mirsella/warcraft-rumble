@@ -1,0 +1,75 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "bd5090db744e6b2438589194c2157ad2",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.1748967,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "d203a54b12aca814c8af8e3a38c6e6fe"
+    }
+  ],
+  "m_gold": "2",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "12f05ae9941fe4140bb696cedb0346e2",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "6363a4379e20042fc930e58c68a2c54d",
+  "m_portraitImage": "8d0a1d4ce8f3a704d99eb607528abac4,Indicator_BatRider_Pose",
+  "m_collectionNameRef": "479503a94a9846a6b76f63e962d1082b",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "a3d031992f6d346c087452977d4d8070"
+  ],
+  "m_descriptionRef": "c6e7bc2c15b0416c9f29591bbf9ec141",
+  "m_shortSummaryRef": "cc12d833d53e4b6cb2f5f4c4bb1d5ede",
+  "m_rewardStringRef": "9f74a94fb61c454096a225f6ff80d42a",
+  "m_stats": "c7708a7908cb6c54c8cb9a81f8a973e1",
+  "m_traits": [
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "1bd3a420cad9c2848b8a1bf83572ce79",
+    "d8498d1bca67fc1408bcd0bd9beee6bb"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_BatRider",
+  "m_equipPermission": "e4fa10693a4ee427c85d2f82816ab5c0",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchasePermission": "0e595702c0bf64103a71c95ca3605b8e",
+  "m_purchaseEvent": "be27f8c31a33d49d28d2d40c0a545a22",
+  "m_deployMethod": "Back",
+  "m_availableTalents": [
+    "21ac2cac6d4269a4e8278e39d1c43d66",
+    "d83af40a514a6304aa94cffa0f12dd45",
+    "4d25a8b342a7cbf46bdde56f3206573b"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "4d25a8b342a7cbf46bdde56f3206573b",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "1bd3a420cad9c2848b8a1bf83572ce79",
+        "d8498d1bca67fc1408bcd0bd9beee6bb",
+        "4d379d78eaf808d46b0363677c35c8bd"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_BatRider_Celebration",
+    "m_bankName": "DX_Unit_BatRider"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "59f90a951cf6a484fb7a25e717fdf8fd",
+  "name": "BatRider_Mini"
+}

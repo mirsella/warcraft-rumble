@@ -1,0 +1,22 @@
+{
+  "$type": "Gryphon.Data.AspectTrigger, Assembly-CSharp",
+  "m_height": "50",
+  "m_radius": "300",
+  "m_checks": [
+    "e541d01521d116149a89a5319613f992",
+    "820280beaf013fb4cb6b1eaccb09e26f",
+    "2f0e43c325afcdf4daa87d02b6eef6b1"
+  ],
+  "m_layerMask": "Unit",
+  "m_onEntrance": [
+    "05ea12b4241eadc4790eecad02b61847"
+  ],
+  "m_onExit": [
+    "bb80b9375c3e1174391c02311825f010",
+    "730a1650a4d1f834b93986bbb8efea2d"
+  ],
+  "m_resetOnCapture": true,
+  "m_flags": "KeepOnMorph,KeepOnTransform",
+  "guid": "1bd85512db6891c47ae4f4405f242b22",
+  "name": "ArthasLeader_TalentNecroticPlague_AspectTrigger"
+}

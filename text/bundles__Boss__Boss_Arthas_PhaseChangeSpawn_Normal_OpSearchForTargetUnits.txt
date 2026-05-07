@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.OperationSearch, Assembly-CSharp",
+  "m_locationSearch": "Caster",
+  "m_rings": [
+    {
+      "m_checks": [
+        "00367880b10743d4bb44172a083f55a8"
+      ],
+      "m_operations": [
+        "31043d9798fa8483d955538a3d55b0e4"
+      ],
+      "m_worldLayerMask": "SpecialPrototype",
+      "m_relativeHeight": "10",
+      "m_relativeRadius": "100"
+    },
+    {
+      "m_checks": [
+        "b48548190d5e49442b9f05ac758af021"
+      ],
+      "m_operations": [
+        "391453d8422576446b845700242327c6"
+      ],
+      "m_worldLayerMask": "SpecialPrototype",
+      "m_relativeHeight": "1"
+    }
+  ],
+  "guid": "441ae7a972ab249aaa67e87e794eea95",
+  "name": "Boss_Arthas_PhaseChangeSpawn_Normal_OpSearchForTargetUnits"
+}

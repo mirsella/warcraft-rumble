@@ -1,0 +1,63 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "8217d7ebd346f4e7cae5c1bcfcaadf92"
+  ],
+  "name": "WaitForSecondLeaderClaimed__ToggleBlockerUINodeModel",
+  "object_type": "MonoBehaviour",
+  "path_id": 8427913960127362505,
+  "typetree": {
+    "<BlockForceClose>k__BackingField": 1,
+    "<BlockGlueScreenSelector>k__BackingField": 0,
+    "<BypassQueue>k__BackingField": 0,
+    "<PermanentUIElement>k__BackingField": 0,
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "WaitForSecondLeaderClaimed__ToggleBlockerUINodeModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -8354142432292112260
+    },
+    "m_enforceUIStateModel": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_engageGlobalButtonLock": 0,
+    "m_optionalModules": [
+      {
+        "rid": 9202253252200759299
+      }
+    ],
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": []
+    },
+    "references": {
+      "RefIds": [
+        {
+          "data": {
+            "m_moduleAction": {
+              "m_PersistentCalls": "{'m_Calls': [{'m_Target': {'m_FileID': 0, 'm_PathID': 8427913960127362505}, 'm_TargetAssemblyTypeName': 'Client.Popups.UIDisplaySequence.ToggleBlockerUINodeModel, Assembly-CSharp', 'm_MethodName': 'Unblock', 'm_Mode': 1, 'm_Arguments': {'m_ObjectArgument': {'m_FileID': 0, 'm_PathID': 0}, 'm_ObjectArgumentAssemblyTypeName': 'UnityEngine.Object, UnityEngine', 'm_IntArgument': 0, 'm_FloatArgument': 0.0, 'm_StringArgument': '', 'm_BoolArgument': 0}, 'm_CallState': 2}]}"
+            },
+            "m_rewardGrantedTypeToListenFor": 5
+          },
+          "rid": 9202253252200759299,
+          "type": {
+            "asm": "Assembly-CSharp",
+            "class": "OnRewardClaimedListenerModule",
+            "ns": "Gryphon.Client.UI"
+          }
+        }
+      ],
+      "version": 2
+    }
+  }
+}

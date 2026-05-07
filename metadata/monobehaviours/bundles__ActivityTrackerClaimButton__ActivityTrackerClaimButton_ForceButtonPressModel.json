@@ -1,0 +1,72 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "5b754c214e67c4bc3b0446bd9476bed8"
+  ],
+  "name": "ActivityTrackerClaimButton_ForceButtonPressModel",
+  "object_type": "MonoBehaviour",
+  "path_id": 1044233842723575207,
+  "typetree": {
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "ActivityTrackerClaimButton_ForceButtonPressModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 7772123839514144043
+    },
+    "m_configurations": [
+      {
+        "<EffectPrefab>k__BackingField": {
+          "m_FileID": 0,
+          "m_PathID": 5405447682131841932
+        },
+        "<PopupDataModel>k__BackingField": {
+          "m_FileID": 0,
+          "m_PathID": 4482637426589718244
+        },
+        "<ReparentAndCenter>k__BackingField": 0,
+        "<SoftRefPopupDataModelGuid>k__BackingField": "",
+        "m_parentFeature": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "<EffectPrefab>k__BackingField": {
+          "m_FileID": 0,
+          "m_PathID": 5405447682131841932
+        },
+        "<PopupDataModel>k__BackingField": {
+          "m_FileID": 0,
+          "m_PathID": 5488357057886905906
+        },
+        "<ReparentAndCenter>k__BackingField": 0,
+        "<SoftRefPopupDataModelGuid>k__BackingField": "",
+        "m_parentFeature": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    ],
+    "m_drawEffectsWaitTime": 1.0,
+    "m_forceButtonPressWaitTime": 0.25,
+    "m_optionalModules": [],
+    "m_parentLocation": {
+      "m_FileID": 0,
+      "m_PathID": 1749755451336079182
+    },
+    "m_resumeWaitTime": 0.0,
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

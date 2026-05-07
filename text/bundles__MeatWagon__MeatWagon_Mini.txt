@@ -1,0 +1,75 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "18dd10fa162b1e74caf76ac08641a3d0",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.22586,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "15cf4248e8935a8408334cc112faf8ff"
+    }
+  ],
+  "m_gold": "3",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "9757ad0b39ffe4f489a9b7b4940cdc24",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "a2fd38ce4e6534788a5dadf60aa8e238",
+  "m_portraitImage": "4b3d4cbde79936c40a25c7d666d567ec,Indicator_MeatWagon_Pose",
+  "m_collectionNameRef": "26ba112f9ff54a65a902fbd8f81bdeac",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "m_descriptionRef": "b187c97892284cbd9555719ac7e3e75d",
+  "m_shortSummaryRef": "e0bd3daf030b4a39a8b1d876f52b5629",
+  "m_rewardStringRef": "02f5281492164d20a1f986ec8c532842",
+  "m_stats": "1d0f82c4a44405b429053468603c7e37",
+  "m_traits": [
+    "b0e2d536f329a2247afcfacbcbd7b2f0",
+    "20a073a314b080048b4be31fdaf666d2",
+    "1bd3a420cad9c2848b8a1bf83572ce79"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_MeatWagon_MOS",
+  "m_equipPermission": "dee13c7d7b3f747cfbd7cb6903d6aea8",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchasePermission": "15c70d0ce1016564b9e73eae4610386f",
+  "m_purchaseEvent": "606b8e32ada374ff0a8dc39d75e10564",
+  "m_deployMethod": "Back",
+  "m_availableTalents": [
+    "ee3c9ef661ff5d44f84fab7902354215",
+    "d1d4a698eb1bef54ca683c1293adec8d",
+    "ac435ba6cb1ea034abac9cebea94c419"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "ac435ba6cb1ea034abac9cebea94c419",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "b0e2d536f329a2247afcfacbcbd7b2f0",
+        "20a073a314b080048b4be31fdaf666d2",
+        "1bd3a420cad9c2848b8a1bf83572ce79",
+        "6641067d86863034ab04fe5a3d13349c"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_Unit_MeatWagon_Celebration",
+    "m_bankName": "Unit_Meatwagon"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "076113c80ce43e64b918d85410683849",
+  "name": "MeatWagon_Mini"
+}

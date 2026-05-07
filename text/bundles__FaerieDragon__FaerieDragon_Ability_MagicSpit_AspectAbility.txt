@@ -1,0 +1,31 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-9",
+  "m_acquireStealthed": true,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.5",
+      "m_operations": [
+        "e0285bac52d98b54d807cc9fc0f4730f"
+      ],
+      "m_animParamName": "AbilityMagicSpit"
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Chest"
+  ],
+  "m_checks": [
+    "73ed22f0abfe917428ee62bbc54f3cdf"
+  ],
+  "m_periodSeconds": "0.9",
+  "m_totalAbilityTime": "1.5",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "5",
+  "m_animParamName": "AbilityMagicSpit",
+  "guid": "bdeaa8488180a224189cd9e799fbba8d",
+  "name": "FaerieDragon_Ability_MagicSpit_AspectAbility"
+}

@@ -1,0 +1,101 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Treant_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "4937b42a6bd6545428e5cd9855d37421"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "4e59af9351134ab49801990212e3f6c7"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "3bae50bae129482882ea35a89eef3c18"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "781d0e7513184ce49bbfa6ce80645f0d"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "07c0c7fd0b6b45b58a4c9b87e28507c6"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "a5e003e6bdc74ee38d9cf1ef4cfa54ef"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "f371edafb68a4c90b270442bda207659"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "fff2d933a8dc45838823b43f2123a81e"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "f5ad7981feea49b4a4286973b312232b"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "d6b5988182a94556b4c6170b4a677096"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "206b0b34f26e48319748d21a147c8f03"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "f18b8a8a5ec94825a7e4e6202f4f1f73"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "e053a65cbac04b43a46f40b0b6777a00"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "1e433d3487a547f59d5223600aa05716"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Treant_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display in areas like the Grid.",
+      "ContentCreatorComment": null,
+      "Id": "06fc1aa9b8294cf9883f36dc7317e43e"
+    },
+    {
+      "ObjectName": "Treant_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": null,
+      "Id": "0b7bd99227c14c56ba14dc78a3924fe2"
+    },
+    {
+      "ObjectName": "Treant_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "3fea4d993e1f4b599ba8d3f76c89c9c7"
+    },
+    {
+      "ObjectName": "Treant_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": null,
+      "Id": "4588bec641714b24ac9d47ef969ec54d"
+    },
+    {
+      "ObjectName": "Treant_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "bdc8cb5d6b464d3e93eb1e3df3afe170"
+    }
+  ],
+  "guid": "6591073bf6f8b5f4d8b774c2211c406a",
+  "name": "Treant_Strings"
+}

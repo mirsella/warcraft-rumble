@@ -1,0 +1,533 @@
+_SpecColor
+Specular Color
+_Shininess
+Shininess
+PowerSlider(5.0)
+_MainTex
+Base (RGB) Gloss (A)
+_Color
+Main Color
+_TerrainHolesTexture
+Holes Map (RGB)
+FORWARD
+<noninit>
+unity_FogStart
+unity_FogEnd
+unity_FogDensity
+unity_FogColor
+LIGHTMODE
+FORWARDBASE
+Geometry-100
+RenderType
+Opaque
+SHADOWSUPPORT
+FORWARDADD
+DEFERRED
+ShadowCaster
+SHADOWCASTER
+STEREO_INSTANCING_ON
+UNITY_SINGLE_PASS_STEREO
+STEREO_MULTIVIEW_ON
+STEREO_CUBEMAP_RENDER_ON
+INSTANCING_ON
+FOG_LINEAR
+FOG_EXP
+FOG_EXP2
+DIRECTIONAL
+LIGHTPROBE_SH
+SHADOWS_SHADOWMASK
+DYNAMICLIGHTMAP_ON
+LIGHTMAP_ON
+LIGHTMAP_SHADOW_MIXING
+DIRLIGHTMAP_COMBINED
+SHADOWS_SCREEN
+VERTEXLIGHT_ON
+_ALPHATEST_ON
+POINT_COOKIE
+DIRECTIONAL_COOKIE
+SHADOWS_DEPTH
+SHADOWS_SOFT
+SHADOWS_CUBE
+UNITY_HDR_ON
+EDITOR_VISUALIZATION
+Hidden/TerrainEngine/Splatmap/Specular-Base
+Legacy Shaders/Specular
+$GlobalsD
+_WorldSpaceCameraPos0
+LightPos00
+_Color(
+ASpec'
+hininess(
+unity_SHBbP
+ObjectTo
+MatrixVP
+map_HDRT
+ShadowData
+FadeCenterAndType
+MapTexture
+TerrainHolesO
+Params
+KDIRECTIONAL
+#ifdef VERTEX
+#version 300 es
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+TUNITY
+ uniform
+#endif%
+SUPPORTSh
+(x) layout(locat
+K= x)/
+wBINDING.
+pbinding-
+, std140)
+vec4 hlslcc_mtx4x4
+O[4];3
+in highp .
+pin_POSI
+NORMAL06
+TEXCOORD0;
+yu_xlat0
+void main()
+.yyyy *p
+J0] *m
+fxxxx +
+OzzzzQ
+sgl_PosiG
+6 = dot(
+Desqr5
+Y.xy =
+2(0.0, 0.0
+return;
+FRAGMENT
+Qpreci
+cmedium
+sampler2D 
+SV_Targe.
+y = log2)
+ * 128.0K
+X + (-)
+MAP_ON
+SHADOW_MIXING
+S_SCREEN
+GL_EXT_shader_
+#exten3
+ : enablev
+NzcmpN
+jtxVec0
+J0].z1
+?2].!6=
+Vclamp
+?1.0tM
+g`/3)Sb
+d,/14Md/
+oAtten0x 
+?[8]3"T
+7e-07, 
+_ALPHATES
+TerrainHoleso
+<0.00050
+"4if(,
+){discard;}7
+.11-=/.w&
+0vW?3.x
+5/7)h6
+]2.xzw
+/h,/14
+oAtten0L"
+FogParams
+w7/7)`8
+?1.xPk
+Rk*/.xSky
+oAtten0(#
+TerrainHolesS
+){discard;}
+K9/7)4:
+3P ?4.x*
+oo*/149o/
+oAtten0
+)/21&Y|
+t>//21#Y/
+$Globals
+~Offsets,
+^*oRange
+ roj)2ionH*
+oSPOTo
+E0.0<A
+)!-17L
+_COOKIE
+OCubem<
+<@+yzy
+WDEPTH
+LIGHTMAP_
+_MIXING
+)/216I#
+_Range#
+ionParams
+Q, 9.9
+o75e-06e
+r0.00781
+@>yz)h
+A!+-.x
+TerrainHoles#
+OSPOTL
+*!-174
+/13G?@
+_DEPTH
+~Offsets
+!_CREEN
+[POINT
+@>yz)T
+-"+-.x
+E0.0<_
+./13C@@
+fDEPTH
+GL_EXT_shader_#
+)/21"M#
+[POINT|
+oCUBE4
+OCube0
+r0.00781Y
+|y/20m 
+"+-.xN"
+H"+/12
+l>/y <
+TerrainHolesc
+){discard;}1
+M2.xw!
+1'?13)
+H/15c&
+E0.0<6
+/17a-!-17t
+oDEPTH
+GL_EXT_shader_8
+O[16]U
+@SOFTL
+@SPOT,
+O_ALPHATEST_ON
+LOCATION
+vec4 hlslcc_mtx4x4unity_ObjectToWorld[4];3
+MatrixVP.
+FogParamsM
+qToLightQ
+in highp 2
+Xfloat
+i_xlat0
+oid main()
+.yyyy *
+LwwwwG
+sgl_Posi
+g.xyz =
+Gdot( 
+Eesqr6
+i2.xy =
+2(0.0, 0.0)8
+FRAGMENT+
+GL_EXT_shader_texture_lod
+preci5
+SpaceCameraPoQ
+OPos0u
+Shadow[16
+FadeCenterAndTypeC
+mediump 
+oColor0$
+ASpec#
+_Shininess;
+sampler2D _TerrainHolesT
+}MainTex6
+OzcmpN
+SV_Target0
+S.x = 
+x<0.00050
+E0.0<,
+1) ? 1.0 :
+ktxVec0
+E.xy,H
+P.x) +
+N0].z5
+o * 128
+LIGHTMAP_I"
+_MIXINGp"
+?3.x(Q
+OCUBET
+y/20U!
+i#+-.x6#
+0#+/12
+ 7/12b
+OSHAbP
+map_HDR
+0.318309873, 
+PROBE_SH
+Oyz))&
+JA?1.w
+ja/181
+oHDR_ON
+QSpace
+DPos0\
+SHADOWS_DEPT
+_!=0.0m
+Y9)) ?!
+eclamp(
+I.xywk
+oCUBE}
+N0.z).
+PGlobals3606572095
+_LightColor04
+unity_MatrixVP0
+929504787
+4265004420
+2393470185
+114650367H
+977252632 
+795006811
+6755015860
+470886931
+031278040
+136246698
+840865442
+120989578H
+ q3445939
+oPosX0
+17230980
+73356373
+44578119
+TerrainHoles'
+005484334$
+443531037
+7068766120;
+17077424X;7
+11364235
+12641838
+772103226l
+562796549(
+R15308
+358879802
+681480187p<
+05039673
+PL _34752
+93274559xX
+!P360459B
+25650652
+490655733
+`201576
+45626314
+`946210
+94580021l
+`535787Yq
+00710128@4
+30299544
+154131602
+s9320643
+32321479
+78543370
+Q89429
+659662874
+8246746
+8695990,(
+722331660
+27214912
+5513780
+51025009
+`861616
+142239784`Dc
+0994895
+09067572
+28887113@*
+64126570(E
+260145555PE
+5786308xE
+19886228<0
+05064147
+5851965
+18093059@F
+GLSL.std.455
+vs_TEXCOORD1,
+0dQi=ZQ
+njjjj9^
+"=19  
+aVERTEX.
+n5"#mt5"
+|4"//_
+_ALPHATES;
+78OQ2!"
+dk1j#i
+hc03#i
+njjjj9^]
+KDg?L9MDgb
+4L$M$ "K
+NP##XN
+/4VP#(
+MP#(ON
+4# s3S
+&vRP _S
+u!"?,_
+ B/X!EF
+o% B/X
+W~!-FD?
+EM "bN
++8o5,9-
+%=19  Y
+&'"NV&H
+nq%#mtq%
+|p%//_
+78Ot9 "
+R6yz{O
+A/| $'
+("$\&`
+PGlobals1167424946
+_LightColor0
+_Shininess(
+Runity5
+MatrixVPP
+Texture0t
+_MainTex;
+3926979885
+4192733104|
+2553224958
+046658610
+1693425035
+457037528
+17819514
+p4227578
+67256317
+164639651
+522196670T
+07666965
+14099902
+itionRange
+47139834
+449327506@
+915104001
+941934753
+03857801
+0222997
+477411173
+810957402
+TerrainHoles
+781892054<E
+68919873
+66428909
+824221266
+717608206
+ o547615
+5119557
+a671626$ 
+72775398(@
+543263113
+78456180
+22445360
+o702634
+37771488d<
+80093016
+P26495|2
+940472314
+o179541HO
+85952139
+3279405
+31051527
+175357265
+7{`?811
+36279747
+4201816
+30273964
+09759309
+285916440
+885696783
+8637115
+pQ!P45085
+327275553
+951787068
+_48371D
+49601645DT
+03676729
+82991390
+6836566(
+@S o681688@S
+o769367
+8853836
+28984208
+1060130
+YO2227$G
+1580924
+2284480
+8289663
+5364770
+ o405437
+0416831@W
+X!"o716636 
+GLSL.std.4]
+vs_TEXCOORD
+bSPOTq
+_COOKIEI
+SHADOWS_DEPTH@("
+DSOFT@
+p}?98F}
+_MIXINGh$
+!">M0)
+ OSCUBEEd`&z
+#:JE/A
+FD2GC6
+_ALPHATEST_ONL
+hU_DEPTH
+2697S*
+RS*@>X
+r-3,J,
+%+.&@JhC
+9:$Nitj
+_CREEN
+d:Xj#i
+q9r)w"#
+hRGN9O
+c!--3)
+(ZfDEPTH
+2`-6>-
+-6>- E
+- %#1&@J
+5A2s7>
+#:J}3A
+;8/.=u
+OSPOTx
+A6,-cd
+^oDEPTH
+2&@J%J
+h3`3#i
+cC+Dk8
+PGlobals2095031112
+pecColor(
+unity_MatrixVP0P
+ObjectToWorld0
+435373793
+OSHAbL
+1310524170
+Lightmap_HDR0
+hadowFadeCenterAndType
+98762345
+3080736614
+!_453964
+274780551
+2662354825
+609799607
+_TerrainHolesTexture,
+632485673l
+414697584
+40761304
+8281856`
+262051879X
+75284588
+59672093
+_36CMWa
+_7BLPu|
+PUNITY
+_/3?IS
+irA;0.
+-OYbd]
+]Cnnnn
+-MP\en
+/I#869Y
+_IMXaj
+4190170104
+QSpace-
+OPos0,
+q2925338
+610038606$
+376282511
+j ik.L

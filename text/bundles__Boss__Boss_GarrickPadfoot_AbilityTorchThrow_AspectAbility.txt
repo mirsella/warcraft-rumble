@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.4",
+      "m_operations": [
+        "841d2ec8f76deca4fa0100f90ffe03fb"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon"
+  ],
+  "m_periodSeconds": "1.3",
+  "m_totalAbilityTime": "2.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "9",
+  "m_animParamName": "AbilityTorchThrow",
+  "m_globalCooldown": "0.7",
+  "m_favorNewAbilities": true,
+  "guid": "27a09209060095144b317807118215a0",
+  "name": "Boss_GarrickPadfoot_AbilityTorchThrow_AspectAbility"
+}

@@ -1,0 +1,17 @@
+{
+  "$type": "Gryphon.Data.AspectModifier, Assembly-CSharp",
+  "m_modifierList": [
+    {
+      "m_additiveMultiplier": "1",
+      "m_modType": "DamageDealt"
+    }
+  ],
+  "m_hasDuration": true,
+  "m_flags": "RemoveOnDeath",
+  "m_initialDuration": "2.0",
+  "m_refreshEntireStackDuration": true,
+  "m_maxStacks": 1,
+  "m_maxStackRule": "ReplaceLowestDuration",
+  "guid": "7c25e0291af735f4a878fd268e00ee98",
+  "name": "MaievLeader_TalentRemorseless_AspectModifier"
+}

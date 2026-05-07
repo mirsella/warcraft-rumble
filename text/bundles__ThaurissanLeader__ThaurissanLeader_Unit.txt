@@ -1,0 +1,69 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "6335ffb42942db249bb96fb2b3d769ec",
+    "a65452bbb646a5e4f9cd9e6a5eb1ec4c",
+    "be31201a38e51f1438342b3f6951f875",
+    "0ce302e0111943f4aa93617172971731",
+    "a3443effe9331d1408bebc37304b7aec",
+    "f40f3048db94ab140936f21597caad5d",
+    "cb5e92e9dd92ea64699bb8928409fe68",
+    "c7fdc9e726b68b14e9fceb4caa080cf2",
+    "30dd8ea204ee05744b7fae7cc6a1adfa"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "0.335938, 3.080078, 1.090088",
+      "m_rotation": "0, 0, 0.707031, 0.707031"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Weapon_02",
+      "m_position": "0, 0, 8",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "957ace3d4fa966f45a386ca574c0592f",
+    "370b3a6d3ca107a488d652a59a2650c2",
+    "2501a3f26b2003842895c57dbf3a10a7"
+  ],
+  "m_unitFlags": "Creature,Leader,MediumGroundUnit",
+  "m_talents": [
+    {
+      "m_talent": "af9b246eb007c1f4e9d558f4ee2e2f22",
+      "m_aspects": [
+        "5318b0d7d518ef9479e5919b424fea1d",
+        "2a31aece5c19e8c438402a215249e985"
+      ]
+    },
+    {
+      "m_talent": "af131c8fbc3b6344eac57d702d5d2572",
+      "m_aspects": [
+        "1e67e2093061291499f169cdaa898940",
+        "2a31aece5c19e8c438402a215249e985"
+      ]
+    },
+    {
+      "m_talent": "ea3d50327708b1341af63e1f4fe29397",
+      "m_aspects": [
+        "0f784bee3ebf581409133fff0b274a22"
+      ]
+    },
+    {
+      "m_aspects": [
+        "2a31aece5c19e8c438402a215249e985"
+      ]
+    }
+  ],
+  "m_scriptLines": [
+    "52ca2b1fe17b42bc8169cfbb8712fc3e"
+  ],
+  "guid": "36ce82133a3f4e54a91aef6db5d871e8",
+  "name": "ThaurissanLeader_Unit"
+}

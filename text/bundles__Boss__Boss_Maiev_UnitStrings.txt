@@ -1,0 +1,94 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "UnitStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "4cbe1cfe5cda3af47b6f04b6df3e6056"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "8afa5505e313401888e3283031bddce7"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "247321949bb244a6932941f0affd6644"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "d60009ddaac9498996d794621a140221"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "5605fd9f52694ef7a6a7750e75721b78"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "533948ea8f604d8d8069759923e5111a"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "519d9a17e8784ca984acb4ea7cb6581c"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "6d4179ac8efd4677b9dfa1a3951b5d61"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "66da96e30e2d421aa47041bf3606a247"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "ec0d43b801924524868a4647c460aa3a"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "6491e63dc6894df7b05f2922b5e1a812"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "f93a9497ee1243d2b012a8351c4bf8c0"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "81966a5571034ab2ae5f013f6864f1c4"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "2ca6890173984f52b4b35faf8bf33a43"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Boss_Maiev_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "boss title",
+      "Id": "0633ff8871eb4bc485320841ba88a675"
+    },
+    {
+      "ObjectName": "Boss_Maiev_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "boss description",
+      "Id": "27742b1cc7544724999f75a719f6a58d"
+    },
+    {
+      "ObjectName": "Maiev_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "2c933d0b78094007a571a6cb2f9f7283"
+    },
+    {
+      "ObjectName": "Maiev_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "cff4970e7230405db4051de4a27051d0"
+    }
+  ],
+  "guid": "3e7a60b22e80c2b4da5fc492cdb74cfe",
+  "name": "Boss_Maiev_UnitStrings"
+}

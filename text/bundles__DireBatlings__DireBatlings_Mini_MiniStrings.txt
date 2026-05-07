@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "DireBatlings_Mini_MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "6120cdafa01d3b144a20287cb4175ee5"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "4b4a1c1e1f81499f8c9e6d1533d384e3"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "5deb9d86d6304b54b3c2406a57ad9f85"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "51a798e8262744a689cfd30ff5052d82"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "65abd779e8194a239b3a92b5c6497bf4"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "bb78248b50c245f4aae138cd43b67a4d"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "682bf3e56f704f03ae67c9e232ea8a0c"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "c06f62632d234c0da4161eb9d565abc5"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "f80e00e740a04ea69b16c1d520ab4595"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "7ccdce8c9f764828838605fa50c84d73"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "9548b6b2fae5429288039991067dd3b0"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "bb1e7101378d4da686cbee7060bd0229"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "d5298ede745d4eecbbdf95db165eaa22"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "ea0fc05447454c12a88d7fb46fceef85"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "DireBatlings_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "1e4a81dc7ae744e0b571bc5d1ce631c5"
+    },
+    {
+      "ObjectName": "DireBatlings_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "32f9441b99854d86995dc8a1670a6282"
+    },
+    {
+      "ObjectName": "DireBatlings_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": null,
+      "Id": "5c641d905ccc48dd92db0e41696a9010"
+    },
+    {
+      "ObjectName": "DireBatlings_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "6135c656004a4063b4c495896ca8982e"
+    },
+    {
+      "ObjectName": "DireBatlings_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "a1b10b995ec44fa5b8d24641a1769a65"
+    },
+    {
+      "ObjectName": "DireBatlings_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": null,
+      "Id": "beb00c8905ff4eceaf18b6ce355a7607"
+    },
+    {
+      "ObjectName": "DireBatlings_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display in areas like the Grid.",
+      "ContentCreatorComment": null,
+      "Id": "ed7ee0ea92d84390b3b7721774cfa59d"
+    }
+  ],
+  "guid": "a4017b4140a70a34fab2dc1a62ac4402",
+  "name": "DireBatlings_Mini_MiniStrings"
+}

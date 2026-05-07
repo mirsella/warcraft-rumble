@@ -1,0 +1,62 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "52bdae946c30863419ca79a4d610a9e1",
+    "12fe4d6b4fcb13d4fbac8deb684f2054",
+    "e4d7a6237a317f24ca47522707c18c25",
+    "a139e2eb2f1dd9644a4e59603e32448c",
+    "ef3aab3874b261944ab6d9c189ad02f7",
+    "705d44cccb547a94f8dc94d46c965387",
+    "008b51a0b63b3184885d960785c4195e",
+    "303eb864d85ef6a48ace932669320b22",
+    "32a786b3b67a2274dabdd221283cc80b",
+    "a71cb914c6c88f945981dd0e03678a01",
+    "274df0b3817ac9d429ac719444324630"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "0, 3, 2",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "0507259f79147c846867852d83effe49",
+    "5a1003724193b5b44865dbd4b84509c7",
+    "d74b344d37edb1743a2b30d49935a4ef"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "7fef0cd2c983dc142bff34092cf6929c"
+      ]
+    },
+    {
+      "m_talent": "ac3707fe4befb034ea004c239460093b",
+      "m_aspects": [
+        "7fef0cd2c983dc142bff34092cf6929c"
+      ]
+    },
+    {
+      "m_talent": "fdccb3172dc801942b4526dc83fa39d0",
+      "m_aspects": [
+        "61f8f0c8895486346b6e9adbcc9dd9bc",
+        "7fef0cd2c983dc142bff34092cf6929c"
+      ]
+    },
+    {
+      "m_talent": "965fad2db0c06b64d80af4a11e300e5e",
+      "m_aspects": [
+        "cb204652e6551a0428e9623481b50ce5"
+      ]
+    }
+  ],
+  "guid": "f6d615321efacc340a2f8e26210b1526",
+  "name": "PlagueBomber_Unit"
+}

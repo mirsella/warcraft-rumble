@@ -1,0 +1,96 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "2b14f26852d43534cad4fc887a749148"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "f5152f8ff22c44d68aa3e55218149ed9"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "efebc39209b3412aa3295d2a30a60db1"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "9416c1da78774365ac13fada27e5b6cb"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "5e530f152a1f4d78b157f6ab52c1f62e"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "aa45ef378790423c9973d2046223d0c0"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "9e9a0baae26b4c6f938a21f5a3602b40"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "09bc648b556c4dc3ad377745ca2171c9"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "d11828a870534cfcaeafd4d0d9c182db"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "b32df777062747d59b48bf6855de0141"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "2396661be84c4e5093b60b03a65d2a25"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "bccb21e44fb54f399aaa7298aae58da6"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "2d657fe4d1f945f79104168a959eeb85"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "20ea47df4f694998b944148738b1a570"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Firehammer Dwarf",
+      "Gender": "Female",
+      "AudioFileName": "DX_FirehammerDwarf_Ready_02.wav",
+      "ObjectName": "Firehammer_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "015bbce3f2a446659175c8b9d0dcbb05"
+    },
+    {
+      "Speaker": "Firehammer Dwarf",
+      "Gender": "Female",
+      "AudioFileName": "DX_FirehammerDwarf_Ready_03.wav",
+      "ObjectName": "Firehammer_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "b37f71191bb148a7b4e00927f2592be7"
+    },
+    {
+      "Speaker": "Firehammer Dwarf",
+      "Gender": "Female",
+      "AudioFileName": "DX_FirehammerDwarf_Ready_01.wav",
+      "ObjectName": "Firehammer_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "fcc36ac5cb894197ab985a4d29411cd6"
+    }
+  ],
+  "guid": "8ee42621f48d17e44a3c6600c8a2e68b",
+  "name": "Firehammer_Mini_VoiceOverStrings"
+}

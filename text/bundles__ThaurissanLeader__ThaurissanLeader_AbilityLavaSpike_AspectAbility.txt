@@ -1,0 +1,39 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "7",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.8",
+      "m_operations": [
+        "ff48fe671e20f5a4d9e4869b39897485",
+        "bc1c561b8307e244580e0d35a20bbc64",
+        "5ca320f393a88c04f80ff262071166f5"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.65",
+      "m_operations": [
+        "a0aa33721882c08428e71f157e3d631a"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.8",
+  "m_totalAbilityTime": "2.6",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "7",
+  "m_acquirePathLimit": "14",
+  "m_acquirePathConeOffset": "-6",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityLavaSpike",
+  "m_priority": 1,
+  "guid": "2a31aece5c19e8c438402a215249e985",
+  "name": "ThaurissanLeader_AbilityLavaSpike_AspectAbility"
+}

@@ -1,0 +1,395 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "BnetAccountFlowStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "5467472004a4a98449fc16a69133369b"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "054183ebb6f04a638e6b863ccb2ed330"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "15463e00d3654f39b1834d622e89c504"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "25e44ee217ee4124848a870c481edaed"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "d64367c372db400798e01748cbefccd5"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "6dbfbf0f850646b087c4912f59352f24"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "4f293fbdbbf14b72a74b5c7d9a708961"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "ed316491638b45e79a1dd0a09423168f"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "80185671b1214ff9a1b05990aa0232fc"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "a844fdcf53794d2d8684601d63609ff5"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "7a4fe9ee91c04f6e8ee3df067d16ecbb"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "99438c0d950d48148f45abbae9f61305"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "fe26ea5cf1fb45f3b960ecd4fc754ecb"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "f0086267654d4f0f95152d72a097b303"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetSimpleAccountLoginPC/SimpleAccountAnchor/FormGroup/StartGuestAccountGroup/StartGuestAccountLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Call to action to sync progress",
+      "Id": "088b7d251926425f8cad882e877df1d1"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetAccountSyncBypassWarningPopup/DialogAnchor/DialogGroup/ContinueButtonGroup/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Account Sync Bypass Continue Button Label",
+      "Id": "08f7348332714e3c926326049bb9ddf1"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetMergeAccountInProgressPopup/DialogAnchor/DialogGroup/ContinueButtonGroup/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "0a66cc7449fe48878a7493310f583f20"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetMergeAccountInProgressPopup/DialogAnchor/DialogGroup/Shared_Fab_Header_Topper/Bottom/Wrapper/Inset/Text_Title",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "0d8e6f60df9340cabd94cea33d70b5f2"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetAccountSyncFlowView/AccountSyncAnchor/FormGroup/SkipSyncGroup/Global_Button_SkipSync/ButtonGroup/Mask/Button/NoButtonLabel",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "Accessibility reader No button label",
+      "Id": "172a1493f5dc4ecebe981d9b4d7c19fe"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetMergeAccountInProgressPopup/DialogAnchor/DialogGroup/SoftAccountSettingsPanel/BodyLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "1bb8f976513f4bd48ed1b446fa76cbc6"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Toast_BnetAccount/ToastAnchor/ToastGroup/HardAccountContentGroup/HardAccountToastLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "toast text for a hard account ",
+      "Id": "1ecbea5d8fba454c965263f400d3908d"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetAccountSyncFlowView/AccountSyncAnchor/FormGroup/AccountSyncGroup/SyncAccountMobileLabel",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "Accessibility reader sync progress label",
+      "Id": "1ee18b8d70974c68bdb7199aa67dfe01"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetReviewTermsPanel/ReviewTermsAnchor/FormGroup/ReviewTermsTitleLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "2255c9423e3040bb8000a1346756b388"
+    },
+    {
+      "ObjectName": "BattleNetStartupAccountFlowManager/BattleNetSimpleAccountLogin/SimpleAccountAnchor/FormGroup/StartBnetAccountGroup/HardAccountLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Single account login bnet login description text",
+      "Id": "27e63a4eea92492783bfa6d1abfec632"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNet_Fab_MultipleAccountsWarningPopup/DialogAnchor/DialogGroup/BodyLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "2b8957ef87c644b493c184e842842852"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetAccountSyncFlowView/AccountSyncAnchor/FormGroup/AccountSyncGroup/Global_Button_AccountSync/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "Accessibility reader yes button",
+      "Id": "2dad9d6715d14f46a69e545e5a79d3be"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetStandaloneAccountWarningPopup/DialogAnchor/DialogGroup/Shared_Fab_Header_Topper/Bottom/Wrapper/Inset/Text_Title",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "2e01ba130b474b14ade3d8debe0ff2b6"
+    },
+    {
+      "ObjectName": "BattleNetStartupAccountFlowManager/BattleNetSimpleAccountLogin/SimpleAccountAnchor/FormGroup/StartBnetAccountGroup/Global_Button_StartBnet/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Single account login button text",
+      "Id": "31fca3bd29904de6abbea0cefd86eae1"
+    },
+    {
+      "ObjectName": "BattleNetStartupAccountFlowManager/BattleNetSimpleAccountLogin/SimpleAccountAnchor/FormGroup/Separator/SeparatorText",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Single account option separator text",
+      "Id": "3205e194023e47d7b8a77ce6277db7df"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetSimpleAccountLoginPC/SimpleAccountAnchor/FormGroup/StartGuestAccountGroup/Subtitle",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "3552326f89e04047aeaa05090f4a2f66"
+    },
+    {
+      "ObjectName": "BattleNetStartupAccountFlowManager/BattleNetSimpleAccountLogin/SimpleAccountAnchor/FormGroup/StartGuestAccountGroup/StartGuestAccountLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Single account login continue as guest test",
+      "Id": "4ee2a087e8ed49babb03ff50d6cf2b5e"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetSoftAccountWarningPopup1/DialogAnchor/DialogGroup/SoftAccountSettingsPanel/SubTitleLabel_01",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "53bbfc4d6f2e440a9ba280622317beec"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetAccountSyncBypassWarningPopup/DialogAnchor/DialogGroup/BackButtonGroup/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Account Sync Bypass Warning Popup Back Button Label",
+      "Id": "5836708243ee4e0c8476d2e5ff2d482d"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetAccountButton",
+      "KeyFilter": "UI/Login",
+      "Context": "Used to pass dynamic strings into the LocalizationManager.",
+      "ContentCreatorComment": "Used to let us localize the battlenet account name.",
+      "Id": "5d4a79e45bcf409983fbb5937e30c8eb"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetSoftAccountWarningPopup1/DialogAnchor/DialogGroup/SoftAccountSettingsPanel/BodyLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "5d6a00de46014e25bfc1fd9b7b68e3c6"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetReviewTermsPanel/ReviewTermsAnchor/FormGroup/ReviewTermsBodyLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "6056545b5b7b46aba5fa4d0ade4fe710"
+    },
+    {
+      "ObjectName": "BattleNetStartupAccountFlowManager/BattleNetMultipleAccountsLogin/MultiAccountAnchor/FormGroup/BnetButtonGroup/Global_Button_Bnet/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Multi account login button",
+      "Id": "630517526a664c65b06b8a8af02710ec"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetAccountSyncFlowView/AccountSyncAnchor/FormGroup/AccountSyncGroup/Subtitle",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "Accessibility reader welcome title",
+      "Id": "6f9c633e71c4463ba78d45ec7d668f69"
+    },
+    {
+      "ObjectName": "BattleNetStartupAccountFlowManager/BattleNetSimpleAccountLogin/SimpleAccountAnchor/FormGroup/StartGuestAccountGroup/Global_Button_StartGuest/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Single account continue button",
+      "Id": "7214aa2a0ed2400e86c41e10a32d8427"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetSimpleAccountLogin/SimpleAccountAnchor/FormGroup/StartBnetAccountGroup/Global_Button_StartBnet/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "for screen reader accessibility",
+      "Id": "771a3b55110c4c3f8cfe4c7c56d335c9"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetSimpleAccountLogin/SimpleAccountAnchor/FormGroup/StartBnetAccountGroup/Global_Button_StartBnet/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "for screen reader accessibility",
+      "Id": "77c5cb2e1c8045a9a222da72e3bd4226"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetAccountButton/ButtonGroup/Button/GuestAccountBadgeGroup/GuestAccountBadgeLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "7d997b851b1a4b8db5225181d8b2d695"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetAccountSyncPopup/DialogAnchor/DialogGroup/BackButtonGroup/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Account settings back",
+      "Id": "8891a4ce68a2401791e980e34c3e1ff0"
+    },
+    {
+      "ObjectName": "BattleNetStartupAccountFlowManager/BattleNetLoadingPanel/LoadingLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Bnet spinner screen text",
+      "Id": "8ba22317ebd8425e81a56768ac71f85a"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetSoftAccountWarningPopup1/DialogAnchor/DialogGroup/Shared_Fab_Header_Topper/Bottom/Wrapper/Inset/Text_Title",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "8e78106b979d48779cd359b2977134eb"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetMultipleAccountsLogin/MultiAccountAnchor/FormGroup/GuestButtonGroup/Global_Button_StartGuest/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Multiple Selection Screen Continue as Guest",
+      "Id": "8f36c64176b340a6bf2933622a3d3cd2"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetReviewTermsPanel/ReviewTermsAnchor/FormGroup/ReviewTermsBodyLabel",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "for screen reader accessibility",
+      "Id": "9f9959289463475393c6759c32746b09"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetReviewTermsPanel/ReviewTermsAnchor/FormGroup/AgreeButtonGroup/Global_Button_StartGuest/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "a1371f941fa34ffbba39b61fcbcad768"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetAccountSyncPopup/DialogAnchor/DialogGroup/Global_Button_Green_Hanging/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Account Linking confirmation green button to continue into the game",
+      "Id": "ad2a1994a6f14bd19ddcc22c7833895d"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetStandaloneAccountWarningPopup/DialogAnchor/DialogGroup/SoftAccountSettingsPanel/BodyLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "b2572230b607464d8453e21a24bd8e08"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNet_Fab_MultipleAccountsWarningPopup/DialogAnchor/DialogGroup/OptionsAnchor/ContinueButton/ContinueButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "c34373c04529430290d80e15ce2b695d"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetAccountSyncFlowView/AccountSyncAnchor/FormGroup/SkipSyncGroup/StartNewAccountLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "c38f35629ade478d84c436e6683da692"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNet_Fab_MultipleAccountsWarningPopup/DialogAnchor/DialogGroup/Header/TitleLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "c873cce4932240c7bda8f39f52ad090f"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetAccountSyncFlowView/AccountSyncAnchor/FormGroup/SkipSyncGroup/Global_Button_SkipSync/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Skip account syncing",
+      "Id": "cff6cad05a094bcda7593f5fcb2161d8"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetSimpleAccountLoginPC/SimpleAccountAnchor/FormGroup/StartGuestAccountGroup/Global_Button_Yellow/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "d29244847f684a5d924693e1adb0a776"
+    },
+    {
+      "ObjectName": "BattleNetStartupAccountFlowManager/BattleNetMultipleAccountsLogin/MultiAccountAnchor/FormGroup/SelectAccountLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Multi account login flow select text",
+      "Id": "e814e23fa3fc48c3b92f036a7df38d3d"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetSoftAccountWarningPopup1/DialogAnchor/DialogGroup/SoftAccountSettingsPanel/SubTitleLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "e8d7c0fc844f4ddc81076cc3f26b3aa1"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetAccountSyncFlowView/AccountSyncAnchor/FormGroup/SkipSyncGroup/StartNewAccountLabel",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "Accessibility reader new hard account label",
+      "Id": "ec588cbf05d64479987694c5b603aec5"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetLegalButton",
+      "KeyFilter": "UI/Login",
+      "Context": "Used to pass dynamic strings into the LocalizationManager.",
+      "ContentCreatorComment": "Used to let us localize the legal document title.",
+      "Id": "ec7cb91fb07e4ad1a6e1b42cd161f9a7"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNetSoftAccountAbandonmentPopup/DialogAnchor/DialogGroup/Header/TitleLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Alert popup header text",
+      "Id": "efda98b660c24f17906a0c12fa60d753"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/BattleNet_Fab_MultipleAccountsWarningPopup/DialogAnchor/DialogGroup/RecoverAccountButtonGroup/Global_Button_Bnet/RecoverAccountButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "fe67a1a640b6419595fbeef93c4e5b7e"
+    }
+  ],
+  "guid": "d9e092086f87f6d4da23ad5c1fa5c8e0",
+  "name": "BnetAccountFlowStrings"
+}

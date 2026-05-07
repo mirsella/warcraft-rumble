@@ -1,0 +1,427 @@
+{
+  "$type": "Gryphon.Data.ArmyManagerSettings, Assembly-CSharp",
+  "m_maxArmySize": 6,
+  "m_ftueSequence": "55540de88bd2f4d0fb4daf5bf0da90be",
+  "m_rerollCurrencyType": "85f8dc579c792453abcc2f9c900eb9d5",
+  "m_rerollCurrencyCost": 50,
+  "m_valorUpgradeCurrencyType": "9b00c3378c339bc47bd442ddfd0d1a56",
+  "m_valorUpgradeCurrencyCost": 200,
+  "m_slotValorUpgradeChoices": 7,
+  "m_slotRerollChoices": 7,
+  "m_armyUpgradePermission": "48a45b4fe792348689516dbfc9292813",
+  "m_armyRerollPermission": "b74ed8f62df61db4fb67964ca78ee6a2",
+  "m_valorUpgradePermission": "0452ddd712718d445837626ca57eb5d2",
+  "m_talentsUnlockedPermission": "5cfd1d7ac97e018418ffcbe34c2c39db",
+  "m_defaultLoadoutId": 1,
+  "m_loadoutConfigs": [
+    {
+      "m_loadoutId": 2,
+      "m_unlockPermission": "bacb9a2f1c4248140ab86c3e242dce59"
+    },
+    {
+      "m_loadoutId": 3,
+      "m_unlockPermission": "2277f2fffa8bf974c8918d601b9e09fa"
+    }
+  ],
+  "m_maxWildCardSlots": 0,
+  "m_maxTraitSlots": 12,
+  "m_defaultArmyboard": "ec77edb95abb3c647bfe230ed5d78e08",
+  "m_skinnedMiner": "94212c43cb403489baeb96fcc2aa6d01",
+  "m_newMinerSkinBadge": "733425e3f0bd0914f85b51a8451b4146",
+  "m_newTowerSkinBadge": "8054aa88dbecbab4d816168c9748bee4",
+  "m_newMiniSkinBadge": "589521467da7160478748b9b951b2ddb",
+  "m_newEmoteBadge": "2340c53c0ac8ec948802f2f0d71f784d",
+  "m_loadoutCodePrefix": "rumblo:",
+  "m_shortIds": [
+    {
+      "m_miniGuid": "af242a8c5fe2242dabfaab2a6e2174c2",
+      "m_shortId": 1
+    },
+    {
+      "m_miniGuid": "ef683be6878582a46943728b337d1bd5",
+      "m_shortId": 2
+    },
+    {
+      "m_miniGuid": "d8382e21b7209419192aa9de55d95a08",
+      "m_shortId": 3
+    },
+    {
+      "m_miniGuid": "8c2726f49cdf50843a71cd842e1abe96",
+      "m_shortId": 4
+    },
+    {
+      "m_miniGuid": "3b01f7017ded1ec409460bc09346d431",
+      "m_shortId": 5
+    },
+    {
+      "m_miniGuid": "4a587c88483e48d42869f766eb08123b",
+      "m_shortId": 6
+    },
+    {
+      "m_miniGuid": "5b893c52c1e623541bececb01409caf3",
+      "m_shortId": 7
+    },
+    {
+      "m_miniGuid": "0c2fb278cb6e7944a8f420f7fd7ae890",
+      "m_shortId": 8
+    },
+    {
+      "m_miniGuid": "010159552421635498f7b2a538788b09",
+      "m_shortId": 9
+    },
+    {
+      "m_miniGuid": "31e3de7f91bd5b24c85f9a9297a6acbf",
+      "m_shortId": 10
+    },
+    {
+      "m_miniGuid": "7e7f019717956fb4dbd6d0c7ce396576",
+      "m_shortId": 11
+    },
+    {
+      "m_miniGuid": "94935a651322443599aadc0ae5300e9b",
+      "m_shortId": 12
+    },
+    {
+      "m_miniGuid": "6472f189d306c424ea0ac46f1489afa1",
+      "m_shortId": 13
+    },
+    {
+      "m_miniGuid": "4662e633273a0d149b61d23732a5ed53",
+      "m_shortId": 14
+    },
+    {
+      "m_miniGuid": "ff4263404e2c4a84498dc89c3a63d876",
+      "m_shortId": 15
+    },
+    {
+      "m_miniGuid": "d26ddac0c72056543945c666f9643c19",
+      "m_shortId": 16
+    },
+    {
+      "m_miniGuid": "8784b095b97819f42a7e7e8c388007ad",
+      "m_shortId": 17
+    },
+    {
+      "m_miniGuid": "9793ad29bc7416f4396456af39009d38",
+      "m_shortId": 18
+    },
+    {
+      "m_miniGuid": "59f90a951cf6a484fb7a25e717fdf8fd",
+      "m_shortId": 19
+    },
+    {
+      "m_miniGuid": "61df20ddc31aff04dbc5393d831fbba5",
+      "m_shortId": 20
+    },
+    {
+      "m_miniGuid": "29ecc56169b39fc42a70218d5511987c",
+      "m_shortId": 21
+    },
+    {
+      "m_miniGuid": "83b3562b80fcc684d83dfdfa188250e2",
+      "m_shortId": 22
+    },
+    {
+      "m_miniGuid": "914a1c46c09983e409259419af0b306e",
+      "m_shortId": 23
+    },
+    {
+      "m_miniGuid": "cd2137bffb5084548a4b1a81f47c725f",
+      "m_shortId": 24
+    },
+    {
+      "m_miniGuid": "7f41c5daef0edd340bd22484b707587d",
+      "m_shortId": 25
+    },
+    {
+      "m_miniGuid": "dd2745483ee0845cb88f7827619c7cca",
+      "m_shortId": 26
+    },
+    {
+      "m_miniGuid": "5709c8989210cdd41943f35f5ffd8b6b",
+      "m_shortId": 27
+    },
+    {
+      "m_miniGuid": "e63c9fb8027924c40a4dc3ea251ae368",
+      "m_shortId": 28
+    },
+    {
+      "m_miniGuid": "ddd9c76766fce4940afe7512cf2d8ced",
+      "m_shortId": 29
+    },
+    {
+      "m_miniGuid": "2e75ad3491ce9ba4b976abd1730d54ec",
+      "m_shortId": 30
+    },
+    {
+      "m_miniGuid": "fb5f37b48ee880e488ac643eb2429542",
+      "m_shortId": 31
+    },
+    {
+      "m_miniGuid": "f7692d689d3b17547af9fbe9afd832ff",
+      "m_shortId": 32
+    },
+    {
+      "m_miniGuid": "d7879bad32a57449fb1b3265bc12f821",
+      "m_shortId": 33
+    },
+    {
+      "m_miniGuid": "a70a364b4ca7166498afc565e1908cc7",
+      "m_shortId": 34
+    },
+    {
+      "m_miniGuid": "950465fe5643d4a45a2465323ff17956",
+      "m_shortId": 35
+    },
+    {
+      "m_miniGuid": "d6df87a31e7c2ae44aafe5d70fda7322",
+      "m_shortId": 36
+    },
+    {
+      "m_miniGuid": "dbaa03feedecf4b40981284506812c9f",
+      "m_shortId": 37
+    },
+    {
+      "m_miniGuid": "1cdeebe6970781b4089ccd136a4732b8",
+      "m_shortId": 38
+    },
+    {
+      "m_miniGuid": "73a4c9f7c9005416eb474261a5ee1d6b",
+      "m_shortId": 39
+    },
+    {
+      "m_miniGuid": "7a13f5402e23bed4a97d17ffc9192b55",
+      "m_shortId": 40
+    },
+    {
+      "m_miniGuid": "4530dab8a336c4d03b952fd00f11779e",
+      "m_shortId": 41
+    },
+    {
+      "m_miniGuid": "a1b157c1b64d4446f987596e5cda8777",
+      "m_shortId": 42
+    },
+    {
+      "m_miniGuid": "a2e0890e71d27864a91788f7d64972dd",
+      "m_shortId": 43
+    },
+    {
+      "m_miniGuid": "aefd32eb6d8243047a104a9cf4f3204b",
+      "m_shortId": 44
+    },
+    {
+      "m_miniGuid": "9085cfafc6ced4d97b590458dc179c62",
+      "m_shortId": 45
+    },
+    {
+      "m_miniGuid": "ff6780adbb31c4546bef2b035b67eeed",
+      "m_shortId": 46
+    },
+    {
+      "m_miniGuid": "3ab9188a7e18a406e92482956562a84e",
+      "m_shortId": 47
+    },
+    {
+      "m_miniGuid": "40d4a23bf629004429d702bc0f1d7cde",
+      "m_shortId": 48
+    },
+    {
+      "m_miniGuid": "724ebbab65fd2477db54c91707f4a6d8",
+      "m_shortId": 49
+    },
+    {
+      "m_miniGuid": "4c0efa74c3c3f6a499f7002f921b8ec3",
+      "m_shortId": 50
+    },
+    {
+      "m_miniGuid": "003e94d581e55c64b9a32c62de5646bc",
+      "m_shortId": 51
+    },
+    {
+      "m_miniGuid": "91ebc67b007abb44e8e5b8bce2e34101",
+      "m_shortId": 52
+    },
+    {
+      "m_miniGuid": "6f5550cc788df4d12aa1b4abd1224cbb",
+      "m_shortId": 53
+    },
+    {
+      "m_miniGuid": "38852e1895cd540b79b4b3d1bdd06d23",
+      "m_shortId": 54
+    },
+    {
+      "m_miniGuid": "04320a384d8cbf648b5fd5eb2f061208",
+      "m_shortId": 55
+    },
+    {
+      "m_miniGuid": "6e131d81c46039f4fae131f37fd5cb00",
+      "m_shortId": 56
+    },
+    {
+      "m_miniGuid": "b0d5d868377d8fd40a3fc6fc1804c905",
+      "m_shortId": 57
+    },
+    {
+      "m_miniGuid": "076113c80ce43e64b918d85410683849",
+      "m_shortId": 58
+    },
+    {
+      "m_miniGuid": "ee3f41404e84e49938a7b61acc42d304",
+      "m_shortId": 59
+    },
+    {
+      "m_miniGuid": "7aa1f9d6da8830845a24c2cff8823f5a",
+      "m_shortId": 60
+    },
+    {
+      "m_miniGuid": "a85ce4fda55994aa6ad89b2ecdb2f554",
+      "m_shortId": 61
+    },
+    {
+      "m_miniGuid": "9f11bc31fd08e804d91f25157e04da08",
+      "m_shortId": 62
+    },
+    {
+      "m_miniGuid": "7b8e2425177bf46efb482030fc693d76",
+      "m_shortId": 63
+    },
+    {
+      "m_miniGuid": "8e4de308ad10b4b4d8774653a0243691",
+      "m_shortId": 64
+    },
+    {
+      "m_miniGuid": "83db76e840bca4c72ba0bf4a50898770",
+      "m_shortId": 65
+    },
+    {
+      "m_miniGuid": "38b48cc014562a64e81f807c966dc595",
+      "m_shortId": 66
+    },
+    {
+      "m_miniGuid": "f09a667665628824ab1f3855d2398a84",
+      "m_shortId": 67
+    },
+    {
+      "m_miniGuid": "0f4f335e20c88284eaaa0979acbceb61",
+      "m_shortId": 68
+    },
+    {
+      "m_miniGuid": "f6379dec39f4447b483eb7b6a672597e",
+      "m_shortId": 69
+    },
+    {
+      "m_miniGuid": "4d60f72627b7c36468f3107e40109845",
+      "m_shortId": 70
+    },
+    {
+      "m_miniGuid": "adb619f981176e444bd759d85e80cbfc",
+      "m_shortId": 71
+    },
+    {
+      "m_miniGuid": "c706fbc7111351c429bbc679022a91b1",
+      "m_shortId": 72
+    },
+    {
+      "m_miniGuid": "0493ccf1342a68443a3ed4f6d69896b3",
+      "m_shortId": 73
+    },
+    {
+      "m_miniGuid": "5354b42f7eb3f4f40a0550fda35cdf10",
+      "m_shortId": 74
+    },
+    {
+      "m_miniGuid": "2a4aeea519031944e8816479912b7a71",
+      "m_shortId": 75
+    },
+    {
+      "m_miniGuid": "8f4961fc47d4e1242abfe7a6d69331a0",
+      "m_shortId": 76
+    },
+    {
+      "m_miniGuid": "269cab6b5161cb74ea62ae739010410e",
+      "m_shortId": 77
+    },
+    {
+      "m_miniGuid": "98cbe865dcc94074f940cd168fda1435",
+      "m_shortId": 78
+    },
+    {
+      "m_miniGuid": "7a069e4063a9d574688dc0afe06e5b85",
+      "m_shortId": 79
+    },
+    {
+      "m_miniGuid": "37ffb76b1af1c49eca1b33dd5d36698d",
+      "m_shortId": 80
+    },
+    {
+      "m_miniGuid": "4c27efa55de1581448d8761762051ef6",
+      "m_shortId": 81
+    },
+    {
+      "m_miniGuid": "f6cdbc808a5205645af6155741a1cf12",
+      "m_shortId": 82
+    },
+    {
+      "m_miniGuid": "2dd18b5452eba554db7594cd2b7e074d",
+      "m_shortId": 83
+    },
+    {
+      "m_miniGuid": "da388694c14ab9f47a94187c8bb5b783",
+      "m_shortId": 84
+    },
+    {
+      "m_miniGuid": "20772be4121664be59876a8d41ed2696",
+      "m_shortId": 85
+    },
+    {
+      "m_miniGuid": "4affac52400e3493d99aabe48b34873c",
+      "m_shortId": 86
+    },
+    {
+      "m_miniGuid": "a0c557d62d9b14debb29becc6d156ee8",
+      "m_shortId": 87
+    },
+    {
+      "m_miniGuid": "230300999cc564b189eeb6b3a4fc743f",
+      "m_shortId": 88
+    },
+    {
+      "m_miniGuid": "cc7d7f447b9be44458bb91230a736ced",
+      "m_shortId": 89
+    },
+    {
+      "m_miniGuid": "778362939e64ec04ab77644756c93815",
+      "m_shortId": 90
+    },
+    {
+      "m_miniGuid": "061e6e3ffd3b2b542bc6e6f495656e47",
+      "m_shortId": 91
+    },
+    {
+      "m_miniGuid": "46c248a6b94479349a6132c53927ff50",
+      "m_shortId": 92
+    },
+    {
+      "m_miniGuid": "487299800807aa94a945e53d204cc979",
+      "m_shortId": 93
+    },
+    {
+      "m_miniGuid": "310ff7369e133b144a0afbd6b679ad04",
+      "m_shortId": 94
+    },
+    {
+      "m_miniGuid": "3549768d29281aa4fadabe26ca7cb75d",
+      "m_shortId": 95
+    },
+    {
+      "m_miniGuid": "5c36ba25ef19a9f46adf51688bcc5dc5",
+      "m_shortId": 96
+    },
+    {
+      "m_miniGuid": "662363592b4074440a9e9ccc0356c37e",
+      "m_shortId": 97
+    }
+  ],
+  "guid": "bd10a0422306948d2b00c0aeceb62ab1",
+  "name": "DefaultArmyManagerSettings"
+}

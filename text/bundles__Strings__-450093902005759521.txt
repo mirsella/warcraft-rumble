@@ -1,0 +1,94 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "cc291562c5fc872438b019e8640ba6cf"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "03c27bbc4517400181d0a23941b38c69"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "a0b8ced3b53b49289024ee75f4e77d17"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "bba5a4fdb4324f06a17475aafacbcda5"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "99ab9fe0b6574f169f570af73c776a90"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "313a2b520b8d453a9ef9424f0bff209b"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "5c00dedd954d4fd38c94437d9d962fdd"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "b7a9b98fa67a42319b27bedcf7f598b6"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "af02e1aa6ee74eb4809f0a808e94548c"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "4880ad8267a74ad59541747eed0c2686"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "8ce4746fdfbc438cb9e640a860adbc4b"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "4eac47c5952a47228e7c0c43531f3779"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "a60cc8ca225444118a354bab0b14ab49"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "e0412df575644449b4712b8102827bb9"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "BoneBomb_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "0df4a4cba94845cf80ccff4b5ec693f6"
+    },
+    {
+      "ObjectName": "BoneBomb_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "1a8c03ca3eaa4e66bb6946dc123a028e"
+    },
+    {
+      "ObjectName": "BoneBomb_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "764f3c9f85ae46618dc807b15ae5d3ce"
+    },
+    {
+      "ObjectName": "BoneBomb_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "803bb7c8354c43e2af702f20421e7c70"
+    }
+  ],
+  "guid": "8d541b4f056fb724d98f69cd90932e0a",
+  "name": "Strings"
+}

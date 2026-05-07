@@ -1,0 +1,17 @@
+{
+  "$type": "Gryphon.Data.CheckSearch, Assembly-CSharp",
+  "m_radiusInclusionRule": "IncludeCasterRadius",
+  "m_rings": [
+    {
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "2",
+      "m_relativeRadius": "3",
+      "m_teamAlignment": "Enemy",
+      "m_locationExcluded": "Target"
+    }
+  ],
+  "m_value": 1,
+  "m_compare": "GreaterThanOrEqualTo",
+  "guid": "05261f1a3c6f85f499c159da0465a4fc",
+  "name": "GrommashLeader_TalentBladestorm_CheckSearch"
+}

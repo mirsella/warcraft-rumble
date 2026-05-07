@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "TalentStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "775b84c1c23e68843b54a8974427375c"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "8ee454c540a242738419d95de3f9730c"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "22483a8de5ea451dac3ab22691eca329"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "7cc7aca8af8045968f26a11461ae0df5"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "e03c0be88f1a46b09114fcb8718d8040"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "df7240f6b1f744c8a6375abf70414f59"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "2d2dfeca19614f709e867d28dddf9b61"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "1f87f534743b49ed90a3243d8bcfe075"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "b531603c69c44d51acb80f5f3532ff9f"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "1ba19e3f9d4040d98098dfd532f49b23"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "e537171deda443a7b2044f068f75513a"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "a8403d8ae4bd4b2b8e13ad5e771f203f"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "5d2cd5f00c1443bf98b2f1eccef0c710"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "691d88e649a2453f9e01a999cc7f2e92"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Blizzard_TalentBrittleIce.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "9db35a55b9724946b34f58dfcd0bccd4"
+    },
+    {
+      "ObjectName": "Blizzard_TalentBrittleIce_TalentStrings.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "c6b965c4cebb45cfb32ad84d166b16a8"
+    }
+  ],
+  "guid": "2dc09440e30488947b1e96ad2c2800ad",
+  "name": "Blizzard_TalentBrittleIce_TalentStrings"
+}

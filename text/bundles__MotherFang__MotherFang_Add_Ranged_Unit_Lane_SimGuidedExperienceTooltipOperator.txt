@@ -1,0 +1,14 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceTooltipOperator, Assembly-CSharp",
+  "m_tooltip": "67b6142d3f78b410cae2611dee14b377",
+  "m_trigger": {
+    "m_trigger": "PlayerHasSpecificUnitAvailableToPlay",
+    "m_unitCheck": "aba46d56d4f5d48edb4bad580143e9a4"
+  },
+  "m_telemetryToFireOnComplete": {
+    "m_clientInteractionSection": "TUTORIAL",
+    "m_telemetryAssetType": "TUTORIALSTEP"
+  },
+  "guid": "af868f75fead4473dbcb0455352eb920",
+  "name": "MotherFang_Add_Ranged_Unit_Lane_SimGuidedExperienceTooltipOperator"
+}

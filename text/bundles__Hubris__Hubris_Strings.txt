@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Hubris_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "3a6006ddf85b41048be583a6bdb182f9"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "5d4da794d32c465e9d30adfd26b0e9bc"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "4b91522b6bea4ee3bce9b2c6b5549da5"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "8b93383494ad4c40a9ce4b6976c03a60"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "936a0707b3514a0380c7bc53afb185f4"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "f7404d2d591a4515bc0682cf4530f1ba"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "2a918ea1f48a42adabe50f510e7b96dc"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "db19bbfbb10d42a9b6660d9bfbad48e6"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "4b45c0a368264561a44b2264f4ecb02a"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "38a33e30196b4ae2b3179454c55ed18b"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "d7385dc18add475e9288f380478fd0f9"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "38af19a111a8415396d4c13a39943b8c"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "19c8649c7ecd4837a25c6fb39d1cd460"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "564f8d8c76d44e90827f5b2d67857f20"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "ThaurissanLeader_TalentHubris.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "83fc1c346e834285962f5df9f8a5ab5a"
+    },
+    {
+      "ObjectName": "ThaurissanLeader_TalentHubris.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": null,
+      "Id": "a24a772c384b4babac17ec9a67ad0f86"
+    }
+  ],
+  "guid": "c93e7cf35927c5942a86011b290be1c6",
+  "name": "Hubris_Strings"
+}

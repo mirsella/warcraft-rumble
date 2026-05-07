@@ -1,0 +1,350 @@
+{
+  "asset_file": "CAB-295d548db46337506820b158b8264726",
+  "container_paths": [
+    "375dcab6d35eeb54983057f966b1291c"
+  ],
+  "name": "MissionWarmup",
+  "object_type": "ShaderVariantCollection",
+  "path_id": -3145093431478886615,
+  "typetree": {
+    "m_Name": "MissionWarmup",
+    "m_Shaders": [
+      [
+        {
+          "m_FileID": 5,
+          "m_PathID": 10753
+        },
+        {
+          "variants": [
+            {
+              "keywords": "''",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 5,
+          "m_PathID": 10770
+        },
+        {
+          "variants": [
+            {
+              "keywords": "'UNITY_UI_CLIP_RECT'",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 154898390702718541
+        },
+        {
+          "variants": [
+            {
+              "keywords": "''",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": -2437954453210527100
+        },
+        {
+          "variants": [
+            {
+              "keywords": "'LIGHTMAP_SHADOW_MIXING _ADDITIONAL_LIGHTS _ADDITIONAL_LIGHT_SHADOWS _LIGHT_LAYERS _MAIN_LIGHT_SHADOWS _METALLICSPECGLOSSMAP _NORMALMAP'",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 6,
+          "m_PathID": -8164684830278873995
+        },
+        {
+          "variants": [
+            {
+              "keywords": "'_DEPTH_ON _DISSOLVE_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DEPTH_ON _DISSOLVE_ON _FRESNEL_ON _MASKGRADIENT_ON _UIFX_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DEPTH_ON _DISSOLVE_ON _MASK_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DEPTH_ON _DISSOLVE_ON _MASK_ON _UIFX_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DEPTH_ON _DISSOLVE_ON _NORMALGRADIENT_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DEPTH_ON _DISSOLVE_ON _UIFX_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DEPTH_ON _MASK_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DEPTH_ON _MASK_ON _UIFX_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DEPTH_ON _UIFX_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DISSOLVE_ON _DISTORT_ON _MASK_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DISSOLVE_ON _DISTORT_ON _MASK_ON _UIFX_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DISSOLVE_ON _EMISSIVE_WRAP_ON _MASKGRADIENT_ON _UIFX_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DISSOLVE_ON _FRESNEL_ON _MASKGRADIENT_ON _MASK_ON _UIFX_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DISSOLVE_ON _FRESNEL_ON _MASKGRADIENT_ON _UIFX_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DISSOLVE_ON _MASKGRADIENT_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DISSOLVE_ON _MASKGRADIENT_ON _MASK_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DISSOLVE_ON _MASK_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DISSOLVE_ON _MASK_ON _RGBTEX_ON _UIFX_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DISSOLVE_ON _MASK_ON _UIFX_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DISSOLVE_ON _NORMALGRADIENT_ON _UIFX_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DISSOLVE_ON _UIFX_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_MASKGRADIENT_ON _MASK_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_MASK_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_MASK_ON _UIFX_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_UIFX_ON'",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 6,
+          "m_PathID": 2780119104229545394
+        },
+        {
+          "variants": [
+            {
+              "keywords": "'UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _COLOR_RAMP_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_ADD'",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 6291219563378478249
+        },
+        {
+          "variants": [
+            {
+              "keywords": "''",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 6,
+          "m_PathID": 3039605131867672570
+        },
+        {
+          "variants": [
+            {
+              "keywords": "'GLOW_ON UNDERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNDERLAY_ON'",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 7794332971782168578
+        },
+        {
+          "variants": [
+            {
+              "keywords": "'FOG_LINEAR _ADDITIONAL_LIGHTS _ADDITIONAL_LIGHT_SHADOWS _FRESNEL_ON _GRADIENT_ON _MAIN_LIGHT_SHADOWS _MASK_ON _UVPROJAXIS_ON _VFX_FEATURES_ON'",
+              "passType": "13"
+            },
+            {
+              "keywords": "'_ADDITIONAL_LIGHTS _ADDITIONAL_LIGHT_SHADOWS _FRESNEL_ON _GRADIENT_ON _MAIN_LIGHT_SHADOWS _VFX_FEATURES_ON'",
+              "passType": "13"
+            },
+            {
+              "keywords": "'_ADDITIONAL_LIGHTS _ADDITIONAL_LIGHT_SHADOWS _MAIN_LIGHT_SHADOWS _MASK_ON _SCROLL_TEXTURES_ENABLED'",
+              "passType": "13"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": -3108383537987837022
+        },
+        {
+          "variants": [
+            {
+              "keywords": "''",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1039945115367982918
+        },
+        {
+          "variants": [
+            {
+              "keywords": "''",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 6,
+          "m_PathID": 3165797627563816581
+        },
+        {
+          "variants": [
+            {
+              "keywords": "''",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 3274608564528121028
+        },
+        {
+          "variants": [
+            {
+              "keywords": "''",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 1256512374998588084
+        },
+        {
+          "variants": [
+            {
+              "keywords": "'FOG_LINEAR _DISSOLVE_ON _DISTORT_ON _MASK_ON'",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 7660632653550104614
+        },
+        {
+          "variants": [
+            {
+              "keywords": "'ALPHA_COLOR USE_BLEND_MODE'",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": -2387023741504772324
+        },
+        {
+          "variants": [
+            {
+              "keywords": "''",
+              "passType": "0"
+            }
+          ]
+        }
+      ]
+    ]
+  }
+}

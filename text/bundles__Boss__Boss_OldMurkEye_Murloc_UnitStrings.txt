@@ -1,0 +1,150 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "UnitStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "16d6ca89da2aea3489a8dc39fa508d37"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "12e8c0ec464845c6b56fafbf96b08724"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "183bcc474dbc48d9ad9fb85e71d2c6a3"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "dfdc63ebc1724e53b73122ba443ad256"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "5f97f16abeb84007b59a6046fda7e1ea"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "5f12d6fa0b3e43be9f1d0ecbe14d4609"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "08a889a15253483f835cad8e7bf13998"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "67279caef386458d823d3fb27a266fb9"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "c6c9ff814d5e4c388112262518fa1224"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "e6eada20a9c04ed0ac77fe6df09d8e54"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "9f871b796fb14e4094c91f4591bd5671"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "c002a3611e534a33a370e49dba9c3e1e"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "70f97b1b6049407c8b3f9e999e8892b0"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "69024c767cf8437f8162261668432d77"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "OldMurkeyeLeader_TalentMarathonOfMurlocs.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "06a888a5de8c4e10a4ac15da4d7a02d4"
+    },
+    {
+      "ObjectName": "OldMurkEye_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "095f42ab03464335a85c4aab693f880a"
+    },
+    {
+      "ObjectName": "Boss_OldMurkEye_Murloc_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "234bc03251414074b2987da25bc0b8f3"
+    },
+    {
+      "ObjectName": "OldMurkeyeLeader_TalentMarathonOfMurlocs.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": null,
+      "Id": "428e4c25d91348cdb68b62f6aebf5a8c"
+    },
+    {
+      "ObjectName": "Boss_OldMurkEye_Murloc_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "49489ae5abe14bbf963da23a9b4b14ac"
+    },
+    {
+      "ObjectName": "OldMurkEyeLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "5db08609fa964217b518a434610242e3"
+    },
+    {
+      "ObjectName": "OldMurkEye_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "63b28dcc808f40a6853b3d550730bc2c"
+    },
+    {
+      "ObjectName": "OldMurkEye_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "68d2f6964f144747bf3713f39dc6a857"
+    },
+    {
+      "ObjectName": "OldMurkEye_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "be8a77f9da6a4a95a14d60d98ec7712d"
+    },
+    {
+      "ObjectName": "OldMurkEye_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "c67a45b799724f39add191f404917306"
+    },
+    {
+      "ObjectName": "OldMurkEyeLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": null,
+      "Id": "e99d72753cab4666b9dd4e4653048e94"
+    },
+    {
+      "ObjectName": "OldMurkeyeLeader_Avatar.data",
+      "KeyFilter": "Avatar/UnlockDescription",
+      "Context": "The short description to display to player on how to unlock an avatar.",
+      "ContentCreatorComment": null,
+      "Id": "fb8a1033a8284b98837d2b3a6daa8882"
+    }
+  ],
+  "guid": "e0e60660900d35c448ac8359f3b08cb6",
+  "name": "Boss_OldMurkEye_Murloc_UnitStrings"
+}

@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "6",
+  "m_minimumAcquireHeight": "-6",
+  "m_acquireStealthed": true,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "12",
+  "m_phases": [
+    {
+      "m_phasePeriodSeconds": "1.0",
+      "m_operations": [
+        "455ba7b1a5557b74a9d817007d558184"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_rotateTowardsTarget": false,
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.5",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "12",
+  "m_ignorePathing": true,
+  "m_animParamName": "RangedAttack",
+  "guid": "012d5cc8c2e5e9f48aaf4296fd066b28",
+  "name": "Boss_Thrall_Shaman_TotemicMastery_Searing_AspectAbility"
+}

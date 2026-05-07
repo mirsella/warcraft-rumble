@@ -1,0 +1,50 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_keyToTrackProgress": "dced24fbd3bdf42629bd49341c8cb451",
+  "m_subExperiences": [
+    {
+      "m_subExperienceReference": "d138ac29f2d2a4cf7bbaecc09b54cd7e"
+    },
+    {
+      "m_subExperienceReference": "32c73f750377741fb87c6aacf06b4e33"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "2bb62734b0f644d50b1a43026b99dd6d"
+    },
+    {
+      "m_saveBehaviour": "SaveOnStarted",
+      "m_subExperienceReference": "9e6ee8228dc5441e18af3dc371798e66"
+    },
+    {
+      "m_subExperienceReference": "6cd6a2e9cbb2c45d494f3e96ba8f079b"
+    },
+    {
+      "m_saveBehaviour": "SaveOnStarted",
+      "m_subExperienceReference": "9261b906da92b4b81afeef6f1554375e"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "5f1d745d828fe4c0d923224a9e4296fe"
+    },
+    {
+      "m_subExperienceReference": "4692cce033e24473792cab35bb1d9d78"
+    },
+    {
+      "m_subExperienceReference": "1f7d06852e78945198c49e1ee8e71b70"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "PlayerHasSpecificUnitAvailableToPlay",
+    "m_unitCheck": "79ddce490c54649a18ffbb7362c77a61"
+  },
+  "m_telemetryToFireOnComplete": {
+    "m_userInteractionReference": "44500cd564c434849ab591963ea5949e",
+    "m_clientInteractionSection": "TUTORIAL",
+    "m_telemetryAssetType": "TUTORIALSTEP",
+    "m_fireTiming": "Trigerred"
+  },
+  "guid": "671e3b1a31ed14575b334b0abb4afd46",
+  "name": "01_Goldtooth_Melee_Unit_SimGuidedExperienceSequence"
+}

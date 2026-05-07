@@ -1,0 +1,67 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "bef715a489faac943971e09a91ef8de0",
+    "e1f8c13cf28f27543bf886a062930447",
+    "76f76e49f5f4fbd469dc6e5a424f5158",
+    "189c820a918073145a0b260910deddff",
+    "f2e74f1c2b0d7e543ac8aa497e0adcd3",
+    "6aeb691d922bc6d4b98806b3d1717b72",
+    "5eb8d925308b89f4ca0d33e53debc528",
+    "1119cc452d4abff429c3cc7ba4d3496e"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "0, 2, 1.793945",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_L",
+      "m_position": "-0.282959, 1.804932, 1.300049",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "46ff98500f1d4954d80786d267ec7264",
+    "23da579bc88299c488f6666cb6dcf927",
+    "4ac88ee420164a545a8c249b5e4f94ac",
+    "994e54d67a5572e49bbc12ba8f11b2e9"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "9b568268f7f729e439f380e6136a0e1c"
+      ]
+    },
+    {
+      "m_talent": "63c3219cb635fa747abc911f9fc5b5f8",
+      "m_aspects": [
+        "9b568268f7f729e439f380e6136a0e1c",
+        "efd43cf98ed91854db1b303aa8c53e02"
+      ]
+    },
+    {
+      "m_talent": "80853f0389d24644c929927badf3fa4f",
+      "m_aspects": [
+        "9b568268f7f729e439f380e6136a0e1c",
+        "6b71c8f0b4fc26942ba92fb5d089fe6d"
+      ]
+    },
+    {
+      "m_talent": "2c608d67dce0c8c44a56ce03031b1a1a",
+      "m_aspects": [
+        "7a7cdcf62d247f745adb5123c265e90f"
+      ]
+    }
+  ],
+  "guid": "daa6059c3f01c0b46b8ea6406838aa5f",
+  "name": "Shaman_Duelist_Unit"
+}

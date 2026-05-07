@@ -1,0 +1,547 @@
+{
+  "asset_file": "CAB-a1d7612ec12ebae3e25ffde53e15445f",
+  "container_paths": [
+    "50c89298daa73cc41a6df84a07cd2680"
+  ],
+  "name": "GryphonInputActions",
+  "object_type": "MonoBehaviour",
+  "path_id": -2337825140887376632,
+  "typetree": {
+    "m_ActionMaps": [
+      {
+        "m_Actions": [
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "62edf909-b8e2-4692-9f43-82613c30e639",
+            "m_Interactions": "",
+            "m_Name": "Continue",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          },
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "0d8a882d-fc14-4778-acfd-58fe627dd827",
+            "m_Interactions": "",
+            "m_Name": "Escape",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          },
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "93a1e8ea-6d20-41e1-9f9c-1aa724af6dae",
+            "m_Interactions": "",
+            "m_Name": "CycleUI",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          },
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "bb02b8c9-54c7-456c-9676-ccee3f6b2be3",
+            "m_Interactions": "",
+            "m_Name": "ShiftModifier",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          },
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "129522a6-1577-4858-8d8e-013006b74830",
+            "m_Interactions": "",
+            "m_Name": "CancelMiniPlacement",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          },
+          {
+            "m_ExpectedControlType": "Vector2",
+            "m_Flags": 0,
+            "m_Id": "6590fa91-194e-446a-b4bd-75feb25ff4f3",
+            "m_Interactions": "",
+            "m_Name": "MouseScrollWheel",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 2
+          },
+          {
+            "m_ExpectedControlType": "",
+            "m_Flags": 1,
+            "m_Id": "1ea932bf-169c-4376-b6b2-26538bc13f26",
+            "m_Interactions": "",
+            "m_Name": "MousePan",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 0
+          },
+          {
+            "m_ExpectedControlType": "Vector2",
+            "m_Flags": 1,
+            "m_Id": "e22aa0ad-a0d0-401f-b045-48aa548e295a",
+            "m_Interactions": "",
+            "m_Name": "NavigationMovement",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 0
+          },
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "6d530513-5540-4b3d-bc4a-d6aca7c489da",
+            "m_Interactions": "",
+            "m_Name": "SelectElement_1",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          },
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "7804cf78-dab7-42d4-a60d-68f5bcbca7cc",
+            "m_Interactions": "",
+            "m_Name": "SelectElement_2",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          },
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "cc7743ec-6d16-4742-8b7f-fd69b8fa1e47",
+            "m_Interactions": "",
+            "m_Name": "SelectElement_3",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          },
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "8daae2b3-a439-4cd6-a595-60606a8fddbb",
+            "m_Interactions": "",
+            "m_Name": "SelectElement_4",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          },
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "f61cce41-2774-4780-ac32-5c1e562e65cc",
+            "m_Interactions": "",
+            "m_Name": "SelectElement_5",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          },
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "f0c0498e-4fa3-41a3-af98-8c7ecb1d7bad",
+            "m_Interactions": "",
+            "m_Name": "SelectMini_1",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          },
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "57b333f4-6efd-4c7a-935f-735349572821",
+            "m_Interactions": "",
+            "m_Name": "SelectMini_2",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          },
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "16dfca11-7cbf-4d11-b462-a00574b8b216",
+            "m_Interactions": "",
+            "m_Name": "SelectMini_3",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          },
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "924edf78-0aa9-4ae3-b652-1660d3a1a18d",
+            "m_Interactions": "",
+            "m_Name": "SelectMini_4",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          },
+          {
+            "m_ExpectedControlType": "Button",
+            "m_Flags": 0,
+            "m_Id": "2e315d16-aacb-4a43-9edd-24b350a6f71c",
+            "m_Interactions": "",
+            "m_Name": "TapToSkip",
+            "m_Processors": "",
+            "m_SingletonActionBindings": [],
+            "m_Type": 1
+          }
+        ],
+        "m_Asset": {
+          "m_FileID": 0,
+          "m_PathID": -2337825140887376632
+        },
+        "m_Bindings": [
+          {
+            "m_Action": "Continue",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "07e2a703-d5e2-443c-b333-44a232f5d083",
+            "m_Interactions": "",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/enter",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "Continue",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "04bb3a0a-dddc-4e2d-b1ab-3afb332307d9",
+            "m_Interactions": "",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/space",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "Escape",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "d4efc645-cb68-4a2d-9c67-a6914c27db22",
+            "m_Interactions": "",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/escape",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "CycleUI",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "73badd21-db53-4c0d-9879-d127d47b47a9",
+            "m_Interactions": "",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/tab",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "ShiftModifier",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "9e63edbf-b316-4334-b6ec-fcdb1a059f26",
+            "m_Interactions": "",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/shift",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "CancelMiniPlacement",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "32871382-55eb-437d-bdae-c8b0de57df8a",
+            "m_Interactions": "Press(behavior=1),Press",
+            "m_Name": "",
+            "m_Path": "<Mouse>/rightButton",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "MouseScrollWheel",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "9663363c-1cd4-4caa-8903-457c985d5ddf",
+            "m_Interactions": "",
+            "m_Name": "",
+            "m_Path": "<Mouse>/scroll",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "MousePan",
+            "m_Flags": 4,
+            "m_Groups": "",
+            "m_Id": "c02b8684-c1d0-4002-9641-6eaaa262ae14",
+            "m_Interactions": "",
+            "m_Name": "MiddleButtonPan",
+            "m_Path": "OneModifier",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "MousePan",
+            "m_Flags": 8,
+            "m_Groups": "",
+            "m_Id": "a719b976-53b6-46a4-8428-7090f5803535",
+            "m_Interactions": "",
+            "m_Name": "Modifier",
+            "m_Path": "<Mouse>/middleButton",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "MousePan",
+            "m_Flags": 8,
+            "m_Groups": "",
+            "m_Id": "da000996-09bc-434d-9515-21a73bbda9a2",
+            "m_Interactions": "",
+            "m_Name": "Binding",
+            "m_Path": "<Mouse>/position",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "MousePan",
+            "m_Flags": 4,
+            "m_Groups": "",
+            "m_Id": "85fa0d25-db0e-49a7-9be4-65aee7558827",
+            "m_Interactions": "",
+            "m_Name": "LeftButtonPan",
+            "m_Path": "OneModifier",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "MousePan",
+            "m_Flags": 8,
+            "m_Groups": "",
+            "m_Id": "116cdbd7-5e11-447b-9058-aa4d8cf75a82",
+            "m_Interactions": "",
+            "m_Name": "modifier",
+            "m_Path": "<Mouse>/leftButton",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "MousePan",
+            "m_Flags": 8,
+            "m_Groups": "",
+            "m_Id": "252aaf0c-f58d-4b48-9fd2-932f58bf3d89",
+            "m_Interactions": "",
+            "m_Name": "binding",
+            "m_Path": "<Mouse>/position",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "NavigationMovement",
+            "m_Flags": 4,
+            "m_Groups": "",
+            "m_Id": "ff48a172-3bc5-4222-8d44-149512963031",
+            "m_Interactions": "",
+            "m_Name": "ArrowsControl",
+            "m_Path": "2DVector",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "NavigationMovement",
+            "m_Flags": 8,
+            "m_Groups": "",
+            "m_Id": "f1c16a9d-4cfe-4e18-8fae-1504abd041a8",
+            "m_Interactions": "",
+            "m_Name": "up",
+            "m_Path": "<Keyboard>/upArrow",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "NavigationMovement",
+            "m_Flags": 8,
+            "m_Groups": "",
+            "m_Id": "3f5eba21-8531-42fa-8a79-13db0d03f8ac",
+            "m_Interactions": "",
+            "m_Name": "down",
+            "m_Path": "<Keyboard>/downArrow",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "NavigationMovement",
+            "m_Flags": 8,
+            "m_Groups": "",
+            "m_Id": "3012e743-fc2b-43fd-95e3-954da8bd8d6a",
+            "m_Interactions": "",
+            "m_Name": "left",
+            "m_Path": "<Keyboard>/leftArrow",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "NavigationMovement",
+            "m_Flags": 8,
+            "m_Groups": "",
+            "m_Id": "a83e30ca-ba74-4058-b71e-337d6362366a",
+            "m_Interactions": "",
+            "m_Name": "right",
+            "m_Path": "<Keyboard>/rightArrow",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "NavigationMovement",
+            "m_Flags": 4,
+            "m_Groups": "",
+            "m_Id": "08f64736-f9a0-4f8b-8238-f4d4744928bb",
+            "m_Interactions": "",
+            "m_Name": "WASDControl",
+            "m_Path": "2DVector",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "NavigationMovement",
+            "m_Flags": 8,
+            "m_Groups": "",
+            "m_Id": "2cd8ee37-37cb-4f5b-8f0e-122a15604102",
+            "m_Interactions": "",
+            "m_Name": "up",
+            "m_Path": "<Keyboard>/w",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "NavigationMovement",
+            "m_Flags": 8,
+            "m_Groups": "",
+            "m_Id": "4fee54e3-9a60-45fc-b666-00e711be4e39",
+            "m_Interactions": "",
+            "m_Name": "down",
+            "m_Path": "<Keyboard>/s",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "NavigationMovement",
+            "m_Flags": 8,
+            "m_Groups": "",
+            "m_Id": "5d1d8f83-cdd1-4f3c-8782-50b4620348ef",
+            "m_Interactions": "",
+            "m_Name": "left",
+            "m_Path": "<Keyboard>/a",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "NavigationMovement",
+            "m_Flags": 8,
+            "m_Groups": "",
+            "m_Id": "b80354c2-3c0d-4dab-9fde-e9079e64ad6d",
+            "m_Interactions": "",
+            "m_Name": "right",
+            "m_Path": "<Keyboard>/d",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "SelectElement_1",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "b9fa689e-92ef-4b0d-867e-4db33aa90a10",
+            "m_Interactions": "",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/1",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "SelectElement_2",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "187b4d9f-e87a-4aa8-b5da-f61121934152",
+            "m_Interactions": "",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/2",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "SelectElement_3",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "967cc2e9-32b1-4c99-877c-714bc7e63919",
+            "m_Interactions": "",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/3",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "SelectElement_4",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "b587c1d9-bacf-47a9-b7bd-20c3c776623b",
+            "m_Interactions": "",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/4",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "SelectElement_5",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "6f45990f-3f37-4e75-b98d-5e35daad8a5f",
+            "m_Interactions": "",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/5",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "SelectMini_1",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "6f5cb7b5-ffdc-4881-8c8e-030223331c4a",
+            "m_Interactions": "Press,Press(behavior=1)",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/1",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "SelectMini_2",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "bea47b56-091d-4324-9495-d21f378e0681",
+            "m_Interactions": "Press,Press(behavior=1)",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/2",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "SelectMini_3",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "9362670a-4358-4e80-9f18-ccc769cf5dc4",
+            "m_Interactions": "Press,Press(behavior=1)",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/3",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "SelectMini_4",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "8c5b6859-ba80-424a-aaa2-d02321cfb76b",
+            "m_Interactions": "Press,Press(behavior=1)",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/4",
+            "m_Processors": ""
+          },
+          {
+            "m_Action": "TapToSkip",
+            "m_Flags": 0,
+            "m_Groups": "",
+            "m_Id": "0a4bbcb3-4f7c-4e3b-8d71-25ac52db6150",
+            "m_Interactions": "",
+            "m_Name": "",
+            "m_Path": "<Keyboard>/anyKey",
+            "m_Processors": ""
+          }
+        ],
+        "m_Id": "eb7638a8-5f03-4c94-bd76-98f5f2d86335",
+        "m_Name": "GlobalMap"
+      }
+    ],
+    "m_ControlSchemes": [],
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_IsProjectWide": 0,
+    "m_Name": "GryphonInputActions",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -6728147195383298198
+    }
+  }
+}

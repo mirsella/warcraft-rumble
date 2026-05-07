@@ -1,0 +1,36 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_keyToTrackProgress": "7ad1d63941b4c41a3956e2651faebf6b",
+  "m_abortOnGameEnd": true,
+  "m_gameEndSaveBehaviour": "MarkCompleteOnlyOnVictory",
+  "m_subExperiences": [
+    {
+      "m_subExperienceReference": "d138ac29f2d2a4cf7bbaecc09b54cd7e"
+    },
+    {
+      "m_subExperienceReference": "9d929a1ff77834c8b877dfb04a63ff5b"
+    },
+    {
+      "m_subExperienceReference": "ebce0dee7361444399d1676faf5af91f"
+    },
+    {
+      "m_subExperienceReference": "5f1d745d828fe4c0d923224a9e4296fe"
+    },
+    {
+      "m_subExperienceReference": "cde93e4e0b7fa492491a9982218b6e7a"
+    },
+    {
+      "m_subExperienceReference": "71340043306b94ca7a461b160def6c34"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "b5a9cf198150b4fbda345aa068fdeda5"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "GameplayStarted"
+  },
+  "guid": "2ed0adf555d3a4654b0a1c13195971db",
+  "name": "MotherFang_Melee_SimGuidedExperienceSequence"
+}

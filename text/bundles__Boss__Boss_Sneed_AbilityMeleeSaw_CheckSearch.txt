@@ -1,0 +1,20 @@
+{
+  "$type": "Gryphon.Data.CheckSearch, Assembly-CSharp",
+  "m_locationSearch": "Caster",
+  "m_rings": [
+    {
+      "m_arc": "120",
+      "m_checks": [
+        "4b5d8b01916b2424991cf2ee549a2604"
+      ],
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "5",
+      "m_relativeRadius": "4.5",
+      "m_teamAlignment": "Enemy"
+    }
+  ],
+  "m_value": 1,
+  "m_compare": "GreaterThanOrEqualTo",
+  "guid": "4f5143d64d2e03a4bac301ce72d95a13",
+  "name": "Boss_Sneed_AbilityMeleeSaw_CheckSearch"
+}

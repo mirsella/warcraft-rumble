@@ -1,0 +1,57 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-9",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.6",
+      "m_operations": [
+        "ef8ceeadb989e174b8ae1993b60c2841"
+      ],
+      "m_animParamName": "FireSplash"
+    },
+    {
+      "m_operationSeconds": "0.2",
+      "m_operations": [
+        "ef8ceeadb989e174b8ae1993b60c2841"
+      ],
+      "m_animParamName": "FireSplash"
+    },
+    {
+      "m_operationSeconds": "0.2",
+      "m_operations": [
+        "ef8ceeadb989e174b8ae1993b60c2841"
+      ],
+      "m_animParamName": "FireSplash"
+    },
+    {
+      "m_operationSeconds": "0.2",
+      "m_operations": [
+        "ef8ceeadb989e174b8ae1993b60c2841"
+      ],
+      "m_animParamName": "FireSplash"
+    },
+    {
+      "m_operationSeconds": "0.2",
+      "m_operations": [
+        "ef8ceeadb989e174b8ae1993b60c2841"
+      ],
+      "m_animParamName": "FireSplash"
+    }
+  ],
+  "m_arc": "60",
+  "m_checks": [
+    "73ed22f0abfe917428ee62bbc54f3cdf"
+  ],
+  "m_periodSeconds": "1.9",
+  "m_totalAbilityTime": "2.4",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "4",
+  "m_animParamName": "AbilityFireSplash",
+  "guid": "0dbb23e34a420ed4d911610cd4514637",
+  "name": "Drake_AbilityFireSplash_AspectAbility"
+}

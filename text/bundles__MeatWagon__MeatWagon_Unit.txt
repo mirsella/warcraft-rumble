@@ -1,0 +1,66 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "05c9ae8e22bbc3845a8d21bcc3eff0f8",
+    "c89af251e2c779b4a8af27062c54540f",
+    "20789b31756503349b75707ea83fb6e2",
+    "b5de1e07cef89a74f8ce8e9ab16c1ba9",
+    "26ac27e567d32ea4a8d220fded0eb6ba",
+    "7c426dce45a332a44a19065345335699",
+    "76cd5e1e0c82a994dbb2884bfbd07752",
+    "d44dd1bc63c9dcf4f92fc0affa46fdd5",
+    "f3d0a6f4759c91749a20d3ddb32c7aa1",
+    "739ac125108394741955aad55e74295f"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "0, 3.5, 1",
+      "m_rotation": "0, 0.087158, 0, -0.996094"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "93efeac2b260fa34ea303c3bfe92c89e",
+    "014a565f004dfc1499a97ba1f7b01787",
+    "f7629aa3566e2c4418e071c2101ef98d",
+    "992d03852b69cd045b6bd444af2aeb66",
+    "133a614b16a7a294ca2e700ecafd6a59",
+    "f27e5731624f58f47bed46fe91585f93"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "5ae8d12f424f5744d8343a69c16939b6"
+      ]
+    },
+    {
+      "m_talent": "ee3c9ef661ff5d44f84fab7902354215",
+      "m_aspects": [
+        "85b18e3de2852004ebe78dd7ea826725",
+        "8fef7ada705b431429b8bd30b3d5f836"
+      ]
+    },
+    {
+      "m_talent": "d1d4a698eb1bef54ca683c1293adec8d",
+      "m_aspects": [
+        "8d91ac8b5da803a45a17c612fbb234b4"
+      ]
+    },
+    {
+      "m_talent": "ac435ba6cb1ea034abac9cebea94c419",
+      "m_aspects": [
+        "5ae8d12f424f5744d8343a69c16939b6",
+        "4cbcc56d7c6f1f84eb7d4886a56828aa"
+      ]
+    }
+  ],
+  "guid": "9757ad0b39ffe4f489a9b7b4940cdc24",
+  "name": "MeatWagon_Unit"
+}

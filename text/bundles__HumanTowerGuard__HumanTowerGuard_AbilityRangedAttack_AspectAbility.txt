@@ -1,0 +1,33 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "12",
+  "m_minimumAcquireHeight": "-12",
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9.5",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.317",
+      "m_operations": [
+        "3d3f3421cda7b4d658324201d95cf393"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_attachmentPoints": [
+    "Ref_Weapon"
+  ],
+  "m_checks": [
+    "a218f94bbf7cd5c4ab44866a6af3e492"
+  ],
+  "m_periodSeconds": "1.3",
+  "m_totalAbilityTime": "1.3",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_lineOfSightRayHeight": "0.5",
+  "m_range": "9.5",
+  "m_turret": "bdfa95a7c2eb8d845aeb8f72c087f244",
+  "m_animParamName": "AbilityGuard",
+  "guid": "4e6b6102e88154a0d98b9f08a0fd6b40",
+  "name": "HumanTowerGuard_AbilityRangedAttack_AspectAbility"
+}

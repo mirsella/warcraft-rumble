@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.59",
+      "m_operations": [
+        "5d4da0eb5a8f1b94d9ae1058b66f5d3d"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.6",
+  "m_totalAbilityTime": "1.6",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_animParamName": "AbilityMeleeAttack",
+  "m_favorNewAbilities": true,
+  "m_priority": 1,
+  "guid": "4bc3ee8a697262142a06be690604543b",
+  "name": "MaievLeader_AbilityMeleeAttack_AspectAbility"
+}

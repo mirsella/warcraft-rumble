@@ -1,0 +1,939 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringContainer, Assembly-CSharp",
+  "Data": [
+    {
+      "Value": "종료",
+      "Id": "00ba0f1a5c0346babd90857462f11a8c"
+    },
+    {
+      "Value": "던전 포기 실패",
+      "Id": "00fb0b4b1d9f4e4d97250c80353d04ee"
+    },
+    {
+      "Value": "전체 완료:",
+      "Id": "02adfe8b3a1344359c96d4bf67548275"
+    },
+    {
+      "Value": "십자가 (미표시)",
+      "Id": "02d419ff344f4b0691507a098a84cc6f"
+    },
+    {
+      "Value": "소생의 두루마리",
+      "Id": "0492c51d96e545079423beec9df725c3"
+    },
+    {
+      "Value": "대왕 곡괭이",
+      "Id": "05cd3c47703544ef9022d2bd432a2298"
+    },
+    {
+      "Value": "포기",
+      "Id": "097fb817df7441c082ee2b76256e2984"
+    },
+    {
+      "Value": "유물을 선택하세요!",
+      "Id": "09feda68d78241848e44441a9bffb83d"
+    },
+    {
+      "Value": "선택됨",
+      "Id": "0a3a682c6e564665ba6bb77787bb94fd"
+    },
+    {
+      "Value": "병력 업그레이드",
+      "Id": "0aa3b272ea00431bb194415b50d9f394"
+    },
+    {
+      "Value": "장착한 미니에 보너스 레벨을 부여합니다.",
+      "Id": "0b29becb9cdb47ad804659006ae385e3"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Leader\">지휘관을 배치하면 주위의 아군에게 공격을 한 번 막아주는 보호막을 부여합니다.",
+      "Id": "0c80e3747f5b47d5967142a83b059f94"
+    },
+    {
+      "Value": "아니오",
+      "Id": "0ccfc1d4891b47559a19392116f7e61e"
+    },
+    {
+      "Value": "가시 사슬",
+      "Id": "0ceeeda2db97422d8f129a4107e7409c"
+    },
+    {
+      "Value": "이 지휘관은 이미 최대 던전 레벨에 도달했습니다.",
+      "Id": "0da8f65cfcb34de1aaad48962df3ce63"
+    },
+    {
+      "Value": "지휘관 장착 실패",
+      "Id": "0de1bf7cb7f24f009421789b01f908ab"
+    },
+    {
+      "Value": "취소",
+      "Id": "0e565851a8fe4e28aeb8db039786a75d"
+    },
+    {
+      "Value": "아크 에너지",
+      "Id": "0ec7f8ad90164b078154083650638a7e"
+    },
+    {
+      "Value": "낡은 고서",
+      "Id": "11786385f20c498a87aade4fd2b74814"
+    },
+    {
+      "Value": "바꿀 칸을 선택하세요!<br>시작 병력 업그레이드는 바꿀 수 없습니다.",
+      "Id": "1248fe37b56941b588c6400ffd19ed50"
+    },
+    {
+      "Value": "부활의 두루마리를 사용하시겠습니까?",
+      "Id": "127c9d6db92249eb857f136b6add2061"
+    },
+    {
+      "Value": "포기",
+      "Id": "145484185ee048dea7ac0ead8a06ec7f"
+    },
+    {
+      "Value": "<sprite name=\"Ankh\">",
+      "Id": "14e617fbe6e744b2b2dd4e48b026851e"
+    },
+    {
+      "Value": "병력 보드 오류",
+      "Id": "16c28aa1504a48448fcd81134602af8e"
+    },
+    {
+      "Value": "병력 편집",
+      "Id": "173f74bb0d7543848cd59339e5627b9a"
+    },
+    {
+      "Value": "+{0}",
+      "Id": "17658da4b597458ab7169f9d8ca93372"
+    },
+    {
+      "Value": "지휘관을 장착하는 도중 문제가 발생했습니다.",
+      "Id": "17c7999710f74ccf835cba93ee08a3dc"
+    },
+    {
+      "Value": "+{0}",
+      "Id": "17dc8bf0e7bd44d38f47b4eca4438ba7"
+    },
+    {
+      "Value": "신성한 양피지",
+      "Id": "1a1e886d44d4420f8d7d60d45ed0e0ca"
+    },
+    {
+      "Value": "보물을 터치하세요!",
+      "Id": "1a223ce29cb242e09d93e1b2983d3235"
+    },
+    {
+      "Value": "십자가",
+      "Id": "1ae369a38d294509ac376f589bd46883"
+    },
+    {
+      "Value": "병력 업그레이드",
+      "Id": "1af555599e70451694fb535cbe970789"
+    },
+    {
+      "Value": "없음",
+      "Id": "1bba1328e68646ad8abe3444e0b00633"
+    },
+    {
+      "Value": "미구현",
+      "Id": "1c9c868fef6b46448b4961a2f1e6d9af"
+    },
+    {
+      "Value": "완료!",
+      "Id": "1d227c4d12b54ff081d19abd741b70de"
+    },
+    {
+      "Value": "실패한 던전을 계속 진행하는 데 사용됩니다.",
+      "Id": "1db562b80730453f8e88ac0c1a027916"
+    },
+    {
+      "Value": "던전 진행 실패",
+      "Id": "1e76553b76f841a99d88563c404f3eea"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Leader\">지휘관을 내면 새끼거미가 둘 소환됩니다.",
+      "Id": "2065464e56924900adc95a7952176c2e"
+    },
+    {
+      "Value": "우두머리당:",
+      "Id": "2181d68febc444c28a492b73cbedd0a0"
+    },
+    {
+      "Value": "콩알탄 상자",
+      "Id": "253c530d50544be4b7863c191cd2ca81"
+    },
+    {
+      "Value": "업그레이드",
+      "Id": "257253ea9962422880f7532f9de004fc"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Leader\">지휘관을 내면 새끼용이 둘 소환됩니다.",
+      "Id": "266b6808b4d7498fa6be14bc9fce01fd"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Leader\">지휘관이 5초마다 10%의 생명력을 <sprite=\"Iconography_traits\" name=\"HealAlly\">회복합니다.",
+      "Id": "270d18bcfba745e88e8e304263dd92e3"
+    },
+    {
+      "Value": "불의 심장",
+      "Id": "294290dac8654695916d04dafe4ccd9f"
+    },
+    {
+      "Value": "우두머리당:",
+      "Id": "2971df4b7ad24671977669e14326ec67"
+    },
+    {
+      "Value": "던전 종료 실패",
+      "Id": "2a225a51eca54c0bb3ab5bc1c8b2fcd0"
+    },
+    {
+      "Value": "업그레이드 확인",
+      "Id": "2a31d00a3827438c913bc3c0d8fe65a3"
+    },
+    {
+      "Value": "{0} <sprite=20>",
+      "Id": "2b1dbf46079442b5b798e276794f2bdd"
+    },
+    {
+      "Value": "주간 계열 로테이션",
+      "Id": "2bb8bd36dfca4bef804c54dda1d31d16"
+    },
+    {
+      "Value": "미니의 업그레이드에 사용됩니다.",
+      "Id": "2cf524803675433b8718f4274be38681"
+    },
+    {
+      "Value": "신비한 수정",
+      "Id": "2d4ae708320d44d0b4cba5f1b7d9c896"
+    },
+    {
+      "Value": "던전 정복 완료!",
+      "Id": "2e04c5e361964534b60a52d3cc629119"
+    },
+    {
+      "Value": "코볼트가 곡괭이질 한 번으로 광맥을 완전히 <sprite=\"Iconography_traits\" name=\"Miner\">채광합니다.",
+      "Id": "2e87b825de334ed89d86d726db156dc6"
+    },
+    {
+      "Value": "던전 시작 실패",
+      "Id": "35c165a9718a49988e59a946733af057"
+    },
+    {
+      "Value": "시전하는 <sprite=\"Iconography_traits\" name=\"Spell\">주문의 <sprite=\"Iconography_modes\" name=\"Ding\">레벨이 3 증가합니다.",
+      "Id": "3617776453034b0580aca6503f839993"
+    },
+    {
+      "Value": "병력 레벨: {0}",
+      "Id": "36e49befb9fd427483502f501ddc38d9"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Leader\">지휘관을 배치한 후 다음 <sprite=\"Iconography_traits\" name=\"Blackrock\">검은바위 미니의 <sprite=\"Iconography\" name=\"Gold\">비용이 1 감소합니다. (단, 1보다 낮아지진 않습니다.)",
+      "Id": "3857dd9132f54d8594e56c6e66cbb432"
+    },
+    {
+      "Value": "스칼로맨스",
+      "Id": "3a15e1a40c9c48858112ba113d1d92e8"
+    },
+    {
+      "Value": "병력 속성 칸 하나를 업그레이드합니다.",
+      "Id": "3b9c7a5f31b2494a8598effdc787a0ec"
+    },
+    {
+      "Value": "놈리건",
+      "Id": "3c4020e83dd945c1b10ebda098f43116"
+    },
+    {
+      "Value": "완료",
+      "Id": "3cfc8b88b7be448799ad6de68b075d3c"
+    },
+    {
+      "Value": "병력 보드를 업데이트하는 도중 문제가 발생했습니다.",
+      "Id": "3d150e07b21940c08bed7eaebcdce2e0"
+    },
+    {
+      "Value": "신록의 지령",
+      "Id": "3e12dce9edb340f4b236538ea4fbed44"
+    },
+    {
+      "Value": "뼈 호루라기",
+      "Id": "3e500988f7904aa08e55c61ab5fba55a"
+    },
+    {
+      "Value": "보상 획득!",
+      "Id": "3ebaf190a20b48daadd5cc64335518ea"
+    },
+    {
+      "Value": "단단한 사슬",
+      "Id": "3f0c4b981a1644d3abc544efc6edaf43"
+    },
+    {
+      "Value": "업그레이드 완료!",
+      "Id": "3f1b49e568bc4c81a863c9a1200eb551"
+    },
+    {
+      "Value": "전체 완료:",
+      "Id": "40fac9333cfd40ec92e325a26ff88dcf"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Leader\">지휘관을 배치한 후 다음 <sprite=\"Iconography_traits\" name=\"Horde\">호드 미니의 <sprite=\"Iconography\" name=\"Gold\">비용이 1 감소합니다. (단, 1보다 낮아지진 않습니다.)",
+      "Id": "4142cd62b2914b31bca995a3d4b9217e"
+    },
+    {
+      "Value": "던전 시작!",
+      "Id": "42da8fbc02c347b8b5126aaaefe73cce"
+    },
+    {
+      "Value": "{0} <sprite name=\"Ankh\">",
+      "Id": "43ea919b1e824fc7a46091e71a6eeaaa"
+    },
+    {
+      "Value": "전체 완료:",
+      "Id": "4423a2b8ff8b482fb5c08240572e7e50"
+    },
+    {
+      "Value": "던전 레벨 변경되지 않음",
+      "Id": "44408d976f4e45da88ae4edb383ec909"
+    },
+    {
+      "Value": "다시 시도!",
+      "Id": "4594a55e787b46ea90055cbb70f697ce"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Leader\">지휘관을 배치한 후 다음 <sprite=\"Iconography_traits\" name=\"Cenarion\">세나리온 미니의 <sprite=\"Iconography\" name=\"Gold\">비용이 1 감소합니다. (단, 1보다 낮아지진 않습니다.)",
+      "Id": "465438a3d6204a13bdb170f4c6f17f70"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Unbound\">자유 미니를 배치하면 주위 적에게 피해를 줍니다.",
+      "Id": "4a82cf1f08374bcd9c47c04e42ec7541"
+    },
+    {
+      "Value": "업그레이드 변경",
+      "Id": "4af70606a74d4c2fb6b0231927cd895d"
+    },
+    {
+      "Value": "{0} 레벨",
+      "Id": "4c7b8df7d32f44eb90b76906f7cf189b"
+    },
+    {
+      "Value": "새로운 던전 레벨:<b> {0} <color=#61BB46>+{1}</color></b>",
+      "Id": "4cea2a9fba5049c295b9a61e582258e7"
+    },
+    {
+      "Value": "+{0}",
+      "Id": "4ef5d19114bc45df9d896af00794089a"
+    },
+    {
+      "Value": "두꺼운 방어구 강화도구",
+      "Id": "5093356e8f71447b9e868b0912fc9897"
+    },
+    {
+      "Value": "황천의 덮개",
+      "Id": "51ee5d92d6e7475e8ec39409c6922e4c"
+    },
+    {
+      "Value": "공수 독소",
+      "Id": "51fd95ce72524582a86449b83c9abfd5"
+    },
+    {
+      "Value": "놈리건",
+      "Id": "527a81bb41d04d14a85a7beab375f3d3"
+    },
+    {
+      "Value": "끊임없는 지령",
+      "Id": "53dabe7b0d104e9ba3568794e4d1784f"
+    },
+    {
+      "Value": "십자가를 사용해 이 전투에 도전하거나 던전으로 돌아갈 수 있습니다.",
+      "Id": "54e631d016954829984a955ee61030f5"
+    },
+    {
+      "Value": "반사의 사슬",
+      "Id": "560d5bf650014814a6c9cf9d12ddbdaa"
+    },
+    {
+      "Value": "바람의 근원",
+      "Id": "5615185cc704415d91bbdb5e8500ef97"
+    },
+    {
+      "Value": "편집",
+      "Id": "56b7c0afe0c64a439599d92b24956777"
+    },
+    {
+      "Value": "죽을 때, 미니가 불의 심장을 남깁니다. 불의 심장에 처음으로 닿은 아군은 다음 공격의 피해가 2배 증가합니다.",
+      "Id": "5bf75454940149c788a5e505cabe5940"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Beast\">야수 미니가 근처에 있는 <sprite=\"Iconography_traits\" name=\"Beast\">야수 미니 하나당 5%의 추가 <sprite=\"Iconography_traits\" name=\"Movement\">이동 속도를 얻습니다. 최대 50%까지 증가합니다.",
+      "Id": "5ce86dab49344272a5a36dd6eba05c9b"
+    },
+    {
+      "Value": "병력 업그레이드",
+      "Id": "5f770402b898408dafce6ecf881310e6"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Leader\">지휘관을 배치한 후 다음 <sprite=\"Iconography_traits\" name=\"Beast\">야수 미니의 <sprite=\"Iconography\" name=\"Gold\">비용이 1 감소합니다. (단, 1보다 낮아지진 않습니다.)",
+      "Id": "60d83c8066164ff88a01113cd4e82127"
+    },
+    {
+      "Value": "낡은 고서",
+      "Id": "60f2202f418f46d0899ad350a6687491"
+    },
+    {
+      "Value": "던전 임무를 시작하는 도중 문제가 발생했습니다.",
+      "Id": "61555c2f25f44235b337edd27c9bebef"
+    },
+    {
+      "Value": "정말 진행하시겠습니까?",
+      "Id": "627d5fc9f7aa495ebc19dadc02011684"
+    },
+    {
+      "Value": "일일 보급 십자가 {0}개",
+      "Id": "63115d6b31da476bae56517fdd74c3b6"
+    },
+    {
+      "Value": "콩알탄 상자",
+      "Id": "64633e7da05c451a8998ecb4131b8796"
+    },
+    {
+      "Value": "일치하는 미니 없음!",
+      "Id": "64dcee087dbc426db13e84fce6df0b2c"
+    },
+    {
+      "Value": "검은심연 나락",
+      "Id": "6680834dcf2e457d8e54c6f135af7104"
+    },
+    {
+      "Value": "섬광탄",
+      "Id": "677adacdf8ef4652859da0f029fe6433"
+    },
+    {
+      "Value": "용맹 점수 업그레이드",
+      "Id": "68c6b702b0d745abb182f94b9f547644"
+    },
+    {
+      "Value": "이번 도전에서 패배한 후 병력을 재집결시키는 데 사용됩니다.",
+      "Id": "69b2e28d0d0a4eb39a54d67e33db5abb"
+    },
+    {
+      "Value": "던전 닫힘",
+      "Id": "69cae393a05f478b9fe5fa4c7a408ea0"
+    },
+    {
+      "Value": "{0}<sprite name=\"Valor\">",
+      "Id": "6be3a1c8e9814376b5fb75a7870759f7"
+    },
+    {
+      "Value": "병력 업그레이드",
+      "Id": "6c40dcd0fe93410ca43b918ddf6c4aa5"
+    },
+    {
+      "Value": "우두머리당:",
+      "Id": "6d1fb73e401b42c58e49372c5ddea54d"
+    },
+    {
+      "Value": "다시 시도!",
+      "Id": "6da07258dd894583ac38713f2ca53331"
+    },
+    {
+      "Value": "내 코볼트가 <sprite=\"Iconography_traits\" name=\"Stealth\">은신 상태가 됩니다.",
+      "Id": "6fc0bcd60ff6451582d7f85f3a24893f"
+    },
+    {
+      "Value": "내 <sprite=\"Iconography_traits\" name=\"Ranged\">원거리 미니가 <sprite=\"Iconography_traits\" name=\"Poisons\">독성 속성을 얻습니다.",
+      "Id": "7105cabfb1634968aff047f69ef05552"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Horde\">호드 미니가 근처에 있는 <sprite=\"Iconography_traits\" name=\"Horde\">호드 미니 하나당 5%의 추가 피해를 줍니다. 최대 50%까지 증가합니다.",
+      "Id": "7173f2b780524ec4bbef476dd8ed2afd"
+    },
+    {
+      "Value": "곧 공개됩니다!",
+      "Id": "72a2e25b762b4ac6ad825ca927eb86af"
+    },
+    {
+      "Value": "{0} 레벨",
+      "Id": "72f6b6b0b0d94c4981bb1074a85c1a7d"
+    },
+    {
+      "Value": "방사능 오염된 토륨 도금",
+      "Id": "73ff34478b9646bda8d5113bc89bc3d5"
+    },
+    {
+      "Value": "부활의 두루마리를 사용하시겠습니까?",
+      "Id": "7636861eb09749eca0ad21bb64d90a2b"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Leader\">지휘관을 배치한 후 다음 <sprite=\"Iconography_traits\" name=\"Alliance\">얼라이언스 미니의 <sprite=\"Iconography\" name=\"Gold\">비용이 1 감소합니다. (단, 1보다 낮아지진 않습니다.)",
+      "Id": "76cb356ed4764123a2c57f377989c5b5"
+    },
+    {
+      "Value": "도둑의 호루라기",
+      "Id": "7913065fec24406bb8fe4f3dd74855b1"
+    },
+    {
+      "Value": "선택됨",
+      "Id": "79305957e25a47dd9d80137cdb72ba57"
+    },
+    {
+      "Value": "던전 레벨: {0}",
+      "Id": "7a089e4a8aca4db49ce6842b9503694b"
+    },
+    {
+      "Value": "입장하려면 병력 지휘관이 필요합니다.",
+      "Id": "7bcd709830bb4f11837099e4d27ef507"
+    },
+    {
+      "Value": "+{0}",
+      "Id": "7c753c16013640f4b6d7ce00816e327b"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Unbound\">자유 미니를 배치하면 주위 적을 1초 동안 <sprite=\"Iconography_traits\" name=\"Stun\">기절시킵니다.",
+      "Id": "7c847defd22a4af9b4984882eaeb8b22"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Armored\">중장갑 미니가 받는 물리 피해가 추가로 25% 감소합니다.",
+      "Id": "7dee3267e99046c2ad804d5f2fff2b79"
+    },
+    {
+      "Value": "{0} 레벨",
+      "Id": "7f0520c464f648059c571f60566fc0c8"
+    },
+    {
+      "Value": "새끼용 호루라기",
+      "Id": "80c41e34940d41808859ee1234249b88"
+    },
+    {
+      "Value": "죽을 때 내 미니가 꽃을 남겨, 처음으로 닿은 아군을 <sprite=\"Iconography_traits\" name=\"HealAlly\">치유합니다.",
+      "Id": "80ddd37e71774607abea40b92984a2a4"
+    },
+    {
+      "Value": "병력 업그레이드 가능!",
+      "Id": "835b29486a8140819738e2bfcc5ce8ec"
+    },
+    {
+      "Value": "업그레이드 완료!",
+      "Id": "8666aaeaf3844d36b4c038087f8622dc"
+    },
+    {
+      "Value": "던전 보상 획득 실패",
+      "Id": "8bafdb55b1554625bc6c7f4779520b10"
+    },
+    {
+      "Value": "현재 진행 상황을 포기하고 던전을 종료합니다.",
+      "Id": "8be2e6e1bbb449f18d4f8a4e947f6794"
+    },
+    {
+      "Value": "+{0}",
+      "Id": "8c9b1895d9304650b0a50683f33df27d"
+    },
+    {
+      "Value": "패배!",
+      "Id": "8ca43ae57677476981e9c889d2baab0f"
+    },
+    {
+      "Value": "선택됨",
+      "Id": "8d2020f08a8e46c0a1886ca43985e992"
+    },
+    {
+      "Value": "전체 완료:",
+      "Id": "8deaed2864ef40dda68e67cf36b240bc"
+    },
+    {
+      "Value": "{0} 주간",
+      "Id": "903e8bb4d2ab4b6e9a595d999198b390"
+    },
+    {
+      "Value": "알겠습니다!",
+      "Id": "909ba8be89f6429aa0be23aae628a155"
+    },
+    {
+      "Value": "죽음의 폐광",
+      "Id": "9293ae32f4674490b4c5f11ef81d3685"
+    },
+    {
+      "Value": "낡은 고서",
+      "Id": "932e281ca6d348a193fda74e47027d7a"
+    },
+    {
+      "Value": "던전을 시작하는 도중 문제가 발생했습니다.",
+      "Id": "93d8f72a3e844004a5a839a17c82f24f"
+    },
+    {
+      "Value": "우두머리당:",
+      "Id": "9565a81322dd4096b7bd8c330de762bf"
+    },
+    {
+      "Value": "이 지휘관은 이미 최대 병력 업그레이드 레벨에 도달했습니다.",
+      "Id": "96166b83ecef408fae3e4f13cfdda77f"
+    },
+    {
+      "Value": "던전 닫힘",
+      "Id": "968f28b8e421417fafbe6775eb7fe17d"
+    },
+    {
+      "Value": "내 <sprite=\"Iconography_traits\" name=\"Flying\">비행 미니가 <sprite=\"Iconography_traits\" name=\"Poisons\">독성 속성을 얻습니다.",
+      "Id": "97b0ab39752d40b4ae2ea6c00dd7cf14"
+    },
+    {
+      "Value": "황금 풍선",
+      "Id": "9833a550a2b44da2a2305a502365a250"
+    },
+    {
+      "Value": "낡은 고서",
+      "Id": "983c6b0ab29548a9a486fec9ab105f02"
+    },
+    {
+      "Value": "민병대 소환장",
+      "Id": "9c790f6b2f564864a1b31c4212c4fdc8"
+    },
+    {
+      "Value": "던전 정복 완료!",
+      "Id": "9d576850f29c4578b513f497ca8475c3"
+    },
+    {
+      "Value": "업그레이드를 선택하세요! ({0}/{1})",
+      "Id": "9d8c07556c7f4596ba7deeb94e45009b"
+    },
+    {
+      "Value": "그을린 지령",
+      "Id": "9e8d3a8c933c46ff8212729d9e29bd8a"
+    },
+    {
+      "Value": "내 코볼트가 <sprite=\"Iconography_traits\" name=\"Flying\">비행 속성을 얻습니다.",
+      "Id": "a286874e027f428894c37958c83a8357"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Leader\">지휘관을 배치한 후 다음 <sprite=\"Iconography_traits\" name=\"Scourge\">언데드 미니의 <sprite=\"Iconography\" name=\"Gold\">비용이 1 감소합니다. (단, 1보다 낮아지진 않습니다.)",
+      "Id": "a33f19b38c23472dbd3face83813a1f6"
+    },
+    {
+      "Value": "반투명 양초",
+      "Id": "a353c838b69e49879c4254dbd59ba7fe"
+    },
+    {
+      "Value": "용맹 점수 업그레이드",
+      "Id": "a458d639e49f4f88a87f27c591cc1b7d"
+    },
+    {
+      "Value": "고귀한 지령",
+      "Id": "a5d764f71a3240d4afdebb14778adc8e"
+    },
+    {
+      "Value": "던전 레벨 변경되지 않음",
+      "Id": "a616fc8c92534b48bc7870c85107069f"
+    },
+    {
+      "Value": "던전 부활 도중 문제가 발생했습니다.",
+      "Id": "a65b1e7784bf45bf9aac355690a48f2e"
+    },
+    {
+      "Value": "+{0} <sprite name=\"Ankh\">",
+      "Id": "a6998c2786104492947db525862c7ddd"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Squad\">분대가 다른 무작위 <sprite=\"Iconography_traits\" name=\"Squad\">분대의 미니 하나를 추가로 소환합니다.",
+      "Id": "a98f1a78ffdb41ebba7ae3d597145ec7"
+    },
+    {
+      "Value": "던전 부활 실패",
+      "Id": "a9f2a92c0a2a4700be0c54567ccd2c25"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Blackrock\">검은바위 미니가 근처에 있는 다른 <sprite=\"Iconography_traits\" name=\"Blackrock\">검은바위 미니 하나당 5%의 추가 <sprite=\"Iconography_traits\" name=\"HitPoints\">생명력을 얻습니다. 최대 50%까지 증가합니다.",
+      "Id": "ac1019c166ca4a2083d720eb594b90e0"
+    },
+    {
+      "Value": "미구현",
+      "Id": "aca948b3e3114839b77c158013fd54ad"
+    },
+    {
+      "Value": "근처에 있는 다른 <sprite=\"Iconography_traits\" name=\"Cenarion\">세나리온 미니 하나당 <sprite=\"Iconography_traits\" name=\"Cenarion\">세나리온 미니가 받는 <sprite=\"Iconography_traits\" name=\"Healer\">치유 효과가 5% 증가합니다. 최대 50%까지 증가합니다.",
+      "Id": "ad1b0e5e0058476490a8b0654e645642"
+    },
+    {
+      "Value": "{0} 레벨",
+      "Id": "ad9c954af62745d0b8742ff9b46e6f8f"
+    },
+    {
+      "Value": "내 <sprite=\"Iconography_traits\" name=\"Armored\">중장갑 미니가 주위의 적을 주기적으로 <sprite=\"Iconography_traits\" name=\"Poisons\">중독시킵니다.",
+      "Id": "b179ad31d23e43c584768592e64fd720"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Tank\">방어 담당이 도발 능력을 얻습니다.",
+      "Id": "b4963b188abf496d8a7441a482e63f08"
+    },
+    {
+      "Value": "지휘관 장착 실패",
+      "Id": "b4ad69adef5b4fc19b931681214917ec"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Alliance\">얼라이언스 미니가 근처에 있는 <sprite=\"Iconography_traits\" name=\"Alliance\">얼라이언스 미니 수에 따라 받은 피해를 되돌려 줍니다.",
+      "Id": "b50ada049b61486eb7c4d276d839bc6b"
+    },
+    {
+      "Value": "없음",
+      "Id": "b804b63ed9e048ac9789e4d5547b51f5"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Leader\">지휘관을 내면 데피아즈단 좀도둑이 둘 소환됩니다.",
+      "Id": "b861dcb3df8b426aa0ec45542914f2be"
+    },
+    {
+      "Value": "일치하는 {0} 지휘관이 있어야 이 던전에 입장할 수 있습니다. ",
+      "Id": "b8c67bf57f45487788e8f20033d350d2"
+    },
+    {
+      "Value": "{0} 레벨",
+      "Id": "b906937851fb468a830b8794a7e04cfe"
+    },
+    {
+      "Value": "원시의 지령",
+      "Id": "b9e242b4b911477b87177e245950f1ba"
+    },
+    {
+      "Value": "이전 던전 도전이 기기 문제로 중단되었으며 받아갈 보상이 남아 있습니다!",
+      "Id": "ba62380ffd254b23aa88fdb6dd4ba8a0"
+    },
+    {
+      "Value": "병력 업그레이드",
+      "Id": "c105154dc8b144ae8ffe4894cd81534a"
+    },
+    {
+      "Value": "꽃사슬",
+      "Id": "c185d416222e42e3b76382bebf847ce6"
+    },
+    {
+      "Value": "지휘관을 장착하는 도중 문제가 발생했습니다.",
+      "Id": "c1fb4e9333b340f3bd9cfc61bb73f0c7"
+    },
+    {
+      "Value": "예",
+      "Id": "c2503fcaf56e4c928ce242aa9e42cc22"
+    },
+    {
+      "Value": "잠김",
+      "Id": "c39c7008602c46f9b242f7f5fc6a5df1"
+    },
+    {
+      "Value": "+1",
+      "Id": "c47abb2add3349b5beebcad942f5ae3d"
+    },
+    {
+      "Value": "선장의 투구",
+      "Id": "c7662511f38741dea002dbfd9e7e7bed"
+    },
+    {
+      "Value": "시전하는 주문의 레벨이 3 증가합니다.",
+      "Id": "c97a8ed0b7214e3e969ddbd22ad9bd78"
+    },
+    {
+      "Value": "시전하는 주문의 레벨이 3 증가합니다.",
+      "Id": "c9996545e5644bf39a36831dd3d122a9"
+    },
+    {
+      "Value": "거미 호루라기",
+      "Id": "c9d49186e1014ea6931dc6cf6d23d406"
+    },
+    {
+      "Value": "업그레이드 새로고침",
+      "Id": "cb02fb43c49747ce8facc28de9099c5e"
+    },
+    {
+      "Value": "도전이 기다립니다!",
+      "Id": "cc197282d9844b5b90f39a8c4e9c8d77"
+    },
+    {
+      "Value": "부활의 십자가",
+      "Id": "ce00569a74c849d68f47ee8707475f74"
+    },
+    {
+      "Value": "취소",
+      "Id": "d2097ff001cb40a796172a5ca7bbb8d2"
+    },
+    {
+      "Value": "독 묻은 창끝",
+      "Id": "d498e72fd9b14eb1a467d37b67321a3d"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Leader\">지휘관을 배치하면 주위의 아군에게 <sprite=\"Iconography_traits\" name=\"Bloodlust\">피의 욕망을 부여합니다.",
+      "Id": "d4f164e2082b46aea44f66c899f638b5"
+    },
+    {
+      "Value": "던전을 종료하는 도중 문제가 발생했습니다.",
+      "Id": "d684ee6b11bf48a98b3e76598ae5fb82"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Unbound\">자유 미니를 배치하면 해골 마법사가 소환됩니다.",
+      "Id": "d774882580714eca9d44a5890e40d25a"
+    },
+    {
+      "Value": "유령 사슬",
+      "Id": "d79645d6c641441d967e6f3fd94fe2f7"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Scourge\">언데드 미니가 근처에 있는 <sprite=\"Iconography_traits\" name=\"Scourge\">언데드 미니 하나당 5%의 <sprite=\"Iconography_traits\" name=\"AttackSec\">추가 공격 속도를 얻습니다. 최대 50%까지 증가합니다.",
+      "Id": "d7b84e2c37d34407b3de994a262a9725"
+    },
+    {
+      "Value": "이상한 가루",
+      "Id": "d80b453dcec342dd94062ee9bd8cd4b3"
+    },
+    {
+      "Value": "다시 시도!",
+      "Id": "d8177ea4984b42889d247e7b8b91b670"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Cycle\">순환 미니를 내면 다음으로 내는 미니의 <sprite=\"Iconography_modes\" name=\"Ding\">레벨이 1 증가합니다.",
+      "Id": "d8dfdd92517d4fd79e2a01b217bbf4cc"
+    },
+    {
+      "Value": "던전을 포기하는 도중 문제가 발생했습니다.",
+      "Id": "da524cea5cb24b33846f466f35e77b83"
+    },
+    {
+      "Value": "획득 완료!",
+      "Id": "dc82c18b15b44320b9edc53239df6b2a"
+    },
+    {
+      "Value": "자유 미니를 배치하면 주위 적에게 피해를 줍니다.",
+      "Id": "dd9a49c66d254125b4e556704eca0d17"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Leader\">지휘관을 내면 해골 마법사가 둘 소환됩니다.",
+      "Id": "dda6383201224cfc9cef0a5fe30df94d"
+    },
+    {
+      "Value": "패배!",
+      "Id": "ded08bbf479b41918f5daec245af2f2f"
+    },
+    {
+      "Value": "던전 닫힘",
+      "Id": "df77550e22c14eee8f6eb7a7e0d115a9"
+    },
+    {
+      "Value": "업그레이드를 선택하세요!",
+      "Id": "dfd00b268ff24abfb9992d212037c1da"
+    },
+    {
+      "Value": "{0}<sprite name=\"Skull\"> 필요",
+      "Id": "dff3d2ed275c45a6a4df456a79c7b854"
+    },
+    {
+      "Value": "전체 완료:",
+      "Id": "e0ea74a3ed50484999e48a5951a8a303"
+    },
+    {
+      "Value": "시작하려면 먼저 <style=\"koKR_Keyword\">유물</style>을 선택하세요.",
+      "Id": "e10d306c9cd444a7be056a9d5787a419"
+    },
+    {
+      "Value": "십자가 +{0} <sprite name=\"Ankh\">",
+      "Id": "e1442d092acb43e0bd237ac2f659a07d"
+    },
+    {
+      "Value": "혈투의 전장",
+      "Id": "e72c62c94c5f4e98a3dba7651995f527"
+    },
+    {
+      "Value": "내 미니가 배치될 때 적을 도발합니다.",
+      "Id": "e9407b2948e54c639a7b7b67f3a165d4"
+    },
+    {
+      "Value": "영혼 씨앗",
+      "Id": "eb44b7361eb04f48b0b39d68d997d5e6"
+    },
+    {
+      "Value": "이 지휘관은 이미 최대 병력 업그레이드 레벨과 던전 레벨에 도달했습니다.",
+      "Id": "eb5ba360d32e4eee802be2dd55bbc5b7"
+    },
+    {
+      "Value": "{0} 주간",
+      "Id": "ebb9676ee11d4204b6ba4892087c3155"
+    },
+    {
+      "Value": "포기",
+      "Id": "ec00f4a5dece41c48ae9bedcb950b52d"
+    },
+    {
+      "Value": "일치하는 {0} 지휘관이 없습니다. 난.장.판.에서 모집하세요!",
+      "Id": "ed3c891f3d054ca788f4183c198908f7"
+    },
+    {
+      "Value": "미니가 일치하는 속성 칸에 있으면<color=#A396F1> +1에서 +4의 보너스 레벨</color>을 얻습니다! <color=#D7B200>던전, 공성전, 공격대</color>를 완료해 더 많이 업그레이드하세요.",
+      "Id": "ef4b114830fe4009a7d5014142fb52e7"
+    },
+    {
+      "Value": "선택",
+      "Id": "f103bd730ca047a5908578cdc861ab18"
+    },
+    {
+      "Value": "콩알탄 상자",
+      "Id": "f18a3f11712941d5a18ab4276e6fa948"
+    },
+    {
+      "Value": "내 <sprite=\"Iconography_traits\" name=\"Elemental\">원소 미니가 근접 공격 범위 내의 공격자를 감전시켜 피해를 줍니다.",
+      "Id": "f2532e7ed2044112b0c3d8e7585f821a"
+    },
+    {
+      "Value": "+{0}",
+      "Id": "f413bb62e5cf4a3a990e926947b739b8"
+    },
+    {
+      "Value": "던전 보상을 획득하는 도중 문제가 발생했습니다.",
+      "Id": "f4d293056ae44ab292d369374d59712a"
+    },
+    {
+      "Value": "장착한 미니에 보너스 레벨을 부여합니다.",
+      "Id": "f4ef805ff2664d1a8edf97665120cebe"
+    },
+    {
+      "Value": "+1",
+      "Id": "f5ecf9a83c28405390c423eb27e56370"
+    },
+    {
+      "Value": "망가진 사슬",
+      "Id": "f72f08c22ddb4ce2b753d80733dc2f1a"
+    },
+    {
+      "Value": "던전 포기",
+      "Id": "f7509fb2ffac43678e66dadcf4fa427b"
+    },
+    {
+      "Value": "격려의 양피지",
+      "Id": "f781c2d5a1c9435c8fad0863848c5c4e"
+    },
+    {
+      "Value": "우두머리당:",
+      "Id": "f8129288847244f98c6a976549827e6e"
+    },
+    {
+      "Value": "{0}/{1} <sprite name=\"Ankh\">",
+      "Id": "f88e6409e4ed43a4af6601d058a28f05"
+    },
+    {
+      "Value": "제멋대로인 지령",
+      "Id": "f89606e1b7db46a8b39adbc3a4706d43"
+    },
+    {
+      "Value": "자유 미니를 배치하면 주위 적에게 피해를 줍니다.",
+      "Id": "f8b311fe918e48708d2e4e7afddd1be4"
+    },
+    {
+      "Value": "{0}<sprite name=\"ArcEnergy\">",
+      "Id": "f8d20122321a44298f7b881e5d890321"
+    },
+    {
+      "Value": "<sprite=\"Iconography_traits\" name=\"Elemental\">원소 미니가 2배의 피해를 주지만 <sprite=\"Iconography_traits\" name=\"Vulnerable\">취약 상태가 됩니다.",
+      "Id": "f9e24758d15c4d8384c425c3a9994c15"
+    },
+    {
+      "Value": "현상 수배 게시판",
+      "Id": "fc4f47e92f1749ad8e0cc433218f0ab8"
+    },
+    {
+      "Value": "{0} 레벨",
+      "Id": "fde6894cb63b4f5394bfa06080ae0955"
+    }
+  ],
+  "guid": "c8aed4c89ef24c42a4bf40969c05d4fd",
+  "name": "DungeonStrings_koKR"
+}

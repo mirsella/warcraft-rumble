@@ -1,0 +1,49 @@
+{
+  "$type": "Gryphon.Data.AspectTokenCounter, Assembly-CSharp",
+  "m_tokenThresholds": [
+    {
+      "m_tokenOpList": [
+        "38e3512c4053e294387f60740e34e91d",
+        "2692ab67b99086d48a3d4d0829e14c49",
+        "d56a1866468bda448a3462d7ff050382"
+      ]
+    },
+    {
+      "m_tokenOpList": [
+        "3bc3d556be42d0549888780ea0a79b45",
+        "2692ab67b99086d48a3d4d0829e14c49",
+        "d56a1866468bda448a3462d7ff050382"
+      ],
+      "m_tokenThreshold": 1
+    },
+    {
+      "m_tokenOpList": [
+        "38e3512c4053e294387f60740e34e91d",
+        "aafb0be34c4792347bdb871847c84367",
+        "d56a1866468bda448a3462d7ff050382"
+      ],
+      "m_tokenThreshold": 2
+    },
+    {
+      "m_tokenOpList": [
+        "38e3512c4053e294387f60740e34e91d",
+        "2692ab67b99086d48a3d4d0829e14c49",
+        "bbd97ce0856f6ae44b0795042e952921"
+      ],
+      "m_tokenThreshold": 3
+    }
+  ],
+  "m_tokenChangeEvents": [
+    {
+      "m_tokenChange": 1,
+      "m_operation": "1f5b56acf5869404fa79043cf199713e"
+    },
+    {
+      "m_tokenChange": -1,
+      "m_operation": "9fe5b8301cd2dea46a79f338af5e1587"
+    }
+  ],
+  "m_initialTokenCount": 3,
+  "guid": "853cda14f5805b441960e5a8a8b815db",
+  "name": "Boss_FaerieDragon_MagiceArmor_AspectTokenCounter"
+}

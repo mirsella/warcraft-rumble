@@ -1,0 +1,28 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "Schedule",
+  "m_fixedDuration": {},
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {},
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleOffset": "FromOfferSeen",
+  "m_scheduleOffsetAmount": {
+    "m_days": 17
+  },
+  "m_scheduleOfferDuration": {
+    "m_days": 4
+  },
+  "m_scheduleWindowDuration": {
+    "m_days": 11
+  },
+  "m_scheduleMinimumRemainingTime": {
+    "m_hours": 1
+  },
+  "m_fixedSchedule": "49a4a60485edf4ab892ee7fb735da14b",
+  "m_recurringSchedule": "c3616863d7bb74ba8ada101f5cc7259c",
+  "guid": "eaafe35b4d4c7e54d872f9ee78fcf3db",
+  "name": "PvpSeason_005_MidTiming"
+}

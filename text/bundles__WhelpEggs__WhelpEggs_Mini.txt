@@ -1,0 +1,121 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "0de96c051779e474a8a09e8d9a9d4ccd",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.2040541,
+    "m_maximum": 1
+  },
+  "m_flags": "DeployAnywhere",
+  "m_deploys": [
+    {
+      "m_assetReference": "235ed9b8c921741b1b785b3a4592c6e4"
+    }
+  ],
+  "m_gold": "3",
+  "m_spawns": [
+    {
+      "m_assetReference": "b614f936a6be34c688fa220c8ae7228d",
+      "m_modifications": [
+        "07596acaf9cdd9244af4ea6658f83c11",
+        "4576a49509df20d4a987fa622bfcc9a6"
+      ],
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "0, 0.649902"
+    },
+    {
+      "m_assetReference": "b614f936a6be34c688fa220c8ae7228d",
+      "m_modifications": [
+        "12d1ef1cb7e379c41863341dbc45e8dd",
+        "4576a49509df20d4a987fa622bfcc9a6"
+      ],
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "-0.649902, -0.649902"
+    },
+    {
+      "m_assetReference": "b614f936a6be34c688fa220c8ae7228d",
+      "m_modifications": [
+        "4e9f44f519a396848a08dc98f5fe12e0",
+        "4576a49509df20d4a987fa622bfcc9a6"
+      ],
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "0.649902, -0.649902"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "1b3604c4818d44915aa937baed7169fd",
+  "m_portraitImage": "cb884de626d365349bf15e769e598db6,Indicator_WhelpEggs_Pose",
+  "m_collectionNameRef": "83d4c2d2bc6b467e84b9b0d177666941",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "5ccb2f5632e7c47d3846eead9eab9e13",
+  "m_balanceRoles": [
+    "a3d031992f6d346c087452977d4d8070"
+  ],
+  "m_descriptionRef": "ff968d322ac046448ed654e05d6f3696",
+  "m_shortSummaryRef": "6783ee6c3dfa4914b7e323375efc09be",
+  "m_rewardStringRef": "31759a59a57e41828859c93f73d8ce0b",
+  "m_stats": "06ac7fce48b1ab840a1e9b97ad7a5645",
+  "m_traits": [
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "96344aa7ac5b0f341a063c0d35e28109",
+    "96635ef6f3c42cd49be4e59c7f12c9a1"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_WhelpEggs_MOS",
+  "m_equipPermission": "5060d508e2ebb46c78f0d81e229d369b",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchasePermission": "15c70d0ce1016564b9e73eae4610386f",
+  "m_purchaseEvent": "fe988692e0767474a9db1e869e2d0528",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "e7b1a50ed23ca5142bd0a6d557251135",
+    "a7a172e4b6a83cd4d820946f6c11f4ea",
+    "c90b6a27c2f3851478130b4250db0437"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "e7b1a50ed23ca5142bd0a6d557251135",
+      "m_deploys": [
+        {
+          "m_assetReference": "235ed9b8c921741b1b785b3a4592c6e4"
+        }
+      ],
+      "m_spawns": [
+        {
+          "m_assetReference": "b614f936a6be34c688fa220c8ae7228d",
+          "m_modifications": [
+            "07596acaf9cdd9244af4ea6658f83c11",
+            "bd21fe57ce8128c459428184b8af5b81",
+            "4576a49509df20d4a987fa622bfcc9a6"
+          ],
+          "m_offset": "0, -0.600098"
+        },
+        {
+          "m_assetReference": "b614f936a6be34c688fa220c8ae7228d",
+          "m_modifications": [
+            "12d1ef1cb7e379c41863341dbc45e8dd",
+            "bd21fe57ce8128c459428184b8af5b81",
+            "4576a49509df20d4a987fa622bfcc9a6"
+          ],
+          "m_offset": "-0.600098, 0"
+        },
+        {
+          "m_assetReference": "b614f936a6be34c688fa220c8ae7228d",
+          "m_modifications": [
+            "4e9f44f519a396848a08dc98f5fe12e0",
+            "bd21fe57ce8128c459428184b8af5b81",
+            "4576a49509df20d4a987fa622bfcc9a6"
+          ],
+          "m_offset": "0, 0.600098"
+        }
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_Unit_Whelps_Celebration",
+    "m_bankName": "Unit_Whelps"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "230300999cc564b189eeb6b3a4fc743f",
+  "name": "WhelpEggs_Mini"
+}

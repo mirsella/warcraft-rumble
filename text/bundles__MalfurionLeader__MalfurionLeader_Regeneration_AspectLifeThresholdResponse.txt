@@ -1,0 +1,16 @@
+{
+  "$type": "Gryphon.Data.AspectLifeThresholdResponse, Assembly-CSharp",
+  "m_amount": "0.300049",
+  "m_singleValueCompare": "LessThanOrEqualTo",
+  "m_quantity": "Normalized",
+  "m_onEnterThresholdOperations": [
+    "b408aa2a31bafab499efa34b9b94d344",
+    "6d0d56aec1750684aa71828cb2a7d8d0",
+    "f09b681c3d867184381ed9c95777e68f"
+  ],
+  "m_flags": "RemoveOnDeath,KeepOnMorph,RemoveOnOwnerChange",
+  "m_maxStacks": 1,
+  "m_maxStackRule": "AlwaysReplace",
+  "guid": "f0879c1c644422e4cbc3afb5265404e2",
+  "name": "MalfurionLeader_Regeneration_AspectLifeThresholdResponse"
+}

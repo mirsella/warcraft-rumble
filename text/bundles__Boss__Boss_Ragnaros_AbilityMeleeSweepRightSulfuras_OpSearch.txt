@@ -1,0 +1,35 @@
+{
+  "$type": "Gryphon.Data.OperationSearch, Assembly-CSharp",
+  "m_locationSearch": "Source",
+  "m_radiusInclusionRule": "None",
+  "m_rings": [
+    {
+      "m_arc": "120",
+      "m_offsetArc": "-50",
+      "m_checks": [
+        "6cb13d2935c0cf44fbef52ca414208da"
+      ],
+      "m_operations": [
+        "d07b95da3e720b342b248d2086b125bf",
+        "f0308df45739b28458aa0131449ed10a"
+      ],
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "20",
+      "m_relativeRadius": "16",
+      "m_teamAlignment": "Enemy"
+    },
+    {
+      "m_arc": "120",
+      "m_offsetArc": "-50",
+      "m_checks": [
+        "6cb13d2935c0cf44fbef52ca414208da"
+      ],
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "1",
+      "m_relativeRadius": "7.5",
+      "m_teamAlignment": "Enemy"
+    }
+  ],
+  "guid": "eef6493d11c4ca64fa4134e0c8cefe86",
+  "name": "Boss_Ragnaros_AbilityMeleeSweepRightSulfuras_OpSearch"
+}

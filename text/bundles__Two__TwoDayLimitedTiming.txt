@@ -1,0 +1,19 @@
+{
+  "$type": "Gryphon.Data.CommerceOfferTiming, Assembly-CSharp",
+  "m_availability": "FixedDuration",
+  "m_fixedDuration": {
+    "m_days": 2
+  },
+  "m_refreshStartTime": {},
+  "m_refreshDuration": {},
+  "m_delayAfterClaim": {},
+  "m_bonusResetTime": {},
+  "m_bonusResetGracePeriod": {},
+  "m_initialUnlockActiveOffset": {},
+  "m_scheduleOffsetAmount": {},
+  "m_scheduleOfferDuration": {},
+  "m_scheduleWindowDuration": {},
+  "m_scheduleMinimumRemainingTime": {},
+  "guid": "ff76f207787a9cf4994a36a7255a4880",
+  "name": "TwoDayLimitedTiming"
+}

@@ -1,0 +1,29 @@
+{
+  "asset_file": "CAB-10596abe3f0ceb1b6a2d071440dcc24a",
+  "container_paths": [
+    "81414a1bd6d8a1e4b9e6c966e52696e2"
+  ],
+  "name": "SigilRoad_ViewSoundRegistry",
+  "object_type": "MonoBehaviour",
+  "path_id": 6264088248273140941,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "SigilRoad_ViewSoundRegistry",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 9185612702868168194
+    },
+    "m_onHideEvent": {
+      "m_bankName": "UI_Glue",
+      "m_eventName": "Play_UI_Widget_Hide"
+    },
+    "m_onShowEvent": {
+      "m_bankName": "UI_Glue",
+      "m_eventName": "Play_UI_Sigil_Show"
+    }
+  }
+}

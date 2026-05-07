@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "ForceOfNature_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "6302527e2eae29d4783b9cb19383638a"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "6a3b5f0d72a5473f90df0728ac59c347"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "139c9bfd26b4437b8c715c7e70aa63f6"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "084b58888b2d473882e303d4b79cba5c"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "2eae99205f844390a7a768df993a4381"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "fa616e3fac2949659a9616be1d6249c6"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "66ad179958884eb3988e97cd41b0f66c"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "33737c334fdc4422830ee9e7390900bc"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "f1aaf3b8266e4672b338b4db8f142049"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "42adba4c4e7645e0aa4d49d8574895cd"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "69691979b3ca4f7b90879e6527ddf130"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "992b09a8447849ba80ff5208d71a4247"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "77361788fdb74896919add31cbf3f14f"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "3ec27dce4feb44b7abe963dc13f19d41"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "CenariusLeader_TalentForceOfNature.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": null,
+      "Id": "04757d04c7ad45618a2431d157176525"
+    },
+    {
+      "ObjectName": "CenariusLeader_TalentForceOfNature.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "0f2467666d6e4693a90247b83ca983c1"
+    }
+  ],
+  "guid": "5895def922a96a2459394ef5a43f05dc",
+  "name": "ForceOfNature_Strings"
+}

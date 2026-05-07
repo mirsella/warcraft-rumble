@@ -1,0 +1,24 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.0",
+      "m_phasePeriodSeconds": "1.2",
+      "m_operations": [
+        "0f6b091d4074a0747bd493512ad9f808"
+      ]
+    }
+  ],
+  "m_periodSeconds": "2.1",
+  "m_totalAbilityTime": "2.5",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.5",
+  "m_animParamName": "AbilityMelee",
+  "guid": "e3afa6efbed3fad4d9390e851686e354",
+  "name": "NPC_AncientOfWar_AbilityMelee_AspectAbility"
+}

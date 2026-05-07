@@ -1,0 +1,25 @@
+{
+  "$type": "Gryphon.Data.OperationSearch, Assembly-CSharp",
+  "m_locationSearch": "Caster",
+  "m_sortRule": "HighestDistanceFromTarget",
+  "m_radiusInclusionRule": "None",
+  "m_rings": [
+    {
+      "m_checks": [
+        "5be2a68451f3e2f48ba182cedcd33ec3",
+        "d8e9e9c3575b07740934c76cdcf42623"
+      ],
+      "m_operations": [
+        "e5209b577b6201a439481b3a33d2bc44",
+        "884743b9ed1a4d44fb4433664728c1ee"
+      ],
+      "m_worldLayerMask": "Building",
+      "m_relativeHeight": "3",
+      "m_relativeRadius": "27",
+      "m_teamAlignment": "Ally"
+    }
+  ],
+  "m_maxTargets": 2,
+  "guid": "2b9c6f65feea87b4f9cbc31c82a20c4e",
+  "name": "Mission_Thrall_DuelVictory_TowerKill_OpSearch"
+}

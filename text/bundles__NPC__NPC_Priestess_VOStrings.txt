@@ -1,0 +1,96 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "10de9236591a460499a1e78d80b1ad9b"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "68c9931d8c824f29ab9970530f3502cf"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "c3348832e83d4f6db3a99ed29216f08f"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "18c6967ca61b4bb18f7a516196be039f"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "8d97d1a3c71c43489d52bb266078d166"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "e381db5bd66c4d47a7a98875cdce3097"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "e7531dd6000c4ec091970ac0d4f1422d"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "e802a68af256423ba0e1b2200420eadb"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "3879950c1b37401e816390002f821f62"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "1a039b15ef13403983f08d3a14977f8a"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "aa9f79f090cf4da09c6b74cc0f8c2b9c"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "fd846191e9b3439ea03db7aae76088a6"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "51a87dee97dd47169e728ebd94673349"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "e5364363cbe34510adc95b7a85a994e9"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Priestess",
+      "Gender": "Female",
+      "AudioFileName": "DX_Priestess_Ready_03.wav",
+      "ObjectName": "NPC_Priestess_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "0a501ae1b5a844dd9dfa7a5608216ee2"
+    },
+    {
+      "Speaker": "Priestess",
+      "Gender": "Female",
+      "AudioFileName": "DX_Priestess_Ready_02.wav",
+      "ObjectName": "NPC_Priestess_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Wants to help.",
+      "Id": "611766746fdf49c49ac781a1680f6c2f"
+    },
+    {
+      "Speaker": "Priestess",
+      "Gender": "Female",
+      "AudioFileName": "DX_Priestess_Ready_01.wav",
+      "ObjectName": "NPC_Priestess_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Optimistic and plucky",
+      "Id": "cf31d48bf3084f749f468b254f88acc3"
+    }
+  ],
+  "guid": "8a6e270302ead7e439cd0e00d9a40a61",
+  "name": "NPC_Priestess_VOStrings"
+}

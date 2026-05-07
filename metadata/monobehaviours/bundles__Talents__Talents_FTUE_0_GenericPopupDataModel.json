@@ -1,0 +1,156 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "0212e786d413c99438d53b9eac28b4a2"
+  ],
+  "name": "Talents_FTUE_0_GenericPopupDataModel",
+  "object_type": "MonoBehaviour",
+  "path_id": 8391848996199605061,
+  "typetree": {
+    "<BypassQueue>k__BackingField": 0,
+    "<PermanentUIElement>k__BackingField": 0,
+    "<PopupParentLocation>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": -8258227911061490503
+    },
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 21,
+      "m_PathID": -6988736541686638132
+    },
+    "LibraryOverride": "",
+    "OnHideEvent": {
+      "m_eventName": "OnHideEvent",
+      "m_id": "35c647be-5846-4f45-9a41-a05c83f55acd",
+      "m_requiredEvent": 1
+    },
+    "OnRequestShowEvent": {
+      "m_eventName": "OnRequestShowEvent",
+      "m_id": "4e9c68cc-eb9e-4470-b101-9038312ee4d9",
+      "m_requiredEvent": 1
+    },
+    "OnShowEvent": {
+      "m_eventName": "OnShowEvent",
+      "m_id": "e3038b3e-ed08-44e0-9d38-d07e98e6e1a6",
+      "m_requiredEvent": 1
+    },
+    "Preload": 0,
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Talents_FTUE_0_GenericPopupDataModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -8836714259958833312
+    },
+    "m_allowEarlyClose": 1,
+    "m_blockForceClose": 1,
+    "m_completeOnce": 0,
+    "m_deprecatedPopupPrefab": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_disableDismissPopupOnTap": 0,
+    "m_disableFullScreenInputBlocker": 0,
+    "m_disableGlueScreenSelectorToggleFunctionality": 0,
+    "m_enforceUIStateModel": {
+      "m_FileID": 0,
+      "m_PathID": -6222786858253505478
+    },
+    "m_eventRegistry": {
+      "m_events": [],
+      "m_popupContext": {
+        "m_FileID": 0,
+        "m_PathID": 8391848996199605061
+      }
+    },
+    "m_hideOverlaySocialBarVisibility": 0,
+    "m_isFullscreen": 0,
+    "m_isModal": 0,
+    "m_lockOverlaidSocialBar": 0,
+    "m_optOutOfRealtimeBlur": 1,
+    "m_optionalModules": [
+      {
+        "rid": 0
+      },
+      {
+        "rid": 2945708404106592257
+      }
+    ],
+    "m_overlayGlueScreenSelector": 0,
+    "m_overlaySocialBar": 0,
+    "m_popupPrefabReference": "828befbaee03f41eab96d22d68259085",
+    "m_requiredConditionsToClose": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [],
+      "m_shouldCloseImmediatelyOnAllConditionsMet": 0
+    },
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": []
+    },
+    "m_textRefs": [
+      {
+        "m_userFacingStringRef": {
+          "assetReference": {
+            "m_FileID": 26,
+            "m_PathID": 6777320605276495864
+          },
+          "m_assetGuid": "fe3b4764a01b41cd866520a2078f6007",
+          "m_dataType": 2,
+          "m_serializedVersion": 1
+        }
+      }
+    ],
+    "m_usesStaticLocalizedText": 1,
+    "m_usesTextInjection": 0,
+    "references": {
+      "RefIds": [
+        {
+          "data": {
+            "m_assetType": 10,
+            "m_clientInteractionSection": 1,
+            "m_event": {
+              "m_backingFieldGuid": "'e4112e5eacbfd314095500e651433167'",
+              "m_backingFieldHardRef": "{'m_FileID': 0, 'm_PathID': 8391848996199605061}",
+              "m_eventType": "0",
+              "m_onActionUnityEvent": "{'m_PersistentCalls': {'m_Calls': []}}",
+              "m_onPostActionUnityEvent": "{'m_PersistentCalls': {'m_Calls': []}}",
+              "m_onPreActionUnityEvent": "{'m_PersistentCalls': {'m_Calls': []}}",
+              "m_popupFeature": "{'m_FileID': 0, 'm_PathID': 0}",
+              "m_serializedEvent": "{'m_eventName': 'OnShowEvent', 'm_id': 'e3038b3e-ed08-44e0-9d38-d07e98e6e1a6', 'm_requiredEvent': 1}"
+            },
+            "m_userInteractionRef": {
+              "assetReference": "{'m_FileID': 0, 'm_PathID': -4429053545926802781}",
+              "m_assetGuid": "'0fc7f2683eb5a464cb524daf8f8c97de'",
+              "m_dataType": "1",
+              "m_serializedVersion": "1"
+            }
+          },
+          "rid": 0,
+          "type": {
+            "asm": "Assembly-CSharp",
+            "class": "UserInteractionTelemetryModule",
+            "ns": "Gryphon.Client.UI"
+          }
+        },
+        {
+          "data": {
+            "m_moduleAction": {
+              "m_PersistentCalls": "{'m_Calls': []}"
+            },
+            "m_rewardGrantedTypeToListenFor": 0
+          },
+          "rid": 2945708404106592257,
+          "type": {
+            "asm": "Assembly-CSharp",
+            "class": "OnRewardClaimedListenerModule",
+            "ns": "Gryphon.Client.UI"
+          }
+        }
+      ],
+      "version": 2
+    }
+  }
+}

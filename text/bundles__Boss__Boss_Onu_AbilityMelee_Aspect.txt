@@ -1,0 +1,25 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-2.5",
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "10",
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.0",
+      "m_operations": [
+        "bdd4467e8b9c99047b5168cd1bb4caf7"
+      ]
+    }
+  ],
+  "m_periodSeconds": "2.3",
+  "m_totalAbilityTime": "2.5",
+  "m_losWorldMask": "Bounds",
+  "m_lineOfSightRayHeight": "6",
+  "m_range": "2",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityMelee",
+  "guid": "753fa8f94dbc9044b8eb13d3c178512e",
+  "name": "Boss_Onu_AbilityMelee_Aspect"
+}

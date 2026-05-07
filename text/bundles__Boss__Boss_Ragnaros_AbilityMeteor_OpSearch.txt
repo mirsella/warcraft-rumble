@@ -1,0 +1,33 @@
+{
+  "$type": "Gryphon.Data.OperationSearch, Assembly-CSharp",
+  "m_locationSearch": "TargetTerrain",
+  "m_radiusInclusionRule": "None",
+  "m_rings": [
+    {
+      "m_checks": [
+        "896a615149a8c994cb08c401a9ba781b"
+      ],
+      "m_operations": [
+        "eb90af369fb8fd247bf8820b492ab3b9"
+      ],
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "10",
+      "m_relativeRadius": "3.5",
+      "m_teamAlignment": "Enemy"
+    },
+    {
+      "m_checks": [
+        "06b63d7d27e1c0543915bdc64df8a377"
+      ],
+      "m_operations": [
+        "d1d122b49f21c4449a30daa8bba6b6f0"
+      ],
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "1",
+      "m_relativeRadius": "0.5",
+      "m_teamAlignment": "Enemy"
+    }
+  ],
+  "guid": "571556789f1f1fd49afaf5f77fcd053d",
+  "name": "Boss_Ragnaros_AbilityMeteor_OpSearch"
+}

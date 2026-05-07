@@ -1,0 +1,41 @@
+{
+  "asset_file": "CAB-10596abe3f0ceb1b6a2d071440dcc24a",
+  "container_paths": [
+    "fc1262faea603fa43aad249099c74bfa"
+  ],
+  "name": "SigilRoad_RaSequence_Item_CurrentState",
+  "object_type": "MonoBehaviour",
+  "path_id": -1701670092081715955,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "SigilRoad_RaSequence_Item_CurrentState",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 1705585135973706271
+    },
+    "m_sequencePairs": [
+      {
+        "m_baseReactiveAnimatorSequenceElement": {
+          "m_FileID": 0,
+          "m_PathID": -4298724974954041597
+        },
+        "m_delayInSeconds": {
+          "m_milliseconds": 0
+        }
+      },
+      {
+        "m_baseReactiveAnimatorSequenceElement": {
+          "m_FileID": 0,
+          "m_PathID": 7471149996904695772
+        },
+        "m_delayInSeconds": {
+          "m_milliseconds": 10
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "bff23ebfa7ee71841805f7af88143441",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.09017199,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "ce3be023130f58246a76ba229fff27cb"
+    }
+  ],
+  "m_gold": "4",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "54ae79d9ad7cf99459daa3cee0551768",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "a2fd38ce4e6534788a5dadf60aa8e238",
+  "m_portraitImage": "aa09b102f3a0ac343835b57ac2c33435,Indicator_Necromancer_Pose",
+  "m_collectionNameRef": "74778ae563b0486e8146d9b02a9053e9",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "27abf625c024e44dab45d2de69c69614",
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "m_descriptionRef": "11addf0285dc4f77808a9b532f81f437",
+  "m_shortSummaryRef": "f0f51083917d4c18a303a63e17d57ce7",
+  "m_rewardStringRef": "3ea31ee383e5410d84e801bea9ea49e4",
+  "m_stats": "765dc57be2ea3ae4690951ac39bc7b0e",
+  "m_traits": [
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "dec8937d9d77335468d831b780d2a6cf"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Necro",
+  "m_equipPermission": "f71496d45c3bb4fbcb142dd232741a25",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchaseEvent": "0af3f627e2f7f9446a59734e4e5dd5ee",
+  "m_deployMethod": "Back",
+  "m_availableTalents": [
+    "7c31e8b8c4d976444b2da36eef785bad",
+    "bb3ae2d8c12d8df418a1ac9c2f98d695",
+    "deb44c78e74276847a11daf2067b61fd"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "bb3ae2d8c12d8df418a1ac9c2f98d695",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "dec8937d9d77335468d831b780d2a6cf",
+        "21b862f819a45e24c88bf6b6916d2a03"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_Necromancer_Celebration",
+    "m_bankName": "DX_Unit_Necromancer"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "8e4de308ad10b4b4d8774653a0243691",
+  "name": "Necromancer_Mini"
+}

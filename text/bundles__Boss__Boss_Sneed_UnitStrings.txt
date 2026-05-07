@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "UnitStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "5f5f1fdf1468f944cb295af49bd8a854"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "f2a062472a2d4d96860caf93c66a4c33"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "a2905b02d6d54f0e9576f3e17376253c"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "db90877d08614147b7f8982139c501c4"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "56512ad4cb71454f8279e8be8da6abaa"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "533615c60d6945f88a728913313b6c33"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "4f03dc71392f4491b15a1f3e173fcd51"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "f19b40924dc0465390694ea423ac4071"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "39945fdd39f3464c8d256fe1946a6693"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "110a30e9c7eb443b8be4f1c39fe560eb"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "9f3e73890286434eb1cd420fe8ec23b0"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "c628aca76e794e26a8d51cfdef3ca9ac"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "6ab50c04ceae41d69c735860488be3bb"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "29e3159535b64dd389a36dfba6242a4c"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Boss_Sneed_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "30a737e9b98f4651b702fbdb7adfd4c3"
+    },
+    {
+      "ObjectName": "Boss_Sneed_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "036eb1b39b3b494e91ca6d321afa5f14"
+    }
+  ],
+  "guid": "6989628fd67b5f24db557623ccd504e2",
+  "name": "Boss_Sneed_UnitStrings"
+}

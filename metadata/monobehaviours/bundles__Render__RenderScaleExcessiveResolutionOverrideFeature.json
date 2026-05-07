@@ -1,0 +1,31 @@
+{
+  "asset_file": "CAB-c77e092bceaa3250d31efe56c70e575a",
+  "container_paths": [
+    "db0a6d4fa0be4435b3807469f5558c77"
+  ],
+  "name": "RenderScaleExcessiveResolutionOverrideFeature",
+  "object_type": "MonoBehaviour",
+  "path_id": 4936384842198034920,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "RenderScaleExcessiveResolutionOverrideFeature",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -3450286244175128375
+    },
+    "m_data": {
+      "m_FileID": 0,
+      "m_PathID": 8237153327374742185
+    },
+    "m_description": "These devices have a high resolution display but same chipset as their counterparts with a lower resolution and should render at a lower render scale.",
+    "m_featureAvailable": 1,
+    "m_targetDeviceGroup": {
+      "m_FileID": 0,
+      "m_PathID": 6613297119720299407
+    }
+  }
+}

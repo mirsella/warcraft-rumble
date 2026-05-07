@@ -1,0 +1,106 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "be8b1e489881e3347a194a15665d9dac"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "7f78a8eb67f54dc09473f0e5265ce282"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "acdaf99eefb8491dbaf90988269881e6"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "e2abe0f9d06a4c3eb53654066ed013d2"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "ee1d9a8f14054b1fb7745904d72d0e0a"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "cd903a87679a4ec8b9dfc29284638c33"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "e2b4b9fc38764a2c8f27404eb3488070"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "a3060b0fac1b42c2b1190f0d6a621b3f"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "a0a68270540f469c9b569764118d99eb"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "555de9a757074350b0caf263e6b9ade3"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "18432699e6894f808f328cbe336afd4f"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "190515cde3c24e6fb58ae16597054584"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "6ffe231d9c2c42888e3a2fe051c14789"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "20be3408046e415ea968bb769103a657"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Warsong Raider",
+      "Gender": "Female",
+      "AudioFileName": "DX_WarsongRaider_Ready_01.wav",
+      "ObjectName": "WarsongRaider_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "spirited, charging forth into battle",
+      "Id": "5441d83185b5473696093ebea64be055"
+    },
+    {
+      "Speaker": "Warsong Raider",
+      "Gender": "Female",
+      "AudioFileName": "DX_WarsongRaider_Ready_02.wav",
+      "ObjectName": "WarsongRaider_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "spirited, charging forth into battle",
+      "Id": "b9cee02ec3784eb481f15d9e3dc93953"
+    },
+    {
+      "Speaker": "Warsong Raider",
+      "Gender": "Female",
+      "AudioFileName": "DX_WarsongRaider_Ready_01.wav",
+      "ObjectName": "WarsongRaider_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "spirited, charging forth into battle",
+      "Id": "c35eda856d934907b4e23435c04accad"
+    },
+    {
+      "Speaker": "Warsong Raider",
+      "Gender": "Female",
+      "AudioFileName": "DX_WarsongRaider_Ready_01_ALT.wav",
+      "ObjectName": "WarsongRaider_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "f5e07c64d12f4d4bb8bd026c331c3074"
+    }
+  ],
+  "guid": "bcd2eb806a9eed44dbfc2d572bbdb60a",
+  "name": "WarsongRaider_Mini_VoiceOverStrings"
+}

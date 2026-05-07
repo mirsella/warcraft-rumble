@@ -1,0 +1,89 @@
+{
+  "asset_file": "CAB-b80005ccdce42f13d137e10cea85ab42",
+  "container_paths": [
+    "7276a737dab8e46b48ae4f3fcca8bb34"
+  ],
+  "name": "ListPrototype_Transform_LocalMonoBehaviourContainer_WelderContract",
+  "object_type": "MonoBehaviour",
+  "path_id": 1791416652436121947,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "ListPrototype_Transform_LocalMonoBehaviourContainer_WelderContract",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 6244205544174755609
+    },
+    "m_containerType": {
+      "m_path": "Gryphon.Client.Framework.RumbleWeld.WelderTransformLocalMonoBehaviourContainer"
+    },
+    "m_fieldDefinitions": [
+      {
+        "m_fieldId": {
+          "m_idString": "a4338a6372d242adbcdf77b2a976753e"
+        },
+        "m_fieldType": {
+          "m_path": "UnityEngine.RectTransform, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "MyRectTransform",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "RectTransform"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "22ba4b6796c447199ef9f8cbd33a7c0a"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "MyTransformPosX",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "Transform.position.x"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "c4f0b742027c4a0c8262cbc7b0113f2d"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "MyTransformPosY",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "Transform.position.y"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "c414ff9d39f94b85a67072886a0da087"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "MyTransformPosZ",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "Transform.position.z"
+        }
+      }
+    ],
+    "m_objectDefinitions": [],
+    "m_signalDefinitions": [],
+    "m_textDefinitions": []
+  }
+}

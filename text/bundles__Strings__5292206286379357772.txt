@@ -1,0 +1,143 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "cd610b57e73e0af4cbfe844c9514876a"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "1e2c8f2fb07e4a1fa8e9c025abef92a7"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "932094eeb4eb4837980bb204602dc1bf"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "0ba4051a64ae4b4a9a16462c92b78391"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "3a5f0ba2fef345a8b6fcc752b29fed0a"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "cc846459d0404b809d68f5f6fe633b5e"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "8d0a5881bbb440278bae8c36e658e053"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "cfa12f48f2d748288e008f8c561ef1de"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "5984bb5280ab468d90e54d150f341796"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "1a6efc4d758b49d2b4eac0aa33c3ecb2"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "7a54ccf9c7f84d1796bb95130b42f4c8"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "a59f684c431548ffbf8c086e46fcc7f1"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "7bf456378da245478727cb0eca98a779"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "97b0ca8e4586407ea21259b7c786e9f1"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Chimaera_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "0438389048394a9783ff74779a889631"
+    },
+    {
+      "ObjectName": "Chimaera_Right_Damage_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "149206c4a819473bbd0aba4c27759b77"
+    },
+    {
+      "ObjectName": "Chimaera_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "322bb0707b994ff8a7f38101a205e572"
+    },
+    {
+      "ObjectName": "Chimaera_Left_DPS_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "458bf1dc64284345bae0c2ad5849b180"
+    },
+    {
+      "ObjectName": "Chimaera_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": null,
+      "Id": "7e40e7bced5f4521b109884cfea93d04"
+    },
+    {
+      "ObjectName": "Chimaera_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "96f62699d23c4166a48c62c34ba00f15"
+    },
+    {
+      "ObjectName": "Chimaera_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "d08e93c1f7244da391bfc61d7694e8ce"
+    },
+    {
+      "ObjectName": "Chimaera_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "d973e5f9da564f108cb2dd183107032e"
+    },
+    {
+      "ObjectName": "Chimaera_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "eb601b692c36494685e6a6ddaa09687f"
+    },
+    {
+      "ObjectName": "Chimaera_Left_Damage_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "f24e70a1e7aa463591f2aff775cac242"
+    },
+    {
+      "ObjectName": "Chimaera_Right_DPS_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "f8834f41a6394fd98ebd10eae40f2e68"
+    }
+  ],
+  "guid": "2fd9262b291b1e343bad8c2d50145a91",
+  "name": "Strings"
+}

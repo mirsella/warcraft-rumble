@@ -1,0 +1,39 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "2e898311a4fc402418ac35b4ee1b69ad",
+    "208a8e22fa0d1114c86eb3d7231f91a3",
+    "dbed92755548b0d4c87ddd2f59258f9e",
+    "d02d65b1369456d438354da41ca478d8",
+    "17c31ec8a27c3674cab40a7cba7e6441",
+    "60cd61cb7ccf90d40a18837052b1d673",
+    "c45a9f56d4b0bc34cacb1d40801b286a",
+    "7acadf67663e79d43afe72facc65383c",
+    "98e4794eefbdb7c41b89a250ecb5780e"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Weapon_L",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_talent": "00b5426cf128fa444bfbeea4028e7cac",
+      "m_aspects": [
+        "a7c6bc1ddb2476549bb511d7cbea1e9f",
+        "0ff9f9bfb53e2e44c8a0f3fd0726fd6b"
+      ]
+    }
+  ],
+  "guid": "1b6d646428d5e2b47af17350d263ca61",
+  "name": "HeadlessHorseman_Unit"
+}

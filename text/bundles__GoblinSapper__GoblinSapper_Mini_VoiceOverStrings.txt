@@ -1,0 +1,126 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "e1767e00a498dfd48858648cc3bae078"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "987b4f25bda740e1b24bc8f5ab3b87a6"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "d8a1d446c2cc4a03bede02a695e9ac28"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "6c4f853fe522440dbb7138db577d15b9"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "e2de6291e6da4fdfaab8e885e7600270"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "f0c9f56e5e8646149660931fea0b7e7f"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "6744a36952914004acc88b7e79459dc6"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "d08f7be86e1e43ab9d65363b1241bb9b"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "dc1bb995951b4f0ab3c95d8d2a65c14d"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "74f7050c49ca4071b58df0ee4f5cf505"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "799dd83db06848d6af60f0a29bdb0fb1"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "8ad9bf57ebad40d2afc9ddcdfbc68b89"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "7a7028689894489898d05613b02a9913"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "31efb61138f544e28ec7c3ddb1696107"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Goblin Sapper",
+      "Gender": "Male",
+      "AudioFileName": "DX_GoblinSapper_Ready_02_ALT.wav",
+      "ObjectName": "GoblinSapper_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "025cdd12f83f4c38ae61d6b8130472f7"
+    },
+    {
+      "Speaker": "Goblin Sapper",
+      "Gender": "Male",
+      "AudioFileName": "DX_GoblinSapper_Trigger_02.wav",
+      "ObjectName": "GoblinSapper_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "8da87c98101e45fb8fefb20f3cbed429"
+    },
+    {
+      "Speaker": "Goblin Sapper",
+      "Gender": "Male",
+      "AudioFileName": "DX_GoblinSapper_Ready_01.wav",
+      "ObjectName": "GoblinSapper_ReadyReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "like a new yorker",
+      "Id": "9598bb6e42c5425cb988ccfc9a4699d2"
+    },
+    {
+      "Speaker": "Goblin Sapper",
+      "Gender": "Male",
+      "AudioFileName": "DX_GoblinSapper_Trigger_03.wav",
+      "ObjectName": "GoblinSapper_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "a82a6f8ddce241688944d7e2d69424e2"
+    },
+    {
+      "Speaker": "Goblin Sapper",
+      "Gender": "Male",
+      "AudioFileName": "DX_GoblinSapper_Ready_02.wav",
+      "ObjectName": "GoblinSapper_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "like a new yorker",
+      "Id": "c6e5a26c6205403f8a60e67b974a9a36"
+    },
+    {
+      "Speaker": "Goblin Sapper",
+      "Gender": "Male",
+      "AudioFileName": "DX_GoblinSapper_Trigger_02_ALT.wav",
+      "ObjectName": "GoblinSapper_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "d6a74144adfa43a3b172658a5bfeffb4"
+    }
+  ],
+  "guid": "6047e23059e67f249a0e5dc64a1a0954",
+  "name": "GoblinSapper_Mini_VoiceOverStrings"
+}

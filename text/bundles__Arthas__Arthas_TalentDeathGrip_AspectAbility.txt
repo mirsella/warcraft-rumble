@@ -1,0 +1,44 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-2",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestLifeMaximum",
+  "m_acquireRadius": "8",
+  "m_minimumAcquireRadius": "3",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.47",
+      "m_operations": [
+        "a89a5954d64d3e443b83f150580d6c4e"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.2",
+      "m_phasePeriodSeconds": "0.2",
+      "m_operations": [
+        "745fb61625f150f429a464f98f60145d",
+        "37e4f216f09004b1b93984f3c56e1191"
+      ]
+    }
+  ],
+  "m_arc": "15",
+  "m_attachmentPoints": [
+    "Ref_Missile_Target"
+  ],
+  "m_checks": [
+    "60e9e23a6f9c89847b02ef6ffb28c9da"
+  ],
+  "m_periodSeconds": "0.6",
+  "m_totalAbilityTime": "8.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8",
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityDeathGrip",
+  "m_favorNewAbilities": true,
+  "m_priority": 3,
+  "guid": "99d8285a34b121d4f935fb654bcd19c9",
+  "name": "Arthas_TalentDeathGrip_AspectAbility"
+}

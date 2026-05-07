@@ -1,0 +1,184 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "b4add4a34ceb7114e9f004a420d4e16e"
+  ],
+  "name": "Talents_FTUE_UIDisplaySequence",
+  "object_type": "MonoBehaviour",
+  "path_id": -8962842538674954398,
+  "typetree": {
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Talents_FTUE_UIDisplaySequence",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -5245919444507963373
+    },
+    "m_autoCompleteConditions": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": -3153989836751093247
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "m_background": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_bypassQueue": 0,
+    "m_clientProgressionTrackingModule": {
+      "<HasBeenCompleted>k__BackingField": 0,
+      "<PlayerProfileKey>k__BackingField": {
+        "assetReference": {
+          "m_FileID": 22,
+          "m_PathID": -3487857351695068959
+        },
+        "m_assetGuid": "7134f26e7d72e2746b7602648afeffb7",
+        "m_dataType": 1,
+        "m_serializedVersion": 1
+      },
+      "<ShouldSavePartialProgress>k__BackingField": 1
+    },
+    "m_keysToMarkCompleted": [],
+    "m_localPrefKey": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_optionalModules": [
+      {
+        "rid": 0
+      },
+      {
+        "rid": 2945708423484538880
+      }
+    ],
+    "m_trackedQueueables": [
+      {
+        "m_millisecondTimeout": 15000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 6878238115692965181
+        },
+        "m_saveBehavior": 0
+      },
+      {
+        "m_millisecondTimeout": 15000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": -549163958762457709
+        },
+        "m_saveBehavior": 0
+      },
+      {
+        "m_millisecondTimeout": 15000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 8391848996199605061
+        },
+        "m_saveBehavior": 0
+      },
+      {
+        "m_millisecondTimeout": 15000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 5848129205601402637
+        },
+        "m_saveBehavior": 2
+      },
+      {
+        "m_millisecondTimeout": 0,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": -1108288010858345238
+        },
+        "m_saveBehavior": 2
+      },
+      {
+        "m_millisecondTimeout": 0,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 7438524108820467010
+        },
+        "m_saveBehavior": 0
+      },
+      {
+        "m_millisecondTimeout": 15000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": -5016417117240677817
+        },
+        "m_saveBehavior": 0
+      },
+      {
+        "m_millisecondTimeout": 15000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": -7285086565650734400
+        },
+        "m_saveBehavior": 2
+      }
+    ],
+    "references": {
+      "RefIds": [
+        {
+          "data": {
+            "m_errorCodesToHandle": [
+              "{'m_FileID': 0, 'm_PathID': -53057261073852373}"
+            ],
+            "m_errorCodesToIgnore": [],
+            "m_errorDisplaySequence": {
+              "m_FileID": "0",
+              "m_PathID": "-3668210855959671043"
+            },
+            "m_handleAllRpcErrors": 0,
+            "m_onAfterErrorDisplay": {
+              "m_PersistentCalls": "{'m_Calls': []}"
+            },
+            "m_onBeforeErrorDisplay": {
+              "m_PersistentCalls": "{'m_Calls': []}"
+            }
+          },
+          "rid": 0,
+          "type": {
+            "asm": "Assembly-CSharp",
+            "class": "TutorialErrorHandlerModule",
+            "ns": "Gryphon.Client.UI"
+          }
+        },
+        {
+          "data": {
+            "m_moduleAction": {
+              "m_PersistentCalls": "{'m_Calls': []}"
+            },
+            "m_rewardGrantedTypeToListenFor": 2
+          },
+          "rid": 2945708423484538880,
+          "type": {
+            "asm": "Assembly-CSharp",
+            "class": "OnRewardClaimedListenerModule",
+            "ns": "Gryphon.Client.UI"
+          }
+        }
+      ],
+      "version": 2
+    }
+  }
+}

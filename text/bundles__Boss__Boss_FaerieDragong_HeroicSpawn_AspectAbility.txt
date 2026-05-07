@@ -1,0 +1,31 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Self",
+  "m_canAcquireSelf": true,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestTurnAngle",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.0",
+      "m_operations": [
+        "cb171d8064d96f349880705a0badae3f"
+      ],
+      "m_endsWindup": false
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_rotateTowardsTarget": false,
+  "m_totalAbilityTime": "20.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_continueMovingDuringWindup": true,
+  "m_ignorePathing": true,
+  "m_retainTarget": false,
+  "m_async": true,
+  "m_favorNewAbilities": true,
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 10,
+  "guid": "c3aca0cbd1c24454e9875875937ee7bb",
+  "name": "Boss_FaerieDragong_HeroicSpawn_AspectAbility"
+}

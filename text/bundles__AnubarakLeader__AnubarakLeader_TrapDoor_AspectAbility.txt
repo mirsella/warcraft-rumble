@@ -1,0 +1,51 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Self",
+  "m_canAcquireSelf": true,
+  "m_ignoreTaunter": true,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_phases": [
+    {
+      "m_phasePeriodSeconds": "0.8",
+      "m_operations": [
+        "c4d0dd34b45c1f84ea2569bcf5344801",
+        "675ed7d82801aa448af8e34c51402228",
+        "af8a4c5bbd0dbf542bea1932cdec6438"
+      ],
+      "m_animParamName": "AbilityTrapDoor_IsSubmerging"
+    },
+    {
+      "m_phasePeriodSeconds": "3.0",
+      "m_operations": [
+        "24d62e84a93f19043a2272a91334f03e"
+      ],
+      "m_animParamName": "AbilityTrapDoor_IsUnderground"
+    },
+    {
+      "m_operationSeconds": "0.8",
+      "m_phasePeriodSeconds": "0.9",
+      "m_operations": [
+        "e967e23a7dc0acd458e45d485afde39d"
+      ],
+      "m_animParamName": "AbilityTrapDoor_IsEmerging"
+    }
+  ],
+  "m_arc": "360",
+  "m_rotateTowardsTarget": false,
+  "m_periodSeconds": "4.7",
+  "m_totalAbilityTime": "5.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityTrapDoor",
+  "m_requiresCharges": true,
+  "m_maximumCharges": 1,
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 2,
+  "m_stopOperations": [
+    "e967e23a7dc0acd458e45d485afde39d",
+    "c4d0dd34b45c1f84ea2569bcf5344801"
+  ],
+  "guid": "c5343c0c6087aee44894477fd11777c2",
+  "name": "AnubarakLeader_TrapDoor_AspectAbility"
+}

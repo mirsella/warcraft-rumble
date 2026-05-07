@@ -1,0 +1,47 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Everyone",
+  "m_maximumAcquireHeight": "20",
+  "m_minimumAcquireHeight": "-20",
+  "m_ignoreTaunter": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,POI,Building",
+  "m_acquirePriority": "HighestLifeMaximum",
+  "m_acquireRadius": "300",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_onlyInterruptIfAnotherTargetInRange": true,
+  "m_phases": [
+    {
+      "m_operations": [
+        "727a989127698294abbe26bb87bcb44a"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.5",
+      "m_operations": [
+        "f402b73531c29504d950f8648c2b6117"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_rotateTowardsTarget": false,
+  "m_checks": [
+    "896a615149a8c994cb08c401a9ba781b"
+  ],
+  "m_periodSeconds": "1.5",
+  "m_totalAbilityTime": "1.5",
+  "m_lifeNormalizedLimit": "9999",
+  "m_losWorldMask": "Bounds",
+  "m_lineOfSightRayHeight": "12",
+  "m_range": "300",
+  "m_ignorePathing": true,
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_retainTarget": false,
+  "m_requiresCharges": true,
+  "m_maximumCharges": 100,
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 9,
+  "guid": "315df4bce0e9b0d43bca199cd6ae5296",
+  "name": "Boss_Ragnaros_AbilityPhaseTransitionMeteor_AspectAbility"
+}

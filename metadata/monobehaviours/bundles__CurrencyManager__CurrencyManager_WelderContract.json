@@ -1,0 +1,44 @@
+{
+  "asset_file": "CAB-b80005ccdce42f13d137e10cea85ab42",
+  "container_paths": [
+    "a9348821ca5b54756a4af92e7121b113"
+  ],
+  "name": "CurrencyManager_WelderContract",
+  "object_type": "MonoBehaviour",
+  "path_id": -8473777900981190295,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "CurrencyManager_WelderContract",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 6244205544174755609
+    },
+    "m_containerType": {
+      "m_path": "Gryphon.Client.Progression.VirtualCurrencyManager"
+    },
+    "m_fieldDefinitions": [
+      {
+        "m_fieldId": {
+          "m_idString": "cce2873353e84eb38574ff39d1e5bd82"
+        },
+        "m_fieldType": {
+          "m_path": "System.Collections.Generic.Dictionary`2[[Gryphon.Data.Currencies.CurrencyType+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "CurrencyBalance",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "CurrencyBalance"
+        }
+      }
+    ],
+    "m_objectDefinitions": [],
+    "m_signalDefinitions": [],
+    "m_textDefinitions": []
+  }
+}

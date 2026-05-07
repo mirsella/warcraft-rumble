@@ -1,0 +1,44 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "c46e499ce6d1d6f4b85278deb1cb9f29",
+    "0d73b59434a06dc46a80a179c12ad778"
+  ],
+  "m_unitFlags": "Spell",
+  "m_fixedDuration": "1.0",
+  "m_talents": [
+    {
+      "m_talent": "4d9a13e98ef3e7d4ba70f0a38799d1c9",
+      "m_aspects": [
+        "d019a3417335c47428a3a88c143ad086",
+        "64c1f20a9e2deff46925559c69076a8d"
+      ],
+      "m_reactors": [
+        "abca4195a73bc8c49aca88dd4201cde0"
+      ]
+    },
+    {
+      "m_aspects": [
+        "f0b9820db60dc2b4bb75f9df498e2a10",
+        "2e97c52c87882d9459299ed48b4ffa15"
+      ],
+      "m_reactors": [
+        "e83e8917a168700428c362f89528e9a0"
+      ]
+    },
+    {
+      "m_talent": "a4a98a2fa8d757e46a1725870cbfef57",
+      "m_aspects": [
+        "38e6feaac12577245aae7eb4297a22c1",
+        "1243a3d46dfff4a4db31f8d91b356545",
+        "f0b9820db60dc2b4bb75f9df498e2a10",
+        "2e97c52c87882d9459299ed48b4ffa15"
+      ],
+      "m_reactors": [
+        "e83e8917a168700428c362f89528e9a0"
+      ]
+    }
+  ],
+  "guid": "ab8a3978cc370454282a1eb50d31ac39",
+  "name": "ArcaneBlast_Unit"
+}

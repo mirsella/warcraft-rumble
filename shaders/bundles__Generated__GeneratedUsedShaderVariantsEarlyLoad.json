@@ -1,0 +1,467 @@
+{
+  "asset_file": "CAB-1d1402e3425887848189161a497ab38b",
+  "container_paths": [
+    "c4dddf14d04a3458295db4e5b921ff65"
+  ],
+  "name": "GeneratedUsedShaderVariantsEarlyLoad",
+  "object_type": "ShaderVariantCollection",
+  "path_id": -3035783299385697970,
+  "typetree": {
+    "m_Name": "GeneratedUsedShaderVariantsEarlyLoad",
+    "m_Shaders": [
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": -8164684830278873995
+        },
+        {
+          "variants": {
+            "item_count": 416,
+            "preview": [
+              {
+                "keywords": "''",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT'",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DEPTH_ON'",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DEPTH_ON _DISSOLVE_ON'",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DEPTH_ON _DISSOLVE_ON _DISSOLVE_WRAP_ON _EMISSIVE_WRAP_ON _MASK_ON'",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DEPTH_ON _DISSOLVE_ON _DISTORT_ON'",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DEPTH_ON _DISSOLVE_ON _DISTORT_ON _EMISSIVE_WRAP_ON'",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DEPTH_ON _DISSOLVE_ON _DISTORT_ON _EMISSIVE_WRAP_ON _MASKGRADIENT_ON _NORMAL_ON _NORMAL_TEX_ON'",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DEPTH_ON _DISSOLVE_ON _DISTORT_ON _EMISSIVE_WRAP_ON _MASKGRADIENT_ON _NORMAL_TEX_ON'",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DEPTH_ON _DISSOLVE_ON _DISTORT_ON _EMISSIVE_WRAP_ON _MASK_ON'",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DEPTH_ON _DISSOLVE_ON _DISTORT_ON _EMISSIVE_WRAP_ON _NORMAL_TEX_ON'",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DEPTH_ON _DISSOLVE_ON _DISTORT_ON _FRESNEL_ON _MASKGRADIENT_ON'",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DEPTH_ON _DISSOLVE_ON _DISTORT_ON _FRESNEL_ON _MASKGRADIENT_ON _MASK_ON'",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DEPTH_ON _DISSOLVE_ON _DISTORT_ON _FRESNEL_ON _MASKGRADIENT_ON _MASK_WRAP_ON'",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DEPTH_ON _DISSOLVE_ON _DISTORT_ON _FRESNEL_ON _MASK_ON'",
+                "passType": "0"
+              },
+              {
+                "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DEPTH_ON _DISSOLVE_ON _DISTORT_ON _LIGHTING_ON _MASKGRADIENT_ON'",
+                "passType": "0"
+              }
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2780119104229545394
+        },
+        {
+          "variants": [
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_ALPHA_ON _BASE_TEXTURE_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_ADD _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_ALPHA_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_MULTIPLY _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _COLOR_RAMP_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_MULTIPLY _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _COLOR_RAMP_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _COLOR_RAMP_ON _DISTORT_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_ADD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _COLOR_RAMP_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_MULTIPLY'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _COLOR_RAMP_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _COLOR_RAMP_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _COLOR_RAMP_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_ADD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _DISSOLVE_ON _DISTORT_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_MULTIPLY _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_ADD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_ADD _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_MULTIPLY'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_ADD _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_ADD _OVERLAY_ON _PREMULTIPLY_ALPHA_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_MULTIPLY'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _DISTORT_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_ADD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _DISTORT_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_ADD _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _DISTORT_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_ADD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_ADD _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_ADD _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _BASE_TEXTURE_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_MULTIPLY _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _DISSOLVE_ON _DISTORT_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_MULTIPLY _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_ALPHA_ON _BASE_TEXTURE_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_ADD _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_ALPHA_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_MULTIPLY _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _COLOR_RAMP_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_MULTIPLY _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _COLOR_RAMP_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _COLOR_RAMP_ON _DISTORT_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_ADD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _COLOR_RAMP_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_MULTIPLY'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _COLOR_RAMP_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _COLOR_RAMP_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _COLOR_RAMP_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_ADD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _DISSOLVE_ON _DISTORT_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_MULTIPLY _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_ADD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_ADD _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_MULTIPLY'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_ADD _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_ADD _OVERLAY_ON _PREMULTIPLY_ALPHA_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _DISSOLVE_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_MULTIPLY'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _DISTORT_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_ADD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _DISTORT_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_ADD _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _DISTORT_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_ADD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_ADD _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_ADD _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_BASE_TEXTURE_ON _OVERLAYALPHABLENDMODE_MULTIPLY _OVERLAYRGBBLENDMODE_MULTIPLY _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_DISSOLVE_ON _DISTORT_ON _OVERLAYALPHABLENDMODE_BASE _OVERLAYRGBBLENDMODE_MULTIPLY _OVERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'_OVERLAYALPHABLENDMODE_ADD _OVERLAYRGBBLENDMODE_TRANSPARENCYSTD _OVERLAY_ON'",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": -9155214179205432183
+        },
+        {
+          "variants": [
+            {
+              "keywords": "''",
+              "passType": "0"
+            },
+            {
+              "keywords": "'OUTLINE_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'OUTLINE_ON UNDERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'OUTLINE_ON UNDERLAY_ON UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'OUTLINE_ON UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT'",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 3156964424732634415
+        },
+        {
+          "variants": [
+            {
+              "keywords": "'OUTLINE_ON UNDERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'OUTLINE_ON UNDERLAY_ON UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT'",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 3039605131867672570
+        },
+        {
+          "variants": [
+            {
+              "keywords": "''",
+              "passType": "0"
+            },
+            {
+              "keywords": "'BEVEL_ON UNDERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'BEVEL_ON UNDERLAY_ON UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'GLOW_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'GLOW_ON UNDERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'GLOW_ON UNDERLAY_ON UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'GLOW_ON UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNDERLAY_ON'",
+              "passType": "0"
+            },
+            {
+              "keywords": "'UNDERLAY_ON UNITY_UI_ALPHACLIP UNITY_UI_CLIP_RECT'",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 3165797627563816581
+        },
+        {
+          "variants": [
+            {
+              "keywords": "''",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 14087140593439106
+        },
+        {
+          "variants": [
+            {
+              "keywords": "''",
+              "passType": "0"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": -6804158606991444664
+        },
+        {
+          "variants": [
+            {
+              "keywords": "''",
+              "passType": "13"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "m_FileID": 0,
+          "m_PathID": 4478318043019539228
+        },
+        {
+          "variants": [
+            {
+              "keywords": "''",
+              "passType": "0"
+            }
+          ]
+        }
+      ]
+    ]
+  }
+}

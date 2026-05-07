@@ -1,0 +1,67 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "2358ec699f3bb7f4dbdd1d1a77933921",
+    "bdeaa8488180a224189cd9e799fbba8d",
+    "3698c7e7b99989649bdbe5c3f99334f8",
+    "9ff0e09e07310724a8fe75d35a6640b7",
+    "41667b2482315614c92d908f99f6089b",
+    "3242d418881097c42afe0000c7b5d45d",
+    "32774190068c25543907e471766976ad",
+    "996b8ee1f56858b4abd736542bc29c3a",
+    "52bdae946c30863419ca79a4d610a9e1",
+    "c57d2e8a8d4c02a4b8aac5b8456648cf",
+    "6a9fba2aec3effe4fbd2c1edd657b84b",
+    "695e5bdf83928b1458f2fbd086246799",
+    "2925ba60cba374a448ef8850eff8e215",
+    "07189b07f1124cd43bded9c4e8e4a34c"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 3, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Chest",
+      "m_position": "0, 0.899902, 0.899902",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "d8565ed6595d6a04eb521e57161a03e2",
+    "1a73ce2c0910c9b46b498f347b2870ca",
+    "48e0df33692269b4d98627010f9f8069"
+  ],
+  "m_unitFlags": "Creature,FlyingUnit,Unstoppable",
+  "m_prepoolCount": 1,
+  "m_talents": [
+    {
+      "m_talent": "264347ed80c9f5e4ab6f60633fafcc2c",
+      "m_aspects": [
+        "20bdad3ef9b86e449b6db2380a6eafd6"
+      ]
+    },
+    {
+      "m_talent": "3eabf607771af4340b86f0be2f2811d3",
+      "m_aspects": [
+        "c8a22ca8d5d743b4581152bec53d931f",
+        "6e1549789d8eb214f9e98f16a82fb428"
+      ]
+    },
+    {
+      "m_talent": "d1028d2eba65a874e8ce2de9ad576196",
+      "m_aspects": [
+        "43174f9a9b74f944ebee51c4cb874192"
+      ],
+      "m_reactors": [
+        "717d285711d3e214aa658fa22e43c0e1"
+      ]
+    }
+  ],
+  "m_scriptLines": [
+    "38d1fa26783e46068bad6cd57e2a29ca"
+  ],
+  "guid": "98971ad33c5326e469dc661727e646d9",
+  "name": "FaerieDragon_Unit"
+}

@@ -1,0 +1,219 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "c18aaa4fedd3a0f45a737daf916b00fa"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "5c090565d42b44a2bee7eb55323412b8"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "28c9a894210c43f0841958ef6af915b8"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "78495051e4fc4b32ab46ac3d0ff5aea2"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "a9b1cbb9312a4427969dc9bc74e2cf20"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "3ef7e57e8b8d44919aa4207d586dba21"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "198b054794de451992ed3d44a4c55209"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "9ac1bd5f677c42878c3bfc6fa72de689"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "947d81f4ad364c6c9fd1da3961b8650f"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "42e1eda9025b4193b8e51db9cbd85f27"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "3d75045cb80b4472ae2250692d3be081"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "7f70455278374e48aae6942c1237bf77"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "606fa7a76f4d49b1a9291d1e83426e28"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "4f4b76b585ec45f1b460854a9b847f67"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "MountaineerBear_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "1c0b06a5931149f68aaa4aaa131b2346"
+    },
+    {
+      "ObjectName": "Mountaineer_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "230f81edaa4a49b698d590ff48692348"
+    },
+    {
+      "ObjectName": "Mountaineer_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c2f75ada3e8f4158a4dc08aeaa086d09"
+    },
+    {
+      "ObjectName": "Mountaineer_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "6dc2ca37328f480a9af761c490baa53f"
+    },
+    {
+      "ObjectName": "Mountaineer_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c47e0f5c9c124b1aae06480cc81130a9"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "755295b7d69a4cbaa367a01636b834bf"
+    },
+    {
+      "ObjectName": "Mountaineer_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "a1c61e0dfe0f4426b1daab13cd8831e3"
+    },
+    {
+      "ObjectName": "Mountaineer_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "465682be7b53481582ef65350621b28f"
+    },
+    {
+      "ObjectName": "Mountaineer_BiznicksAccurascope_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "67bd39f13c1c466d91b818e93d04413b"
+    },
+    {
+      "ObjectName": "Mountaineer_WarbearHarness_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "3a62ccb12ed94c82829d767b8131fd4d"
+    },
+    {
+      "ObjectName": "MountaineerBear_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "a245eedef49b404ba6a5e84c7045d2b9"
+    },
+    {
+      "ObjectName": "MountaineerBear_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "d36686159a50450ca743bd1d7d983e3f"
+    },
+    {
+      "ObjectName": "MountaineerBear_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "a1a151fcb1c04e2996f18da38b5e5949"
+    },
+    {
+      "ObjectName": "MountaineerDwarf_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "95cb2c26cbe048c498ab0d9c3b939aba"
+    },
+    {
+      "ObjectName": "MountaineerDwarf_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "7cdd7c6824d44f1eaeed52236f44538c"
+    },
+    {
+      "ObjectName": "MountaineerDwarf_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "52faa2c8225f480b9cb533775137f14f"
+    },
+    {
+      "ObjectName": "Mountaineer_BiznicksAccurascope_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "9f03e04d5a9e429fb9b2adbfe8f5d1b0"
+    },
+    {
+      "ObjectName": "Mountaineer_WarbearHarness_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "8d4cfc3ba67c4c16bc26c07959b11777"
+    },
+    {
+      "ObjectName": "MountaineerBear_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "a128248b70384d5c95fce041b972d85a"
+    },
+    {
+      "ObjectName": "MountaineerDwarf_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "b8d383d6c5b54c19a821a05cb2cabe41"
+    },
+    {
+      "ObjectName": "MountaineerDwarf_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "cd5fe7171a334eee9639cb6624056d9a"
+    },
+    {
+      "ObjectName": "Mountaineer_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "ea79e2c9aa1d4a1f8145b6ca60da67ef"
+    }
+  ],
+  "guid": "30a1b57cf1fa16c429619c4a3fcda749",
+  "name": "Mountaineer_Mini_MiniStrings"
+}

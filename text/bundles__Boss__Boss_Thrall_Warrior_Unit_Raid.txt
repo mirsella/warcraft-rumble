@@ -1,0 +1,47 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "647a6e86de4e97d4980783587c26f724",
+    "282a1007f141b4b4d8bc6a42174661b9",
+    "e33791e62070b5b4f9da8324d6d243a1",
+    "1fcafbd3973456a4b89b9c02b9b096a9",
+    "8b6286d6c12b7484c9a8b21baf7af748",
+    "99d58da34952b7b4597faaf87a696025",
+    "f09cb68a880e12e4da6d7b8b8c5d977d",
+    "b3f749e94d3bcd34eb7eee1416e313a1",
+    "695e5bdf83928b1458f2fbd086246799",
+    "eb13b843367b66f4e8b0b7a703403509",
+    "962b321bf949e402a8e3101f583d00bd",
+    "5c1952a681c534f2da07ef656f2893eb",
+    "2e24548669c47ba408b00aeba9870490",
+    "d97222d402f61c948b7534c3a67bb885",
+    "683a77daff64d3645bf05dea50b1ec96",
+    "4c039eec459657f42a7f6869e8eb3772",
+    "f129abec6846f3247a10e623faab7cea",
+    "0c6e1f606301dfa418c2f2cc3e160789"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_L",
+      "m_position": "-1, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_R",
+      "m_position": "1, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "339f87ea3bde68f4b999c96e55e2f016",
+    "1f0e9be7e355b5d4ba80bd15a6b29681"
+  ],
+  "m_unitFlags": "Creature,Unstoppable,RaidBoss",
+  "guid": "b9a0e35869fe1b642b5bdc3cad45cc88",
+  "name": "Boss_Thrall_Warrior_Unit_Raid"
+}

@@ -1,0 +1,11 @@
+# CriticalErrorPopup
+
+https://jira.atlassian.blizzard.com/browse/GRY-65209
+
+CriticalErrorPopup was showing with unloaded textures. The textures it uses are added to an atlas excluded from build. This likely explains why the textures appear to have never been loaded. In order to solve this issue, textures in CriticalErrorPopup.prefab
+were duplicated and moved to Resources/ then CriticalErrorPopup.prefab was modified to point to new textures. Also in order to have the textures in
+Resources/, the SkipPreprocessor label was added to each texture copy. The preprocessor would undo any changes to
+the texture like setting the new Button_blue.png to Sprite.
+
+
+

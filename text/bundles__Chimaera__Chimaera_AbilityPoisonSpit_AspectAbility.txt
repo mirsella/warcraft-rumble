@@ -1,0 +1,31 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-9",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquireRadius": "7",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.48",
+      "m_operations": [
+        "b11dd75991b32d94a93bd4cb203da369"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon_01"
+  ],
+  "m_checks": [
+    "73ed22f0abfe917428ee62bbc54f3cdf"
+  ],
+  "m_periodSeconds": "0.7",
+  "m_totalAbilityTime": "2.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "7",
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityPoisonSpit",
+  "m_favorNewAbilities": true,
+  "guid": "019936374d278534bbb9e47637e05acf",
+  "name": "Chimaera_AbilityPoisonSpit_AspectAbility"
+}

@@ -1,0 +1,83 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspectSkin": "059455fe3bea126498516fbdf0c798aa",
+  "m_aspects": [
+    "3de6484442c28914d9d663f4580d028e",
+    "733df0487d3dbf44cb6e835e025dc312",
+    "55c907c2dbdbaca448f41ca294ca33ac",
+    "eda139b35c34bbc4fa23a3fb4928f492",
+    "acb3a4ad39334604bab5312a5f7bc20d",
+    "0060942b7a197fa41af1fe8c2f4afa0b",
+    "f99cb7a01a1a9b64886f9621df70a317",
+    "e4c267447385f31449d96f26e877d119",
+    "32d603fa4ebc7814795a1fe2c25f0e39"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "0.335938, 3.080078, 1.090088",
+      "m_rotation": "0, 0, 0.707031, 0.707031"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Weapon_02",
+      "m_position": "0, 0, 8",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "af7447874bcd4b04f9a9227208dfa4cb",
+    "cd6bc0765e012444f9ce9dc5dcd05106",
+    "737c98082ae60ba4da66b2bc04cb75a4",
+    "2e580528066f2d741b3d7c930afe5be2"
+  ],
+  "m_unitFlags": "Creature,Leader,MediumGroundUnit,SkinnableMini",
+  "m_talents": [
+    {
+      "m_talent": "18b6ca8f232290b41b3b5ddea386144b",
+      "m_aspects": [
+        "870f50c7c1ed7ef4fbebd5ddad087392",
+        "5911c6210d05d654f9ceb6e1d9b49391"
+      ]
+    },
+    {
+      "m_talent": "1c6b65884b69f464280683116b39d255",
+      "m_aspects": [
+        "5911c6210d05d654f9ceb6e1d9b49391"
+      ]
+    },
+    {
+      "m_talent": "894fd9cd2aa9ad04489d953259213032",
+      "m_aspects": [
+        "37632ce756b014c41beec8ba9a9626f0",
+        "6b078c99284e6e14cbb962e8f547a1a9"
+      ]
+    },
+    {
+      "m_aspects": [
+        "5911c6210d05d654f9ceb6e1d9b49391"
+      ]
+    }
+  ],
+  "m_scriptLines": [
+    "e292249f429640b88bbd4b842f818823",
+    "a602e36a252d4751a5008c66d10c7754",
+    "38cf853def34465aa739d5d92ba7812c",
+    "8ed6a7bbad9042978c712d1fdd50d590",
+    "9993434d26f9413881cad6920c249252",
+    "4408aa63565d4b7ab20f9d326ad8f842",
+    "12b5fc926a444b5caeee4cc09f844140",
+    "c3cbb4d9ac6448f78ee0b21b87533177",
+    "d5362bf3118e48a99b6a68166aec1275",
+    "81e4a0465ab54c3bb4a08b119451856c"
+  ],
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "guid": "74cdf1ca5dade9f44a740fcd55184e58",
+  "name": "SylvanasLeader_Unit"
+}

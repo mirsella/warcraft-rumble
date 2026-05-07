@@ -1,0 +1,82 @@
+{
+  "asset_file": "CAB-5062f8c112cf9ff7f38ba55a0ca77833",
+  "container_paths": [
+    "40d89eb80c6884ce0844de2baee00159"
+  ],
+  "name": "PlayerXP",
+  "object_type": "MonoBehaviour",
+  "path_id": 9031225410497642260,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "PlayerXP",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -4871870053439106594
+    },
+    "m_currencyString": {
+      "assetReference": {
+        "m_FileID": 5,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "f63ec9848b3d4d7f853129b4b7de7ea9",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_currencyType": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_numCurrencyToSpawn": 1,
+    "m_optionalBoosterEffect": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_optionalBoosterStartEffect": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_options": {
+      "m_showCurrencyLabels": 1,
+      "m_showPlayerTapEffect": 0
+    },
+    "m_spawnDuration": 0.5,
+    "m_specialType": 2,
+    "m_startEffect": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_uiEffectReference": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 6467542398758493263
+      },
+      "m_assetGuid": "bbadfddf3de19e54b86ce1476cf71c26",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    }
+  }
+}

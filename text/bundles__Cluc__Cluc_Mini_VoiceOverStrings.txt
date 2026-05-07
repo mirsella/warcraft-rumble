@@ -1,0 +1,96 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "2e5e16f60adc0284793998f5ece4509e"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "3262e7dbb7024e839f13570887bc8109"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "b65fb31af5e645b3bef442396c4062ed"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "d0901a21e25a4db5a810dc8be2644d07"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "ed752b849cbe4e0185948ea0a4969f3b"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "0ba5d99db69947dab4ab36f033b13b64"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "6b4ab4dc4820471ab15d87895e451e51"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "40b3f88770064a66b1849087e34e66c1"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "0747935424dd4cd8adb91f11e766e90d"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "70446dc7d22a4473951377fe2ce6282c"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "8b04c615e5774e05b0883da863a0d14e"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "f797cad9fbe249dba8ee7bcb29206e4c"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "97bef16536c7466096025a5b09203d85"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "17f46430eb5947cd853de5f194b5e81e"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "C'luck",
+      "Gender": "Male",
+      "AudioFileName": "DX_C'luck_Intro_01.wav",
+      "ObjectName": "PilgrimsBounty_Mythic_WinginIt_Cluc_Burn_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Chicken noises!",
+      "Id": "3bdae7c7a8c64ceb8aa942055e86b171"
+    },
+    {
+      "Speaker": "C'luck",
+      "Gender": "Male",
+      "AudioFileName": "DX_C'luck_Intro_01.wav",
+      "ObjectName": "PilgrimsBounty_Mythic_WinginIt_Cluc_Mirage_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Chicken noises!",
+      "Id": "48e30057b8614e3586a5acfe5343e7c8"
+    },
+    {
+      "Speaker": "C'luck",
+      "Gender": "Male",
+      "AudioFileName": "DX_C'luck_Intro_01.wav",
+      "ObjectName": "Boss_Cluc_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Chicken noises!",
+      "Id": "85fdc621026f4ff5bb54b273ed8e9cdc"
+    }
+  ],
+  "guid": "66bb686cc9933604da2a6ceddde278d0",
+  "name": "Cluc_Mini_VoiceOverStrings"
+}

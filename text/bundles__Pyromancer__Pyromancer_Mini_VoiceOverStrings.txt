@@ -1,0 +1,96 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "ba4d7959fea217c49ac0ea4f480475ab"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "f631a70f3a5a42e9990209753d57cb32"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "53335e6b8c9d493a9285b931a85bba02"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "48a186c17bbe49a5ba6b8989e724f678"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "b7100530ffc34fa3a5d1606e670d16fa"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "b4c3f6016bf44499a700b69398fc11b3"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "d056a361bfd94ac4a7b96d7cf3246e35"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "fa6e15dd3ce54a27a15652da95c80d17"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "b45a2e13ee7e47e3b33da7e466cd8688"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "2102d279a53b40919d8dc66d3e109cff"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "3b30a597a6514fc99786878bf0721b0d"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "ba2b8d3cd3cb4b02ac4e261714299655"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "c9ffa2dc66df4bf49cb84f0b4abd1759"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "4965bb880e1f4671b4df872bb7ee8ab7"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Blackrock Pyromancer",
+      "Gender": "Female",
+      "AudioFileName": "DX_BlackrockPyromancer_Ready_03.wav",
+      "ObjectName": "Pyromancer_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "216b16cf80b24579aa61f74089ca096c"
+    },
+    {
+      "Speaker": "Blackrock Pyromancer",
+      "Gender": "Female",
+      "AudioFileName": "DX_BlackrockPyromancer_Ready_02.wav",
+      "ObjectName": "Pyromancer_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "2e620ba6e4bc49498f00f3c07818a91a"
+    },
+    {
+      "Speaker": "Blackrock Pyromancer",
+      "Gender": "Female",
+      "AudioFileName": "DX_BlackrockPyromancer_Ready_01.wav",
+      "ObjectName": "Pyromancer_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "502c020547e54163994d680b11774804"
+    }
+  ],
+  "guid": "3ff5baaaf26d1554fac7dfa44f555518",
+  "name": "Pyromancer_Mini_VoiceOverStrings"
+}

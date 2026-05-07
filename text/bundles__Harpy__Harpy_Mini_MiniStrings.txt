@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "0ce6bf1876555424dad2b7789cc14fc4"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "c7a532b355224493b9bbfc055ec02055"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "d2fe3c9fd7ec485fb45daaa661f96af2"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "1f3cee788fb8435898bf88ebaa74d1fd"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "9b902ffeedc7459abf381bfcc0a1c996"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "ee94cc49e2f34879b6f87d377aced12a"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "eae8459e96484725baf6489a68abf47f"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "c528394f138141598ff33759a087224e"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "e7ab7a5bafed436c94358ba8b1fa09ac"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "1bab99dbecba4c839715baf3621c3c9d"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "74182573bc394dc3a59d3321f9f4def0"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "c3d2f0ed3dd24a75afda40f96701258a"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "9d9f748330874e659fde448c7afacc33"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "f0c25d94a5bf4943b6701ea8bf86b654"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Harpy_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "0ba9b41972e24cfb99fdcbd883f33ddd"
+    },
+    {
+      "ObjectName": "Harpy_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "12644a0992c8451f894770648952be8c"
+    },
+    {
+      "ObjectName": "Harpy_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "3bee08a268844f1aaec4942ef38ec7ac"
+    },
+    {
+      "ObjectName": "Harpy_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "6cf71b088fe94dd1affa4f9ef1507569"
+    },
+    {
+      "ObjectName": "Harpy_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "535f6ef15ab644ccb607a9355616950c"
+    },
+    {
+      "ObjectName": "Harpy_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "737f2a309a354e189b527770927bbec6"
+    },
+    {
+      "ObjectName": "Harpy_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "6aad8d23514a4768806895fce0297425"
+    }
+  ],
+  "guid": "36d5074a3aa32964e9b0bb0b2c26812b",
+  "name": "Harpy_Mini_MiniStrings"
+}

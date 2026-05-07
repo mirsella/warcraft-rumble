@@ -1,0 +1,83 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "604a55b9a21658d4d85cdcf853866c3a",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.3732801,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "39e1a15103ac326409d1a1d0bff875da"
+    }
+  ],
+  "m_gold": "6",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "74cdf1ca5dade9f44a740fcd55184e58",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5",
+        "60d398f33339a43c0ad0ee7a7d57db7d"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "d404df1d0119b8f40a72fe0f6fc9797e",
+  "m_isLeader": true,
+  "m_portraitImage": "8890b556c8d495445ad0adc3a7829e62,Portrait_Leader_Sylvanas",
+  "m_leaderSelectImage": "564c0dbb787d9784fab471de2bafc843,Indicator_Sylvanas_Pose",
+  "m_defaultSkin": "6d09272af80be464d83f44a6e1c23463",
+  "m_collectionNameRef": "51fb539222c9478995438344191cfb0b",
+  "m_wildcardNameRef": "33ee27f2761b4422acd553cde318529f",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "m_descriptionRef": "2277516be38d4734ada09306098d31f3",
+  "m_abilityDescriptionRef": "4e5212776ce349999626bd873db8f593",
+  "m_shortSummaryRef": "7bc0764a53fa4291a6ea0642c04b4328",
+  "m_rewardStringRef": "7c1ee76555284b69b8203202ff8e5b4f",
+  "m_stats": "a6212c09f026e0146abe61b477c3b2e9",
+  "m_traits": [
+    "42435316cd54dc544a7955493dee1464",
+    "d9069f90feff79d4b9db4604b4a88dcf"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Sylvanas",
+  "m_equipPermission": "a5cf0d836be13794e91a6337ad8506dd",
+  "m_purchaseGoldCostRef": "590f30630f3a74e73982f9c7913fdce3",
+  "m_wildcardPurchaseGoldCostRef": "e442ea9559a8b4365b9dca66794feb50",
+  "m_purchasePermission": "e9f268f56dca40c47b0c701364d9c0f8",
+  "m_purchaseEvent": "a5a91d3abbe10a5489b2083de0623887",
+  "m_deployMethod": "Back",
+  "m_availableTalents": [
+    "894fd9cd2aa9ad04489d953259213032",
+    "18b6ca8f232290b41b3b5ddea386144b",
+    "1c6b65884b69f464280683116b39d255"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "1c6b65884b69f464280683116b39d255",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideArmyBuffs": true,
+      "m_armyBuffs": [
+        "c0ba32cd5aba83747a3e356eed38f986",
+        "4b3eefba8b9360e4097db86e7ae83b17"
+      ]
+    }
+  ],
+  "m_ownedRewards": [
+    "615bc3670dea1374ebe1e4c8956250ca"
+  ],
+  "m_armyBuffs": [
+    "c0ba32cd5aba83747a3e356eed38f986"
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_Sylvanas_Celebration",
+    "m_bankName": "DX_Unit_Sylvanas"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "ed5df580fad4c00449eb61a8c2b7520b",
+  "guid": "f6cdbc808a5205645af6155741a1cf12",
+  "name": "SylvanasLeader_Mini"
+}

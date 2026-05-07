@@ -1,0 +1,178 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "a9c0c2f8e3a61a542b0981dc736aac27"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "7c2a8d2e954f4d60b7fc5e672a5be5d9"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "c408c7e842f849159e3bdb2a88ef5dce"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "8a8922c00c6c479094e441dddcfe5188"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "38788fb159ab4dc8b5c9c12b19c54a1f"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "6668b96e006f4481a34ab3f65d35b256"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "2f0cab5676d749188fbeb0ed147a2c4d"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "0b6761a3735348299a098af89fa3bc1c"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "3c7b90450a434a4e9ca0384ab813b6ec"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "c6bc673d830647a896baecbf1d470361"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "4e83120513a8461593740e15c96cf6bc"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "6477bee0ebc74bdd868cbade563a812d"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "3a81a6848866461ba748cb47e4a5a00c"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "bce6c4f345064de2a4cbfdc53530e387"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "NightsongTD_GlaiveTower_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "8cbd1977cddf453eaaca062c281bb24d"
+    },
+    {
+      "ObjectName": "Huntress_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "8ed57f92cb92414ea244894451b35584"
+    },
+    {
+      "ObjectName": "Huntress_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "eddfc1d2086a4ca6ba47d3417b7a21e1"
+    },
+    {
+      "ObjectName": "Huntress_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "57719db32c5b45d9b9ed03589d3f88d2"
+    },
+    {
+      "ObjectName": "Huntress_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "e8b9d2855fe1473e9168af43e54810dd"
+    },
+    {
+      "ObjectName": "Huntress_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "bd118a2eddb6476d900c961a2ab24c09"
+    },
+    {
+      "ObjectName": "Huntress_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "4e7f0b06c10e4fb8952cf880a1768c2d"
+    },
+    {
+      "ObjectName": "NightsongTD_GlaiveTower_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "f9f57a953f6d450a939a997582156aca"
+    },
+    {
+      "ObjectName": "NightsongTD_GlaiveTower_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "ba0a0cdb65fe444fab37cb512fa5031c"
+    },
+    {
+      "ObjectName": "NightsongTD_GlaiveTower_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "53bb494ff2a942d9a017d6800e011d30"
+    },
+    {
+      "ObjectName": "Huntress_ElunesGuidance_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "580143b6d34b477cb366e767c238c5cd"
+    },
+    {
+      "ObjectName": "Huntress_Shadowmeld_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "5eb9eebfe5df4873a55144723a8d7ab9"
+    },
+    {
+      "ObjectName": "Huntress_ElunesGuidance_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "35b7623411044d4eb9692f826fb2c6b4"
+    },
+    {
+      "ObjectName": "Huntress_Shadowmeld_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "143a35fb8b8f4f27ae6cb18d00640d30"
+    },
+    {
+      "ObjectName": "NightsongTD_GlaiveTower_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "a1d6ae8ad4bf43e0a1b01da2181b57d6"
+    },
+    {
+      "ObjectName": "Huntress_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "da1b9a672daf4a9c8a05ba42e8f07080"
+    }
+  ],
+  "guid": "c827db467084d3c438e16455e5edd6ac",
+  "name": "Huntress_Mini_MiniStrings"
+}

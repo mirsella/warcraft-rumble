@@ -1,0 +1,71 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "7e9a513d624c4894fb7d2d7febc310a7",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.2555282,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "9b03c62e2db974f458e69dc6fa082059"
+    }
+  ],
+  "m_gold": "4",
+  "m_spawns": [
+    {
+      "m_assetReference": "b35ba7bc361e0dc40a9fcaeb911049cd",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "6363a4379e20042fc930e58c68a2c54d",
+  "m_portraitImage": "1b9ac90d7586e2d4fb9352bc61def9da,Indicator_WarsongRaider_Pose",
+  "m_collectionNameRef": "15d3865b80694619babda76a0b4cdd51",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "27abf625c024e44dab45d2de69c69614",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "2c430e0182b54fbbb13b265298a2ff1a",
+  "m_shortSummaryRef": "389a5ce062b54a28bfd2a63114d65fce",
+  "m_rewardStringRef": "dc8914e0543a4fad8bfd269abbb4f8cc",
+  "m_stats": "f1c0eefc69b8344e084b67f1d8dbeb19",
+  "m_traits": [
+    "b0e2d536f329a2247afcfacbcbd7b2f0",
+    "0b79d782d44f34249a3945f698feca15",
+    "6190bce9bf4db024d9a3748ff119128e"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_WarsongRaider",
+  "m_equipPermission": "e0356d3f76a2b48ae8afac4251fe87ce",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchasePermission": "15c70d0ce1016564b9e73eae4610386f",
+  "m_purchaseEvent": "9bd56b03c412a4f8788dcc8dc8a661c7",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "fef2f1bd4c1f4e5448ddce89b582265a",
+    "c423abc167856024cbd2a52e5222a2a8",
+    "4e48164af56b582438d7746fca8bbae2"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "c423abc167856024cbd2a52e5222a2a8",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideBalanceRole": true,
+      "m_balanceRoles": [
+        "4af47aeeae80db646ad58dd46ff26aa1"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_WarsongRaider_Celebration",
+    "m_bankName": "DX_Unit_WarsongRaider"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "a0c557d62d9b14debb29becc6d156ee8",
+  "name": "WarsongRaider_Mini"
+}

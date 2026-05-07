@@ -1,0 +1,143 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "37e55399fbb639744b7913178eb5af99"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "3edfb615502644ac9eb5e3917fdca67a"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "2ee3907685a2451e8c6ce725bc20245d"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "94420cadeef14d15b662e042474ab103"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "0e0402dbaaa4495d90709a4843191e10"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "a12b09d54a754573b1c88c2d7025e958"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "9279b981f94a42989a30685a93b70d6c"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "0500190156134a80969f2d3eaf0a8bec"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "b4845b03598143669fe1dbc33c12ac24"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "9dbc2bd318394cb9b06cbcc93b9cb902"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "d88d199fdd044557af004db4832d6166"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "bbd710172e2e48d5b68f9a5893159ed9"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "68c77d76263a4d9098986e0b68d7a0be"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "014e5cd5ef0c4b1f8f93866a66ffb62c"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "HarvestGolem_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "2f5227e9384749eaa9cd10414b8d34be"
+    },
+    {
+      "ObjectName": "HarvestGolem_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "7cdae71531cf4b9d8348c8e904d772fb"
+    },
+    {
+      "ObjectName": "HarvestGolem_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "b7d96f0a778e4ae5a2bc11b849c56bbf"
+    },
+    {
+      "ObjectName": "HarvestGolem_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "da328488e7a4461e9700e2e88094da04"
+    },
+    {
+      "ObjectName": "HarvestGolem_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "46c2c015f49149cba649488a1dbb9ac5"
+    },
+    {
+      "ObjectName": "HarvestGolem_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "a97056dc12064d41997195958b14c352"
+    },
+    {
+      "ObjectName": "HarvestGolem_Scarecrow_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "0975b0aedffd4f0ab9ed0c37c4c3bf2a"
+    },
+    {
+      "ObjectName": "HarvestGolem_CarrionFeast_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "30f02685fc7846f4b17f2e5ef7e55247"
+    },
+    {
+      "ObjectName": "HarvestGolem_CarrionFeast_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "d18eaad9b9e64284ad0831f64f9b3e96"
+    },
+    {
+      "ObjectName": "HarvestGolem_Scarecrow_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "3c455401a5ce45b4a9e3529b74e9ff16"
+    },
+    {
+      "ObjectName": "HarvestGolem_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": null,
+      "Id": "bb7fbda4c35f445fb3a6e09d1e81c75f"
+    }
+  ],
+  "guid": "b6a1aa0a02bf913438ad6a92fc9c95cc",
+  "name": "HarvestGolem_Mini_MiniStrings"
+}

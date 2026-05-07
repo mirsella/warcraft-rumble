@@ -1,0 +1,49 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "0eec994de1ecfe64f9d4b3db3fb43a63",
+    "21aaeb287982de347944385034b37b3a",
+    "5e75e57075fb80240a87e473d4028d0e",
+    "99565942e2ec1bd43b9332a5687f05ee",
+    "316ec29c75c5ec544811ed6736023e9f",
+    "405116dacba16aa4a9c35a1feb310e66",
+    "01a737b8dd8b5304f9a08f552644bc5e",
+    "fc8e58a306a05a147ad9daf15e9b32bb",
+    "ec276461bdfaf60418ea717f2cc3fc5a"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "acc1bf2fb7c248540abe990a4c667848",
+    "11fee98ab4a8d0d4a8e438c2fb6795c0"
+  ],
+  "m_unitFlags": "Creature,FlyingUnit",
+  "m_talents": [
+    {
+      "m_talent": "c6f85c634bfe79145935dc033ba955b3",
+      "m_aspects": [
+        "b620333eac4ce2f4abf41a4154576478",
+        "6d84df7b5bb97fb40b1a79f26685a2bf"
+      ]
+    },
+    {
+      "m_talent": "377519909310fd54c8f7773047219250",
+      "m_aspects": [
+        "a6698064e980df546bf88759b62adb49"
+      ]
+    },
+    {
+      "m_talent": "9a83af5b4c2bdbb4dbe7cdf82834cfbf",
+      "m_aspects": [
+        "d7a4ee801dc321e4f96a6e110938c9ad"
+      ]
+    }
+  ],
+  "guid": "148dbc4a29b04d84c96f75b8318064d2",
+  "name": "Harpy_Unit"
+}

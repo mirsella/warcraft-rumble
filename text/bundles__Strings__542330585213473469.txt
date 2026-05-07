@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "e49f2efdd410ef1459dca6767285add1"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "cd6cd0e13e054f6ba94c723a26b2d6f7"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "931ab75910fd405489c3ffa43d658489"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "d0d5c2c3d045496891d5a2cbdf4a613b"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "ba29ab86094d45b38aaedc59ede984c4"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "8c9737278a84489db1098c3a0ab64ee1"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "0238af7d0fb24497b1e17277075d8f05"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "24e3127c2079481a929aec11b53f7711"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "c2b09d9ad1f84ee29c216fc320b06e95"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "51e76f06601141c49db1db0f608c2e03"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "804ed21daebb4a4cb8b0e8b326085275"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "66ad066a9c084243affe20330c173893"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "dbd72932e7f1477092d3adc34ab60acd"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "41248eacd457420491fefe50f610f9c7"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Ancient_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "2f6d8ee746314b45b72667d1bcb9f3c0"
+    },
+    {
+      "ObjectName": "Ancient_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "6830502dcc164ba1a026f5d308c5406b"
+    }
+  ],
+  "guid": "377988ff8bd38c24c83cf77e7c73d166",
+  "name": "Strings"
+}

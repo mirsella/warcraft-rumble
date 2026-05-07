@@ -1,0 +1,87 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Thrall_Talent_CallOfTheHorde_MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "0b7f3890912f7de47930ed35ce48c785"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "c4b033ba19a14816ba7372730c18e635"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "ed012e4d2d1b429484c1ecc349ea4ce1"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "21fa2b0d8f12407f991e09b16a6ae59e"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "a0637d48057a42079771cb0fd4c9c175"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "c49719c334f244ba9f7d8f21dd08307a"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "25d458e93235490196213a89c86c7eef"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "53c2c3a03ff440dcb467d0a776721ef0"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "df4aaf442623444b85135817964b13f8"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "f095b6b926dc49859e83dd0de9e21e87"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "1c5b43ab16eb4f75b6b5efafc08c3d79"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "57e2065387e549e29407d746bbc69bde"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "47b160b35002483184dc88990a9d238d"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "fb3b3a2ec2d54bd7a4bdd8fabf07ff58"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "ThrallLeader_Talent_3.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "b5db597af55a4fa7b5d6c42102a635b9"
+    },
+    {
+      "ObjectName": "ThrallLeader_Talent_3.data",
+      "KeyFilter": "Talent/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "dcc95e78da774386880948eea716c3da"
+    },
+    {
+      "ObjectName": "ThrallLeader_CallOfTheHorde.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "e9779034257d466aab55df0bf956b7df"
+    }
+  ],
+  "guid": "69d39def82b6ac64fa005a05e3cc4f08",
+  "name": "ThrallLeader_TalentCallOfTheHorde_Strings"
+}

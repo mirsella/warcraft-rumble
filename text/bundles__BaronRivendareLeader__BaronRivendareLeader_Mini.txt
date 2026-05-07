@@ -1,0 +1,84 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "b019d1013a90e8b49995f290461a875c",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.2555282,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "1e1b46a39553ed345b06783c0cf7a3fe"
+    }
+  ],
+  "m_gold": "4",
+  "m_spawns": [
+    {
+      "m_assetReference": "76ca5a93b59a06e43aec5009fc3c42e3",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "a2fd38ce4e6534788a5dadf60aa8e238",
+  "m_isLeader": true,
+  "m_portraitImage": "d1888b79c42d2484db1cbc3635347de0,Portrait_Leader_BaronRivendare",
+  "m_leaderSelectImage": "338dcb5c62090d54cbb9175e7ee3bb56,Indicator_BaronRivendare_Pose",
+  "m_defaultSkin": "f88a079cdddf1f641a71f097277b471c",
+  "m_collectionNameRef": "c13f3d31eb6848a78de50346752720b7",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "27abf625c024e44dab45d2de69c69614",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "4d9914acffb74e018dd4774c9eb86fda",
+  "m_abilityDescriptionRef": "3826ae4e55f34543be8bbeaea92e4007",
+  "m_shortSummaryRef": "858ff100e68b4fcc8befae18e982c703",
+  "m_rewardStringRef": "8489257b526c427aa6fef5e43b1dd099",
+  "m_stats": "b65fe0dfc431c7e4e9ce1fbf644f0f37",
+  "m_traits": [
+    "6190bce9bf4db024d9a3748ff119128e",
+    "bc3250b64554fc94f8aecb3da7aec320",
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "0b79d782d44f34249a3945f698feca15"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_BaronRivendare_MOS",
+  "m_equipPermission": "f8b47b3ea0b25479aaeb4196f1a8d1e8",
+  "m_purchaseGoldCostRef": "590f30630f3a74e73982f9c7913fdce3",
+  "m_wildcardPurchaseGoldCostRef": "e442ea9559a8b4365b9dca66794feb50",
+  "m_purchasePermission": "e9f268f56dca40c47b0c701364d9c0f8",
+  "m_purchaseEvent": "e0d210e80edb9494695df57feb6d0375",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "70495b463c382d647901be5bcf97434a",
+    "4850d8cef0a804d459e241844e39f240",
+    "eadc7078d366223468c6bb11850c141c"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "eadc7078d366223468c6bb11850c141c",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideArmyBuffs": true,
+      "m_armyBuffs": [
+        "342c9dbc2c8fb8d449779a6303c6db6c",
+        "616547ca6acffa14b990747ba263256f"
+      ]
+    }
+  ],
+  "m_ownedRewards": [
+    "0b6244ca3996ef94cad38474aba893a1"
+  ],
+  "m_armyBuffs": [
+    "d16d0850cef3baa409db6c9b1aba01ff",
+    "71855de5f23097d46a3230a85f8f4e25"
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_BaronRivendare_Celebration",
+    "m_bankName": "DX_Unit_BaronRivendare"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "ed5df580fad4c00449eb61a8c2b7520b",
+  "guid": "9793ad29bc7416f4396456af39009d38",
+  "name": "BaronRivendareLeader_Mini"
+}

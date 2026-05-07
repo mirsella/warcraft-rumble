@@ -1,0 +1,47 @@
+{
+  "chunk_count": 2,
+  "chunks": [
+    {
+      "actual_compressed_size": 12286,
+      "actual_decompressed_size": 321692,
+      "chunk_index": 0,
+      "compressed_size": 12286,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 321692,
+      "offset": 0,
+      "parsed_subprogram_count": 55,
+      "platform": 9,
+      "platform_index": 0,
+      "platform_label": "gles3",
+      "program_parser_padding_bytes": 0,
+      "program_text": "recovered/shader/com.blizzard.arc__Shader__Shader_unity_builtin_extra_69__unity_builtin_extra_69.recovered_chunks/platform0_gles3_chunk0000.programs.txt"
+    },
+    {
+      "actual_compressed_size": 42097,
+      "actual_decompressed_size": 249264,
+      "chunk_index": 0,
+      "compressed_size": 42097,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 249264,
+      "offset": 12286,
+      "platform": 18,
+      "platform_index": 1,
+      "platform_label": "vulkan",
+      "program_parse_error": "error: unpack_from requires a buffer of at least 249524 bytes for unpacking 4 bytes at offset 249520 (actual buffer size is 249520)"
+    }
+  ],
+  "compressed_blob_size": 54383,
+  "decoded_string_count": 681,
+  "decoded_strings": "recovered/shader/com.blizzard.arc__Shader__Shader_unity_builtin_extra_69__unity_builtin_extra_69.decoded-strings.txt",
+  "decompressed_total_size": 570956,
+  "original_error": "error: unpack_from requires a buffer of at least 249268 bytes for unpacking 4 bytes at offset 249264 (actual buffer size is 249264)",
+  "program_text_chunk_count": 1,
+  "raw_omission_reason": "shader binary payload omitted from public dump",
+  "raw_omitted": true,
+  "raw_size": 62248,
+  "shader_binary_omission_reason": "raw and decompressed compiled shader binaries are intentionally omitted from the public dump",
+  "shader_binary_omitted": true,
+  "string_count": 189,
+  "strings": "recovered/shader/com.blizzard.arc__Shader__Shader_unity_builtin_extra_69__unity_builtin_extra_69.strings.txt",
+  "typetree": "recovered/shader/com.blizzard.arc__Shader__Shader_unity_builtin_extra_69__unity_builtin_extra_69.typetree.json"
+}

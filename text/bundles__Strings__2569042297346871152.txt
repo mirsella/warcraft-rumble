@@ -1,0 +1,108 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "df4ca237b240d5d4c94bdb4554dbf52e"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "d68335a1d31d478aa48496a2a5cea626"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "c74964f6aa254d4db2a3e2cb0b0c1a55"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "02c9b4c3b41b434faccd9c4a50a8f287"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "bd60e43771b54cdaa5c2d9f35273c247"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "903897eb10b44d3c93bc134ff8ec7881"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "0f33709f0b884866b3592094de7fb149"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "eecd1807acd848529b91734c6cb9b49a"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "e35d58856087426abe6062bb4f526f7d"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "a454efa3a2594b68968de7de308b5f48"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "99d7d9a78c3842e7a15472483ec3fe9d"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "b0cbf63ed3e642f59e23e984b9bc161c"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "b811f079b5bb47f68815d0abfdc428e8"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "0276b714e59f426a9c4f96c6f25c157b"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "WitchDoctor_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "08ad3696632b4e569ffc38ec971e5ca5"
+    },
+    {
+      "ObjectName": "WitchDoctor_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "41136ffa19444918a6ac4c0ec6901ed7"
+    },
+    {
+      "ObjectName": "WitchDoctor_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "4aacfa01beb241babe3559f9b87310fc"
+    },
+    {
+      "ObjectName": "WitchDoctor_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "62e76fdcd11249f5b75c0b9f2b9e12ff"
+    },
+    {
+      "ObjectName": "WitchDoctor_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "78b38d9b3a03491a84110ed408efda8a"
+    },
+    {
+      "ObjectName": "WitchDoctor_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "b715d9c9ce724259b7cd0db10760a4cf"
+    }
+  ],
+  "guid": "e9e5252db094ab24aa1ec29294a4da40",
+  "name": "Strings"
+}

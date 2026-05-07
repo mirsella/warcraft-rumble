@@ -1,0 +1,33 @@
+{
+  "asset_file": "CAB-c77e092bceaa3250d31efe56c70e575a",
+  "container_paths": [
+    "b64545e541c564964a4f7e06bfde569f"
+  ],
+  "name": "MissionFramerateFeature",
+  "object_type": "MonoBehaviour",
+  "path_id": -6671204955729844354,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "MissionFramerateFeature",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -2665504454724378161
+    },
+    "m_data": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_description": "Sets the target framerate per-device tier whilst in Mission. Must be an integer greater than zero.",
+    "m_featureAvailable": 1,
+    "m_tierValues": [
+      30,
+      30,
+      60,
+      60
+    ]
+  }
+}

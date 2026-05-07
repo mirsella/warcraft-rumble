@@ -1,0 +1,47 @@
+{
+  "asset_file": "CAB-3129fb1d6816420f9d50b0fc81251196",
+  "container_paths": [
+    "c84b31248d1b51b49b4757a77538d462"
+  ],
+  "name": "MiniSort_Rarity_Asc",
+  "object_type": "MonoBehaviour",
+  "path_id": 352064366447043566,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "MiniSort_Rarity_Asc",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -4303829523002437863
+    },
+    "m_criteria": [
+      {
+        "m_sortByType": 6,
+        "m_statType": ""
+      },
+      {
+        "m_sortByType": 5,
+        "m_statType": ""
+      },
+      {
+        "m_sortByType": 4,
+        "m_statType": ""
+      },
+      {
+        "m_sortByType": 1,
+        "m_statType": ""
+      }
+    ],
+    "m_name": "by Rarity (Ascending)",
+    "m_showRarityProgress": 1,
+    "m_sortState": 1,
+    "m_sprite": {
+      "m_FileID": 2,
+      "m_PathID": -1251549977142363391
+    },
+    "m_triggerName": ""
+  }
+}

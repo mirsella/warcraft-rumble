@@ -1,0 +1,21 @@
+{
+  "$type": "Gryphon.Data.AspectMissile, Assembly-CSharp",
+  "m_useProjectionForImpact": true,
+  "m_impactProjectionData": {
+    "m_start": "Source",
+    "m_fallbackStart": "Source",
+    "m_additionalDistance": "1"
+  },
+  "m_ballisticHeight": "2",
+  "m_pitchArc": "60",
+  "m_fixedTravelTime": true,
+  "m_fixedTravelTimeDuration": "0.4",
+  "m_bounce": {},
+  "m_retarget": {},
+  "m_impactOperations": [
+    "4df19059cddc1ff49a5b8f7db9e2d1bf"
+  ],
+  "m_destroyMissileOnDetach": false,
+  "guid": "70b4b0a4e44127c4cb220a00ab936a79",
+  "name": "Shared_SmallKnockup_AspectKnockbackMissile"
+}

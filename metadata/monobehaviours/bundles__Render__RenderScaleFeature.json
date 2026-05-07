@@ -1,0 +1,33 @@
+{
+  "asset_file": "CAB-c77e092bceaa3250d31efe56c70e575a",
+  "container_paths": [
+    "9c0712b4be160463398d9236c484d497"
+  ],
+  "name": "RenderScaleFeature",
+  "object_type": "MonoBehaviour",
+  "path_id": -7123958004853489594,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "RenderScaleFeature",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 1957744969909222059
+    },
+    "m_data": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_description": "Scales the gameplay camera target resolution to a proportion of full scale based on the current device tier. Will take floats between 0.0 and 1.0.",
+    "m_featureAvailable": 1,
+    "m_tierValues": [
+      0.5,
+      0.75,
+      0.8500000238418579,
+      1.0
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "209ca2ddc1565164f9423c567c40515f"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "6d2781b106ab4ae695cb897dd8a8acd3"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "e65f7d5c42e94352be34e6e7fa739d98"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "24bd9c495da241c1b3575fbe49d80ede"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "d7f8ba0a83aa4f3b82e3e5433c439799"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "04a112959e7d48ffa0e7496d74a7fcd8"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "e1f97f75241a4b6c9f06aa6730689104"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "b062345f3c8f432ebd0919ff548765ee"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "cb9d7ed39cdc4ac386b1e12a9d63a461"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "e2d5635c49914b7b9fd39132c5a897d5"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "e054af62d68b4bea8c86ae7bc55d71f2"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "ac14096e08c74db69e6698cd793ade07"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "f3c8d8c5291a4e2d8e840db52c0e6d75"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "c37c0154c0024ff68aad83bd230ad233"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "OhMyGourd_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "abb956327ba54f65bf25341615ea333c"
+    },
+    {
+      "ObjectName": "OhMyGourd_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "b1e7fa66924747c5a64990b090c70fa5"
+    },
+    {
+      "ObjectName": "OhMyGourd_Morph_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "c257b51ef01c4f4e9e8f54d65d27d770"
+    },
+    {
+      "ObjectName": "OhMyGourd_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "d1eaec3bebbe47efb8a9bb70d2df8f04"
+    },
+    {
+      "ObjectName": "OhMyGourd_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "e2f70637f67841678433e15407a5e78e"
+    },
+    {
+      "ObjectName": "OhMyGourd_Morph_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "fd926bd4703a4d10b3cd5d523f3693ee"
+    }
+  ],
+  "guid": "35edfab3daff38c4eae5fc01c9fac18f",
+  "name": "Strings"
+}

@@ -1,0 +1,389 @@
+FinalPost
+<noninit>
+unity_FogStart
+unity_FogEnd
+unity_FogDensity
+unity_FogColor
+RenderPipeline
+UniversalPipeline
+RenderType
+Opaque
+STEREO_INSTANCING_ON
+UNITY_SINGLE_PASS_STEREO
+STEREO_MULTIVIEW_ON
+STEREO_CUBEMAP_RENDER_ON
+DEBUG_DISPLAY
+SCREEN_COORD_OVERRIDE
+_POINT_SAMPLING
+_EASU_RCAS_AND_HDR_INPUT
+_FILM_GRAIN
+_DITHERING
+_LINEAR_TO_SRGB_CONVERSION
+_ENABLE_ALPHA_OUTPUT
+HDR_INPUT
+HDR_COLORSPACE_CONVERSION
+HDR_ENCODING&
+HDR_COLORSPACE_CONVERSION_AND_ENCODING
+_HDR_OVERLAY
+Hidden/Universal Render Pipeline/FinalPost
+pGlobals
+rMipBias,
+_BlitTexture 
+_Dithering_Params
+ueNoise_&
+gTiling2
+_SourceSizeT
+FsrRcasConstant$
+#ifdef VERTEX
+#version 310 es
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+TUNITY
+ uniform
+#endif%
+SUPPORTSh
+LOCATION
+(x) layout(locat
+K= x)/
+wBINDING.
+pbinding-
+, std140)
+vec4 Y
+PScaleq
+0) out highp vec2 vs_TEXCOORD0;
+u_xlat0;
+oid main()
+.x =  uint(
+bitfieldInsert(0, gl_VertexID, 1 & '
+0x1F), 1)));O
+h) & 2u)
+a0.xy =
+pgl_Posi
+2.0, 2.0) +
+Hzw =q
+return;
+FRAGMENT
+Qpreci
+mfloat;
+ mediump sampler2D Q
+SV_Targe
+LINEAR_TO_SRGB_CONVERSION
+log2(abs(g
+p3(0.416
+Wexp2(
+1.05499995, 
+_997, 
+greaterThanEqual(
+(0.00313080009, 
+2.9232101, 
+ITHERING
+0.x>=0.0k
+_1.0 :s
+Usqrt(
+00392156886, 
+947867334, 
+0.0773993805, 
+Dbooll
+FILM_GRAIN
+Jdot(]
+21267290
+r7151522
+0721750036
+GL_EXT_shader_
+#exten3
+ : enablev
+Q0.587
+R.zwzw
+R1 * -
+Uclamp$
+S? 0xF
+ _* 1.5
+[z) | 
+1m<*(-2
+Xi21),
+6Y6/76^
+5+10P5
+N6+26 
+5N10){i,
+5(/10[
+2' *6q
+9/w>|9
+2u:/20
+/11b/*
+:M/20s/
+2K9/29
+}?b27]=
+W=</18
+ILM_GRAINxB/
+ErainTB
+oTilingwB\
+q1267290
+9r7151522
+0721750036))
+hlslcc_movcTemp
+POINT_SAMPL]D/
+/xxf *
+</15U57
+/15[2,
+%/24+6
+2' *^q
+/11v/*
+:F(30!
+2_9/29
+:2/21-.
+}?b27q=
+k=</186y
+ILM_GRAIN\
+ErainhB
+oTiling
+By/yzr
+4 _FsrRcasConstantdC!
+"u11## +
+elFetch
+j-0.187
+pBitsToU
+Y65535
+npackHalf2x16(_
+x}><306M
+I/40TI
+4 n/40
+3H./b1
+4!KFXAA
+83">5 *
+_8.xzwD
+L4.yx5
+Vclamp&
+x&""0.:
+iX;: | 
+2Ii3),
++175&/45
+ILM_GRAINX
+Fr7151522
+0721750036))yL
+OHKint_
+Soffse
+Dbitsj
+HDmask
+~0) << uzQ&s)
+/xxP"*
+##/b0P"@
+Rop_no
+value) {\
+s - 1; }
+%O4.xz2
+7+10l7
+j8+26 
+7N10){
+7(/10[
+/12"8.
+/1008T
+028T/1038+
+%/2438
+3' *pu
+<@/10 <
+/27 <1
+9 <0/20
+/11~1*
+0 <M/20
+2 <F(30
+2g;/29
+>b20 <
+"<&10#</10M
+$</8).
+/20$<(/20$<
+/10%<"
+2 /202 
+8%<R/21%<;
+%<C/30%<s
+;i27%<
+7%<</21%<
+1%<..21
+%<-/21%<
+/21%<9
+1%<2/21
+%<2/21
+/13%<.
+%<E/21%<a
+3%<T/20%<#
+%/27%<
+/20&<)/20&<b
+?b27}?
+w?</18J}
+ILM_GRAIN
+ErainpD
+;r7151522
+0721750036))#-
+V}/yzr
+POINT_SAMPLyF/
+</15387
+/1595,
+&8/5).
+/1268.
+%/24G8
+kw/))~
+/103<@/104<
+/274<1
+94<0/20
+04<M/20
+24<F(30
+2{;/29
+>b204<
+6<&107</10M
+8</8).
+/208<(/208<
+/109<"
+F /20F 
+89<R/219<;
+9<C/309<s
+;i279<
+79<</219<
+19<..21
+9<-/219<
+/219<9
+19<2/2130
+9<2/21$0
+/139<.
+9<E/219<a
+39<T/209<#
+%/279<
+/20:<)/20:<b
+?</18r}
+~}/yzr
+/xxt"*
+"..xdJ
+80/109
+/12.8.
+%/24?8
+[w/))F
+/10+<@/10,<
+/27,<1
+9,<0/20
+0,<M/20
+2,<F(30
+2s;/29
+>b20,<
+.<&10/</10M
+0</8).
+/200<(/200<
+/101<"
+> /20> 
+81<R/211<;
+1<C/301<s
+;i271<
+71<</211<
+11<..21
+1<-/211<
+/211<9
+11<2/21+0
+1<2/21
+/131<.
+1<E/211<a
+31<T/201<#
+%/271<
+/202<)/202<b
+?</18b}
+Erain|D
+n}/yzr
+UnityDisplayOrientationPreTransform,
+Globals1485775367
+FsrRcasConstant0
+vMipBias,
+_SourceSize(
+BlitScale
+tTexture
+_BlueNoise_&
+3201781522
+2311815314`
+011090712\
+1449681645(
+1549232334
+`021069`
+04895891
+460561451
+4017953945
+213672574l
+Tp5956799
+73876951
+269454613
+4583832
+55256685
+1813081694
+805786117t
+3275216527x
+735675615
+66505013
+883021905
+058683511
+1197181812l
+77278584
+81883612l
+1428316679
+2778109910
+3113946009
+723137738,
+99210476
+813126208
+73176605
+95965584t
+770617139
+8079972770 
+76204334"
+661268663
+5080951100 
+2725863521
+}P38397
+O0543p 
+1777854982T
+018289156
+7271825
+D/83D#
+FILM_GRAIN$
+LINEAR_TO_SRGB_CONVERSIONP
+GLSL.std.45
+vs_TEXCOORD*
+4ff&?9;b
+VdUd/7
+{30$9%
+u5"<60:&
+4u'"/549&
+74C=9+8p5
+4M=9|7@Q
++86[=9+8/
+Ll9-809
+l9-829
+J9-809
+7@l9-8
++8/;P+8
+)HP+8/
+T6/uP+8
++8/TP+8
++8*;PT
+"E2p5&
+.p5/&.p5;
+ILM_GRAIN,h
+1%9&R2
+D%T1R%
+@hi" L
+-,&21*
+Dlm""4
+aiUTfC
+Pb@FXAA
+'/T|<;
+<39%@c
+ff&?>`
+"RPJ*p
+),(&v&,(/
+8!9%*8
+-,*&a*,*/
++H*&6(H*/
+POINT_SAMPL
+CI&9NlG
+,Sr}{?
+K:?P(9
+9!9%q8
+X/" 0X.&
++l*&D(l*/
+,Rqx(?
+-&a*d0/
+'(*&i$(*/
+~(*/T|(*
+"z*^ Q

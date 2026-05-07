@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Self",
+  "m_canAcquireSelf": true,
+  "m_acquireStealthed": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestTurnAngle",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_phasePeriodSeconds": "10.0",
+      "m_operations": [
+        "b36fa461ddae39b47ada375797caca84"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_rotateTowardsTarget": false,
+  "m_periodSeconds": "0.0",
+  "m_totalAbilityTime": "0.1",
+  "m_addIncomingDamageToTarget": false,
+  "m_ignorePathing": true,
+  "m_retainTarget": false,
+  "m_async": true,
+  "guid": "dac621dcedff3854e8323d07937eafdb",
+  "name": "ThrallLeader_TalentTotemicMastery_AspectAbility_SummonTotem"
+}

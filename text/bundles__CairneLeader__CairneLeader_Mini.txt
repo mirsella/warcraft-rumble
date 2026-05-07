@@ -1,0 +1,88 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "abff41cdeb57e3c408ea880327d98b6a",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.1,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "bd2fe593e2a2df94497fc7d828f0ca33"
+    }
+  ],
+  "m_gold": "5",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "8035bd7434055724db98d20732c78001"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "6363a4379e20042fc930e58c68a2c54d",
+  "m_isLeader": true,
+  "m_portraitImage": "07f1fe0dfed70d4499925d3647841da3,Portrait_Leader_Cairne",
+  "m_leaderSelectImage": "e947dd6f84ca6d042b0d3e75af01b567,Indicator_Cairne_Pose",
+  "m_collectionNameRef": "a6c7197c47cc44bc8ba778bdccb3634d",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "c375c5d5180d405b8a64fda03d76c781",
+  "m_abilityDescriptionRef": "852b8768d26347cc9ccf8abe7aaeb8d7",
+  "m_shortSummaryRef": "d4660ebb5ac24811bcf34f85ca1254b6",
+  "m_rewardStringRef": "d2137b318371464881ce5e9ac4157b92",
+  "m_stats": "c44c961bbf8bbb34f8f9baf87853080e",
+  "m_traits": [
+    "6190bce9bf4db024d9a3748ff119128e",
+    "3dda58bd89d2e424c8d0d49313183955"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Cairne",
+  "m_equipPermission": "09adf59e252c5490f84fe774921e7c16",
+  "m_purchaseGoldCostRef": "590f30630f3a74e73982f9c7913fdce3",
+  "m_wildcardPurchaseGoldCostRef": "e442ea9559a8b4365b9dca66794feb50",
+  "m_purchasePermission": "e9f268f56dca40c47b0c701364d9c0f8",
+  "m_purchaseEvent": "1a23ebe65eb733445b0cb82d7e4b2160",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "2c25599d5ebdf6646b2efe72f119e2c7",
+    "77f69e80854b8cb478c02250f996a5bc",
+    "9d83605098d959d41a86aff955d52b17"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "2c25599d5ebdf6646b2efe72f119e2c7",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "6190bce9bf4db024d9a3748ff119128e",
+        "3dda58bd89d2e424c8d0d49313183955",
+        "3939826581adb9840b7958b9d251a91e"
+      ]
+    },
+    {
+      "m_talent": "77f69e80854b8cb478c02250f996a5bc",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "6190bce9bf4db024d9a3748ff119128e",
+        "3dda58bd89d2e424c8d0d49313183955",
+        "0b79d782d44f34249a3945f698feca15"
+      ]
+    }
+  ],
+  "m_ownedRewards": [
+    "4b62861579e27db4aa7defe3f72db68a"
+  ],
+  "m_armyBuffs": [
+    "fb82e8fc7a8022444949b6f797d633ae"
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_Cairne_Celebration",
+    "m_bankName": "DX_Unit_Cairne"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "ed5df580fad4c00449eb61a8c2b7520b",
+  "guid": "83b3562b80fcc684d83dfdfa188250e2",
+  "name": "CairneLeader_Mini"
+}

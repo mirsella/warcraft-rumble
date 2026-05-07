@@ -1,0 +1,84 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "b96c374ac4af9ae4094d02e09ec1759d",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.1089681,
+    "m_maximum": 1
+  },
+  "m_checkOnDeploy": [
+    "5f5e161a74aa33147940e21901c8ff4b"
+  ],
+  "m_deploys": [
+    {
+      "m_assetReference": "3acf5cfd638fc2e41a6aa16a7ca6acd1"
+    }
+  ],
+  "m_gold": "5",
+  "m_spawns": [
+    {
+      "m_assetReference": "292b03e516aad2e45be506e873346930"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "1b3604c4818d44915aa937baed7169fd",
+  "m_isLeader": true,
+  "m_portraitImage": "6e7673c7b5b9e154a8e8b22066bb5fe2,Portrait_Leader_Ragnaros",
+  "m_leaderSelectImage": "78752b632660c7d4c93103ac20411cec,Indicator_Ragnaros_Pose",
+  "m_defaultSkin": "df1c19197b9de244ba00cb8b20b8d724",
+  "m_collectionNameRef": "b049052c330c489693a66569798ae437",
+  "m_wildcardNameRef": "43e9b47baf7e49c28ec926ec3ebc68c5",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "8cd08ad3ccbd46c19a01c342ee9766cb",
+  "m_abilityDescriptionRef": "0c6388fda5d048ea9dd76b7b0146ea7a",
+  "m_shortSummaryRef": "838c7ecdbbf84eb2bbb35486c9d1508c",
+  "m_rewardStringRef": "9a5e81e9aaf14cf4b9ac079a1950286d",
+  "m_stats": "5b4d44dadabc73e47a7efdf76d765c46",
+  "m_traits": [
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "b907dbf0b2e10b14ebba1de7c51b38da",
+    "6190bce9bf4db024d9a3748ff119128e",
+    "842bf4b7ff2975648be5665c4bd41b46",
+    "672fd5e247c14c94a98a0bbfc4e522ea"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Ragnaros",
+  "m_equipPermission": "5eda78c3ff9764a9f9af9580f7dc10c1",
+  "m_purchaseGoldCostRef": "590f30630f3a74e73982f9c7913fdce3",
+  "m_wildcardPurchaseGoldCostRef": "e442ea9559a8b4365b9dca66794feb50",
+  "m_purchasePermission": "eef29c05d07d4494f8326acf99e72b6a",
+  "m_purchaseEvent": "c9a7d2abafdd17b4c9fc93f47cbe06c4",
+  "m_deployMethod": "Back",
+  "m_availableTalents": [
+    "3ce3e4ee5d77655428b6d18148040d9a",
+    "c19239d92dd67d948a9b41f6e89f9aa2",
+    "1217400d396347e40a5ba4a180d3cebf"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "c19239d92dd67d948a9b41f6e89f9aa2",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideArmyBuffs": true,
+      "m_armyBuffs": [
+        "725b7cc1ea595d349963475835091711",
+        "106aef3ed6318d04a829f449617c8c63",
+        "d31d417d474977043949f7e2c4bcfa84"
+      ]
+    }
+  ],
+  "m_ownedRewards": [
+    "dd364654ec5ad3543bfd981022a3d83d"
+  ],
+  "m_armyBuffs": [
+    "d31d417d474977043949f7e2c4bcfa84"
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_Unit_Ragnaros_Celebration",
+    "m_bankName": "Unit_Ragnaros"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "ed5df580fad4c00449eb61a8c2b7520b",
+  "guid": "c706fbc7111351c429bbc679022a91b1",
+  "name": "RagnarosLeader_Mini"
+}

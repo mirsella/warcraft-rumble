@@ -1,0 +1,37 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Ally",
+  "m_canAcquireSelf": true,
+  "m_maximumAcquireHeight": "12",
+  "m_minimumAcquireHeight": "-12",
+  "m_acquireStealthed": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestLifeNormalized",
+  "m_acquireRadius": "8",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.28",
+      "m_operations": [
+        "7fc25e989f0d3cf4798c7ea01cdafdef",
+        "a831d23159e1a3b44901d626f4a66691",
+        "063e40172f01fae42ad873482f6219d9"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_checks": [
+    "32dfb059482848b4b9ce3656488b0140"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "4.0",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8",
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityHeal",
+  "m_priority": 2,
+  "guid": "daef3f5d8ec79894fbb915e56ca9746c",
+  "name": "TirionLeader_AbilityHeal_AspectAbility"
+}

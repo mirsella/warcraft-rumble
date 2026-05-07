@@ -1,0 +1,25 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.36",
+      "m_phasePeriodSeconds": "0.5",
+      "m_operations": [
+        "3b07f77f66518254fa038b75183a9d45"
+      ]
+    }
+  ],
+  "m_periodSeconds": "0.8",
+  "m_totalAbilityTime": "1.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_losWorldMask": "Bounds",
+  "m_range": "8.5",
+  "m_animParamName": "AbilityRoot",
+  "guid": "85d9aa78e201e6046a01a41477b53ac3",
+  "name": "Charlga_AbilityRoot_AspectAbility"
+}

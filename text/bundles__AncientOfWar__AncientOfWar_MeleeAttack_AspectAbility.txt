@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.0",
+      "m_operations": [
+        "e2be043ae1a99314da61708d90e0683e"
+      ],
+      "m_animParamName": "Attack0"
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "2.0",
+  "m_totalAbilityTime": "2.1",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.5",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityMelee",
+  "guid": "4ba7c0a782fab264ca8267a98bd6a4a5",
+  "name": "AncientOfWar_MeleeAttack_AspectAbility"
+}

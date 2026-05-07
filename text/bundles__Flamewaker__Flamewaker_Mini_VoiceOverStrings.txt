@@ -1,0 +1,76 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "20ca4a7c3b1cfff4f86257220acd2ab5"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "9e0898ed7e414db599d010f3830e7962"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "910701fb0a7d424783d5e25464a724c6"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "44d12577462d4f2c8a52d509cdab0d67"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "ad3af2a3692846d7b92e74469e18426b"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "11a947783b16424fa5453866e1b26b67"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "e7da75eb845449049d55e61027c6d17b"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "ec5b9ea7da5e4b3bb785273f7869f444"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "726bb1e9c66547f8bff069fcd61f3251"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "ed5f0201879948388619181bb58aa605"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "6a3f2eee3f774148a0788e189a884bc0"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "575cbfc74b474373ae326962649bf830"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "126c07e608e247a9a1c221aedf2ba0bf"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "5a5538c23eef41dea4b363a7390d6779"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Flamewaker",
+      "Gender": "Male",
+      "AudioFileName": "DX_Flamewaker_Ready_01.wav",
+      "ObjectName": "Flamewaker_ReadyReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "3d1ec3a7721c4504a74b3725aa4ffbe0"
+    }
+  ],
+  "guid": "8b5b0378e1a2b254792837e8f4d12430",
+  "name": "Flamewaker_Mini_VoiceOverStrings"
+}

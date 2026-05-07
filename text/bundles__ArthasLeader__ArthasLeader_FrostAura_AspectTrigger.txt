@@ -1,0 +1,20 @@
+{
+  "$type": "Gryphon.Data.AspectTrigger, Assembly-CSharp",
+  "m_height": "15",
+  "m_radius": "6.5",
+  "m_checks": [
+    "f380e6438a564ca498e3ac72fdf1ffc8",
+    "03825e3e8e9be2c40b80e187c6a2989a"
+  ],
+  "m_layerMask": "Unit,Building",
+  "m_onEntrance": [
+    "c6ef49eaf402aab438cfec72ec771567"
+  ],
+  "m_onExit": [
+    "2575ee199c3ebd34fb255d54779d13ff"
+  ],
+  "m_resetOnCapture": true,
+  "m_maxStacks": 1,
+  "guid": "530b5223e8bccb543aa69e059b4745a2",
+  "name": "ArthasLeader_FrostAura_AspectTrigger"
+}

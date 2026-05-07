@@ -1,0 +1,122 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "67aa536907ed79c48b6634ccc0ad87f4"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "642e428eeb004de0afba36f4228a6774"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "a98a6a7a552d40098d58cf132d340b48"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "e49ec11249894ea98d1bc148f92c0d49"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "9e8e55bc53364417a1aec3b6dc54c33b"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "db061c2dbc024cda815b11eacd462a3e"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "1a6b2c7a850744d69bb239512927e327"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "96a0e6644be2433184162411bc0302db"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "9b07a28758d44acf903db2ed5fdb3a31"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "9a86a68b53fe4782ab04c72eb137477d"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "946862b944294ab4997aab544929d98e"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "7b1b717023824ff5bf02a4a326030bf1"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "2fa88bcf0a4c4462b90af27c6b85b5cf"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "1883e2b8f1dc4c238e9ff53bab8c62c7"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "ThaurissanLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "483de6b08a644ae3be5252d15819559f"
+    },
+    {
+      "ObjectName": "ThaurissanLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "561aa2c7c1f54b878af39d81948ff78c"
+    },
+    {
+      "ObjectName": "ThaurissanLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "783a02a2da7a4d74ba488c7ba470e071"
+    },
+    {
+      "ObjectName": "ThaurissanLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": null,
+      "Id": "91f3ef4503294b5fbe1d9f36cd4f5b33"
+    },
+    {
+      "ObjectName": "ThaurissanLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c0eea9f25e3b43c590ddc0d7c5cc8d78"
+    },
+    {
+      "ObjectName": "ThaurissanLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "c77b4d5f466f426bae0bbf829cf99463"
+    },
+    {
+      "ObjectName": "ThaurissanLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c95effeda928459d850e3a2e48f2d9db"
+    },
+    {
+      "ObjectName": "ThaurissanLeader_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "cb0f2c7ead084dc691e326c25c5a2fb1"
+    }
+  ],
+  "guid": "e9c0f471c31f85c4990fe5a054abad79",
+  "name": "Strings"
+}

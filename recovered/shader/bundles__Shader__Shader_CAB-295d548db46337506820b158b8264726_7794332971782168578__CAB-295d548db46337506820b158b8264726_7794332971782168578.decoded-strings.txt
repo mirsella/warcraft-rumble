@@ -1,0 +1,3294 @@
+$Globals
+_GlobalMipBias
+_MainLightPosition
+_MainLightColor
+_AdditionalLightsCount
+_AdditionalLightsPosition
+_AdditionalLightsColor
+_AdditionalLightsAttenuation
+_AdditionalLightsSpotDir
+_WorldSpaceCameraPos
+_MainLightShadowOffset0
+_MainLightShadowOffset1
+_MainLightShadowParams
+_MainLightShadowmapSize
+_AdditionalShadowOffset0
+_AdditionalShadowOffset1
+_AdditionalShadowFadeParams
+_AdditionalShadowmapSize
+_AdditionalShadowParams
+_ColorKey0
+_ColorKey1
+_ColorKey2
+_ColorKey3
+_ColorKey4
+_ColorKey5
+_ColorKey6
+_ColorKey7
+_TimeKey0
+_TimeKey1
+_TimeKey2
+_TimeKey3
+_TimeKey4
+_TimeKey5
+_TimeKey6
+_TimeKey7
+_UnitLightingMultiplier
+_EmissiveMultiplier
+_TeamColorBrightness
+_WoundFlashDuration
+_WoundFlashStrength
+_WoundTime
+_MainLightWorldToShadow
+_AdditionalLightsWorldToShadow
+UnityPerMaterial
+UnityPerDraw
+unity_SpecCube0
+_BaseMap
+_BumpMap
+_MetallicGlossMap
+_MainLightShadowmapTexture
+_AdditionalLightsShadowmapTexture
+_MaterialColor
+_MaterialColorMultiplier
+_AddBlend
+_AddBlend2
+_AddBlendCount
+_ScrollTexA_ST
+_ScrollTexB_ST
+_ScrollMask_ST
+_TexAUV
+_TexBUV
+_MaskUV
+_ScrollSpeedAx
+_ScrollSpeedAy
+_ScrollSpeedBx
+_ScrollSpeedBy
+_ScrollTexColor
+_ScrollTexMultiplier
+_ScrollTexA
+_ScrollTexB
+_ScrollMask
+_FresnelColorMult
+_FresnelColorAdd
+_FresnelAlphaMult
+_FresnelAlphaAdd
+_VfxMaskUV
+_MaskTex_ST
+_MaskSpeed
+_MaskColorMult
+_MaskColorAdd
+_MaskAlphaMult
+_MaskAlphaAdd
+_MaskRotate
+_MaskTex
+_MaterialDissolve
+_DissolveTex_ST
+_DissolveSpeed
+_DissolveThickness
+_DissolveColorMult
+_DissolveColorAdd
+_DissolveAlphaMult
+_DissolveAlphaAdd
+_DissolveUV
+_DissolveRotate
+_DissolveTex
+$GlobalsD
+_EmissiveTexPrimary_ST
+_EmissiveUVPrimary
+_EmissiveSpeedPrimary
+_EmissiveRotatePrimary
+_EmissiveColorMultPrimary
+_EmissiveColorAddPrimary
+_EmissiveAlphaMultPrimary
+_EmissiveAlphaAddPrimary
+_EmissiveTexPrimary
+$GlobalsT
+_EmissiveTexSecondary_ST
+_EmissiveUVSecondary
+_EmissiveSpeedSecondary
+_EmissiveRotateSecondary
+_EmissiveColorMultSecondary
+_EmissiveColorAddSecondary
+_EmissiveAlphaMultSecondary
+_EmissiveAlphaAddSecondary
+_EmissiveTexSecondary
+_MatColor1
+_MatColor2
+_MatColor3
+_MatColor4
+_MatColor5
+_MatAlpha1
+_MatAlpha2
+_MatAlpha3
+_MatAlpha4
+_MatAlpha5
+_GradColorCount
+_GradAlphaCount
+_UvProjAxisX
+_UvProjAxisY
+_UvProjAxisZ
+_UvProjAxisW
+$Globalsd
+_MaskDissolveMult
+_MaskDissolveAdd
+$GlobalsL
+_EmissiveWrapUPrimary
+_EmissiveWrapVPrimary
+unity_FogColor
+$Globals$
+$Globalst
+$Globals\
+$GlobalsX
+$Globalsh
+$Globals4
+_ADDITIONAL_LIGHTS
+_ADDITIONAL_LIGHT_SHADOWS
+_MAIN_LIGHT_SHADOWS
+#ifdef VERTEX
+#version 310 es
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+#if HLSLCC_ENABLE_UNIFORM_BUFFERS
+#define UNITY_UNIFORM
+#define UNITY_UNIFORM uniform
+#endif
+#define UNITY_SUPPORTS_UNIFORM_LOCATION 1
+#if UNITY_SUPPORTS_UNIFORM_LOCATION
+#define UNITY_LOCATION(x) layout(location = x)
+#define UNITY_BINDING(x) layout(binding = x, std140)
+#define UNITY_LOCATION(x)
+#define UNITY_BINDING(x) layout(std140)
+uniform 
+vec3 _WorldSpaceCameraPos;
+vec4 hlslcc_mtx4x4unity_MatrixVP[4];
+vec4 hlslcc_mtx4x4_MainLightWorldToShadow[20];
+UNITY_BINDING(0) uniform UnityPerDraw {
+vec4                hlslcc_mtx4x4unity_ObjectToWorld[4];
+vec4                hlslcc_mtx4x4unity_WorldToObject[4];
+vec4 Xhlslcc_UnusedXunity_LODFade;
+mediump vec4                unity_WorldTransformParams;
+vec4 Xhlslcc_UnusedXunity_RenderingLayer;
+mediump vec4                unity_LightData;
+mediump vec4                unity_LightIndices[2];
+vec4 Xhlslcc_UnusedXunity_ProbesOcclusion;
+mediump vec4                unity_SpecCube0_HDR;
+mediump vec4 Xhlslcc_UnusedXunity_SpecCube1_HDR;
+vec4 Xhlslcc_UnusedXunity_SpecCube0_BoxMax;
+vec4 Xhlslcc_UnusedXunity_SpecCube0_BoxMin;
+vec4 Xhlslcc_UnusedXunity_SpecCube0_ProbePosition;
+vec4 Xhlslcc_UnusedXunity_SpecCube1_BoxMax;
+vec4 Xhlslcc_UnusedXunity_SpecCube1_BoxMin;
+vec4 Xhlslcc_UnusedXunity_SpecCube1_ProbePosition;
+vec4 Xhlslcc_UnusedXunity_LightmapST;
+vec4 Xhlslcc_UnusedXunity_DynamicLightmapST;
+mediump vec4                unity_SHAr;
+mediump vec4                unity_SHAg;
+mediump vec4                unity_SHAb;
+mediump vec4                unity_SHBr;
+mediump vec4                unity_SHBg;
+mediump vec4                unity_SHBb;
+mediump vec4                unity_SHC;
+vec4 Xhlslcc_UnusedXunity_RendererBounds_Min;
+vec4 Xhlslcc_UnusedXunity_RendererBounds_Max;
+vec4 Xhlslcc_UnusedXhlslcc_mtx4x4unity_MatrixPreviousM[4];
+vec4 Xhlslcc_UnusedXhlslcc_mtx4x4unity_MatrixPreviousMI[4];
+vec4 Xhlslcc_UnusedXunity_MotionVectorsParams;
+vec4 Xhlslcc_UnusedXunity_SpriteColor;
+vec4 Xhlslcc_UnusedXunity_SpriteProps;
+UNITY_BINDING(1) uniform UnityPerMaterial {
+vec4                _BaseMap_ST;
+vec4 Xhlslcc_UnusedX_BaseMap_TexelSize;
+vec4 Xhlslcc_UnusedX_DetailAlbedoMap_ST;
+mediump vec4                _BaseColor;
+mediump vec4 Xhlslcc_UnusedX_SpecColor;
+mediump vec4 Xhlslcc_UnusedX_EmissionColor;
+mediump float Xhlslcc_UnusedX_Cutoff;
+mediump float Xhlslcc_UnusedX_Smoothness;
+mediump float Xhlslcc_UnusedX_Metallic;
+mediump float                _BumpScale;
+mediump float Xhlslcc_UnusedX_Parallax;
+mediump float Xhlslcc_UnusedX_OcclusionStrength;
+mediump float Xhlslcc_UnusedX_ClearCoatMask;
+mediump float Xhlslcc_UnusedX_ClearCoatSmoothness;
+mediump float Xhlslcc_UnusedX_DetailAlbedoMapScale;
+mediump float Xhlslcc_UnusedX_DetailNormalMapScale;
+mediump float Xhlslcc_UnusedX_Surface;
+vec4 Xhlslcc_UnusedXunity_MipmapStreaming_DebugTex_ST;
+vec4 Xhlslcc_UnusedXunity_MipmapStreaming_DebugTex_TexelSize;
+vec4 Xhlslcc_UnusedXunity_MipmapStreaming_DebugTex_MipInfo;
+vec4 Xhlslcc_UnusedXunity_MipmapStreaming_DebugTex_StreamInfo;
+in highp vec4 in_COLOR0;
+in highp vec4 in_POSITION0;
+in highp vec3 in_NORMAL0;
+in highp vec4 in_TANGENT0;
+in highp vec2 in_TEXCOORD0;
+in highp vec2 in_TEXCOORD1;
+layout(location = 0) out mediump vec4 vs_COLOR0;
+layout(location = 1) out highp vec4 vs_TEXCOORD0;
+layout(location = 7) out mediump vec3 vs_TEXCOORD1;
+layout(location = 2) out highp vec3 vs_TEXCOORD2;
+layout(location = 3) out mediump vec4 vs_TEXCOORD3;
+layout(location = 4) out mediump vec4 vs_TEXCOORD4;
+layout(location = 5) out mediump vec4 vs_TEXCOORD5;
+layout(location = 8) out mediump vec4 vs_TEXCOORD6;
+layout(location = 6) out highp vec4 vs_TEXCOORD7;
+layout(location = 9) out highp vec4 vs_TEXCOORD8;
+vec4 u_xlat0;
+vec4 u_xlat1;
+vec3 u_xlat2;
+vec4 u_xlat3;
+mediump float u_xlat16_4;
+float u_xlat15;
+bool u_xlatb15;
+void main()
+    vs_COLOR0 = in_COLOR0;
+    vs_TEXCOORD0.xy = in_TEXCOORD0.xy * _BaseMap_ST.xy + _BaseMap_ST.zw;
+    vs_TEXCOORD0.zw = in_TEXCOORD1.xy * _BaseMap_ST.xy + _BaseMap_ST.zw;
+    vs_TEXCOORD1.xyz = vec3(0.0, 0.0, 0.0);
+    u_xlat0.xyz = in_POSITION0.yyy * hlslcc_mtx4x4unity_ObjectToWorld[1].xyz;
+    u_xlat0.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].xyz * in_POSITION0.xxx + u_xlat0.xyz;
+    u_xlat0.xyz = hlslcc_mtx4x4unity_ObjectToWorld[2].xyz * in_POSITION0.zzz + u_xlat0.xyz;
+    u_xlat0.xyz = u_xlat0.xyz + hlslcc_mtx4x4unity_ObjectToWorld[3].xyz;
+    vs_TEXCOORD2.xyz = u_xlat0.xyz;
+    u_xlat1.x = dot(in_NORMAL0.xyz, hlslcc_mtx4x4unity_WorldToObject[0].xyz);
+    u_xlat1.y = dot(in_NORMAL0.xyz, hlslcc_mtx4x4unity_WorldToObject[1].xyz);
+    u_xlat1.z = dot(in_NORMAL0.xyz, hlslcc_mtx4x4unity_WorldToObject[2].xyz);
+    u_xlat15 = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat15 = max(u_xlat15, 1.17549435e-38);
+    u_xlat15 = inversesqrt(u_xlat15);
+    u_xlat1.xyz = vec3(u_xlat15) * u_xlat1.xyz;
+    u_xlat2.xyz = (-u_xlat0.xyz) + _WorldSpaceCameraPos.xyz;
+    u_xlat1.w = u_xlat2.x;
+    vs_TEXCOORD3 = u_xlat1;
+    u_xlat3.xyz = in_TANGENT0.yyy * hlslcc_mtx4x4unity_ObjectToWorld[1].xyz;
+    u_xlat3.xyz = hlslcc_mtx4x4unity_ObjectToWorld[0].xyz * in_TANGENT0.xxx + u_xlat3.xyz;
+    u_xlat3.xyz = hlslcc_mtx4x4unity_ObjectToWorld[2].xyz * in_TANGENT0.zzz + u_xlat3.xyz;
+    u_xlat15 = dot(u_xlat3.xyz, u_xlat3.xyz);
+    u_xlat3.xyz = vec3(u_xlat15) * u_xlat3.xyz;
+    u_xlat3.w = u_xlat2.y;
+    vs_TEXCOORD5.w = u_xlat2.z;
+    vs_TEXCOORD4 = u_xlat3;
+    u_xlat2.xyz = u_xlat1.zxy * u_xlat3.yzx;
+    u_xlat1.xyz = u_xlat1.yzx * u_xlat3.zxy + (-u_xlat2.xyz);
+    u_xlatb15 = unity_WorldTransformParams.w>=0.0;
+    u_xlat15 = (u_xlatb15) ? 1.0 : -1.0;
+    u_xlat16_4 = u_xlat15 * in_TANGENT0.w;
+    vs_TEXCOORD5.xyz = u_xlat1.xyz * vec3(u_xlat16_4);
+    vs_TEXCOORD6 = vec4(0.0, 0.0, 0.0, 0.0);
+    u_xlat1.xyz = u_xlat0.yyy * hlslcc_mtx4x4_MainLightWorldToShadow[1].xyz;
+    u_xlat1.xyz = hlslcc_mtx4x4_MainLightWorldToShadow[0].xyz * u_xlat0.xxx + u_xlat1.xyz;
+    u_xlat1.xyz = hlslcc_mtx4x4_MainLightWorldToShadow[2].xyz * u_xlat0.zzz + u_xlat1.xyz;
+    vs_TEXCOORD7.xyz = u_xlat1.xyz + hlslcc_mtx4x4_MainLightWorldToShadow[3].xyz;
+    vs_TEXCOORD7.w = 0.0;
+    vs_TEXCOORD8 = in_POSITION0;
+    u_xlat1 = u_xlat0.yyyy * hlslcc_mtx4x4unity_MatrixVP[1];
+    u_xlat1 = hlslcc_mtx4x4unity_MatrixVP[0] * u_xlat0.xxxx + u_xlat1;
+    u_xlat0 = hlslcc_mtx4x4unity_MatrixVP[2] * u_xlat0.zzzz + u_xlat1;
+    gl_Position = u_xlat0 + hlslcc_mtx4x4unity_MatrixVP[3];
+    return;
+#ifdef FRAGMENT
+#ifdef GL_EXT_shader_texture_lod
+#extension GL_EXT_shader_texture_lod : enable
+precision highp float;
+precision highp int;
+vec4 ImmCB_0[4];
+vec2 _GlobalMipBias;
+vec4 _MainLightPosition;
+mediump vec4 _MainLightColor;
+mediump vec4 _AdditionalLightsCount;
+vec4 _AdditionalLightsPosition[32];
+mediump vec4 _AdditionalLightsColor[32];
+mediump vec4 _AdditionalLightsAttenuation[32];
+mediump vec4 _AdditionalLightsSpotDir[32];
+vec4 _Time;
+vec4 _MainLightShadowOffset0;
+vec4 _MainLightShadowOffset1;
+vec4 _MainLightShadowParams;
+vec4 _MainLightShadowmapSize;
+vec4 _AdditionalShadowOffset0;
+vec4 _AdditionalShadowOffset1;
+vec4 _AdditionalShadowFadeParams;
+vec4 _AdditionalShadowmapSize;
+vec4 _AdditionalShadowParams[32];
+vec4 hlslcc_mtx4x4_AdditionalLightsWorldToShadow[128];
+mediump vec4 _ColorKey0;
+mediump vec4 _ColorKey1;
+mediump vec4 _ColorKey2;
+mediump vec4 _ColorKey3;
+mediump vec4 _ColorKey4;
+mediump vec4 _ColorKey5;
+mediump vec4 _ColorKey6;
+mediump vec4 _ColorKey7;
+mediump float _TimeKey0;
+mediump float _TimeKey1;
+mediump float _TimeKey2;
+mediump float _TimeKey3;
+mediump float _TimeKey4;
+mediump float _TimeKey5;
+mediump float _TimeKey6;
+mediump float _TimeKey7;
+float _UnitLightingMultiplier;
+mediump float _EmissiveMultiplier;
+mediump float _TeamColorBrightness;
+mediump float _WoundFlashDuration;
+mediump float _WoundFlashStrength;
+mediump float _WoundTime;
+UNITY_LOCATION(0) uniform mediump samplerCube unity_SpecCube0;
+UNITY_LOCATION(1) uniform mediump sampler2D _BaseMap;
+UNITY_LOCATION(2) uniform mediump sampler2D _BumpMap;
+UNITY_LOCATION(3) uniform mediump sampler2D _MetallicGlossMap;
+UNITY_LOCATION(4) uniform mediump sampler2D _MainLightShadowmapTexture;
+UNITY_LOCATION(5) uniform mediump sampler2DShadow hlslcc_zcmp_MainLightShadowmapTexture;
+UNITY_LOCATION(6) uniform mediump sampler2D _AdditionalLightsShadowmapTexture;
+UNITY_LOCATION(7) uniform mediump sampler2DShadow hlslcc_zcmp_AdditionalLightsShadowmapTexture;
+layout(location = 0) in mediump  vec4 vs_COLOR0;
+layout(location = 1) in highp  vec4 vs_TEXCOORD0;
+layout(location = 2) in highp  vec3 vs_TEXCOORD2;
+layout(location = 3) in mediump  vec4 vs_TEXCOORD3;
+layout(location = 4) in mediump  vec4 vs_TEXCOORD4;
+layout(location = 5) in mediump  vec4 vs_TEXCOORD5;
+layout(location = 6) in highp  vec4 vs_TEXCOORD7;
+layout(location = 0) out mediump vec4 SV_Target0;
+mediump vec4 u_xlat16_0;
+bvec4 u_xlatb0;
+mediump vec4 u_xlat16_1;
+vec4 u_xlat2;
+mediump vec4 u_xlat16_2;
+mediump vec4 u_xlat16_3;
+bvec4 u_xlatb3;
+vec3 u_xlat4;
+bvec4 u_xlatb4;
+mediump vec4 u_xlat16_5;
+bvec3 u_xlatb5;
+mediump vec3 u_xlat16_6;
+vec3 u_xlat7;
+vec3 u_xlat8;
+bvec4 u_xlatb8;
+mediump vec3 u_xlat16_9;
+mediump vec3 u_xlat16_10;
+mediump vec3 u_xlat16_11;
+mediump vec3 u_xlat16_12;
+mediump vec3 u_xlat16_13;
+vec4 u_xlat14;
+mediump vec4 u_xlat16_14;
+mediump vec3 u_xlat16_15;
+mediump vec3 u_xlat16_16;
+mediump vec3 u_xlat16_17;
+mediump vec3 u_xlat16_18;
+mediump vec3 u_xlat16_19;
+mediump vec3 u_xlat16_20;
+vec4 u_xlat21;
+mediump vec4 u_xlat16_21;
+vec4 u_xlat22;
+mediump vec4 u_xlat16_22;
+vec4 u_xlat23;
+mediump vec4 u_xlat16_23;
+vec4 u_xlat24;
+mediump vec4 u_xlat16_24;
+vec3 u_xlat25;
+vec4 u_xlat26;
+vec4 u_xlat27;
+bvec4 u_xlatb27;
+vec4 u_xlat28;
+mediump vec2 u_xlat16_28;
+vec4 u_xlat29;
+mediump vec3 u_xlat16_29;
+vec2 u_xlat30;
+vec3 u_xlat31;
+mediump vec3 u_xlat16_32;
+mediump vec2 u_xlat16_33;
+vec4 u_xlat34;
+mediump vec2 u_xlat16_34;
+vec4 u_xlat35;
+mediump vec4 u_xlat16_35;
+vec3 u_xlat36;
+vec3 u_xlat37;
+float u_xlat38;
+mediump float u_xlat16_38;
+bool u_xlatb38;
+vec3 u_xlat42;
+mediump float u_xlat16_42;
+uint u_xlatu42;
+bvec3 u_xlatb42;
+float u_xlat65;
+mediump vec3 u_xlat16_71;
+float u_xlat80;
+mediump float u_xlat16_80;
+uint u_xlatu80;
+bool u_xlatb80;
+mediump vec2 u_xlat16_98;
+mediump vec2 u_xlat16_99;
+vec2 u_xlat101;
+mediump vec2 u_xlat16_104;
+vec2 u_xlat106;
+vec2 u_xlat107;
+mediump vec2 u_xlat16_110;
+mediump vec2 u_xlat16_111;
+vec2 u_xlat112;
+float u_xlat115;
+mediump float u_xlat16_115;
+mediump float u_xlat16_116;
+float u_xlat118;
+mediump float u_xlat16_118;
+int u_xlati118;
+uint u_xlatu118;
+bool u_xlatb118;
+mediump float u_xlat16_120;
+float u_xlat121;
+int u_xlati121;
+float u_xlat122;
+mediump float u_xlat16_123;
+mediump float u_xlat16_124;
+mediump float u_xlat16_125;
+mediump float u_xlat16_126;
+mediump float u_xlat16_127;
+float u_xlat129;
+mediump float u_xlat16_129;
+mediump float u_xlat16_130;
+mediump float u_xlat16_131;
+float u_xlat139;
+mediump float u_xlat16_139;
+int u_xlati139;
+bool u_xlatb139;
+float u_xlat140;
+mediump float u_xlat16_140;
+int u_xlati140;
+bool u_xlatb140;
+float u_xlat141;
+mediump float u_xlat16_141;
+ImmCB_0[0] = vec4(1.0,0.0,0.0,0.0);
+ImmCB_0[1] = vec4(0.0,1.0,0.0,0.0);
+ImmCB_0[2] = vec4(0.0,0.0,1.0,0.0);
+ImmCB_0[3] = vec4(0.0,0.0,0.0,1.0);
+    u_xlat16_0 = texture(_BaseMap, vs_TEXCOORD0.xy, _GlobalMipBias.x);
+    u_xlat16_1.xyz = u_xlat16_0.xyz * _BaseColor.xyz;
+    u_xlat16_0.xyz = texture(_BumpMap, vs_TEXCOORD0.xy, _GlobalMipBias.x).xyz;
+    u_xlat16_2.xyz = u_xlat16_0.xyz * vec3(2.0, 2.0, 2.0) + vec3(-1.0, -1.0, -1.0);
+    u_xlat16_2.xy = u_xlat16_2.xy * vec2(vec2(_BumpScale, _BumpScale));
+    u_xlat16_115 = (-u_xlat16_0.w) + 1.0;
+    u_xlatb0.x = _TimeKey0>=0.0;
+    u_xlatb38 = _TimeKey0>=u_xlat16_115;
+    u_xlat0.x = u_xlatb0.x ? 1.0 : float(0.0);
+    u_xlat0.xzw = u_xlat0.xxx * _ColorKey0.xyz;
+    u_xlat16_3.xyz = (bool(u_xlatb38)) ? u_xlat0.xzw : vec3(0.0, 0.0, 0.0);
+    u_xlatb4 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_115));
+    u_xlatb5.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey1)), vec4(u_xlat16_115)).xyz;
+    u_xlatb4.x = u_xlatb4.x && u_xlatb5.x;
+    u_xlatb4.y = u_xlatb4.y && u_xlatb5.y;
+    u_xlatb4.z = u_xlatb4.z && u_xlatb5.z;
+    u_xlat16_5 = vec4(u_xlat16_115) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlat16_6.xyz = -abs(vec3(_TimeKey0, _TimeKey1, _TimeKey2)) + abs(vec3(_TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlat7.xyz = max(u_xlat16_6.xyz, vec3(0.00200000009, 0.00200000009, 0.00200000009));
+    u_xlat7.xyz = vec3(1.0) / vec3(u_xlat7.xyz);
+    u_xlat8.xyz = u_xlat16_5.xyz * u_xlat7.xyz;
+    u_xlat8.xyz = clamp(u_xlat8.xyz, 0.0, 1.0);
+    u_xlat16_6.xyz = (-_ColorKey0.xyz) + _ColorKey1.xyz;
+    u_xlat16_9.xyz = u_xlat8.xxx * u_xlat16_6.xyz + _ColorKey0.xyz;
+    u_xlat16_9.xyz = (u_xlatb4.x) ? u_xlat16_9.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_3.xyz = u_xlat16_3.xyz + u_xlat16_9.xyz;
+    u_xlat16_9.xyz = (-_ColorKey1.xyz) + _ColorKey2.xyz;
+    u_xlat16_10.xyz = u_xlat8.yyy * u_xlat16_9.xyz + _ColorKey1.xyz;
+    u_xlat16_10.xyz = (u_xlatb4.y) ? u_xlat16_10.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_3.xyz = u_xlat16_3.xyz + u_xlat16_10.xyz;
+    u_xlat16_10.xyz = (-_ColorKey2.xyz) + _ColorKey3.xyz;
+    u_xlat16_11.xyz = u_xlat8.zzz * u_xlat16_10.xyz + _ColorKey2.xyz;
+    u_xlat16_11.xyz = (u_xlatb4.z) ? u_xlat16_11.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_3.xyz = u_xlat16_3.xyz + u_xlat16_11.xyz;
+    u_xlatb8 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_115));
+    u_xlatb38 = u_xlatb4.w && u_xlatb8.x;
+    u_xlat16_116 = -abs(_TimeKey3) + abs(_TimeKey4);
+    u_xlat4.x = max(u_xlat16_116, 0.00200000009);
+    u_xlat4.x = float(1.0) / float(u_xlat4.x);
+    u_xlat42.x = u_xlat4.x * u_xlat16_5.w;
+    u_xlat42.x = clamp(u_xlat42.x, 0.0, 1.0);
+    u_xlat16_11.xyz = (-_ColorKey3.xyz) + _ColorKey4.xyz;
+    u_xlat16_12.xyz = u_xlat42.xxx * u_xlat16_11.xyz + _ColorKey3.xyz;
+    u_xlat16_12.xyz = (bool(u_xlatb38)) ? u_xlat16_12.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_3.xyz = u_xlat16_3.xyz + u_xlat16_12.xyz;
+    u_xlatb42.xyz = lessThan(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey6)), vec4(u_xlat16_115)).xyz;
+    u_xlatb42.x = u_xlatb8.y && u_xlatb42.x;
+    u_xlatb42.y = u_xlatb8.z && u_xlatb42.y;
+    u_xlatb42.z = u_xlatb8.w && u_xlatb42.z;
+    u_xlat16_12.xyz = vec3(u_xlat16_115) + -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6));
+    u_xlat16_13.xyz = -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6)) + abs(vec3(_TimeKey5, _TimeKey6, _TimeKey7));
+    u_xlat8.xyz = max(u_xlat16_13.xyz, vec3(0.00200000009, 0.00200000009, 0.00200000009));
+    u_xlat8.xyz = vec3(1.0) / vec3(u_xlat8.xyz);
+    u_xlat14.xyz = u_xlat8.xyz * u_xlat16_12.xyz;
+    u_xlat14.xyz = clamp(u_xlat14.xyz, 0.0, 1.0);
+    u_xlat16_12.xyz = (-_ColorKey4.xyz) + _ColorKey5.xyz;
+    u_xlat16_13.xyz = u_xlat14.xxx * u_xlat16_12.xyz + _ColorKey4.xyz;
+    u_xlat16_13.xyz = (u_xlatb42.x) ? u_xlat16_13.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_3.xyz = u_xlat16_3.xyz + u_xlat16_13.xyz;
+    u_xlat16_13.xyz = (-_ColorKey5.xyz) + _ColorKey6.xyz;
+    u_xlat16_15.xyz = u_xlat14.yyy * u_xlat16_13.xyz + _ColorKey5.xyz;
+    u_xlat16_15.xyz = (u_xlatb42.y) ? u_xlat16_15.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_3.xyz = u_xlat16_3.xyz + u_xlat16_15.xyz;
+    u_xlat16_15.xyz = (-_ColorKey6.xyz) + _ColorKey7.xyz;
+    u_xlat16_16.xyz = u_xlat14.zzz * u_xlat16_15.xyz + _ColorKey6.xyz;
+    u_xlat16_16.xyz = (u_xlatb42.z) ? u_xlat16_16.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_3.xyz = u_xlat16_3.xyz + u_xlat16_16.xyz;
+    u_xlat16_1.xyz = u_xlat16_1.xyz * _BaseColor.xyz;
+    u_xlat16_3.xyz = u_xlat16_3.xyz * vec3(vec3(_TeamColorBrightness, _TeamColorBrightness, _TeamColorBrightness)) + vec3(-1.0, -1.0, -1.0);
+    u_xlat16_3.xyz = vec3(u_xlat16_115) * u_xlat16_3.xyz + vec3(1.0, 1.0, 1.0);
+    u_xlat16_1.xyz = u_xlat16_1.xyz * u_xlat16_3.xyz;
+    u_xlat16_3 = texture(_MetallicGlossMap, vs_TEXCOORD0.xy, _GlobalMipBias.x);
+    u_xlat16_1.xyz = u_xlat16_1.xyz * vs_COLOR0.xyz;
+    u_xlat16_16.xyz = u_xlat16_3.zzz * u_xlat16_1.xyz;
+    u_xlat16_5.w = vs_COLOR0.w * _BaseColor.w;
+    u_xlat16_17.x = vs_TEXCOORD4.x;
+    u_xlat16_17.y = vs_TEXCOORD5.x;
+    u_xlat16_17.z = vs_TEXCOORD3.x;
+    u_xlat14.x = dot(u_xlat16_2.xyz, u_xlat16_17.xyz);
+    u_xlat16_17.x = vs_TEXCOORD4.y;
+    u_xlat16_17.y = vs_TEXCOORD5.y;
+    u_xlat16_17.z = vs_TEXCOORD3.y;
+    u_xlat14.y = dot(u_xlat16_2.xyz, u_xlat16_17.xyz);
+    u_xlat16_17.x = vs_TEXCOORD4.z;
+    u_xlat16_17.y = vs_TEXCOORD5.z;
+    u_xlat16_17.z = vs_TEXCOORD3.z;
+    u_xlat14.z = dot(u_xlat16_2.xyz, u_xlat16_17.xyz);
+    u_xlat38 = dot(u_xlat14.xyz, u_xlat14.xyz);
+    u_xlat38 = max(u_xlat38, 1.17549435e-38);
+    u_xlat38 = inversesqrt(u_xlat38);
+    u_xlat2.xyz = vec3(u_xlat38) * u_xlat14.xyz;
+    u_xlat16_17.x = vs_TEXCOORD3.w;
+    u_xlat16_17.y = vs_TEXCOORD4.w;
+    u_xlat16_17.z = vs_TEXCOORD5.w;
+    u_xlat16_115 = dot(u_xlat16_17.xyz, u_xlat16_17.xyz);
+    u_xlat16_115 = max(u_xlat16_115, 6.10351562e-05);
+    u_xlat16_115 = inversesqrt(u_xlat16_115);
+    u_xlat16_18.xyz = vec3(u_xlat16_115) * u_xlat16_17.xyz;
+    u_xlat2.w = 1.0;
+    u_xlat16_19.x = dot(unity_SHAr, u_xlat2);
+    u_xlat16_19.y = dot(unity_SHAg, u_xlat2);
+    u_xlat16_19.z = dot(unity_SHAb, u_xlat2);
+    u_xlat16_14 = u_xlat2.yzzx * u_xlat2.xyzz;
+    u_xlat16_20.x = dot(unity_SHBr, u_xlat16_14);
+    u_xlat16_20.y = dot(unity_SHBg, u_xlat16_14);
+    u_xlat16_20.z = dot(unity_SHBb, u_xlat16_14);
+    u_xlat16_120 = u_xlat2.y * u_xlat2.y;
+    u_xlat16_120 = u_xlat2.x * u_xlat2.x + (-u_xlat16_120);
+    u_xlat16_20.xyz = unity_SHC.xyz * vec3(u_xlat16_120) + u_xlat16_20.xyz;
+    u_xlat16_19.xyz = u_xlat16_19.xyz + u_xlat16_20.xyz;
+    u_xlat42.xyz = u_xlat16_1.xyz * vec3(_UnitLightingMultiplier);
+    u_xlat16_120 = (-u_xlat16_3.x) * 0.959999979 + 0.959999979;
+    u_xlat16_123 = (-u_xlat16_120) + 1.0;
+    u_xlat16_20.xyz = u_xlat42.xyz * vec3(u_xlat16_120);
+    u_xlat16_1.xyz = u_xlat16_1.xyz * vec3(_UnitLightingMultiplier) + vec3(-0.0399999991, -0.0399999991, -0.0399999991);
+    u_xlat16_1.xyz = u_xlat16_3.xxx * u_xlat16_1.xyz + vec3(0.0399999991, 0.0399999991, 0.0399999991);
+    u_xlat16_120 = (-u_xlat16_3.w) + 1.0;
+    u_xlat16_124 = u_xlat16_120 * u_xlat16_120;
+    u_xlat16_124 = max(u_xlat16_124, 0.0078125);
+    u_xlat16_125 = u_xlat16_124 * u_xlat16_124;
+    u_xlat16_123 = u_xlat16_3.w + u_xlat16_123;
+    u_xlat16_123 = clamp(u_xlat16_123, 0.0, 1.0);
+    u_xlat16_126 = u_xlat16_124 * 4.0 + 2.0;
+    u_xlat16_127 = min(u_xlat16_3.y, 1.0);
+    u_xlatb38 = 0.0<_MainLightShadowParams.y;
+    if(u_xlatb38){
+        u_xlatb38 = _MainLightShadowParams.y==1.0;
+        if(u_xlatb38){
+            u_xlat3 = vs_TEXCOORD7.xyxy + _MainLightShadowOffset0;
+            vec3 txVec0 = vec3(u_xlat3.xy,vs_TEXCOORD7.z);
+            u_xlat16_14.x = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec0, 0.0);
+            vec3 txVec1 = vec3(u_xlat3.zw,vs_TEXCOORD7.z);
+            u_xlat16_14.y = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec1, 0.0);
+            u_xlat3 = vs_TEXCOORD7.xyxy + _MainLightShadowOffset1;
+            vec3 txVec2 = vec3(u_xlat3.xy,vs_TEXCOORD7.z);
+            u_xlat16_14.z = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec2, 0.0);
+            vec3 txVec3 = vec3(u_xlat3.zw,vs_TEXCOORD7.z);
+            u_xlat16_14.w = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec3, 0.0);
+            u_xlat16_129 = dot(u_xlat16_14, vec4(0.25, 0.25, 0.25, 0.25));
+        } else {
+            u_xlatb38 = _MainLightShadowParams.y==2.0;
+            if(u_xlatb38){
+                u_xlat42.xy = vs_TEXCOORD7.xy * _MainLightShadowmapSize.zw + vec2(0.5, 0.5);
+                u_xlat42.xy = floor(u_xlat42.xy);
+                u_xlat21.xy = vs_TEXCOORD7.xy * _MainLightShadowmapSize.zw + (-u_xlat42.xy);
+                u_xlat16_3 = u_xlat21.xxyy + vec4(0.5, 1.0, 0.5, 1.0);
+                u_xlat16_14 = u_xlat16_3.xxzz * u_xlat16_3.xxzz;
+                u_xlat16_22.xy = u_xlat16_14.yw * vec2(0.0799999982, 0.0799999982);
+                u_xlat16_98.xy = u_xlat16_14.xz * vec2(0.5, 0.5) + (-u_xlat21.xy);
+                u_xlat16_23.xy = (-u_xlat21.xy) + vec2(1.0, 1.0);
+                u_xlat16_99.xy = min(u_xlat21.xy, vec2(0.0, 0.0));
+                u_xlat16_99.xy = (-u_xlat16_99.xy) * u_xlat16_99.xy + u_xlat16_23.xy;
+                u_xlat16_24.xy = max(u_xlat21.xy, vec2(0.0, 0.0));
+                u_xlat16_24.xy = (-u_xlat16_24.xy) * u_xlat16_24.xy + u_xlat16_3.yw;
+                u_xlat16_99.xy = u_xlat16_99.xy + vec2(1.0, 1.0);
+                u_xlat16_24.xy = u_xlat16_24.xy + vec2(1.0, 1.0);
+                u_xlat16_14.xy = u_xlat16_98.xy * vec2(0.159999996, 0.159999996);
+                u_xlat16_21.xy = u_xlat16_23.xy * vec2(0.159999996, 0.159999996);
+                u_xlat16_23.xy = u_xlat16_99.xy * vec2(0.159999996, 0.159999996);
+                u_xlat16_24.xy = u_xlat16_24.xy * vec2(0.159999996, 0.159999996);
+                u_xlat16_98.xy = u_xlat16_3.yw * vec2(0.159999996, 0.159999996);
+                u_xlat16_14.z = u_xlat16_23.x;
+                u_xlat16_14.w = u_xlat16_98.x;
+                u_xlat16_21.z = u_xlat16_24.x;
+                u_xlat16_21.w = u_xlat16_22.x;
+                u_xlat3 = u_xlat16_14.zwxz + u_xlat16_21.zwxz;
+                u_xlat16_23.z = u_xlat16_14.y;
+                u_xlat16_23.w = u_xlat16_98.y;
+                u_xlat16_24.z = u_xlat16_21.y;
+                u_xlat16_24.w = u_xlat16_22.y;
+                u_xlat25.xyz = u_xlat16_23.zyw + u_xlat16_24.zyw;
+                u_xlat26.xyz = u_xlat16_21.xzw / u_xlat3.zwy;
+                u_xlat26.xyz = u_xlat26.xyz + vec3(-2.5, -0.5, 1.5);
+                u_xlat27.xyz = u_xlat16_24.zyw / u_xlat25.xyz;
+                u_xlat27.xyz = u_xlat27.xyz + vec3(-2.5, -0.5, 1.5);
+                u_xlat14.xyz = u_xlat26.yxz * _MainLightShadowmapSize.xxx;
+                u_xlat21.xyz = u_xlat27.xyz * _MainLightShadowmapSize.yyy;
+                u_xlat14.w = u_xlat21.x;
+                u_xlat22 = u_xlat42.xyxy * _MainLightShadowmapSize.xyxy + u_xlat14.ywxw;
+                u_xlat26.xy = u_xlat42.xy * _MainLightShadowmapSize.xy + u_xlat14.zw;
+                u_xlat21.w = u_xlat14.y;
+                u_xlat14.yw = u_xlat21.yz;
+                u_xlat23 = u_xlat42.xyxy * _MainLightShadowmapSize.xyxy + u_xlat14.xyzy;
+                u_xlat21 = u_xlat42.xyxy * _MainLightShadowmapSize.xyxy + u_xlat21.wywz;
+                u_xlat14 = u_xlat42.xyxy * _MainLightShadowmapSize.xyxy + u_xlat14.xwzw;
+                u_xlat24 = u_xlat3.zwyz * u_xlat25.xxxy;
+                u_xlat27 = u_xlat3 * u_xlat25.yyzz;
+                u_xlat38 = u_xlat3.y * u_xlat25.z;
+                vec3 txVec4 = vec3(u_xlat22.xy,vs_TEXCOORD7.z);
+                u_xlat16_42 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec4, 0.0);
+                vec3 txVec5 = vec3(u_xlat22.zw,vs_TEXCOORD7.z);
+                u_xlat16_80 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec5, 0.0);
+                u_xlat80 = u_xlat16_80 * u_xlat24.y;
+                u_xlat42.x = u_xlat24.x * u_xlat16_42 + u_xlat80;
+                vec3 txVec6 = vec3(u_xlat26.xy,vs_TEXCOORD7.z);
+                u_xlat16_80 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec6, 0.0);
+                u_xlat42.x = u_xlat24.z * u_xlat16_80 + u_xlat42.x;
+                vec3 txVec7 = vec3(u_xlat21.xy,vs_TEXCOORD7.z);
+                u_xlat16_80 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec7, 0.0);
+                u_xlat42.x = u_xlat24.w * u_xlat16_80 + u_xlat42.x;
+                vec3 txVec8 = vec3(u_xlat23.xy,vs_TEXCOORD7.z);
+                u_xlat16_80 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec8, 0.0);
+                u_xlat42.x = u_xlat27.x * u_xlat16_80 + u_xlat42.x;
+                vec3 txVec9 = vec3(u_xlat23.zw,vs_TEXCOORD7.z);
+                u_xlat16_80 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec9, 0.0);
+                u_xlat42.x = u_xlat27.y * u_xlat16_80 + u_xlat42.x;
+                vec3 txVec10 = vec3(u_xlat21.zw,vs_TEXCOORD7.z);
+                u_xlat16_80 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec10, 0.0);
+                u_xlat42.x = u_xlat27.z * u_xlat16_80 + u_xlat42.x;
+                vec3 txVec11 = vec3(u_xlat14.xy,vs_TEXCOORD7.z);
+                u_xlat16_80 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec11, 0.0);
+                u_xlat42.x = u_xlat27.w * u_xlat16_80 + u_xlat42.x;
+                vec3 txVec12 = vec3(u_xlat14.zw,vs_TEXCOORD7.z);
+                u_xlat16_80 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec12, 0.0);
+                u_xlat129 = u_xlat38 * u_xlat16_80 + u_xlat42.x;
+                u_xlat16_129 = u_xlat129;
+            } else {
+                u_xlat25.xy = vs_TEXCOORD7.xy * _MainLightShadowmapSize.zw + (-u_xlat42.xy);
+                u_xlat16_3 = u_xlat25.xxxy + vec4(0.5, 1.0, 2.0, 0.5);
+                u_xlat16_14 = u_xlat16_3.xxww * u_xlat16_3.xxww;
+                u_xlat16_21.yw = u_xlat16_14.yw * vec2(0.0408160016, 0.0408160016);
+                u_xlat16_28.xy = u_xlat16_14.xz * vec2(0.5, 0.5) + (-u_xlat25.xy);
+                u_xlat16_14 = (-u_xlat25.xxyy) + vec4(1.0, 2.0, 1.0, 2.0);
+                u_xlat16_104.xy = min(u_xlat25.xy, vec2(0.0, 0.0));
+                u_xlat16_104.xy = (-u_xlat16_104.xy) * u_xlat16_104.xy + u_xlat16_14.xz;
+                u_xlat16_29.xy = max(u_xlat25.xy, vec2(0.0, 0.0));
+                u_xlat16_130 = (-u_xlat16_29.x) * u_xlat16_29.x + u_xlat16_3.y;
+                u_xlat16_104.xy = u_xlat16_104.xy + vec2(2.0, 2.0);
+                u_xlat16_130 = u_xlat16_130 + 2.0;
+                u_xlat16_22.z = u_xlat16_130 * 0.0816320032;
+                u_xlat16_3.xz = u_xlat16_3.yz * vec2(0.0816320032, 0.0816320032);
+                u_xlat16_29.xz = u_xlat25.yy + vec2(2.0, 1.0);
+                u_xlat16_130 = (-u_xlat16_29.y) * u_xlat16_29.y + u_xlat16_29.z;
+                u_xlat16_23.xy = u_xlat16_28.yx * vec2(0.0816320032, 0.0816320032);
+                u_xlat16_14 = u_xlat16_14 * vec4(0.0816320032, 0.0816320032, 0.0816320032, 0.0816320032);
+                u_xlat16_28.xy = u_xlat16_104.xy * vec2(0.0816320032, 0.0816320032);
+                u_xlat16_23.z = u_xlat16_130 * 0.0816320032;
+                u_xlat16_21.xz = u_xlat16_29.zx * vec2(0.0816320032, 0.0816320032);
+                u_xlat16_22.x = u_xlat16_23.y;
+                u_xlat16_22.y = u_xlat16_14.y;
+                u_xlat16_22.w = u_xlat16_3.x;
+                u_xlat16_3.x = u_xlat16_14.x;
+                u_xlat16_3.y = u_xlat16_28.x;
+                u_xlat16_3.w = u_xlat16_21.y;
+                u_xlat22 = u_xlat16_3 + u_xlat16_22;
+                u_xlat16_23.y = u_xlat16_14.w;
+                u_xlat16_23.w = u_xlat16_21.x;
+                u_xlat16_21.x = u_xlat16_14.z;
+                u_xlat16_21.y = u_xlat16_28.y;
+                u_xlat14 = u_xlat16_21 + u_xlat16_23;
+                u_xlat3 = u_xlat16_3 / u_xlat22;
+                u_xlat3 = u_xlat3 + vec4(-3.5, -1.5, 0.5, 2.5);
+                u_xlat21 = u_xlat16_21 / u_xlat14;
+                u_xlat21 = u_xlat21 + vec4(-3.5, -1.5, 0.5, 2.5);
+                u_xlat3 = u_xlat3.wxyz * _MainLightShadowmapSize.xxxx;
+                u_xlat21 = u_xlat21.xwyz * _MainLightShadowmapSize.yyyy;
+                u_xlat23.xzw = u_xlat3.yzw;
+                u_xlat23.y = u_xlat21.x;
+                u_xlat24 = u_xlat42.xyxy * _MainLightShadowmapSize.xyxy + u_xlat23.xyzy;
+                u_xlat25.xy = u_xlat42.xy * _MainLightShadowmapSize.xy + u_xlat23.wy;
+                u_xlat3.y = u_xlat23.y;
+                u_xlat23.y = u_xlat21.z;
+                u_xlat26 = u_xlat42.xyxy * _MainLightShadowmapSize.xyxy + u_xlat23.xyzy;
+                u_xlat101.xy = u_xlat42.xy * _MainLightShadowmapSize.xy + u_xlat23.wy;
+                u_xlat3.z = u_xlat23.y;
+                u_xlat27 = u_xlat42.xyxy * _MainLightShadowmapSize.xyxy + u_xlat3.xyxz;
+                u_xlat23.y = u_xlat21.w;
+                u_xlat28 = u_xlat42.xyxy * _MainLightShadowmapSize.xyxy + u_xlat23.xyzy;
+                u_xlat30.xy = u_xlat42.xy * _MainLightShadowmapSize.xy + u_xlat23.wy;
+                u_xlat3.w = u_xlat23.y;
+                u_xlat106.xy = u_xlat42.xy * _MainLightShadowmapSize.xy + u_xlat3.xw;
+                u_xlat21.xzw = u_xlat23.xzw;
+                u_xlat23 = u_xlat42.xyxy * _MainLightShadowmapSize.xyxy + u_xlat21.xyzy;
+                u_xlat31.xy = u_xlat42.xy * _MainLightShadowmapSize.xy + u_xlat21.wy;
+                u_xlat21.x = u_xlat3.x;
+                u_xlat42.xy = u_xlat42.xy * _MainLightShadowmapSize.xy + u_xlat21.xy;
+                u_xlat3 = u_xlat14.xxxx * u_xlat22;
+                u_xlat21 = u_xlat14.yyyy * u_xlat22;
+                u_xlat29 = u_xlat14.zzzz * u_xlat22;
+                u_xlat14 = u_xlat14.wwww * u_xlat22;
+                vec3 txVec13 = vec3(u_xlat24.xy,vs_TEXCOORD7.z);
+                u_xlat16_38 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec13, 0.0);
+                vec3 txVec14 = vec3(u_xlat24.zw,vs_TEXCOORD7.z);
+                u_xlat16_118 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec14, 0.0);
+                u_xlat118 = u_xlat3.y * u_xlat16_118;
+                u_xlat38 = u_xlat3.x * u_xlat16_38 + u_xlat118;
+                vec3 txVec15 = vec3(u_xlat25.xy,vs_TEXCOORD7.z);
+                u_xlat16_118 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec15, 0.0);
+                u_xlat38 = u_xlat3.z * u_xlat16_118 + u_xlat38;
+                vec3 txVec16 = vec3(u_xlat27.xy,vs_TEXCOORD7.z);
+                u_xlat16_118 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec16, 0.0);
+                u_xlat38 = u_xlat3.w * u_xlat16_118 + u_xlat38;
+                vec3 txVec17 = vec3(u_xlat26.xy,vs_TEXCOORD7.z);
+                u_xlat16_118 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec17, 0.0);
+                u_xlat38 = u_xlat21.x * u_xlat16_118 + u_xlat38;
+                vec3 txVec18 = vec3(u_xlat26.zw,vs_TEXCOORD7.z);
+                u_xlat16_118 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec18, 0.0);
+                u_xlat38 = u_xlat21.y * u_xlat16_118 + u_xlat38;
+                vec3 txVec19 = vec3(u_xlat101.xy,vs_TEXCOORD7.z);
+                u_xlat16_118 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec19, 0.0);
+                u_xlat38 = u_xlat21.z * u_xlat16_118 + u_xlat38;
+                vec3 txVec20 = vec3(u_xlat27.zw,vs_TEXCOORD7.z);
+                u_xlat16_118 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec20, 0.0);
+                u_xlat38 = u_xlat21.w * u_xlat16_118 + u_xlat38;
+                vec3 txVec21 = vec3(u_xlat28.xy,vs_TEXCOORD7.z);
+                u_xlat16_118 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec21, 0.0);
+                u_xlat38 = u_xlat29.x * u_xlat16_118 + u_xlat38;
+                vec3 txVec22 = vec3(u_xlat28.zw,vs_TEXCOORD7.z);
+                u_xlat16_118 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec22, 0.0);
+                u_xlat38 = u_xlat29.y * u_xlat16_118 + u_xlat38;
+                vec3 txVec23 = vec3(u_xlat30.xy,vs_TEXCOORD7.z);
+                u_xlat16_118 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec23, 0.0);
+                u_xlat38 = u_xlat29.z * u_xlat16_118 + u_xlat38;
+                vec3 txVec24 = vec3(u_xlat106.xy,vs_TEXCOORD7.z);
+                u_xlat16_118 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec24, 0.0);
+                u_xlat38 = u_xlat29.w * u_xlat16_118 + u_xlat38;
+                vec3 txVec25 = vec3(u_xlat23.xy,vs_TEXCOORD7.z);
+                u_xlat16_118 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec25, 0.0);
+                u_xlat38 = u_xlat14.x * u_xlat16_118 + u_xlat38;
+                vec3 txVec26 = vec3(u_xlat23.zw,vs_TEXCOORD7.z);
+                u_xlat16_118 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec26, 0.0);
+                u_xlat38 = u_xlat14.y * u_xlat16_118 + u_xlat38;
+                vec3 txVec27 = vec3(u_xlat31.xy,vs_TEXCOORD7.z);
+                u_xlat16_118 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec27, 0.0);
+                u_xlat38 = u_xlat14.z * u_xlat16_118 + u_xlat38;
+                vec3 txVec28 = vec3(u_xlat42.xy,vs_TEXCOORD7.z);
+                u_xlat16_42 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec28, 0.0);
+                u_xlat129 = u_xlat14.w * u_xlat16_42 + u_xlat38;
+            }
+        }
+    } else {
+        vec3 txVec29 = vec3(vs_TEXCOORD7.xy,vs_TEXCOORD7.z);
+        u_xlat16_129 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec29, 0.0);
+        u_xlat16_129 = u_xlat16_129;
+    u_xlat16_130 = (-_MainLightShadowParams.x) + 1.0;
+    u_xlat16_129 = u_xlat16_129 * _MainLightShadowParams.x + u_xlat16_130;
+    u_xlatb38 = 0.0>=vs_TEXCOORD7.z;
+    u_xlatb42.x = vs_TEXCOORD7.z>=1.0;
+    u_xlatb38 = u_xlatb38 || u_xlatb42.x;
+    u_xlat16_129 = (u_xlatb38) ? 1.0 : u_xlat16_129;
+    u_xlat42.xyz = vs_TEXCOORD2.xyz + (-_WorldSpaceCameraPos.xyz);
+    u_xlat38 = dot(u_xlat42.xyz, u_xlat42.xyz);
+    u_xlat42.x = u_xlat38 * _MainLightShadowParams.z + _MainLightShadowParams.w;
+    u_xlat16_130 = (-u_xlat16_129) + 1.0;
+    u_xlat16_129 = u_xlat42.x * u_xlat16_130 + u_xlat16_129;
+    u_xlat16_130 = dot((-u_xlat16_18.xyz), u_xlat2.xyz);
+    u_xlat16_130 = u_xlat16_130 + u_xlat16_130;
+    u_xlat16_32.xyz = u_xlat2.xyz * (-vec3(u_xlat16_130)) + (-u_xlat16_18.xyz);
+    u_xlat16_130 = dot(u_xlat2.xyz, u_xlat16_18.xyz);
+    u_xlat16_130 = clamp(u_xlat16_130, 0.0, 1.0);
+    u_xlat16_130 = (-u_xlat16_130) + 1.0;
+    u_xlat16_130 = u_xlat16_130 * u_xlat16_130;
+    u_xlat16_131 = (-u_xlat16_120) * 0.699999988 + 1.70000005;
+    u_xlat16_131 = u_xlat16_120 * u_xlat16_131;
+    u_xlat16_131 = u_xlat16_131 * 6.0;
+    u_xlat16_3 = textureLod(unity_SpecCube0, u_xlat16_32.xyz, u_xlat16_131);
+    u_xlat16_131 = u_xlat16_3.w + -1.0;
+    u_xlat16_131 = unity_SpecCube0_HDR.w * u_xlat16_131 + 1.0;
+    u_xlat16_131 = max(u_xlat16_131, 0.0);
+    u_xlat16_131 = log2(u_xlat16_131);
+    u_xlat16_131 = u_xlat16_131 * unity_SpecCube0_HDR.y;
+    u_xlat16_131 = exp2(u_xlat16_131);
+    u_xlat16_131 = u_xlat16_131 * unity_SpecCube0_HDR.x;
+    u_xlat16_32.xyz = u_xlat16_3.xyz * vec3(u_xlat16_131);
+    u_xlat16_33.xy = vec2(u_xlat16_124) * vec2(u_xlat16_124) + vec2(-1.0, 1.0);
+    u_xlat16_124 = float(1.0) / u_xlat16_33.y;
+    u_xlat16_71.xyz = (-u_xlat16_1.xyz) + vec3(u_xlat16_123);
+    u_xlat16_71.xyz = vec3(u_xlat16_130) * u_xlat16_71.xyz + u_xlat16_1.xyz;
+    u_xlat42.xyz = vec3(u_xlat16_124) * u_xlat16_71.xyz;
+    u_xlat16_32.xyz = u_xlat42.xyz * u_xlat16_32.xyz;
+    u_xlat16_19.xyz = u_xlat16_19.xyz * u_xlat16_20.xyz + u_xlat16_32.xyz;
+    u_xlat42.x = u_xlat16_129 * unity_LightData.z;
+    u_xlat16_123 = dot(u_xlat2.xyz, _MainLightPosition.xyz);
+    u_xlat42.x = u_xlat42.x * u_xlat16_123;
+    u_xlat42.xyz = u_xlat42.xxx * _MainLightColor.xyz;
+    u_xlat25.xyz = u_xlat16_17.xyz * vec3(u_xlat16_115) + _MainLightPosition.xyz;
+    u_xlat121 = dot(u_xlat25.xyz, u_xlat25.xyz);
+    u_xlat121 = max(u_xlat121, 1.17549435e-38);
+    u_xlat121 = inversesqrt(u_xlat121);
+    u_xlat25.xyz = vec3(u_xlat121) * u_xlat25.xyz;
+    u_xlat121 = dot(u_xlat2.xyz, u_xlat25.xyz);
+    u_xlat121 = clamp(u_xlat121, 0.0, 1.0);
+    u_xlat122 = dot(_MainLightPosition.xyz, u_xlat25.xyz);
+    u_xlat122 = clamp(u_xlat122, 0.0, 1.0);
+    u_xlat121 = u_xlat121 * u_xlat121;
+    u_xlat121 = u_xlat121 * u_xlat16_33.x + 1.00001001;
+    u_xlat16_115 = u_xlat122 * u_xlat122;
+    u_xlat122 = max(u_xlat16_115, 0.100000001);
+    u_xlat121 = u_xlat121 * u_xlat122;
+    u_xlat121 = u_xlat16_126 * u_xlat121;
+    u_xlat121 = u_xlat16_125 / u_xlat121;
+    u_xlat16_115 = u_xlat121 + -6.10351562e-05;
+    u_xlat16_115 = max(u_xlat16_115, 0.0);
+    u_xlat16_115 = min(u_xlat16_115, 1000.0);
+    u_xlat16_17.xyz = u_xlat16_1.xyz * vec3(u_xlat16_115) + u_xlat16_20.xyz;
+    u_xlat16_17.xyz = u_xlat42.xyz * u_xlat16_17.xyz;
+    u_xlat16_115 = min(_AdditionalLightsCount.x, unity_LightData.y);
+    u_xlatu42 =  uint(int(u_xlat16_115));
+    u_xlat38 = u_xlat38 * _AdditionalShadowFadeParams.x + _AdditionalShadowFadeParams.y;
+    u_xlat38 = clamp(u_xlat38, 0.0, 1.0);
+    u_xlat16_32.x = float(0.0);
+    u_xlat16_32.y = float(0.0);
+    u_xlat16_32.z = float(0.0);
+    for(uint u_xlatu_loop_1 = 0u ; u_xlatu_loop_1<u_xlatu42 ; u_xlatu_loop_1++)
+        u_xlatu118 = u_xlatu_loop_1 >> (2u & uint(0x1F));
+        u_xlati121 = int(u_xlatu_loop_1 & 3u);
+        u_xlat118 = dot(unity_LightIndices[int(u_xlatu118)], ImmCB_0[u_xlati121]);
+        u_xlati118 = int(u_xlat118);
+        u_xlat25.xyz = (-vs_TEXCOORD2.xyz) * _AdditionalLightsPosition[u_xlati118].www + _AdditionalLightsPosition[u_xlati118].xyz;
+        u_xlat121 = dot(u_xlat25.xyz, u_xlat25.xyz);
+        u_xlat121 = max(u_xlat121, 6.10351562e-05);
+        u_xlat122 = inversesqrt(u_xlat121);
+        u_xlat26.xyz = vec3(u_xlat122) * u_xlat25.xyz;
+        u_xlat139 = float(1.0) / float(u_xlat121);
+        u_xlat121 = u_xlat121 * _AdditionalLightsAttenuation[u_xlati118].x;
+        u_xlat16_115 = (-u_xlat121) * u_xlat121 + 1.0;
+        u_xlat16_115 = max(u_xlat16_115, 0.0);
+        u_xlat16_115 = u_xlat16_115 * u_xlat16_115;
+        u_xlat121 = u_xlat16_115 * u_xlat139;
+        u_xlat16_115 = dot(_AdditionalLightsSpotDir[u_xlati118].xyz, u_xlat26.xyz);
+        u_xlat16_115 = u_xlat16_115 * _AdditionalLightsAttenuation[u_xlati118].z + _AdditionalLightsAttenuation[u_xlati118].w;
+        u_xlat16_115 = clamp(u_xlat16_115, 0.0, 1.0);
+        u_xlat121 = u_xlat16_115 * u_xlat121;
+        u_xlatb139 = u_xlati118<0;
+        u_xlati140 = int(_AdditionalShadowParams[u_xlati118].w);
+        u_xlati139 = (u_xlatb139) ? int(0xFFFFFFFFu) : u_xlati140;
+        u_xlatb140 = u_xlati139>=0;
+        if(u_xlatb140){
+            u_xlatb140 = vec4(0.0, 0.0, 0.0, 0.0)!=vec4(_AdditionalShadowParams[u_xlati118].z);
+            if(u_xlatb140){
+                u_xlatb27.xyz = greaterThanEqual(abs(u_xlat26.zzyz), abs(u_xlat26.xyxx)).xyz;
+                u_xlatb140 = u_xlatb27.y && u_xlatb27.x;
+                u_xlatb27.xyw = lessThan((-u_xlat26.zyzx), vec4(0.0, 0.0, 0.0, 0.0)).xyw;
+                u_xlat27.x = (u_xlatb27.x) ? float(5.0) : float(4.0);
+                u_xlat27.y = (u_xlatb27.y) ? float(3.0) : float(2.0);
+                u_xlat141 = u_xlatb27.w ? 1.0 : float(0.0);
+                u_xlat65 = (u_xlatb27.z) ? u_xlat27.y : u_xlat141;
+                u_xlat140 = (u_xlatb140) ? u_xlat27.x : u_xlat65;
+                u_xlati140 = int(u_xlat140);
+                u_xlati139 = u_xlati139 + u_xlati140;
+            u_xlati139 = u_xlati139 << (2 & int(0x1F));
+            u_xlat3 = vs_TEXCOORD2.yyyy * hlslcc_mtx4x4_AdditionalLightsWorldToShadow[(u_xlati139 + 1)];
+            u_xlat3 = hlslcc_mtx4x4_AdditionalLightsWorldToShadow[u_xlati139] * vs_TEXCOORD2.xxxx + u_xlat3;
+            u_xlat3 = hlslcc_mtx4x4_AdditionalLightsWorldToShadow[(u_xlati139 + 2)] * vs_TEXCOORD2.zzzz + u_xlat3;
+            u_xlat3 = u_xlat3 + hlslcc_mtx4x4_AdditionalLightsWorldToShadow[(u_xlati139 + 3)];
+            u_xlat27.xyz = u_xlat3.xyz / u_xlat3.www;
+            u_xlatb139 = 0.0<_AdditionalShadowParams[u_xlati118].y;
+            if(u_xlatb139){
+                u_xlatb139 = 1.0==_AdditionalShadowParams[u_xlati118].y;
+                if(u_xlatb139){
+                    u_xlat3 = u_xlat27.xyxy + _AdditionalShadowOffset0;
+                    vec3 txVec30 = vec3(u_xlat3.xy,u_xlat27.z);
+                    u_xlat16_14.x = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec30, 0.0);
+                    vec3 txVec31 = vec3(u_xlat3.zw,u_xlat27.z);
+                    u_xlat16_14.y = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec31, 0.0);
+                    u_xlat3 = u_xlat27.xyxy + _AdditionalShadowOffset1;
+                    vec3 txVec32 = vec3(u_xlat3.xy,u_xlat27.z);
+                    u_xlat16_14.z = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec32, 0.0);
+                    vec3 txVec33 = vec3(u_xlat3.zw,u_xlat27.z);
+                    u_xlat16_14.w = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec33, 0.0);
+                    u_xlat16_115 = dot(u_xlat16_14, vec4(0.25, 0.25, 0.25, 0.25));
+                } else {
+                    u_xlatb139 = 2.0==_AdditionalShadowParams[u_xlati118].y;
+                    if(u_xlatb139){
+                        u_xlat30.xy = u_xlat27.xy * _AdditionalShadowmapSize.zw + vec2(0.5, 0.5);
+                        u_xlat30.xy = floor(u_xlat30.xy);
+                        u_xlat106.xy = u_xlat27.xy * _AdditionalShadowmapSize.zw + (-u_xlat30.xy);
+                        u_xlat16_3 = u_xlat106.xxyy + vec4(0.5, 1.0, 0.5, 1.0);
+                        u_xlat16_14 = u_xlat16_3.xxzz * u_xlat16_3.xxzz;
+                        u_xlat16_71.xy = u_xlat16_14.yw * vec2(0.0799999982, 0.0799999982);
+                        u_xlat16_34.xy = u_xlat16_14.xz * vec2(0.5, 0.5) + (-u_xlat106.xy);
+                        u_xlat16_110.xy = (-u_xlat106.xy) + vec2(1.0, 1.0);
+                        u_xlat16_35.xy = min(u_xlat106.xy, vec2(0.0, 0.0));
+                        u_xlat16_35.xy = (-u_xlat16_35.xy) * u_xlat16_35.xy + u_xlat16_110.xy;
+                        u_xlat16_111.xy = max(u_xlat106.xy, vec2(0.0, 0.0));
+                        u_xlat16_35.zw = (-u_xlat16_111.xy) * u_xlat16_111.xy + u_xlat16_3.yw;
+                        u_xlat16_35 = u_xlat16_35 + vec4(1.0, 1.0, 1.0, 1.0);
+                        u_xlat16_14.xy = u_xlat16_34.xy * vec2(0.159999996, 0.159999996);
+                        u_xlat16_21.xy = u_xlat16_110.xy * vec2(0.159999996, 0.159999996);
+                        u_xlat16_22.xy = u_xlat16_35.xy * vec2(0.159999996, 0.159999996);
+                        u_xlat16_23.xy = u_xlat16_35.zw * vec2(0.159999996, 0.159999996);
+                        u_xlat16_34.xy = u_xlat16_3.yw * vec2(0.159999996, 0.159999996);
+                        u_xlat16_14.z = u_xlat16_22.x;
+                        u_xlat16_14.w = u_xlat16_34.x;
+                        u_xlat16_21.z = u_xlat16_23.x;
+                        u_xlat16_21.w = u_xlat16_71.x;
+                        u_xlat3 = u_xlat16_14.zwxz + u_xlat16_21.zwxz;
+                        u_xlat16_22.z = u_xlat16_14.y;
+                        u_xlat16_22.w = u_xlat16_34.y;
+                        u_xlat16_23.z = u_xlat16_21.y;
+                        u_xlat16_23.w = u_xlat16_71.y;
+                        u_xlat31.xyz = u_xlat16_22.zyw + u_xlat16_23.zyw;
+                        u_xlat36.xyz = u_xlat16_21.xzw / u_xlat3.zwy;
+                        u_xlat36.xyz = u_xlat36.xyz + vec3(-2.5, -0.5, 1.5);
+                        u_xlat37.xyz = u_xlat16_23.zyw / u_xlat31.xyz;
+                        u_xlat37.xyz = u_xlat37.xyz + vec3(-2.5, -0.5, 1.5);
+                        u_xlat14.xyz = u_xlat36.yxz * _AdditionalShadowmapSize.xxx;
+                        u_xlat21.xyz = u_xlat37.xyz * _AdditionalShadowmapSize.yyy;
+                        u_xlat14.w = u_xlat21.x;
+                        u_xlat22 = u_xlat30.xyxy * _AdditionalShadowmapSize.xyxy + u_xlat14.ywxw;
+                        u_xlat106.xy = u_xlat30.xy * _AdditionalShadowmapSize.xy + u_xlat14.zw;
+                        u_xlat21.w = u_xlat14.y;
+                        u_xlat14.yw = u_xlat21.yz;
+                        u_xlat23 = u_xlat30.xyxy * _AdditionalShadowmapSize.xyxy + u_xlat14.xyzy;
+                        u_xlat21 = u_xlat30.xyxy * _AdditionalShadowmapSize.xyxy + u_xlat21.wywz;
+                        u_xlat14 = u_xlat30.xyxy * _AdditionalShadowmapSize.xyxy + u_xlat14.xwzw;
+                        u_xlat24 = u_xlat3.zwyz * u_xlat31.xxxy;
+                        u_xlat28 = u_xlat3 * u_xlat31.yyzz;
+                        u_xlat139 = u_xlat3.y * u_xlat31.z;
+                        vec3 txVec34 = vec3(u_xlat22.xy,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec34, 0.0);
+                        vec3 txVec35 = vec3(u_xlat22.zw,u_xlat27.z);
+                        u_xlat16_141 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec35, 0.0);
+                        u_xlat141 = u_xlat24.y * u_xlat16_141;
+                        u_xlat140 = u_xlat24.x * u_xlat16_140 + u_xlat141;
+                        vec3 txVec36 = vec3(u_xlat106.xy,u_xlat27.z);
+                        u_xlat16_141 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec36, 0.0);
+                        u_xlat140 = u_xlat24.z * u_xlat16_141 + u_xlat140;
+                        vec3 txVec37 = vec3(u_xlat21.xy,u_xlat27.z);
+                        u_xlat16_141 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec37, 0.0);
+                        u_xlat140 = u_xlat24.w * u_xlat16_141 + u_xlat140;
+                        vec3 txVec38 = vec3(u_xlat23.xy,u_xlat27.z);
+                        u_xlat16_141 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec38, 0.0);
+                        u_xlat140 = u_xlat28.x * u_xlat16_141 + u_xlat140;
+                        vec3 txVec39 = vec3(u_xlat23.zw,u_xlat27.z);
+                        u_xlat16_141 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec39, 0.0);
+                        u_xlat140 = u_xlat28.y * u_xlat16_141 + u_xlat140;
+                        vec3 txVec40 = vec3(u_xlat21.zw,u_xlat27.z);
+                        u_xlat16_141 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec40, 0.0);
+                        u_xlat140 = u_xlat28.z * u_xlat16_141 + u_xlat140;
+                        vec3 txVec41 = vec3(u_xlat14.xy,u_xlat27.z);
+                        u_xlat16_141 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec41, 0.0);
+                        u_xlat140 = u_xlat28.w * u_xlat16_141 + u_xlat140;
+                        vec3 txVec42 = vec3(u_xlat14.zw,u_xlat27.z);
+                        u_xlat16_141 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec42, 0.0);
+                        u_xlat115 = u_xlat139 * u_xlat16_141 + u_xlat140;
+                        u_xlat16_115 = u_xlat115;
+                    } else {
+                        u_xlat16_3 = u_xlat106.xxxy + vec4(0.5, 1.0, 2.0, 0.5);
+                        u_xlat16_14 = u_xlat16_3.xxww * u_xlat16_3.xxww;
+                        u_xlat16_21.yw = u_xlat16_14.yw * vec2(0.0408160016, 0.0408160016);
+                        u_xlat16_71.xy = u_xlat16_14.xz * vec2(0.5, 0.5) + (-u_xlat106.xy);
+                        u_xlat16_14 = (-u_xlat106.xxyy) + vec4(1.0, 2.0, 1.0, 2.0);
+                        u_xlat16_34.xy = min(u_xlat106.xy, vec2(0.0, 0.0));
+                        u_xlat16_34.xy = (-u_xlat16_34.xy) * u_xlat16_34.xy + u_xlat16_14.xz;
+                        u_xlat16_110.xy = max(u_xlat106.xy, vec2(0.0, 0.0));
+                        u_xlat16_123 = (-u_xlat16_110.x) * u_xlat16_110.x + u_xlat16_3.y;
+                        u_xlat16_34.xy = u_xlat16_34.xy + vec2(2.0, 2.0);
+                        u_xlat16_123 = u_xlat16_123 + 2.0;
+                        u_xlat16_22.z = u_xlat16_123 * 0.0816320032;
+                        u_xlat16_3.xz = u_xlat16_3.yz * vec2(0.0816320032, 0.0816320032);
+                        u_xlat16_35.xy = u_xlat106.yy + vec2(2.0, 1.0);
+                        u_xlat16_123 = (-u_xlat16_110.y) * u_xlat16_110.y + u_xlat16_35.y;
+                        u_xlat16_23.xy = u_xlat16_71.yx * vec2(0.0816320032, 0.0816320032);
+                        u_xlat16_14 = u_xlat16_14 * vec4(0.0816320032, 0.0816320032, 0.0816320032, 0.0816320032);
+                        u_xlat16_71.xy = u_xlat16_34.xy * vec2(0.0816320032, 0.0816320032);
+                        u_xlat16_23.z = u_xlat16_123 * 0.0816320032;
+                        u_xlat16_21.xz = u_xlat16_35.yx * vec2(0.0816320032, 0.0816320032);
+                        u_xlat16_22.x = u_xlat16_23.y;
+                        u_xlat16_22.y = u_xlat16_14.y;
+                        u_xlat16_22.w = u_xlat16_3.x;
+                        u_xlat16_3.x = u_xlat16_14.x;
+                        u_xlat16_3.y = u_xlat16_71.x;
+                        u_xlat16_3.w = u_xlat16_21.y;
+                        u_xlat22 = u_xlat16_3 + u_xlat16_22;
+                        u_xlat16_23.y = u_xlat16_14.w;
+                        u_xlat16_23.w = u_xlat16_21.x;
+                        u_xlat16_21.x = u_xlat16_14.z;
+                        u_xlat16_21.y = u_xlat16_71.y;
+                        u_xlat14 = u_xlat16_21 + u_xlat16_23;
+                        u_xlat3 = u_xlat16_3 / u_xlat22;
+                        u_xlat3 = u_xlat3 + vec4(-3.5, -1.5, 0.5, 2.5);
+                        u_xlat21 = u_xlat16_21 / u_xlat14;
+                        u_xlat21 = u_xlat21 + vec4(-3.5, -1.5, 0.5, 2.5);
+                        u_xlat3 = u_xlat3.wxyz * _AdditionalShadowmapSize.xxxx;
+                        u_xlat21 = u_xlat21.xwyz * _AdditionalShadowmapSize.yyyy;
+                        u_xlat23.xzw = u_xlat3.yzw;
+                        u_xlat23.y = u_xlat21.x;
+                        u_xlat24 = u_xlat30.xyxy * _AdditionalShadowmapSize.xyxy + u_xlat23.xyzy;
+                        u_xlat106.xy = u_xlat30.xy * _AdditionalShadowmapSize.xy + u_xlat23.wy;
+                        u_xlat3.y = u_xlat23.y;
+                        u_xlat23.y = u_xlat21.z;
+                        u_xlat28 = u_xlat30.xyxy * _AdditionalShadowmapSize.xyxy + u_xlat23.xyzy;
+                        u_xlat31.xy = u_xlat30.xy * _AdditionalShadowmapSize.xy + u_xlat23.wy;
+                        u_xlat3.z = u_xlat23.y;
+                        u_xlat29 = u_xlat30.xyxy * _AdditionalShadowmapSize.xyxy + u_xlat3.xyxz;
+                        u_xlat23.y = u_xlat21.w;
+                        u_xlat34 = u_xlat30.xyxy * _AdditionalShadowmapSize.xyxy + u_xlat23.xyzy;
+                        u_xlat107.xy = u_xlat30.xy * _AdditionalShadowmapSize.xy + u_xlat23.wy;
+                        u_xlat3.w = u_xlat23.y;
+                        u_xlat36.xy = u_xlat30.xy * _AdditionalShadowmapSize.xy + u_xlat3.xw;
+                        u_xlat21.xzw = u_xlat23.xzw;
+                        u_xlat23 = u_xlat30.xyxy * _AdditionalShadowmapSize.xyxy + u_xlat21.xyzy;
+                        u_xlat112.xy = u_xlat30.xy * _AdditionalShadowmapSize.xy + u_xlat21.wy;
+                        u_xlat21.x = u_xlat3.x;
+                        u_xlat30.xy = u_xlat30.xy * _AdditionalShadowmapSize.xy + u_xlat21.xy;
+                        u_xlat3 = u_xlat14.xxxx * u_xlat22;
+                        u_xlat21 = u_xlat14.yyyy * u_xlat22;
+                        u_xlat35 = u_xlat14.zzzz * u_xlat22;
+                        u_xlat14 = u_xlat14.wwww * u_xlat22;
+                        vec3 txVec43 = vec3(u_xlat24.xy,u_xlat27.z);
+                        u_xlat16_139 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec43, 0.0);
+                        vec3 txVec44 = vec3(u_xlat24.zw,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec44, 0.0);
+                        u_xlat140 = u_xlat3.y * u_xlat16_140;
+                        u_xlat139 = u_xlat3.x * u_xlat16_139 + u_xlat140;
+                        vec3 txVec45 = vec3(u_xlat106.xy,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec45, 0.0);
+                        u_xlat139 = u_xlat3.z * u_xlat16_140 + u_xlat139;
+                        vec3 txVec46 = vec3(u_xlat29.xy,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec46, 0.0);
+                        u_xlat139 = u_xlat3.w * u_xlat16_140 + u_xlat139;
+                        vec3 txVec47 = vec3(u_xlat28.xy,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec47, 0.0);
+                        u_xlat139 = u_xlat21.x * u_xlat16_140 + u_xlat139;
+                        vec3 txVec48 = vec3(u_xlat28.zw,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec48, 0.0);
+                        u_xlat139 = u_xlat21.y * u_xlat16_140 + u_xlat139;
+                        vec3 txVec49 = vec3(u_xlat31.xy,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec49, 0.0);
+                        u_xlat139 = u_xlat21.z * u_xlat16_140 + u_xlat139;
+                        vec3 txVec50 = vec3(u_xlat29.zw,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec50, 0.0);
+                        u_xlat139 = u_xlat21.w * u_xlat16_140 + u_xlat139;
+                        vec3 txVec51 = vec3(u_xlat34.xy,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec51, 0.0);
+                        u_xlat139 = u_xlat35.x * u_xlat16_140 + u_xlat139;
+                        vec3 txVec52 = vec3(u_xlat34.zw,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec52, 0.0);
+                        u_xlat139 = u_xlat35.y * u_xlat16_140 + u_xlat139;
+                        vec3 txVec53 = vec3(u_xlat107.xy,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec53, 0.0);
+                        u_xlat139 = u_xlat35.z * u_xlat16_140 + u_xlat139;
+                        vec3 txVec54 = vec3(u_xlat36.xy,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec54, 0.0);
+                        u_xlat139 = u_xlat35.w * u_xlat16_140 + u_xlat139;
+                        vec3 txVec55 = vec3(u_xlat23.xy,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec55, 0.0);
+                        u_xlat139 = u_xlat14.x * u_xlat16_140 + u_xlat139;
+                        vec3 txVec56 = vec3(u_xlat23.zw,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec56, 0.0);
+                        u_xlat139 = u_xlat14.y * u_xlat16_140 + u_xlat139;
+                        vec3 txVec57 = vec3(u_xlat112.xy,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec57, 0.0);
+                        u_xlat139 = u_xlat14.z * u_xlat16_140 + u_xlat139;
+                        vec3 txVec58 = vec3(u_xlat30.xy,u_xlat27.z);
+                        u_xlat16_140 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec58, 0.0);
+                        u_xlat115 = u_xlat14.w * u_xlat16_140 + u_xlat139;
+                    }
+                }
+                vec3 txVec59 = vec3(u_xlat27.xy,u_xlat27.z);
+                u_xlat16_115 = textureLod(hlslcc_zcmp_AdditionalLightsShadowmapTexture, txVec59, 0.0);
+                u_xlat16_115 = u_xlat16_115;
+            u_xlat16_123 = 1.0 + (-_AdditionalShadowParams[u_xlati118].x);
+            u_xlat16_115 = u_xlat16_115 * _AdditionalShadowParams[u_xlati118].x + u_xlat16_123;
+            u_xlatb139 = 0.0>=u_xlat27.z;
+            u_xlatb140 = u_xlat27.z>=1.0;
+            u_xlatb139 = u_xlatb139 || u_xlatb140;
+            u_xlat16_115 = (u_xlatb139) ? 1.0 : u_xlat16_115;
+            u_xlat16_115 = 1.0;
+        u_xlat16_123 = (-u_xlat16_115) + 1.0;
+        u_xlat16_115 = u_xlat38 * u_xlat16_123 + u_xlat16_115;
+        u_xlat16_115 = dot(u_xlat2.xyz, u_xlat26.xyz);
+        u_xlat27.xyz = vec3(u_xlat121) * _AdditionalLightsColor[u_xlati118].xyz;
+        u_xlat25.xyz = u_xlat25.xyz * vec3(u_xlat122) + u_xlat16_18.xyz;
+        u_xlat118 = dot(u_xlat25.xyz, u_xlat25.xyz);
+        u_xlat118 = max(u_xlat118, 1.17549435e-38);
+        u_xlat118 = inversesqrt(u_xlat118);
+        u_xlat25.xyz = vec3(u_xlat118) * u_xlat25.xyz;
+        u_xlat118 = dot(u_xlat2.xyz, u_xlat25.xyz);
+        u_xlat118 = clamp(u_xlat118, 0.0, 1.0);
+        u_xlat121 = dot(u_xlat26.xyz, u_xlat25.xyz);
+        u_xlat121 = clamp(u_xlat121, 0.0, 1.0);
+        u_xlat118 = u_xlat118 * u_xlat118;
+        u_xlat118 = u_xlat118 * u_xlat16_33.x + 1.00001001;
+        u_xlat16_115 = u_xlat121 * u_xlat121;
+        u_xlat121 = max(u_xlat16_115, 0.100000001);
+        u_xlat118 = u_xlat118 * u_xlat121;
+        u_xlat118 = u_xlat16_126 * u_xlat118;
+        u_xlat118 = u_xlat16_125 / u_xlat118;
+        u_xlat16_115 = u_xlat118 + -6.10351562e-05;
+        u_xlat16_115 = min(u_xlat16_115, 1000.0);
+        u_xlat16_71.xyz = u_xlat16_1.xyz * vec3(u_xlat16_115) + u_xlat16_20.xyz;
+        u_xlat16_32.xyz = u_xlat16_71.xyz * u_xlat27.xyz + u_xlat16_32.xyz;
+    u_xlat16_1.xyz = u_xlat16_19.xyz * vec3(u_xlat16_127) + u_xlat16_17.xyz;
+    u_xlat16_1.xyz = u_xlat16_32.xyz + u_xlat16_1.xyz;
+    u_xlat16_5.xyz = u_xlat16_16.xyz * vec3(_EmissiveMultiplier) + u_xlat16_1.xyz;
+    u_xlat16_1 = min(u_xlat16_5, vec4(65504.0, 65504.0, 65504.0, 65504.0));
+    u_xlat38 = _Time.y + (-_WoundTime);
+    u_xlat38 = u_xlat38 / _WoundFlashDuration;
+    u_xlatb42.x = _WoundTime<0.0;
+    u_xlatb80 = u_xlat38<0.0;
+    u_xlatb42.x = u_xlatb80 || u_xlatb42.x;
+    u_xlat38 = u_xlat38;
+    u_xlat16_123 = (u_xlatb42.x) ? 1.0 : u_xlat38;
+    u_xlat16_124 = u_xlat16_123 * -2.0 + 3.0;
+    u_xlat16_123 = u_xlat16_123 * u_xlat16_123;
+    u_xlat16_123 = (-u_xlat16_124) * u_xlat16_123 + 1.0;
+    u_xlatb38 = _TimeKey0>=u_xlat16_123;
+    u_xlat16_16.xyz = (bool(u_xlatb38)) ? u_xlat0.xzw : vec3(0.0, 0.0, 0.0);
+    u_xlatb0 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_123));
+    u_xlatb42.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey3)), vec4(u_xlat16_123)).xyz;
+    u_xlatb0.x = u_xlatb0.x && u_xlatb42.x;
+    u_xlatb0.y = u_xlatb0.y && u_xlatb42.y;
+    u_xlatb0.z = u_xlatb0.z && u_xlatb42.z;
+    u_xlat16_2 = vec4(u_xlat16_123) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlat42.xyz = u_xlat7.xyz * u_xlat16_2.xyz;
+    u_xlat42.xyz = clamp(u_xlat42.xyz, 0.0, 1.0);
+    u_xlat16_17.xyz = u_xlat42.xxx * u_xlat16_6.xyz + _ColorKey0.xyz;
+    u_xlat16_17.xyz = (u_xlatb0.x) ? u_xlat16_17.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_16.xyz = u_xlat16_16.xyz + u_xlat16_17.xyz;
+    u_xlat16_9.xyz = u_xlat42.yyy * u_xlat16_9.xyz + _ColorKey1.xyz;
+    u_xlat16_9.xyz = (u_xlatb0.y) ? u_xlat16_9.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_9.xyz = u_xlat16_9.xyz + u_xlat16_16.xyz;
+    u_xlat16_10.xyz = u_xlat42.zzz * u_xlat16_10.xyz + _ColorKey2.xyz;
+    u_xlat16_10.xyz = (u_xlatb0.z) ? u_xlat16_10.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_9.xyz = u_xlat16_9.xyz + u_xlat16_10.xyz;
+    u_xlatb3 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_123));
+    u_xlatb0.x = u_xlatb0.w && u_xlatb3.x;
+    u_xlat38 = u_xlat4.x * u_xlat16_2.w;
+    u_xlat16_10.xyz = vec3(u_xlat38) * u_xlat16_11.xyz + _ColorKey3.xyz;
+    u_xlat16_10.xyz = (u_xlatb0.x) ? u_xlat16_10.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlatb0.xyz = lessThan(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey4)), vec4(u_xlat16_123)).xyz;
+    u_xlatb0.x = u_xlatb3.y && u_xlatb0.x;
+    u_xlatb0.y = u_xlatb3.z && u_xlatb0.y;
+    u_xlatb0.z = u_xlatb3.w && u_xlatb0.z;
+    u_xlat16_10.xyz = vec3(u_xlat16_123) + -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6));
+    u_xlat4.xyz = u_xlat8.xyz * u_xlat16_10.xyz;
+    u_xlat4.xyz = clamp(u_xlat4.xyz, 0.0, 1.0);
+    u_xlat16_10.xyz = u_xlat4.xxx * u_xlat16_12.xyz + _ColorKey4.xyz;
+    u_xlat16_10.xyz = u_xlat4.yyy * u_xlat16_13.xyz + _ColorKey5.xyz;
+    u_xlat16_10.xyz = (u_xlatb0.y) ? u_xlat16_10.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_10.xyz = u_xlat4.zzz * u_xlat16_15.xyz + _ColorKey6.xyz;
+    u_xlat16_9.xyz = u_xlat16_9.xyz * vec3(vec3(_TeamColorBrightness, _TeamColorBrightness, _TeamColorBrightness));
+    SV_Target0.xyz = vec3(vec3(_WoundFlashStrength, _WoundFlashStrength, _WoundFlashStrength)) * u_xlat16_9.xyz + u_xlat16_1.xyz;
+    SV_Target0.w = u_xlat16_1.w;
+_VFX_FEATURES_ON_
+mediump vec4 _MaterialColor;
+mediump float _MaterialColorMultiplier;
+mediump float _AddBlend;
+mediump float _AddBlend2;
+int _AddBlendCount;
+int u_xlati4;
+mediump float u_xlat16_47;
+mediump float u_xlat16_85;
+    u_xlat16_9.xyz = u_xlat16_9.xyz * vec3(vec3(_WoundFlashStrength, _WoundFlashStrength, _WoundFlashStrength));
+    u_xlat16_9.xyz = _MaterialColor.xyz * vec3(_MaterialColorMultiplier) + u_xlat16_9.xyz;
+    u_xlat16_0.xyz = u_xlat16_9.xyz * _MaterialColor.www;
+    u_xlat16_9.x = (-_MaterialColor.w) + 1.0;
+    u_xlati4 = _AddBlendCount + int(0xFFFFFFFFu);
+    u_xlat16_47 = float(u_xlati4);
+    u_xlat16_47 = u_xlat16_47 * u_xlat16_9.x;
+    u_xlat16_47 = clamp(u_xlat16_47, 0.0, 1.0);
+    u_xlat16_85 = (-_AddBlend) + _AddBlend2;
+    u_xlat16_47 = u_xlat16_47 * u_xlat16_85 + _AddBlend;
+    u_xlat16_47 = u_xlat16_47 * _MaterialColor.w;
+    u_xlat16_0.w = _MaterialColor.w;
+    u_xlat16_2 = u_xlat16_0 + u_xlat16_1;
+    u_xlat16_2 = clamp(u_xlat16_2, 0.0, 1.0);
+    u_xlat16_0 = u_xlat16_0 * _MaterialColor.wwww;
+    u_xlat16_0 = u_xlat16_1 * u_xlat16_9.xxxx + u_xlat16_0;
+    u_xlat16_0 = clamp(u_xlat16_0, 0.0, 1.0);
+    u_xlat16_0 = (-u_xlat16_2) + u_xlat16_0;
+    SV_Target0 = vec4(u_xlat16_47) * u_xlat16_0 + u_xlat16_2;
+    SV_Target0 = clamp(SV_Target0, 0.0, 1.0);
+_SCROLL_TEXTURES_ENABLED
+vec4 _ScrollTexA_ST;
+vec4 _ScrollTexB_ST;
+vec4 _ScrollMask_ST;
+float _TexAUV;
+float _TexBUV;
+float _MaskUV;
+mediump float _ScrollSpeedAx;
+mediump float _ScrollSpeedAy;
+mediump float _ScrollSpeedBx;
+mediump float _ScrollSpeedBy;
+mediump vec4 _ScrollTexColor;
+mediump float _ScrollTexMultiplier;
+UNITY_LOCATION(8) uniform mediump sampler2D _ScrollTexA;
+UNITY_LOCATION(9) uniform mediump sampler2D _ScrollTexB;
+UNITY_LOCATION(10) uniform mediump sampler2D _ScrollMask;
+    u_xlatb42.xyz = equal(vec4(_TexAUV, _TexBUV, _MaskUV, _MaskUV), vec4(1.0, 1.0, 1.0, 1.0)).xyz;
+    u_xlat2.x = (u_xlatb42.x) ? vs_TEXCOORD0.z : vs_TEXCOORD0.x;
+    u_xlat2.y = (u_xlatb42.x) ? vs_TEXCOORD0.w : vs_TEXCOORD0.y;
+    u_xlat2.z = (u_xlatb42.y) ? vs_TEXCOORD0.z : vs_TEXCOORD0.x;
+    u_xlat2.w = (u_xlatb42.y) ? vs_TEXCOORD0.w : vs_TEXCOORD0.y;
+    u_xlat42.xy = (u_xlatb42.z) ? vs_TEXCOORD0.zw : vs_TEXCOORD0.xy;
+    u_xlat25.xy = u_xlat2.xy * _ScrollTexA_ST.xy + _ScrollTexA_ST.zw;
+    u_xlat101.xy = u_xlat2.zw * _ScrollTexB_ST.xy + _ScrollTexB_ST.zw;
+    u_xlat42.xy = u_xlat42.xy * _ScrollMask_ST.xy + _ScrollMask_ST.zw;
+    u_xlat38 = fract(_Time.x);
+    u_xlat25.xy = vec2(u_xlat38) * vec2(_ScrollSpeedAx, _ScrollSpeedAy) + u_xlat25.xy;
+    u_xlat16_2 = texture(_ScrollTexA, u_xlat25.xy, _GlobalMipBias.x);
+    u_xlat25.xy = vec2(u_xlat38) * vec2(_ScrollSpeedBx, _ScrollSpeedBy) + u_xlat101.xy;
+    u_xlat16_3 = texture(_ScrollTexB, u_xlat25.xy, _GlobalMipBias.x);
+    u_xlat16_38 = texture(_ScrollMask, u_xlat42.xy, _GlobalMipBias.x).x;
+    u_xlat16_2 = u_xlat16_2 * u_xlat16_3;
+    u_xlat16_2 = u_xlat16_2 * _ScrollTexColor;
+    u_xlat16_123 = u_xlat16_2.w * _ScrollTexMultiplier;
+    u_xlat16_2 = u_xlat16_2 * vec4(_ScrollTexMultiplier) + (-u_xlat16_1);
+    u_xlat16_2 = u_xlat16_2 * vec4(u_xlat16_123);
+    u_xlat16_1 = vec4(u_xlat16_38) * u_xlat16_2 + u_xlat16_1;
+    u_xlat16_1 = clamp(u_xlat16_1, 0.0, 1.0);
+_MASK_ON
+_FRESNEL_ON
+_VFX_FEATURES_ON`
+mediump float _FresnelColorMult;
+mediump float _FresnelColorAdd;
+mediump float _FresnelAlphaMult;
+mediump float _FresnelAlphaAdd;
+int u_xlati0;
+float u_xlat4;
+bvec4 u_xlatb5;
+bvec3 u_xlatb25;
+bool u_xlatb121;
+    u_xlat4 = max(u_xlat16_116, 0.00200000009);
+    u_xlat4 = float(1.0) / float(u_xlat4);
+    u_xlat42.x = u_xlat4 * u_xlat16_5.w;
+    u_xlat38 = dot(u_xlat16_18.xyz, u_xlat2.xyz);
+    u_xlat38 = min(abs(u_xlat38), 1.0);
+    u_xlat38 = (-u_xlat38) + 1.0;
+    u_xlat42.xy = vec2(u_xlat38) * vec2(_FresnelColorMult, _FresnelAlphaMult) + vec2(_FresnelColorAdd, _FresnelAlphaAdd);
+    u_xlat42.xy = clamp(u_xlat42.xy, 0.0, 1.0);
+    u_xlat16_16.xyz = _MaterialColor.xyz * vec3(_MaterialColorMultiplier);
+    u_xlat16_2.w = u_xlat42.y * _MaterialColor.w;
+    u_xlatb118 = _WoundTime<0.0;
+    u_xlatb121 = u_xlat38<0.0;
+    u_xlatb118 = u_xlatb118 || u_xlatb121;
+    u_xlat16_123 = (u_xlatb118) ? 1.0 : u_xlat38;
+    u_xlat16_17.xyz = (bool(u_xlatb38)) ? u_xlat0.xzw : vec3(0.0, 0.0, 0.0);
+    u_xlatb25.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey1)), vec4(u_xlat16_123)).xyz;
+    u_xlatb0.x = u_xlatb0.x && u_xlatb25.x;
+    u_xlatb0.y = u_xlatb0.y && u_xlatb25.y;
+    u_xlatb0.z = u_xlatb0.z && u_xlatb25.z;
+    u_xlat16_3 = vec4(u_xlat16_123) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlat7.xyz = u_xlat7.xyz * u_xlat16_3.xyz;
+    u_xlat7.xyz = clamp(u_xlat7.xyz, 0.0, 1.0);
+    u_xlat16_18.xyz = u_xlat7.xxx * u_xlat16_6.xyz + _ColorKey0.xyz;
+    u_xlat16_18.xyz = (u_xlatb0.x) ? u_xlat16_18.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_17.xyz = u_xlat16_17.xyz + u_xlat16_18.xyz;
+    u_xlat16_9.xyz = u_xlat7.yyy * u_xlat16_9.xyz + _ColorKey1.xyz;
+    u_xlat16_9.xyz = u_xlat16_9.xyz + u_xlat16_17.xyz;
+    u_xlat16_10.xyz = u_xlat7.zzz * u_xlat16_10.xyz + _ColorKey2.xyz;
+    u_xlatb5 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_123));
+    u_xlatb0.x = u_xlatb0.w && u_xlatb5.x;
+    u_xlat38 = u_xlat4 * u_xlat16_3.w;
+    u_xlatb0.x = u_xlatb5.y && u_xlatb0.x;
+    u_xlatb0.y = u_xlatb5.z && u_xlatb0.y;
+    u_xlatb0.z = u_xlatb5.w && u_xlatb0.z;
+    u_xlat7.xyz = u_xlat8.xyz * u_xlat16_10.xyz;
+    u_xlat16_10.xyz = u_xlat7.xxx * u_xlat16_12.xyz + _ColorKey4.xyz;
+    u_xlat16_10.xyz = u_xlat7.yyy * u_xlat16_13.xyz + _ColorKey5.xyz;
+    u_xlat16_10.xyz = u_xlat7.zzz * u_xlat16_15.xyz + _ColorKey6.xyz;
+    u_xlat16_9.xyz = u_xlat42.xxx * u_xlat16_16.xyz + u_xlat16_9.xyz;
+    u_xlat16_2.xyz = u_xlat16_2.www * u_xlat16_9.xyz;
+    u_xlat16_9.x = (-u_xlat42.y) * _MaterialColor.w + 1.0;
+    u_xlati0 = _AddBlendCount + int(0xFFFFFFFFu);
+    u_xlat16_47 = float(u_xlati0);
+    u_xlat16_47 = u_xlat16_2.w * u_xlat16_47;
+    u_xlat16_0 = u_xlat16_1 + u_xlat16_2;
+    u_xlat16_2 = u_xlat16_2 * u_xlat16_2.wwww;
+    u_xlat16_1 = u_xlat16_1 * u_xlat16_9.xxxx + u_xlat16_2;
+    u_xlat16_1 = (-u_xlat16_0) + u_xlat16_1;
+    SV_Target0 = vec4(u_xlat16_47) * u_xlat16_1 + u_xlat16_0;
+_VFX_FEATURES_ON\
+layout(location = 8) out mediump vec3 vs_TEXCOORD1;
+layout(location = 9) out mediump vec4 vs_TEXCOORD6;
+layout(location = 7) out highp vec4 vs_TEXCOORD8;
+vec4 ImmCB_0[12];
+int _VfxMaskUV;
+vec4 _MaskTex_ST;
+vec2 _MaskSpeed;
+mediump float _MaskColorMult;
+mediump float _MaskColorAdd;
+mediump float _MaskAlphaMult;
+mediump float _MaskAlphaAdd;
+int _MaskRotate;
+UNITY_LOCATION(8) uniform mediump sampler2D _MaskTex;
+layout(location = 7) in highp  vec4 vs_TEXCOORD8;
+int u_xlati38;
+ImmCB_0[4] = vec4(1.40129846e-45,0.0,0.0,0.0);
+ImmCB_0[5] = vec4(0.0,1.40129846e-45,0.0,0.0);
+ImmCB_0[6] = vec4(0.0,uintBitsToFloat(uint(0xFFFFFFFFu)),0.0,0.0);
+ImmCB_0[7] = vec4(1.40129846e-45,0.0,0.0,0.0);
+ImmCB_0[8] = vec4(uintBitsToFloat(uint(0xFFFFFFFFu)),0.0,0.0,0.0);
+ImmCB_0[9] = vec4(0.0,uintBitsToFloat(uint(0xFFFFFFFFu)),0.0,0.0);
+ImmCB_0[10] = vec4(0.0,1.40129846e-45,0.0,0.0);
+ImmCB_0[11] = vec4(uintBitsToFloat(uint(0xFFFFFFFFu)),0.0,0.0,0.0);
+    u_xlati38 = _VfxMaskUV;
+    u_xlat3 = vs_TEXCOORD0 * ImmCB_0[u_xlati38].xxyy;
+    u_xlat42.xy = u_xlat3.xy + u_xlat3.zw;
+    u_xlat42.xy = ImmCB_0[u_xlati38].zz * vs_TEXCOORD8.xy + u_xlat42.xy;
+    u_xlat42.xy = u_xlat42.xy + vec2(-0.5, -0.5);
+    u_xlat42.xy = u_xlat42.xy * _MaskTex_ST.xy + (-_MaskTex_ST.zw);
+    u_xlat42.xy = u_xlat42.xy + vec2(0.5, 0.5);
+    u_xlat25.xy = _Time.yy * _MaskTex_ST.xy;
+    u_xlat25.xy = u_xlat25.xy * _MaskSpeed.xy;
+    u_xlat25.xy = fract(u_xlat25.xy);
+    u_xlat42.xy = u_xlat42.xy + (-u_xlat25.xy);
+    u_xlati38 = _MaskRotate << (1 & int(0x1F));
+    u_xlat25.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati38 + 4].xy));
+    u_xlat101.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati38 + 5].xy));
+    u_xlat25.x = dot(u_xlat42.xy, u_xlat25.xy);
+    u_xlat25.y = dot(u_xlat42.xy, u_xlat101.xy);
+    u_xlat42.xy = u_xlat25.xy + vec2(0.5, 0.5);
+    u_xlat16_38 = texture(_MaskTex, u_xlat42.xy, _GlobalMipBias.x).x;
+    u_xlat16_16.xy = vec2(u_xlat16_38) * vec2(_MaskColorMult, _MaskAlphaMult) + vec2(_MaskColorAdd, _MaskAlphaAdd);
+    u_xlat16_16.xy = clamp(u_xlat16_16.xy, 0.0, 1.0);
+    u_xlat42.xy = u_xlat42.xy * u_xlat16_16.xy;
+_MASKGRADIENT_ON
+_DISSOLVE_ON
+_VFX_FEATURES_ON
+mediump float _MaterialDissolve;
+vec4 _DissolveTex_ST;
+vec2 _DissolveSpeed;
+mediump float _DissolveThickness;
+mediump float _DissolveColorMult;
+mediump float _DissolveColorAdd;
+mediump float _DissolveAlphaMult;
+mediump float _DissolveAlphaAdd;
+int _DissolveUV;
+int _DissolveRotate;
+UNITY_LOCATION(11) uniform mediump sampler2D _DissolveTex;
+vec4 u_xlat4;
+bvec4 u_xlatb6;
+float u_xlat76;
+    u_xlat3.x = (u_xlatb42.x) ? vs_TEXCOORD0.z : vs_TEXCOORD0.x;
+    u_xlat3.y = (u_xlatb42.x) ? vs_TEXCOORD0.w : vs_TEXCOORD0.y;
+    u_xlat3.z = (u_xlatb42.y) ? vs_TEXCOORD0.z : vs_TEXCOORD0.x;
+    u_xlat3.w = (u_xlatb42.y) ? vs_TEXCOORD0.w : vs_TEXCOORD0.y;
+    u_xlat25.xy = u_xlat3.xy * _ScrollTexA_ST.xy + _ScrollTexA_ST.zw;
+    u_xlat101.xy = u_xlat3.zw * _ScrollTexB_ST.xy + _ScrollTexB_ST.zw;
+    u_xlat16_3 = texture(_ScrollTexA, u_xlat25.xy, _GlobalMipBias.x);
+    u_xlat16_5 = texture(_ScrollTexB, u_xlat25.xy, _GlobalMipBias.x);
+    u_xlat16_3 = u_xlat16_3 * u_xlat16_5;
+    u_xlat16_3 = u_xlat16_3 * _ScrollTexColor;
+    u_xlat16_123 = u_xlat16_3.w * _ScrollTexMultiplier;
+    u_xlat16_3 = u_xlat16_3 * vec4(_ScrollTexMultiplier) + (-u_xlat16_1);
+    u_xlat16_3 = u_xlat16_3 * vec4(u_xlat16_123);
+    u_xlat16_1 = vec4(u_xlat16_38) * u_xlat16_3 + u_xlat16_1;
+    u_xlati38 = _DissolveUV;
+    u_xlat42.xy = u_xlat42.xy * _DissolveTex_ST.xy + (-_DissolveTex_ST.zw);
+    u_xlat25.xy = _Time.yy * _DissolveTex_ST.xy;
+    u_xlat25.xy = u_xlat25.xy * _DissolveSpeed.xy;
+    u_xlati38 = _DissolveRotate << (1 & int(0x1F));
+    u_xlat16_38 = texture(_DissolveTex, u_xlat42.xy, _GlobalMipBias.x).x;
+    u_xlat16_123 = max(_DissolveThickness, 0.00999999978);
+    u_xlat16_124 = u_xlat16_38 + -1.0;
+    u_xlat16_125 = float(1.0) / u_xlat16_123;
+    u_xlat16_125 = u_xlat16_125 + -1.0;
+    u_xlat16_123 = _MaterialDissolve / u_xlat16_123;
+    u_xlat16_123 = u_xlat16_124 * u_xlat16_125 + u_xlat16_123;
+    u_xlat16_124 = u_xlat16_123 * _DissolveColorMult + _DissolveColorAdd;
+    u_xlat16_124 = clamp(u_xlat16_124, 0.0, 1.0);
+    u_xlat16_123 = u_xlat16_123 * _DissolveAlphaMult + _DissolveAlphaAdd;
+    u_xlat38 = u_xlat42.x * u_xlat16_124;
+    u_xlat42.x = u_xlat42.y * u_xlat16_123;
+    u_xlat16_2.w = u_xlat42.x * _MaterialColor.w;
+    u_xlat80 = _Time.y + (-_WoundTime);
+    u_xlat80 = u_xlat80 / _WoundFlashDuration;
+    u_xlatb121 = u_xlat80<0.0;
+    u_xlat80 = u_xlat80;
+    u_xlat80 = clamp(u_xlat80, 0.0, 1.0);
+    u_xlat16_123 = (u_xlatb118) ? 1.0 : u_xlat80;
+    u_xlatb80 = _TimeKey0>=u_xlat16_123;
+    u_xlat16_17.xyz = (bool(u_xlatb80)) ? u_xlat0.xzw : vec3(0.0, 0.0, 0.0);
+    u_xlatb3 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_123));
+    u_xlatb0.xzw = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_123)).xzw;
+    u_xlatb0.x = u_xlatb0.x && u_xlatb3.x;
+    u_xlatb0.z = u_xlatb0.z && u_xlatb3.y;
+    u_xlatb0.w = u_xlatb0.w && u_xlatb3.z;
+    u_xlat16_5 = vec4(u_xlat16_123) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlat7.xyz = u_xlat7.xyz * u_xlat16_5.xyz;
+    u_xlat16_9.xyz = (u_xlatb0.z) ? u_xlat16_9.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_10.xyz = (u_xlatb0.w) ? u_xlat16_10.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlatb6 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_123));
+    u_xlatb0.x = u_xlatb3.w && u_xlatb6.x;
+    u_xlat76 = u_xlat4.x * u_xlat16_5.w;
+    u_xlat76 = clamp(u_xlat76, 0.0, 1.0);
+    u_xlat16_10.xyz = vec3(u_xlat76) * u_xlat16_11.xyz + _ColorKey3.xyz;
+    u_xlatb0.xzw = lessThan(abs(vec4(_TimeKey4, _TimeKey4, _TimeKey5, _TimeKey6)), vec4(u_xlat16_123)).xzw;
+    u_xlatb0.x = u_xlatb6.y && u_xlatb0.x;
+    u_xlatb0.z = u_xlatb6.z && u_xlatb0.z;
+    u_xlatb0.w = u_xlatb6.w && u_xlatb0.w;
+    u_xlat4.xzw = u_xlat8.xyz * u_xlat16_10.xyz;
+    u_xlat4.xzw = clamp(u_xlat4.xzw, 0.0, 1.0);
+    u_xlat16_10.xyz = u_xlat4.zzz * u_xlat16_13.xyz + _ColorKey5.xyz;
+    u_xlat16_10.xyz = u_xlat4.www * u_xlat16_15.xyz + _ColorKey6.xyz;
+    u_xlat16_9.xyz = vec3(u_xlat38) * u_xlat16_16.xyz + u_xlat16_9.xyz;
+    u_xlat16_9.x = (-u_xlat42.x) * _MaterialColor.w + 1.0;
+_EMISSIVE_PRIMARY_ON
+vec4 _EmissiveTexPrimary_ST;
+int _EmissiveUVPrimary;
+vec4 _EmissiveSpeedPrimary;
+int _EmissiveRotatePrimary;
+float _EmissiveColorMultPrimary;
+float _EmissiveColorAddPrimary;
+float _EmissiveAlphaMultPrimary;
+float _EmissiveAlphaAddPrimary;
+UNITY_LOCATION(9) uniform mediump sampler2D _EmissiveTexPrimary;
+int u_xlati42;
+vec2 u_xlat80;
+                u_xlat80.x = u_xlat16_80 * u_xlat24.y;
+                u_xlat42.x = u_xlat24.x * u_xlat16_42 + u_xlat80.x;
+    u_xlat2 = vs_TEXCOORD0 * ImmCB_0[u_xlati38].xxyy;
+    u_xlat42.xy = u_xlat2.xy + u_xlat2.zw;
+    u_xlati42 = _EmissiveUVPrimary;
+    u_xlat2 = vs_TEXCOORD0 * ImmCB_0[u_xlati42].xxyy;
+    u_xlat80.xy = u_xlat2.xy + u_xlat2.zw;
+    u_xlat42.xy = ImmCB_0[u_xlati42].zz * vs_TEXCOORD8.xy + u_xlat80.xy;
+    u_xlat42.xy = u_xlat42.xy * _EmissiveTexPrimary_ST.xy + (-_EmissiveTexPrimary_ST.zw);
+    u_xlat25.xy = _Time.yy * _EmissiveTexPrimary_ST.xy;
+    u_xlat25.xy = u_xlat25.xy * _EmissiveSpeedPrimary.xy;
+    u_xlati118 = _EmissiveRotatePrimary << (1 & int(0x1F));
+    u_xlat25.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati118 + 4].xy));
+    u_xlat101.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati118 + 5].xy));
+    u_xlat16_42 = texture(_EmissiveTexPrimary, u_xlat42.xy, _GlobalMipBias.x).x;
+    u_xlat80.x = u_xlat16_42 * _EmissiveColorMultPrimary + _EmissiveColorAddPrimary;
+    u_xlat80.x = clamp(u_xlat80.x, 0.0, 1.0);
+    u_xlat42.x = u_xlat16_42 * _EmissiveAlphaMultPrimary + _EmissiveAlphaAddPrimary;
+    u_xlat16_123 = u_xlat80.x * u_xlat16_16.x;
+    u_xlat16_124 = u_xlat42.x * u_xlat16_16.y;
+    u_xlat16_2.w = u_xlat16_124 * _MaterialColor.w;
+    u_xlat16_125 = (u_xlatb42.x) ? 1.0 : u_xlat38;
+    u_xlat16_126 = u_xlat16_125 * -2.0 + 3.0;
+    u_xlat16_125 = u_xlat16_125 * u_xlat16_125;
+    u_xlat16_125 = (-u_xlat16_126) * u_xlat16_125 + 1.0;
+    u_xlatb38 = _TimeKey0>=u_xlat16_125;
+    u_xlatb0 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_125));
+    u_xlatb42.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey3)), vec4(u_xlat16_125)).xyz;
+    u_xlat16_3 = vec4(u_xlat16_125) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlat42.xyz = u_xlat7.xyz * u_xlat16_3.xyz;
+    u_xlat16_18.xyz = u_xlat42.xxx * u_xlat16_6.xyz + _ColorKey0.xyz;
+    u_xlatb5 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_125));
+    u_xlat38 = u_xlat4.x * u_xlat16_3.w;
+    u_xlatb0.xyz = lessThan(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey4)), vec4(u_xlat16_125)).xyz;
+    u_xlat16_10.xyz = vec3(u_xlat16_125) + -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6));
+    u_xlat16_9.xyz = vec3(u_xlat16_123) * u_xlat16_16.xyz + u_xlat16_9.xyz;
+    u_xlat16_9.x = (-u_xlat16_124) * _MaterialColor.w + 1.0;
+UNITY_LOCATION(8) uniform mediump sampler2D _DissolveTex;
+    u_xlati38 = _EmissiveUVPrimary;
+    u_xlati38 = _EmissiveRotatePrimary << (1 & int(0x1F));
+    u_xlat16_38 = texture(_EmissiveTexPrimary, u_xlat42.xy, _GlobalMipBias.x).x;
+    u_xlat42.x = u_xlat16_38 * _EmissiveColorMultPrimary + _EmissiveColorAddPrimary;
+    u_xlat38 = u_xlat16_38 * _EmissiveAlphaMultPrimary + _EmissiveAlphaAddPrimary;
+    u_xlat16_124 = u_xlat42.x * u_xlat16_124;
+    u_xlat16_123 = u_xlat38 * u_xlat16_123;
+    u_xlat16_2.w = u_xlat16_123 * _MaterialColor.w;
+    u_xlat16_9.xyz = vec3(u_xlat16_124) * u_xlat16_16.xyz + u_xlat16_9.xyz;
+    u_xlat16_9.x = (-u_xlat16_123) * _MaterialColor.w + 1.0;
+_EMISSIVE_SECONDARY_ON
+vec4 _EmissiveTexSecondary_ST;
+int _EmissiveUVSecondary;
+vec4 _EmissiveSpeedSecondary;
+int _EmissiveRotateSecondary;
+float _EmissiveColorMultSecondary;
+float _EmissiveColorAddSecondary;
+float _EmissiveAlphaMultSecondary;
+float _EmissiveAlphaAddSecondary;
+UNITY_LOCATION(9) uniform mediump sampler2D _EmissiveTexSecondary;
+mediump vec2 u_xlat16_92;
+    u_xlati42 = _EmissiveUVSecondary;
+    u_xlat3 = vs_TEXCOORD0 * ImmCB_0[u_xlati42].xxyy;
+    u_xlat80.xy = u_xlat3.xy + u_xlat3.zw;
+    u_xlat42.xy = u_xlat42.xy * _EmissiveTexSecondary_ST.xy + (-_EmissiveTexSecondary_ST.zw);
+    u_xlat25.xy = _Time.yy * _EmissiveTexSecondary_ST.xy;
+    u_xlat25.xy = u_xlat25.xy * _EmissiveSpeedSecondary.xy;
+    u_xlati118 = _EmissiveRotateSecondary << (1 & int(0x1F));
+    u_xlat16_42 = texture(_EmissiveTexSecondary, u_xlat42.xy, _GlobalMipBias.x).x;
+    u_xlat25.x = u_xlat16_42 * _EmissiveColorMultSecondary + _EmissiveColorAddSecondary;
+    u_xlat25.x = clamp(u_xlat25.x, 0.0, 1.0);
+    u_xlat25.y = u_xlat16_42 * _EmissiveAlphaMultSecondary + _EmissiveAlphaAddSecondary;
+    u_xlat25.y = clamp(u_xlat25.y, 0.0, 1.0);
+    u_xlat16_16.xy = u_xlat25.xy + vec2(1.0, 1.0);
+    u_xlat16_92.xy = vec2(u_xlat16_38) * vec2(_MaskColorMult, _MaskAlphaMult) + vec2(_MaskColorAdd, _MaskAlphaAdd);
+    u_xlat16_92.xy = clamp(u_xlat16_92.xy, 0.0, 1.0);
+    u_xlat16_16.xy = u_xlat16_92.xy * u_xlat16_16.xy;
+_GRADIENT_ON
+_VFX_FEATURES_ON1
+mediump vec3 _MatColor1;
+mediump vec3 _MatColor2;
+mediump vec3 _MatColor3;
+mediump vec3 _MatColor4;
+mediump vec3 _MatColor5;
+mediump float _MatAlpha1;
+mediump float _MatAlpha2;
+mediump float _MatAlpha3;
+mediump float _MatAlpha4;
+mediump float _MatAlpha5;
+int _GradColorCount;
+int _GradAlphaCount;
+ivec3 u_xlati42;
+    u_xlat16_16.xy = (-u_xlat42.xy) + vec2(1.0, 1.0);
+    u_xlati42.xyz = ivec3(_GradColorCount, _GradAlphaCount, _AddBlendCount) + ivec3(int(0xFFFFFFFFu), int(0xFFFFFFFFu), int(0xFFFFFFFFu));
+    u_xlat16_92.xy = vec2(u_xlati42.xz);
+    u_xlat16_123 = u_xlat16_92.x * u_xlat16_16.x;
+    u_xlat16_17.xyz = log2(abs(_MatColor1.xyz));
+    u_xlat16_17.xyz = u_xlat16_17.xyz * vec3(0.454545468, 0.454545468, 0.454545468);
+    u_xlat16_17.xyz = exp2(u_xlat16_17.xyz);
+    u_xlat16_18.xyz = log2(abs(_MatColor2.xyz));
+    u_xlat16_18.xyz = u_xlat16_18.xyz * vec3(0.454545468, 0.454545468, 0.454545468);
+    u_xlat16_18.xyz = exp2(u_xlat16_18.xyz);
+    u_xlat16_123 = u_xlat16_123;
+    u_xlat16_18.xyz = (-u_xlat16_17.xyz) + u_xlat16_18.xyz;
+    u_xlat16_17.xyz = vec3(u_xlat16_123) * u_xlat16_18.xyz + u_xlat16_17.xyz;
+    u_xlat16_18.xyz = log2(abs(_MatColor3.xyz));
+    u_xlat16_19.xyz = u_xlat16_16.xxx * u_xlat16_92.xxx + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_19.xyz = clamp(u_xlat16_19.xyz, 0.0, 1.0);
+    u_xlat16_17.xyz = u_xlat16_19.xxx * u_xlat16_18.xyz + u_xlat16_17.xyz;
+    u_xlat16_18.xyz = log2(abs(_MatColor4.xyz));
+    u_xlat16_17.xyz = u_xlat16_19.yyy * u_xlat16_18.xyz + u_xlat16_17.xyz;
+    u_xlat16_18.xyz = log2(abs(_MatColor5.xyz));
+    u_xlat16_17.xyz = u_xlat16_19.zzz * u_xlat16_18.xyz + u_xlat16_17.xyz;
+    u_xlat16_17.xyz = log2(abs(u_xlat16_17.xyz));
+    u_xlat16_17.xyz = u_xlat16_17.xyz * vec3(2.20000005, 2.20000005, 2.20000005);
+    u_xlati38 = max(u_xlati42.y, 1);
+    u_xlati38 = min(u_xlati38, 5);
+    u_xlat16_123 = float(u_xlati38);
+    u_xlat16_124 = u_xlat16_123 * u_xlat16_16.y;
+    u_xlat16_124 = min(u_xlat16_124, 1.0);
+    u_xlat16_125 = (-_MatAlpha1) + _MatAlpha2;
+    u_xlat16_124 = u_xlat16_124 * u_xlat16_125 + _MatAlpha1;
+    u_xlat16_16.xyz = u_xlat16_16.yyy * vec3(u_xlat16_123) + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_16.xyz = clamp(u_xlat16_16.xyz, 0.0, 1.0);
+    u_xlat16_123 = (-u_xlat16_124) + _MatAlpha3;
+    u_xlat16_123 = u_xlat16_16.x * u_xlat16_123 + u_xlat16_124;
+    u_xlat16_124 = (-u_xlat16_123) + _MatAlpha4;
+    u_xlat16_123 = u_xlat16_16.y * u_xlat16_124 + u_xlat16_123;
+    u_xlat16_124 = (-u_xlat16_123) + _MatAlpha5;
+    u_xlat16_123 = u_xlat16_16.z * u_xlat16_124 + u_xlat16_123;
+    u_xlat16_124 = (u_xlatb42.x) ? 1.0 : u_xlat38;
+    u_xlat16_125 = u_xlat16_124 * -2.0 + 3.0;
+    u_xlat16_124 = u_xlat16_124 * u_xlat16_124;
+    u_xlat16_124 = (-u_xlat16_125) * u_xlat16_124 + 1.0;
+    u_xlatb38 = _TimeKey0>=u_xlat16_124;
+    u_xlat16_18.xyz = (bool(u_xlatb38)) ? u_xlat0.xzw : vec3(0.0, 0.0, 0.0);
+    u_xlatb0 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_124));
+    u_xlatb42.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey3)), vec4(u_xlat16_124)).xyz;
+    u_xlat16_3 = vec4(u_xlat16_124) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlat16_19.xyz = u_xlat42.xxx * u_xlat16_6.xyz + _ColorKey0.xyz;
+    u_xlat16_19.xyz = (u_xlatb0.x) ? u_xlat16_19.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_18.xyz = u_xlat16_18.xyz + u_xlat16_19.xyz;
+    u_xlat16_9.xyz = u_xlat16_9.xyz + u_xlat16_18.xyz;
+    u_xlatb5 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_124));
+    u_xlatb0.xyz = lessThan(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey4)), vec4(u_xlat16_124)).xyz;
+    u_xlat16_10.xyz = vec3(u_xlat16_124) + -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6));
+    u_xlat16_9.xyz = u_xlat16_17.xyz * u_xlat16_16.xyz + u_xlat16_9.xyz;
+    u_xlat16_47 = u_xlat16_92.y * u_xlat16_9.x;
+    u_xlat16_16.xy = (-u_xlat16_16.xy) * u_xlat42.xy + vec2(1.0, 1.0);
+UNITY_LOCATION(11) uniform mediump sampler2D _MaskTex;
+_UVPROJAXIS_ON
+vec4 _UvProjAxisX;
+vec4 _UvProjAxisY;
+vec4 _UvProjAxisZ;
+vec4 _UvProjAxisW;
+    u_xlat1.xyz = in_POSITION0.yyy * _UvProjAxisY.xyz;
+    u_xlat1.xyz = in_POSITION0.xxx * _UvProjAxisX.xyz + u_xlat1.xyz;
+    u_xlat1.xyz = in_POSITION0.zzz * _UvProjAxisZ.xyz + u_xlat1.xyz;
+    vs_TEXCOORD8.xyz = in_POSITION0.www * _UvProjAxisW.xyz + u_xlat1.xyz;
+    vs_TEXCOORD8.w = 1.0;
+_VFX_FEATURES_ONs
+mediump vec4 u_xlat16_16;
+ivec3 u_xlati25;
+    u_xlat16_123 = (-u_xlat80.x) * u_xlat16_16.x + 1.0;
+    u_xlati25.xyz = ivec3(_GradColorCount, _GradAlphaCount, _AddBlendCount) + ivec3(int(0xFFFFFFFFu), int(0xFFFFFFFFu), int(0xFFFFFFFFu));
+    u_xlat16_16.xz = vec2(u_xlati25.xz);
+    u_xlat16_124 = u_xlat16_123 * u_xlat16_16.x;
+    u_xlat16_124 = u_xlat16_124;
+    u_xlat16_17.xyz = vec3(u_xlat16_124) * u_xlat16_18.xyz + u_xlat16_17.xyz;
+    u_xlat16_19.xyz = vec3(u_xlat16_123) * u_xlat16_16.xxx + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_123 = (-u_xlat42.x) * u_xlat16_16.y + 1.0;
+    u_xlati38 = max(u_xlati25.y, 1);
+    u_xlat16_124 = float(u_xlati38);
+    u_xlat16_125 = u_xlat16_123 * u_xlat16_124;
+    u_xlat16_125 = min(u_xlat16_125, 1.0);
+    u_xlat16_126 = (-_MatAlpha1) + _MatAlpha2;
+    u_xlat16_125 = u_xlat16_125 * u_xlat16_126 + _MatAlpha1;
+    u_xlat16_16.xyw = vec3(u_xlat16_123) * vec3(u_xlat16_124) + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_16.xyw = clamp(u_xlat16_16.xyw, 0.0, 1.0);
+    u_xlat16_123 = (-u_xlat16_125) + _MatAlpha3;
+    u_xlat16_123 = u_xlat16_16.x * u_xlat16_123 + u_xlat16_125;
+    u_xlat16_123 = u_xlat16_16.w * u_xlat16_124 + u_xlat16_123;
+    u_xlat16_16.xyw = _MaterialColor.xyz * vec3(_MaterialColorMultiplier);
+    u_xlat16_9.xyz = u_xlat16_17.xyz * u_xlat16_16.xyw + u_xlat16_9.xyz;
+    u_xlat16_47 = u_xlat16_16.z * u_xlat16_9.x;
+    u_xlat16_124 = (-u_xlat42.x) * u_xlat16_124 + 1.0;
+    u_xlat16_16.xy = vec2(u_xlati42.xz);
+    u_xlat16_125 = u_xlat16_124 * u_xlat16_16.x;
+    u_xlat16_125 = u_xlat16_125;
+    u_xlat16_125 = clamp(u_xlat16_125, 0.0, 1.0);
+    u_xlat16_17.xyz = vec3(u_xlat16_125) * u_xlat16_18.xyz + u_xlat16_17.xyz;
+    u_xlat16_16.xzw = vec3(u_xlat16_124) * u_xlat16_16.xxx + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_16.xzw = clamp(u_xlat16_16.xzw, 0.0, 1.0);
+    u_xlat16_17.xyz = u_xlat16_16.xxx * u_xlat16_18.xyz + u_xlat16_17.xyz;
+    u_xlat16_17.xyz = u_xlat16_16.zzz * u_xlat16_18.xyz + u_xlat16_17.xyz;
+    u_xlat16_16.xzw = u_xlat16_16.www * u_xlat16_18.xyz + u_xlat16_17.xyz;
+    u_xlat16_16.xzw = log2(abs(u_xlat16_16.xzw));
+    u_xlat16_16.xzw = u_xlat16_16.xzw * vec3(2.20000005, 2.20000005, 2.20000005);
+    u_xlat16_16.xzw = exp2(u_xlat16_16.xzw);
+    u_xlat16_123 = (-u_xlat38) * u_xlat16_123 + 1.0;
+    u_xlat16_17.xyz = vec3(u_xlat16_123) * vec3(u_xlat16_124) + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_17.xyz = clamp(u_xlat16_17.xyz, 0.0, 1.0);
+    u_xlat16_123 = u_xlat16_17.x * u_xlat16_123 + u_xlat16_125;
+    u_xlat16_123 = u_xlat16_17.y * u_xlat16_124 + u_xlat16_123;
+    u_xlat16_123 = u_xlat16_17.z * u_xlat16_124 + u_xlat16_123;
+    u_xlat16_17.xyz = _MaterialColor.xyz * vec3(_MaterialColorMultiplier);
+    u_xlat16_9.xyz = u_xlat16_16.xzw * u_xlat16_17.xyz + u_xlat16_9.xyz;
+    u_xlat16_47 = u_xlat16_16.y * u_xlat16_9.x;
+UNITY_LOCATION(8) uniform mediump sampler2D _EmissiveTexPrimary;
+    u_xlat80.x = dot(u_xlat16_18.xyz, u_xlat2.xyz);
+    u_xlat80.x = min(abs(u_xlat80.x), 1.0);
+    u_xlat80.x = (-u_xlat80.x) + 1.0;
+    u_xlat80.xy = u_xlat80.xx * vec2(_FresnelColorMult, _FresnelAlphaMult) + vec2(_FresnelColorAdd, _FresnelAlphaAdd);
+    u_xlat80.xy = clamp(u_xlat80.xy, 0.0, 1.0);
+    u_xlat16_123 = (-u_xlat42.x) * u_xlat80.x + 1.0;
+    u_xlat16_16.xy = vec2(u_xlati25.xz);
+    u_xlat16_16.xzw = vec3(u_xlat16_123) * u_xlat16_16.xxx + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_123 = (-u_xlat38) * u_xlat80.y + 1.0;
+_VFX_FEATURES_ON)!
+    u_xlat16_123 = (-u_xlat16_123) * u_xlat42.x + 1.0;
+    u_xlat16_125 = u_xlat16_123 * u_xlat16_16.x;
+    u_xlat16_123 = (-u_xlat16_124) * u_xlat42.y + 1.0;
+_VFX_FEATURES_ONE#
+    u_xlat16_124 = (-u_xlat16_124) * u_xlat42.x + 1.0;
+    u_xlat16_123 = (-u_xlat16_123) * u_xlat42.y + 1.0;
+_VFX_FEATURES_ONx
+    u_xlat16_123 = (-u_xlat42.x) + 1.0;
+    u_xlat16_123 = (-u_xlat38) + 1.0;
+_VFX_FEATURES_ONh
+UNITY_LOCATION(8) uniform mediump sampler2D _EmissiveTexSecondary;
+    u_xlati38 = _EmissiveUVSecondary;
+    u_xlati38 = _EmissiveRotateSecondary << (1 & int(0x1F));
+    u_xlat16_38 = texture(_EmissiveTexSecondary, u_xlat42.xy, _GlobalMipBias.x).x;
+    u_xlat25.x = u_xlat16_38 * _EmissiveColorMultSecondary + _EmissiveColorAddSecondary;
+    u_xlat25.y = u_xlat16_38 * _EmissiveAlphaMultSecondary + _EmissiveAlphaAddSecondary;
+UNITY_LOCATION(10) uniform mediump sampler2D _EmissiveTexSecondary;
+    u_xlati42.x = _EmissiveUVPrimary;
+    u_xlat2 = vs_TEXCOORD0 * ImmCB_0[u_xlati42.x].xxyy;
+    u_xlat42.xy = ImmCB_0[u_xlati42.x].zz * vs_TEXCOORD8.xy + u_xlat80.xy;
+    u_xlat25.x = u_xlat16_42 * _EmissiveColorMultPrimary + _EmissiveColorAddPrimary;
+    u_xlat25.y = u_xlat16_42 * _EmissiveAlphaMultPrimary + _EmissiveAlphaAddPrimary;
+    u_xlati42.x = _EmissiveUVSecondary;
+    u_xlat101.xy = _Time.yy * _EmissiveTexSecondary_ST.xy;
+    u_xlat101.xy = u_xlat101.xy * _EmissiveSpeedSecondary.xy;
+    u_xlat101.xy = fract(u_xlat101.xy);
+    u_xlat42.xy = u_xlat42.xy + (-u_xlat101.xy);
+    u_xlat101.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati118 + 4].xy));
+    u_xlat26.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati118 + 5].xy));
+    u_xlat27.x = dot(u_xlat42.xy, u_xlat101.xy);
+    u_xlat27.y = dot(u_xlat42.xy, u_xlat26.xy);
+    u_xlat42.xy = u_xlat27.xy + vec2(0.5, 0.5);
+    u_xlat26.x = u_xlat16_42 * _EmissiveColorMultSecondary + _EmissiveColorAddSecondary;
+    u_xlat26.x = clamp(u_xlat26.x, 0.0, 1.0);
+    u_xlat26.y = u_xlat16_42 * _EmissiveAlphaMultSecondary + _EmissiveAlphaAddSecondary;
+    u_xlat26.y = clamp(u_xlat26.y, 0.0, 1.0);
+    u_xlat16_16.xy = u_xlat25.xy + u_xlat26.xy;
+    u_xlat16_16.xy = (-u_xlat16_16.xy) * u_xlat16_92.xy + vec2(1.0, 1.0);
+mediump float _MaskDissolveMult;
+mediump float _MaskDissolveAdd;
+UNITY_LOCATION(9) uniform mediump sampler2D _DissolveTex;
+UNITY_LOCATION(10) uniform mediump sampler2D _EmissiveTexPrimary;
+UNITY_LOCATION(11) uniform mediump sampler2D _EmissiveTexSecondary;
+    u_xlati42.x = _DissolveUV;
+    u_xlati118 = _DissolveRotate << (1 & int(0x1F));
+    u_xlat16_42 = texture(_DissolveTex, u_xlat42.xy, _GlobalMipBias.x).x;
+    u_xlat16_124 = u_xlat16_38 * _MaskDissolveMult + _MaskDissolveAdd;
+    u_xlat16_124 = u_xlat16_124 * _MaterialDissolve;
+    u_xlat16_125 = u_xlat16_42 + -1.0;
+    u_xlat16_126 = float(1.0) / u_xlat16_123;
+    u_xlat16_126 = u_xlat16_126 + -1.0;
+    u_xlat16_123 = u_xlat16_124 / u_xlat16_123;
+    u_xlat16_123 = u_xlat16_125 * u_xlat16_126 + u_xlat16_123;
+    u_xlat16_124 = (-u_xlat16_16.x) * u_xlat16_124 + 1.0;
+    u_xlat16_16.xz = vec2(u_xlati42.xz);
+    u_xlat16_19.xyz = vec3(u_xlat16_124) * u_xlat16_16.xxx + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_123 = (-u_xlat16_16.y) * u_xlat16_123 + 1.0;
+    u_xlat25.x = u_xlat16_38 * _EmissiveColorMultPrimary + _EmissiveColorAddPrimary;
+    u_xlat25.y = u_xlat16_38 * _EmissiveAlphaMultPrimary + _EmissiveAlphaAddPrimary;
+    u_xlat101.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati38 + 4].xy));
+    u_xlat26.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati38 + 5].xy));
+    u_xlat26.x = u_xlat16_38 * _EmissiveColorMultSecondary + _EmissiveColorAddSecondary;
+    u_xlat26.y = u_xlat16_38 * _EmissiveAlphaMultSecondary + _EmissiveAlphaAddSecondary;
+_EMISSIVE_PRIMARY_WRAP_ON
+int _EmissiveWrapUPrimary;
+int _EmissiveWrapVPrimary;
+    switch(_EmissiveWrapUPrimary){
+            case 1:
+                u_xlat42.x = fract(u_xlat42.x);
+                break;
+                case 2:
+                    u_xlat42.x = u_xlat42.x;
+                    u_xlat42.x = clamp(u_xlat42.x, 0.0, 1.0);
+                    break;
+                default:
+                switch(_EmissiveWrapVPrimary){
+                        case 1:
+                            u_xlat42.y = fract(u_xlat42.y);
+                            break;
+                            case 2:
+                                u_xlat42.y = u_xlat42.y;
+                                u_xlat42.y = clamp(u_xlat42.y, 0.0, 1.0);
+                                break;
+                            default:
+                            }
+                            u_xlat16_42 = texture(_EmissiveTexPrimary, u_xlat42.xy, _GlobalMipBias.x).x;
+                            u_xlat80.x = u_xlat16_42 * _EmissiveColorMultPrimary + _EmissiveColorAddPrimary;
+                            u_xlat80.x = clamp(u_xlat80.x, 0.0, 1.0);
+                            u_xlat42.x = u_xlat16_42 * _EmissiveAlphaMultPrimary + _EmissiveAlphaAddPrimary;
+                            u_xlat42.x = clamp(u_xlat42.x, 0.0, 1.0);
+                            u_xlat16_16.xy = vec2(u_xlat16_38) * vec2(_MaskColorMult, _MaskAlphaMult) + vec2(_MaskColorAdd, _MaskAlphaAdd);
+                            u_xlat16_16.xy = clamp(u_xlat16_16.xy, 0.0, 1.0);
+                            u_xlat16_123 = u_xlat80.x * u_xlat16_16.x;
+                            u_xlat16_124 = u_xlat42.x * u_xlat16_16.y;
+                            u_xlat16_16.xyz = _MaterialColor.xyz * vec3(_MaterialColorMultiplier);
+                            u_xlat16_2.w = u_xlat16_124 * _MaterialColor.w;
+                            u_xlat38 = _Time.y + (-_WoundTime);
+                            u_xlat38 = u_xlat38 / _WoundFlashDuration;
+                            u_xlatb42.x = _WoundTime<0.0;
+                            u_xlatb80 = u_xlat38<0.0;
+                            u_xlatb42.x = u_xlatb80 || u_xlatb42.x;
+                            u_xlat38 = u_xlat38;
+                            u_xlat38 = clamp(u_xlat38, 0.0, 1.0);
+                            u_xlat16_125 = (u_xlatb42.x) ? 1.0 : u_xlat38;
+                            u_xlat16_126 = u_xlat16_125 * -2.0 + 3.0;
+                            u_xlat16_125 = u_xlat16_125 * u_xlat16_125;
+                            u_xlat16_125 = (-u_xlat16_126) * u_xlat16_125 + 1.0;
+                            u_xlatb38 = _TimeKey0>=u_xlat16_125;
+                            u_xlat16_17.xyz = (bool(u_xlatb38)) ? u_xlat0.xzw : vec3(0.0, 0.0, 0.0);
+                            u_xlatb0 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_125));
+                            u_xlatb42.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey3)), vec4(u_xlat16_125)).xyz;
+                            u_xlatb0.x = u_xlatb0.x && u_xlatb42.x;
+                            u_xlatb0.y = u_xlatb0.y && u_xlatb42.y;
+                            u_xlatb0.z = u_xlatb0.z && u_xlatb42.z;
+                            u_xlat16_3 = vec4(u_xlat16_125) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+                            u_xlat42.xyz = u_xlat7.xyz * u_xlat16_3.xyz;
+                            u_xlat42.xyz = clamp(u_xlat42.xyz, 0.0, 1.0);
+                            u_xlat16_18.xyz = u_xlat42.xxx * u_xlat16_6.xyz + _ColorKey0.xyz;
+                            u_xlat16_18.xyz = (u_xlatb0.x) ? u_xlat16_18.xyz : vec3(0.0, 0.0, 0.0);
+                            u_xlat16_17.xyz = u_xlat16_17.xyz + u_xlat16_18.xyz;
+                            u_xlat16_9.xyz = u_xlat42.yyy * u_xlat16_9.xyz + _ColorKey1.xyz;
+                            u_xlat16_9.xyz = (u_xlatb0.y) ? u_xlat16_9.xyz : vec3(0.0, 0.0, 0.0);
+                            u_xlat16_9.xyz = u_xlat16_9.xyz + u_xlat16_17.xyz;
+                            u_xlat16_10.xyz = u_xlat42.zzz * u_xlat16_10.xyz + _ColorKey2.xyz;
+                            u_xlat16_10.xyz = (u_xlatb0.z) ? u_xlat16_10.xyz : vec3(0.0, 0.0, 0.0);
+                            u_xlat16_9.xyz = u_xlat16_9.xyz + u_xlat16_10.xyz;
+                            u_xlatb5 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_125));
+                            u_xlatb0.x = u_xlatb0.w && u_xlatb5.x;
+                            u_xlat38 = u_xlat4.x * u_xlat16_3.w;
+                            u_xlat16_10.xyz = vec3(u_xlat38) * u_xlat16_11.xyz + _ColorKey3.xyz;
+                            u_xlat16_10.xyz = (u_xlatb0.x) ? u_xlat16_10.xyz : vec3(0.0, 0.0, 0.0);
+                            u_xlatb0.xyz = lessThan(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey4)), vec4(u_xlat16_125)).xyz;
+                            u_xlatb0.x = u_xlatb5.y && u_xlatb0.x;
+                            u_xlatb0.y = u_xlatb5.z && u_xlatb0.y;
+                            u_xlatb0.z = u_xlatb5.w && u_xlatb0.z;
+                            u_xlat16_10.xyz = vec3(u_xlat16_125) + -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6));
+                            u_xlat4.xyz = u_xlat8.xyz * u_xlat16_10.xyz;
+                            u_xlat4.xyz = clamp(u_xlat4.xyz, 0.0, 1.0);
+                            u_xlat16_10.xyz = u_xlat4.xxx * u_xlat16_12.xyz + _ColorKey4.xyz;
+                            u_xlat16_10.xyz = u_xlat4.yyy * u_xlat16_13.xyz + _ColorKey5.xyz;
+                            u_xlat16_10.xyz = (u_xlatb0.y) ? u_xlat16_10.xyz : vec3(0.0, 0.0, 0.0);
+                            u_xlat16_10.xyz = u_xlat4.zzz * u_xlat16_15.xyz + _ColorKey6.xyz;
+                            u_xlat16_9.xyz = u_xlat16_9.xyz * vec3(vec3(_TeamColorBrightness, _TeamColorBrightness, _TeamColorBrightness));
+                            u_xlat16_9.xyz = u_xlat16_9.xyz * vec3(vec3(_WoundFlashStrength, _WoundFlashStrength, _WoundFlashStrength));
+                            u_xlat16_9.xyz = vec3(u_xlat16_123) * u_xlat16_16.xyz + u_xlat16_9.xyz;
+                            u_xlat16_2.xyz = u_xlat16_2.www * u_xlat16_9.xyz;
+                            u_xlat16_9.x = (-u_xlat16_124) * _MaterialColor.w + 1.0;
+                            u_xlati0 = _AddBlendCount + int(0xFFFFFFFFu);
+                            u_xlat16_47 = float(u_xlati0);
+                            u_xlat16_47 = u_xlat16_47 * u_xlat16_9.x;
+                            u_xlat16_47 = clamp(u_xlat16_47, 0.0, 1.0);
+                            u_xlat16_85 = (-_AddBlend) + _AddBlend2;
+                            u_xlat16_47 = u_xlat16_47 * u_xlat16_85 + _AddBlend;
+                            u_xlat16_47 = u_xlat16_2.w * u_xlat16_47;
+                            u_xlat16_0 = u_xlat16_1 + u_xlat16_2;
+                            u_xlat16_0 = clamp(u_xlat16_0, 0.0, 1.0);
+                            u_xlat16_2 = u_xlat16_2 * u_xlat16_2.wwww;
+                            u_xlat16_1 = u_xlat16_1 * u_xlat16_9.xxxx + u_xlat16_2;
+                            u_xlat16_1 = clamp(u_xlat16_1, 0.0, 1.0);
+                            u_xlat16_1 = (-u_xlat16_0) + u_xlat16_1;
+                            SV_Target0 = vec4(u_xlat16_47) * u_xlat16_1 + u_xlat16_0;
+                            SV_Target0 = clamp(SV_Target0, 0.0, 1.0);
+                            return;
+_RECEIVE_SHADOWS_OFF
+layout(location = 6) out mediump vec3 vs_TEXCOORD1;
+layout(location = 7) out mediump vec4 vs_TEXCOORD6;
+layout(location = 8) out highp vec4 vs_TEXCOORD7;
+    vs_TEXCOORD7 = vec4(0.0, 0.0, 0.0, 0.0);
+vec3 u_xlat14;
+mediump vec3 u_xlat16_21;
+mediump vec2 u_xlat16_22;
+vec3 u_xlat23;
+vec3 u_xlat24;
+float u_xlat26;
+uint u_xlatu26;
+bool u_xlatb26;
+vec3 u_xlat30;
+uint u_xlatu30;
+bvec3 u_xlatb30;
+mediump vec3 u_xlat16_48;
+float u_xlat56;
+int u_xlati56;
+uint u_xlatu56;
+bool u_xlatb56;
+mediump float u_xlat16_79;
+float u_xlat82;
+int u_xlati82;
+mediump float u_xlat16_84;
+float u_xlat85;
+float u_xlat86;
+mediump float u_xlat16_87;
+mediump float u_xlat16_88;
+mediump float u_xlat16_89;
+mediump float u_xlat16_90;
+mediump float u_xlat16_91;
+mediump float u_xlat16_93;
+mediump float u_xlat16_94;
+    u_xlat16_79 = (-u_xlat16_0.w) + 1.0;
+    u_xlatb26 = _TimeKey0>=u_xlat16_79;
+    u_xlat16_3.xyz = (bool(u_xlatb26)) ? u_xlat0.xzw : vec3(0.0, 0.0, 0.0);
+    u_xlatb4 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_79));
+    u_xlatb5.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey1)), vec4(u_xlat16_79)).xyz;
+    u_xlat16_5 = vec4(u_xlat16_79) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlatb8 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_79));
+    u_xlatb26 = u_xlatb4.w && u_xlatb8.x;
+    u_xlat16_80 = -abs(_TimeKey3) + abs(_TimeKey4);
+    u_xlat4.x = max(u_xlat16_80, 0.00200000009);
+    u_xlat30.x = u_xlat4.x * u_xlat16_5.w;
+    u_xlat30.x = clamp(u_xlat30.x, 0.0, 1.0);
+    u_xlat16_12.xyz = u_xlat30.xxx * u_xlat16_11.xyz + _ColorKey3.xyz;
+    u_xlat16_12.xyz = (bool(u_xlatb26)) ? u_xlat16_12.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlatb30.xyz = lessThan(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey6)), vec4(u_xlat16_79)).xyz;
+    u_xlatb30.x = u_xlatb8.y && u_xlatb30.x;
+    u_xlatb30.y = u_xlatb8.z && u_xlatb30.y;
+    u_xlatb30.z = u_xlatb8.w && u_xlatb30.z;
+    u_xlat16_12.xyz = vec3(u_xlat16_79) + -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6));
+    u_xlat16_13.xyz = (u_xlatb30.x) ? u_xlat16_13.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_15.xyz = (u_xlatb30.y) ? u_xlat16_15.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_16.xyz = (u_xlatb30.z) ? u_xlat16_16.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_3.xyz = vec3(u_xlat16_79) * u_xlat16_3.xyz + vec3(1.0, 1.0, 1.0);
+    u_xlat26 = dot(u_xlat14.xyz, u_xlat14.xyz);
+    u_xlat26 = max(u_xlat26, 1.17549435e-38);
+    u_xlat26 = inversesqrt(u_xlat26);
+    u_xlat2.xyz = vec3(u_xlat26) * u_xlat14.xyz;
+    u_xlat16_79 = dot(u_xlat16_17.xyz, u_xlat16_17.xyz);
+    u_xlat16_79 = max(u_xlat16_79, 6.10351562e-05);
+    u_xlat16_79 = inversesqrt(u_xlat16_79);
+    u_xlat16_18.xyz = vec3(u_xlat16_79) * u_xlat16_17.xyz;
+    u_xlat16_84 = u_xlat2.y * u_xlat2.y;
+    u_xlat16_84 = u_xlat2.x * u_xlat2.x + (-u_xlat16_84);
+    u_xlat16_20.xyz = unity_SHC.xyz * vec3(u_xlat16_84) + u_xlat16_20.xyz;
+    u_xlat30.xyz = u_xlat16_1.xyz * vec3(_UnitLightingMultiplier);
+    u_xlat16_84 = (-u_xlat16_3.x) * 0.959999979 + 0.959999979;
+    u_xlat16_87 = (-u_xlat16_84) + 1.0;
+    u_xlat16_20.xyz = u_xlat30.xyz * vec3(u_xlat16_84);
+    u_xlat16_84 = (-u_xlat16_3.w) + 1.0;
+    u_xlat16_88 = u_xlat16_84 * u_xlat16_84;
+    u_xlat16_88 = max(u_xlat16_88, 0.0078125);
+    u_xlat16_89 = u_xlat16_88 * u_xlat16_88;
+    u_xlat16_87 = u_xlat16_3.w + u_xlat16_87;
+    u_xlat16_87 = clamp(u_xlat16_87, 0.0, 1.0);
+    u_xlat16_90 = u_xlat16_88 * 4.0 + 2.0;
+    u_xlat16_91 = min(u_xlat16_3.y, 1.0);
+    u_xlat16_93 = dot((-u_xlat16_18.xyz), u_xlat2.xyz);
+    u_xlat16_93 = u_xlat16_93 + u_xlat16_93;
+    u_xlat16_21.xyz = u_xlat2.xyz * (-vec3(u_xlat16_93)) + (-u_xlat16_18.xyz);
+    u_xlat16_93 = dot(u_xlat2.xyz, u_xlat16_18.xyz);
+    u_xlat16_93 = clamp(u_xlat16_93, 0.0, 1.0);
+    u_xlat16_93 = (-u_xlat16_93) + 1.0;
+    u_xlat16_93 = u_xlat16_93 * u_xlat16_93;
+    u_xlat16_94 = (-u_xlat16_84) * 0.699999988 + 1.70000005;
+    u_xlat16_84 = u_xlat16_84 * u_xlat16_94;
+    u_xlat16_84 = u_xlat16_84 * 6.0;
+    u_xlat16_3 = textureLod(unity_SpecCube0, u_xlat16_21.xyz, u_xlat16_84);
+    u_xlat16_84 = u_xlat16_3.w + -1.0;
+    u_xlat16_84 = unity_SpecCube0_HDR.w * u_xlat16_84 + 1.0;
+    u_xlat16_84 = max(u_xlat16_84, 0.0);
+    u_xlat16_84 = log2(u_xlat16_84);
+    u_xlat16_84 = u_xlat16_84 * unity_SpecCube0_HDR.y;
+    u_xlat16_84 = exp2(u_xlat16_84);
+    u_xlat16_84 = u_xlat16_84 * unity_SpecCube0_HDR.x;
+    u_xlat16_21.xyz = u_xlat16_3.xyz * vec3(u_xlat16_84);
+    u_xlat16_22.xy = vec2(u_xlat16_88) * vec2(u_xlat16_88) + vec2(-1.0, 1.0);
+    u_xlat16_84 = float(1.0) / u_xlat16_22.y;
+    u_xlat16_48.xyz = (-u_xlat16_1.xyz) + vec3(u_xlat16_87);
+    u_xlat16_48.xyz = vec3(u_xlat16_93) * u_xlat16_48.xyz + u_xlat16_1.xyz;
+    u_xlat30.xyz = vec3(u_xlat16_84) * u_xlat16_48.xyz;
+    u_xlat16_21.xyz = u_xlat30.xyz * u_xlat16_21.xyz;
+    u_xlat16_19.xyz = u_xlat16_19.xyz * u_xlat16_20.xyz + u_xlat16_21.xyz;
+    u_xlat16_84 = dot(u_xlat2.xyz, _MainLightPosition.xyz);
+    u_xlat16_84 = clamp(u_xlat16_84, 0.0, 1.0);
+    u_xlat26 = u_xlat16_84 * unity_LightData.z;
+    u_xlat30.xyz = vec3(u_xlat26) * _MainLightColor.xyz;
+    u_xlat23.xyz = u_xlat16_17.xyz * vec3(u_xlat16_79) + _MainLightPosition.xyz;
+    u_xlat26 = dot(u_xlat23.xyz, u_xlat23.xyz);
+    u_xlat23.xyz = vec3(u_xlat26) * u_xlat23.xyz;
+    u_xlat26 = dot(u_xlat2.xyz, u_xlat23.xyz);
+    u_xlat26 = clamp(u_xlat26, 0.0, 1.0);
+    u_xlat85 = dot(_MainLightPosition.xyz, u_xlat23.xyz);
+    u_xlat85 = clamp(u_xlat85, 0.0, 1.0);
+    u_xlat26 = u_xlat26 * u_xlat26;
+    u_xlat26 = u_xlat26 * u_xlat16_22.x + 1.00001001;
+    u_xlat16_79 = u_xlat85 * u_xlat85;
+    u_xlat85 = max(u_xlat16_79, 0.100000001);
+    u_xlat26 = u_xlat26 * u_xlat85;
+    u_xlat26 = u_xlat16_90 * u_xlat26;
+    u_xlat26 = u_xlat16_89 / u_xlat26;
+    u_xlat16_79 = u_xlat26 + -6.10351562e-05;
+    u_xlat16_79 = max(u_xlat16_79, 0.0);
+    u_xlat16_79 = min(u_xlat16_79, 1000.0);
+    u_xlat16_17.xyz = u_xlat16_1.xyz * vec3(u_xlat16_79) + u_xlat16_20.xyz;
+    u_xlat16_17.xyz = u_xlat30.xyz * u_xlat16_17.xyz;
+    u_xlat16_79 = min(_AdditionalLightsCount.x, unity_LightData.y);
+    u_xlatu26 =  uint(int(u_xlat16_79));
+    u_xlat16_21.x = float(0.0);
+    u_xlat16_21.y = float(0.0);
+    u_xlat16_21.z = float(0.0);
+    for(uint u_xlatu_loop_1 = 0u ; u_xlatu_loop_1<u_xlatu26 ; u_xlatu_loop_1++)
+        u_xlatu56 = u_xlatu_loop_1 >> (2u & uint(0x1F));
+        u_xlati82 = int(u_xlatu_loop_1 & 3u);
+        u_xlat56 = dot(unity_LightIndices[int(u_xlatu56)], ImmCB_0[u_xlati82]);
+        u_xlati56 = int(u_xlat56);
+        u_xlat23.xyz = (-vs_TEXCOORD2.xyz) * _AdditionalLightsPosition[u_xlati56].www + _AdditionalLightsPosition[u_xlati56].xyz;
+        u_xlat82 = dot(u_xlat23.xyz, u_xlat23.xyz);
+        u_xlat82 = max(u_xlat82, 6.10351562e-05);
+        u_xlat85 = inversesqrt(u_xlat82);
+        u_xlat24.xyz = vec3(u_xlat85) * u_xlat23.xyz;
+        u_xlat86 = float(1.0) / float(u_xlat82);
+        u_xlat82 = u_xlat82 * _AdditionalLightsAttenuation[u_xlati56].x;
+        u_xlat16_79 = (-u_xlat82) * u_xlat82 + 1.0;
+        u_xlat16_79 = max(u_xlat16_79, 0.0);
+        u_xlat16_79 = u_xlat16_79 * u_xlat16_79;
+        u_xlat82 = u_xlat16_79 * u_xlat86;
+        u_xlat16_79 = dot(_AdditionalLightsSpotDir[u_xlati56].xyz, u_xlat24.xyz);
+        u_xlat16_79 = u_xlat16_79 * _AdditionalLightsAttenuation[u_xlati56].z + _AdditionalLightsAttenuation[u_xlati56].w;
+        u_xlat16_79 = clamp(u_xlat16_79, 0.0, 1.0);
+        u_xlat82 = u_xlat16_79 * u_xlat82;
+        u_xlat16_79 = dot(u_xlat2.xyz, u_xlat24.xyz);
+        u_xlat25.xyz = vec3(u_xlat82) * _AdditionalLightsColor[u_xlati56].xyz;
+        u_xlat23.xyz = u_xlat23.xyz * vec3(u_xlat85) + u_xlat16_18.xyz;
+        u_xlat56 = dot(u_xlat23.xyz, u_xlat23.xyz);
+        u_xlat56 = max(u_xlat56, 1.17549435e-38);
+        u_xlat56 = inversesqrt(u_xlat56);
+        u_xlat23.xyz = vec3(u_xlat56) * u_xlat23.xyz;
+        u_xlat56 = dot(u_xlat2.xyz, u_xlat23.xyz);
+        u_xlat56 = clamp(u_xlat56, 0.0, 1.0);
+        u_xlat82 = dot(u_xlat24.xyz, u_xlat23.xyz);
+        u_xlat82 = clamp(u_xlat82, 0.0, 1.0);
+        u_xlat56 = u_xlat56 * u_xlat56;
+        u_xlat56 = u_xlat56 * u_xlat16_22.x + 1.00001001;
+        u_xlat16_79 = u_xlat82 * u_xlat82;
+        u_xlat82 = max(u_xlat16_79, 0.100000001);
+        u_xlat56 = u_xlat82 * u_xlat56;
+        u_xlat56 = u_xlat16_90 * u_xlat56;
+        u_xlat56 = u_xlat16_89 / u_xlat56;
+        u_xlat16_79 = u_xlat56 + -6.10351562e-05;
+        u_xlat16_79 = min(u_xlat16_79, 1000.0);
+        u_xlat16_48.xyz = u_xlat16_1.xyz * vec3(u_xlat16_79) + u_xlat16_20.xyz;
+        u_xlat16_21.xyz = u_xlat16_48.xyz * u_xlat25.xyz + u_xlat16_21.xyz;
+    u_xlat16_1.xyz = u_xlat16_19.xyz * vec3(u_xlat16_91) + u_xlat16_17.xyz;
+    u_xlat16_1.xyz = u_xlat16_21.xyz + u_xlat16_1.xyz;
+    u_xlat26 = _Time.y + (-_WoundTime);
+    u_xlat26 = u_xlat26 / _WoundFlashDuration;
+    u_xlatb30.x = _WoundTime<0.0;
+    u_xlatb56 = u_xlat26<0.0;
+    u_xlatb30.x = u_xlatb56 || u_xlatb30.x;
+    u_xlat26 = u_xlat26;
+    u_xlat16_84 = (u_xlatb30.x) ? 1.0 : u_xlat26;
+    u_xlat16_87 = u_xlat16_84 * -2.0 + 3.0;
+    u_xlat16_84 = u_xlat16_84 * u_xlat16_84;
+    u_xlat16_84 = (-u_xlat16_87) * u_xlat16_84 + 1.0;
+    u_xlatb26 = _TimeKey0>=u_xlat16_84;
+    u_xlat16_16.xyz = (bool(u_xlatb26)) ? u_xlat0.xzw : vec3(0.0, 0.0, 0.0);
+    u_xlatb0 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_84));
+    u_xlatb30.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey3)), vec4(u_xlat16_84)).xyz;
+    u_xlatb0.x = u_xlatb0.x && u_xlatb30.x;
+    u_xlatb0.y = u_xlatb0.y && u_xlatb30.y;
+    u_xlatb0.z = u_xlatb0.z && u_xlatb30.z;
+    u_xlat16_2 = vec4(u_xlat16_84) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlat30.xyz = u_xlat7.xyz * u_xlat16_2.xyz;
+    u_xlat30.xyz = clamp(u_xlat30.xyz, 0.0, 1.0);
+    u_xlat16_6.xyz = u_xlat30.xxx * u_xlat16_6.xyz + _ColorKey0.xyz;
+    u_xlat16_6.xyz = (u_xlatb0.x) ? u_xlat16_6.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_6.xyz = u_xlat16_6.xyz + u_xlat16_16.xyz;
+    u_xlat16_9.xyz = u_xlat30.yyy * u_xlat16_9.xyz + _ColorKey1.xyz;
+    u_xlat16_6.xyz = u_xlat16_6.xyz + u_xlat16_9.xyz;
+    u_xlat16_9.xyz = u_xlat30.zzz * u_xlat16_10.xyz + _ColorKey2.xyz;
+    u_xlatb3 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_84));
+    u_xlat26 = u_xlat4.x * u_xlat16_2.w;
+    u_xlat16_9.xyz = vec3(u_xlat26) * u_xlat16_11.xyz + _ColorKey3.xyz;
+    u_xlat16_9.xyz = (u_xlatb0.x) ? u_xlat16_9.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlatb0.xyz = lessThan(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey4)), vec4(u_xlat16_84)).xyz;
+    u_xlat16_9.xyz = vec3(u_xlat16_84) + -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6));
+    u_xlat4.xyz = u_xlat8.xyz * u_xlat16_9.xyz;
+    u_xlat16_9.xyz = u_xlat4.xxx * u_xlat16_12.xyz + _ColorKey4.xyz;
+    u_xlat16_9.xyz = u_xlat4.yyy * u_xlat16_13.xyz + _ColorKey5.xyz;
+    u_xlat16_9.xyz = u_xlat4.zzz * u_xlat16_15.xyz + _ColorKey6.xyz;
+    u_xlat16_6.xyz = u_xlat16_6.xyz * vec3(vec3(_TeamColorBrightness, _TeamColorBrightness, _TeamColorBrightness));
+    SV_Target0.xyz = vec3(vec3(_WoundFlashStrength, _WoundFlashStrength, _WoundFlashStrength)) * u_xlat16_6.xyz + u_xlat16_1.xyz;
+FOG_LINEAR
+vec4 _ProjectionParams;
+vec4 unity_FogParams;
+layout(location = 6) out mediump vec4 vs_TEXCOORD6;
+layout(location = 7) out highp vec4 vs_TEXCOORD7;
+    u_xlat1 = hlslcc_mtx4x4unity_MatrixVP[2] * u_xlat0.zzzz + u_xlat1;
+    u_xlat1 = u_xlat1 + hlslcc_mtx4x4unity_MatrixVP[3];
+    u_xlat15 = u_xlat1.z + _ProjectionParams.y;
+    gl_Position = u_xlat1;
+    u_xlat1.x = _ProjectionParams.y + _ProjectionParams.z;
+    u_xlat15 = u_xlat15 / u_xlat1.x;
+    u_xlat15 = u_xlat15 * _ProjectionParams.z;
+    u_xlat15 = max(u_xlat15, 0.0);
+    u_xlat15 = u_xlat15 * unity_FogParams.z + unity_FogParams.w;
+    u_xlat15 = clamp(u_xlat15, 0.0, 1.0);
+    vs_TEXCOORD6.x = u_xlat15;
+    vs_TEXCOORD6.yzw = vec3(0.0, 0.0, 0.0);
+    u_xlat0.xyw = hlslcc_mtx4x4_MainLightWorldToShadow[0].xyz * u_xlat0.xxx + u_xlat1.xyz;
+    u_xlat0.xyz = hlslcc_mtx4x4_MainLightWorldToShadow[2].xyz * u_xlat0.zzz + u_xlat0.xyw;
+    vs_TEXCOORD7.xyz = u_xlat0.xyz + hlslcc_mtx4x4_MainLightWorldToShadow[3].xyz;
+mediump vec4 unity_FogColor;
+layout(location = 6) in mediump  vec4 vs_TEXCOORD6;
+layout(location = 7) in highp  vec4 vs_TEXCOORD7;
+    u_xlat16_123 = (-vs_TEXCOORD6.x) + 1.0;
+    u_xlat16_16.xyz = vec3(u_xlat16_123) * unity_FogColor.xyz;
+    u_xlat16_1.xyz = u_xlat16_1.xyz * vs_TEXCOORD6.xxx + u_xlat16_16.xyz;
+_VFX_FEATURES_ON0
+_SCROLL_TEXTURES_ENABLED~
+_VFX_FEATURES_ON-
+layout(location = 9) out mediump vec3 vs_TEXCOORD1;
+layout(location = 8) out highp vec4 vs_TEXCOORD8;
+layout(location = 8) in highp  vec4 vs_TEXCOORD8;
+_VFX_FEATURES_ONS
+_VFX_FEATURES_ONo
+_VFX_FEATURES_ONv
+    u_xlat0.xyz = in_POSITION0.yyy * _UvProjAxisY.xyz;
+    u_xlat0.xyz = in_POSITION0.xxx * _UvProjAxisX.xyz + u_xlat0.xyz;
+    u_xlat0.xyz = in_POSITION0.zzz * _UvProjAxisZ.xyz + u_xlat0.xyz;
+    vs_TEXCOORD8.xyz = in_POSITION0.www * _UvProjAxisW.xyz + u_xlat0.xyz;
+_VFX_FEATURES_OND
+_VFX_FEATURES_ONI
+_VFX_FEATURES_ON9
+_VFX_FEATURES_ONT2
+_VFX_FEATURES_ONV&
+_RECEIVE_SHADOWS_OFFwt
+    u_xlat0 = u_xlat0 + hlslcc_mtx4x4unity_MatrixVP[3];
+    u_xlat1.x = u_xlat0.z + _ProjectionParams.y;
+    gl_Position = u_xlat0;
+    u_xlat0.x = _ProjectionParams.y + _ProjectionParams.z;
+    u_xlat0.x = u_xlat1.x / u_xlat0.x;
+    u_xlat0.x = u_xlat0.x * _ProjectionParams.z;
+    u_xlat0.x = max(u_xlat0.x, 0.0);
+    u_xlat0.x = u_xlat0.x * unity_FogParams.z + unity_FogParams.w;
+    u_xlat0.x = clamp(u_xlat0.x, 0.0, 1.0);
+    vs_TEXCOORD6.x = u_xlat0.x;
+    u_xlat16_84 = (-vs_TEXCOORD6.x) + 1.0;
+    u_xlat16_16.xyz = vec3(u_xlat16_84) * unity_FogColor.xyz;
+vec2 u_xlat31;
+float u_xlat34;
+mediump float u_xlat16_34;
+uint u_xlatu34;
+bool u_xlatb34;
+vec3 u_xlat38;
+uint u_xlatu38;
+bvec3 u_xlatb38;
+mediump vec3 u_xlat16_67;
+float u_xlat72;
+mediump float u_xlat16_72;
+int u_xlati72;
+uint u_xlatu72;
+bool u_xlatb72;
+mediump vec2 u_xlat16_90;
+mediump vec2 u_xlat16_91;
+vec2 u_xlat93;
+mediump vec2 u_xlat16_96;
+vec2 u_xlat98;
+mediump float u_xlat16_103;
+mediump float u_xlat16_104;
+float u_xlat106;
+mediump float u_xlat16_106;
+int u_xlati106;
+mediump float u_xlat16_108;
+float u_xlat109;
+float u_xlat110;
+mediump float u_xlat16_111;
+mediump float u_xlat16_112;
+mediump float u_xlat16_113;
+mediump float u_xlat16_114;
+float u_xlat117;
+mediump float u_xlat16_117;
+mediump float u_xlat16_119;
+    u_xlat16_103 = (-u_xlat16_0.w) + 1.0;
+    u_xlatb34 = _TimeKey0>=u_xlat16_103;
+    u_xlat16_3.xyz = (bool(u_xlatb34)) ? u_xlat0.xzw : vec3(0.0, 0.0, 0.0);
+    u_xlatb4 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_103));
+    u_xlatb5.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey1)), vec4(u_xlat16_103)).xyz;
+    u_xlat16_5 = vec4(u_xlat16_103) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlatb8 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_103));
+    u_xlatb34 = u_xlatb4.w && u_xlatb8.x;
+    u_xlat16_104 = -abs(_TimeKey3) + abs(_TimeKey4);
+    u_xlat4.x = max(u_xlat16_104, 0.00200000009);
+    u_xlat38.x = u_xlat4.x * u_xlat16_5.w;
+    u_xlat38.x = clamp(u_xlat38.x, 0.0, 1.0);
+    u_xlat16_12.xyz = u_xlat38.xxx * u_xlat16_11.xyz + _ColorKey3.xyz;
+    u_xlat16_12.xyz = (bool(u_xlatb34)) ? u_xlat16_12.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlatb38.xyz = lessThan(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey6)), vec4(u_xlat16_103)).xyz;
+    u_xlatb38.x = u_xlatb8.y && u_xlatb38.x;
+    u_xlatb38.y = u_xlatb8.z && u_xlatb38.y;
+    u_xlatb38.z = u_xlatb8.w && u_xlatb38.z;
+    u_xlat16_12.xyz = vec3(u_xlat16_103) + -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6));
+    u_xlat16_13.xyz = (u_xlatb38.x) ? u_xlat16_13.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_15.xyz = (u_xlatb38.y) ? u_xlat16_15.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_16.xyz = (u_xlatb38.z) ? u_xlat16_16.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_3.xyz = vec3(u_xlat16_103) * u_xlat16_3.xyz + vec3(1.0, 1.0, 1.0);
+    u_xlat34 = dot(u_xlat14.xyz, u_xlat14.xyz);
+    u_xlat34 = max(u_xlat34, 1.17549435e-38);
+    u_xlat34 = inversesqrt(u_xlat34);
+    u_xlat2.xyz = vec3(u_xlat34) * u_xlat14.xyz;
+    u_xlat16_103 = dot(u_xlat16_17.xyz, u_xlat16_17.xyz);
+    u_xlat16_103 = max(u_xlat16_103, 6.10351562e-05);
+    u_xlat16_103 = inversesqrt(u_xlat16_103);
+    u_xlat16_18.xyz = vec3(u_xlat16_103) * u_xlat16_17.xyz;
+    u_xlat16_108 = u_xlat2.y * u_xlat2.y;
+    u_xlat16_108 = u_xlat2.x * u_xlat2.x + (-u_xlat16_108);
+    u_xlat16_20.xyz = unity_SHC.xyz * vec3(u_xlat16_108) + u_xlat16_20.xyz;
+    u_xlat38.xyz = u_xlat16_1.xyz * vec3(_UnitLightingMultiplier);
+    u_xlat16_108 = (-u_xlat16_3.x) * 0.959999979 + 0.959999979;
+    u_xlat16_111 = (-u_xlat16_108) + 1.0;
+    u_xlat16_20.xyz = u_xlat38.xyz * vec3(u_xlat16_108);
+    u_xlat16_108 = (-u_xlat16_3.w) + 1.0;
+    u_xlat16_112 = u_xlat16_108 * u_xlat16_108;
+    u_xlat16_112 = max(u_xlat16_112, 0.0078125);
+    u_xlat16_113 = u_xlat16_112 * u_xlat16_112;
+    u_xlat16_111 = u_xlat16_3.w + u_xlat16_111;
+    u_xlat16_111 = clamp(u_xlat16_111, 0.0, 1.0);
+    u_xlat16_114 = u_xlat16_112 * 4.0 + 2.0;
+    u_xlat16_115 = min(u_xlat16_3.y, 1.0);
+    u_xlatb34 = 0.0<_MainLightShadowParams.y;
+    if(u_xlatb34){
+        u_xlatb34 = _MainLightShadowParams.y==1.0;
+        if(u_xlatb34){
+            u_xlat16_117 = dot(u_xlat16_14, vec4(0.25, 0.25, 0.25, 0.25));
+            u_xlatb34 = _MainLightShadowParams.y==2.0;
+            if(u_xlatb34){
+                u_xlat38.xy = vs_TEXCOORD7.xy * _MainLightShadowmapSize.zw + vec2(0.5, 0.5);
+                u_xlat38.xy = floor(u_xlat38.xy);
+                u_xlat21.xy = vs_TEXCOORD7.xy * _MainLightShadowmapSize.zw + (-u_xlat38.xy);
+                u_xlat16_90.xy = u_xlat16_14.xz * vec2(0.5, 0.5) + (-u_xlat21.xy);
+                u_xlat16_91.xy = min(u_xlat21.xy, vec2(0.0, 0.0));
+                u_xlat16_91.xy = (-u_xlat16_91.xy) * u_xlat16_91.xy + u_xlat16_23.xy;
+                u_xlat16_91.xy = u_xlat16_91.xy + vec2(1.0, 1.0);
+                u_xlat16_14.xy = u_xlat16_90.xy * vec2(0.159999996, 0.159999996);
+                u_xlat16_23.xy = u_xlat16_91.xy * vec2(0.159999996, 0.159999996);
+                u_xlat16_90.xy = u_xlat16_3.yw * vec2(0.159999996, 0.159999996);
+                u_xlat16_14.w = u_xlat16_90.x;
+                u_xlat16_23.w = u_xlat16_90.y;
+                u_xlat22 = u_xlat38.xyxy * _MainLightShadowmapSize.xyxy + u_xlat14.ywxw;
+                u_xlat26.xy = u_xlat38.xy * _MainLightShadowmapSize.xy + u_xlat14.zw;
+                u_xlat23 = u_xlat38.xyxy * _MainLightShadowmapSize.xyxy + u_xlat14.xyzy;
+                u_xlat21 = u_xlat38.xyxy * _MainLightShadowmapSize.xyxy + u_xlat21.wywz;
+                u_xlat14 = u_xlat38.xyxy * _MainLightShadowmapSize.xyxy + u_xlat14.xwzw;
+                u_xlat34 = u_xlat3.y * u_xlat25.z;
+                u_xlat16_38 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec4, 0.0);
+                u_xlat16_72 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec5, 0.0);
+                u_xlat72 = u_xlat16_72 * u_xlat24.y;
+                u_xlat38.x = u_xlat24.x * u_xlat16_38 + u_xlat72;
+                u_xlat16_72 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec6, 0.0);
+                u_xlat38.x = u_xlat24.z * u_xlat16_72 + u_xlat38.x;
+                u_xlat16_72 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec7, 0.0);
+                u_xlat38.x = u_xlat24.w * u_xlat16_72 + u_xlat38.x;
+                u_xlat16_72 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec8, 0.0);
+                u_xlat38.x = u_xlat27.x * u_xlat16_72 + u_xlat38.x;
+                u_xlat16_72 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec9, 0.0);
+                u_xlat38.x = u_xlat27.y * u_xlat16_72 + u_xlat38.x;
+                u_xlat16_72 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec10, 0.0);
+                u_xlat38.x = u_xlat27.z * u_xlat16_72 + u_xlat38.x;
+                u_xlat16_72 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec11, 0.0);
+                u_xlat38.x = u_xlat27.w * u_xlat16_72 + u_xlat38.x;
+                u_xlat16_72 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec12, 0.0);
+                u_xlat117 = u_xlat34 * u_xlat16_72 + u_xlat38.x;
+                u_xlat16_117 = u_xlat117;
+                u_xlat25.xy = vs_TEXCOORD7.xy * _MainLightShadowmapSize.zw + (-u_xlat38.xy);
+                u_xlat16_96.xy = min(u_xlat25.xy, vec2(0.0, 0.0));
+                u_xlat16_96.xy = (-u_xlat16_96.xy) * u_xlat16_96.xy + u_xlat16_14.xz;
+                u_xlat16_118 = (-u_xlat16_29.x) * u_xlat16_29.x + u_xlat16_3.y;
+                u_xlat16_96.xy = u_xlat16_96.xy + vec2(2.0, 2.0);
+                u_xlat16_118 = u_xlat16_118 + 2.0;
+                u_xlat16_22.z = u_xlat16_118 * 0.0816320032;
+                u_xlat16_118 = (-u_xlat16_29.y) * u_xlat16_29.y + u_xlat16_29.z;
+                u_xlat16_28.xy = u_xlat16_96.xy * vec2(0.0816320032, 0.0816320032);
+                u_xlat16_23.z = u_xlat16_118 * 0.0816320032;
+                u_xlat24 = u_xlat38.xyxy * _MainLightShadowmapSize.xyxy + u_xlat23.xyzy;
+                u_xlat25.xy = u_xlat38.xy * _MainLightShadowmapSize.xy + u_xlat23.wy;
+                u_xlat26 = u_xlat38.xyxy * _MainLightShadowmapSize.xyxy + u_xlat23.xyzy;
+                u_xlat93.xy = u_xlat38.xy * _MainLightShadowmapSize.xy + u_xlat23.wy;
+                u_xlat27 = u_xlat38.xyxy * _MainLightShadowmapSize.xyxy + u_xlat3.xyxz;
+                u_xlat28 = u_xlat38.xyxy * _MainLightShadowmapSize.xyxy + u_xlat23.xyzy;
+                u_xlat30.xy = u_xlat38.xy * _MainLightShadowmapSize.xy + u_xlat23.wy;
+                u_xlat98.xy = u_xlat38.xy * _MainLightShadowmapSize.xy + u_xlat3.xw;
+                u_xlat23 = u_xlat38.xyxy * _MainLightShadowmapSize.xyxy + u_xlat21.xyzy;
+                u_xlat31.xy = u_xlat38.xy * _MainLightShadowmapSize.xy + u_xlat21.wy;
+                u_xlat38.xy = u_xlat38.xy * _MainLightShadowmapSize.xy + u_xlat21.xy;
+                u_xlat16_34 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec13, 0.0);
+                u_xlat16_106 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec14, 0.0);
+                u_xlat106 = u_xlat3.y * u_xlat16_106;
+                u_xlat34 = u_xlat3.x * u_xlat16_34 + u_xlat106;
+                u_xlat16_106 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec15, 0.0);
+                u_xlat34 = u_xlat3.z * u_xlat16_106 + u_xlat34;
+                u_xlat16_106 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec16, 0.0);
+                u_xlat34 = u_xlat3.w * u_xlat16_106 + u_xlat34;
+                u_xlat16_106 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec17, 0.0);
+                u_xlat34 = u_xlat21.x * u_xlat16_106 + u_xlat34;
+                u_xlat16_106 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec18, 0.0);
+                u_xlat34 = u_xlat21.y * u_xlat16_106 + u_xlat34;
+                vec3 txVec19 = vec3(u_xlat93.xy,vs_TEXCOORD7.z);
+                u_xlat16_106 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec19, 0.0);
+                u_xlat34 = u_xlat21.z * u_xlat16_106 + u_xlat34;
+                u_xlat16_106 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec20, 0.0);
+                u_xlat34 = u_xlat21.w * u_xlat16_106 + u_xlat34;
+                u_xlat16_106 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec21, 0.0);
+                u_xlat34 = u_xlat29.x * u_xlat16_106 + u_xlat34;
+                u_xlat16_106 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec22, 0.0);
+                u_xlat34 = u_xlat29.y * u_xlat16_106 + u_xlat34;
+                u_xlat16_106 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec23, 0.0);
+                u_xlat34 = u_xlat29.z * u_xlat16_106 + u_xlat34;
+                vec3 txVec24 = vec3(u_xlat98.xy,vs_TEXCOORD7.z);
+                u_xlat16_106 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec24, 0.0);
+                u_xlat34 = u_xlat29.w * u_xlat16_106 + u_xlat34;
+                u_xlat16_106 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec25, 0.0);
+                u_xlat34 = u_xlat14.x * u_xlat16_106 + u_xlat34;
+                u_xlat16_106 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec26, 0.0);
+                u_xlat34 = u_xlat14.y * u_xlat16_106 + u_xlat34;
+                u_xlat16_106 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec27, 0.0);
+                u_xlat34 = u_xlat14.z * u_xlat16_106 + u_xlat34;
+                vec3 txVec28 = vec3(u_xlat38.xy,vs_TEXCOORD7.z);
+                u_xlat16_38 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec28, 0.0);
+                u_xlat117 = u_xlat14.w * u_xlat16_38 + u_xlat34;
+        u_xlat16_117 = textureLod(hlslcc_zcmp_MainLightShadowmapTexture, txVec29, 0.0);
+        u_xlat16_117 = u_xlat16_117;
+    u_xlat16_118 = (-_MainLightShadowParams.x) + 1.0;
+    u_xlat16_117 = u_xlat16_117 * _MainLightShadowParams.x + u_xlat16_118;
+    u_xlatb34 = 0.0>=vs_TEXCOORD7.z;
+    u_xlatb38.x = vs_TEXCOORD7.z>=1.0;
+    u_xlatb34 = u_xlatb34 || u_xlatb38.x;
+    u_xlat16_117 = (u_xlatb34) ? 1.0 : u_xlat16_117;
+    u_xlat38.xyz = vs_TEXCOORD2.xyz + (-_WorldSpaceCameraPos.xyz);
+    u_xlat34 = dot(u_xlat38.xyz, u_xlat38.xyz);
+    u_xlat34 = u_xlat34 * _MainLightShadowParams.z + _MainLightShadowParams.w;
+    u_xlat34 = clamp(u_xlat34, 0.0, 1.0);
+    u_xlat16_118 = (-u_xlat16_117) + 1.0;
+    u_xlat16_117 = u_xlat34 * u_xlat16_118 + u_xlat16_117;
+    u_xlat16_118 = dot((-u_xlat16_18.xyz), u_xlat2.xyz);
+    u_xlat16_118 = u_xlat16_118 + u_xlat16_118;
+    u_xlat16_32.xyz = u_xlat2.xyz * (-vec3(u_xlat16_118)) + (-u_xlat16_18.xyz);
+    u_xlat16_118 = dot(u_xlat2.xyz, u_xlat16_18.xyz);
+    u_xlat16_118 = clamp(u_xlat16_118, 0.0, 1.0);
+    u_xlat16_118 = (-u_xlat16_118) + 1.0;
+    u_xlat16_118 = u_xlat16_118 * u_xlat16_118;
+    u_xlat16_119 = (-u_xlat16_108) * 0.699999988 + 1.70000005;
+    u_xlat16_108 = u_xlat16_108 * u_xlat16_119;
+    u_xlat16_108 = u_xlat16_108 * 6.0;
+    u_xlat16_3 = textureLod(unity_SpecCube0, u_xlat16_32.xyz, u_xlat16_108);
+    u_xlat16_108 = u_xlat16_3.w + -1.0;
+    u_xlat16_108 = unity_SpecCube0_HDR.w * u_xlat16_108 + 1.0;
+    u_xlat16_108 = max(u_xlat16_108, 0.0);
+    u_xlat16_108 = log2(u_xlat16_108);
+    u_xlat16_108 = u_xlat16_108 * unity_SpecCube0_HDR.y;
+    u_xlat16_108 = exp2(u_xlat16_108);
+    u_xlat16_108 = u_xlat16_108 * unity_SpecCube0_HDR.x;
+    u_xlat16_32.xyz = u_xlat16_3.xyz * vec3(u_xlat16_108);
+    u_xlat16_33.xy = vec2(u_xlat16_112) * vec2(u_xlat16_112) + vec2(-1.0, 1.0);
+    u_xlat16_108 = float(1.0) / u_xlat16_33.y;
+    u_xlat16_67.xyz = (-u_xlat16_1.xyz) + vec3(u_xlat16_111);
+    u_xlat16_67.xyz = vec3(u_xlat16_118) * u_xlat16_67.xyz + u_xlat16_1.xyz;
+    u_xlat38.xyz = vec3(u_xlat16_108) * u_xlat16_67.xyz;
+    u_xlat16_32.xyz = u_xlat38.xyz * u_xlat16_32.xyz;
+    u_xlat34 = u_xlat16_117 * unity_LightData.z;
+    u_xlat16_108 = dot(u_xlat2.xyz, _MainLightPosition.xyz);
+    u_xlat16_108 = clamp(u_xlat16_108, 0.0, 1.0);
+    u_xlat34 = u_xlat34 * u_xlat16_108;
+    u_xlat38.xyz = vec3(u_xlat34) * _MainLightColor.xyz;
+    u_xlat25.xyz = u_xlat16_17.xyz * vec3(u_xlat16_103) + _MainLightPosition.xyz;
+    u_xlat34 = dot(u_xlat25.xyz, u_xlat25.xyz);
+    u_xlat25.xyz = vec3(u_xlat34) * u_xlat25.xyz;
+    u_xlat34 = dot(u_xlat2.xyz, u_xlat25.xyz);
+    u_xlat109 = dot(_MainLightPosition.xyz, u_xlat25.xyz);
+    u_xlat109 = clamp(u_xlat109, 0.0, 1.0);
+    u_xlat34 = u_xlat34 * u_xlat34;
+    u_xlat34 = u_xlat34 * u_xlat16_33.x + 1.00001001;
+    u_xlat16_103 = u_xlat109 * u_xlat109;
+    u_xlat109 = max(u_xlat16_103, 0.100000001);
+    u_xlat34 = u_xlat34 * u_xlat109;
+    u_xlat34 = u_xlat16_114 * u_xlat34;
+    u_xlat34 = u_xlat16_113 / u_xlat34;
+    u_xlat16_103 = u_xlat34 + -6.10351562e-05;
+    u_xlat16_103 = max(u_xlat16_103, 0.0);
+    u_xlat16_103 = min(u_xlat16_103, 1000.0);
+    u_xlat16_17.xyz = u_xlat16_1.xyz * vec3(u_xlat16_103) + u_xlat16_20.xyz;
+    u_xlat16_17.xyz = u_xlat38.xyz * u_xlat16_17.xyz;
+    u_xlat16_103 = min(_AdditionalLightsCount.x, unity_LightData.y);
+    u_xlatu34 =  uint(int(u_xlat16_103));
+    for(uint u_xlatu_loop_1 = 0u ; u_xlatu_loop_1<u_xlatu34 ; u_xlatu_loop_1++)
+        u_xlatu72 = u_xlatu_loop_1 >> (2u & uint(0x1F));
+        u_xlati106 = int(u_xlatu_loop_1 & 3u);
+        u_xlat72 = dot(unity_LightIndices[int(u_xlatu72)], ImmCB_0[u_xlati106]);
+        u_xlati72 = int(u_xlat72);
+        u_xlat25.xyz = (-vs_TEXCOORD2.xyz) * _AdditionalLightsPosition[u_xlati72].www + _AdditionalLightsPosition[u_xlati72].xyz;
+        u_xlat106 = dot(u_xlat25.xyz, u_xlat25.xyz);
+        u_xlat106 = max(u_xlat106, 6.10351562e-05);
+        u_xlat109 = inversesqrt(u_xlat106);
+        u_xlat26.xyz = vec3(u_xlat109) * u_xlat25.xyz;
+        u_xlat110 = float(1.0) / float(u_xlat106);
+        u_xlat106 = u_xlat106 * _AdditionalLightsAttenuation[u_xlati72].x;
+        u_xlat16_103 = (-u_xlat106) * u_xlat106 + 1.0;
+        u_xlat16_103 = max(u_xlat16_103, 0.0);
+        u_xlat16_103 = u_xlat16_103 * u_xlat16_103;
+        u_xlat106 = u_xlat16_103 * u_xlat110;
+        u_xlat16_103 = dot(_AdditionalLightsSpotDir[u_xlati72].xyz, u_xlat26.xyz);
+        u_xlat16_103 = u_xlat16_103 * _AdditionalLightsAttenuation[u_xlati72].z + _AdditionalLightsAttenuation[u_xlati72].w;
+        u_xlat16_103 = clamp(u_xlat16_103, 0.0, 1.0);
+        u_xlat106 = u_xlat16_103 * u_xlat106;
+        u_xlat16_103 = dot(u_xlat2.xyz, u_xlat26.xyz);
+        u_xlat27.xyz = vec3(u_xlat106) * _AdditionalLightsColor[u_xlati72].xyz;
+        u_xlat25.xyz = u_xlat25.xyz * vec3(u_xlat109) + u_xlat16_18.xyz;
+        u_xlat72 = dot(u_xlat25.xyz, u_xlat25.xyz);
+        u_xlat72 = max(u_xlat72, 1.17549435e-38);
+        u_xlat72 = inversesqrt(u_xlat72);
+        u_xlat25.xyz = vec3(u_xlat72) * u_xlat25.xyz;
+        u_xlat72 = dot(u_xlat2.xyz, u_xlat25.xyz);
+        u_xlat72 = clamp(u_xlat72, 0.0, 1.0);
+        u_xlat106 = dot(u_xlat26.xyz, u_xlat25.xyz);
+        u_xlat106 = clamp(u_xlat106, 0.0, 1.0);
+        u_xlat72 = u_xlat72 * u_xlat72;
+        u_xlat72 = u_xlat72 * u_xlat16_33.x + 1.00001001;
+        u_xlat16_103 = u_xlat106 * u_xlat106;
+        u_xlat106 = max(u_xlat16_103, 0.100000001);
+        u_xlat72 = u_xlat106 * u_xlat72;
+        u_xlat72 = u_xlat16_114 * u_xlat72;
+        u_xlat72 = u_xlat16_113 / u_xlat72;
+        u_xlat16_103 = u_xlat72 + -6.10351562e-05;
+        u_xlat16_103 = min(u_xlat16_103, 1000.0);
+        u_xlat16_67.xyz = u_xlat16_1.xyz * vec3(u_xlat16_103) + u_xlat16_20.xyz;
+        u_xlat16_32.xyz = u_xlat16_67.xyz * u_xlat27.xyz + u_xlat16_32.xyz;
+    u_xlat16_1.xyz = u_xlat16_19.xyz * vec3(u_xlat16_115) + u_xlat16_17.xyz;
+    u_xlat34 = _Time.y + (-_WoundTime);
+    u_xlat34 = u_xlat34 / _WoundFlashDuration;
+    u_xlatb38.x = _WoundTime<0.0;
+    u_xlatb72 = u_xlat34<0.0;
+    u_xlatb38.x = u_xlatb72 || u_xlatb38.x;
+    u_xlat34 = u_xlat34;
+    u_xlat16_108 = (u_xlatb38.x) ? 1.0 : u_xlat34;
+    u_xlat16_111 = u_xlat16_108 * -2.0 + 3.0;
+    u_xlat16_108 = u_xlat16_108 * u_xlat16_108;
+    u_xlat16_108 = (-u_xlat16_111) * u_xlat16_108 + 1.0;
+    u_xlatb34 = _TimeKey0>=u_xlat16_108;
+    u_xlat16_16.xyz = (bool(u_xlatb34)) ? u_xlat0.xzw : vec3(0.0, 0.0, 0.0);
+    u_xlatb0 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_108));
+    u_xlatb38.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey3)), vec4(u_xlat16_108)).xyz;
+    u_xlatb0.x = u_xlatb0.x && u_xlatb38.x;
+    u_xlatb0.y = u_xlatb0.y && u_xlatb38.y;
+    u_xlatb0.z = u_xlatb0.z && u_xlatb38.z;
+    u_xlat16_2 = vec4(u_xlat16_108) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlat38.xyz = u_xlat7.xyz * u_xlat16_2.xyz;
+    u_xlat38.xyz = clamp(u_xlat38.xyz, 0.0, 1.0);
+    u_xlat16_6.xyz = u_xlat38.xxx * u_xlat16_6.xyz + _ColorKey0.xyz;
+    u_xlat16_9.xyz = u_xlat38.yyy * u_xlat16_9.xyz + _ColorKey1.xyz;
+    u_xlat16_9.xyz = u_xlat38.zzz * u_xlat16_10.xyz + _ColorKey2.xyz;
+    u_xlatb3 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_108));
+    u_xlat34 = u_xlat4.x * u_xlat16_2.w;
+    u_xlat16_9.xyz = vec3(u_xlat34) * u_xlat16_11.xyz + _ColorKey3.xyz;
+    u_xlatb0.xyz = lessThan(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey4)), vec4(u_xlat16_108)).xyz;
+    u_xlat16_9.xyz = vec3(u_xlat16_108) + -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6));
+mediump float u_xlat16_40;
+mediump float u_xlat16_74;
+    u_xlat16_6.xyz = u_xlat16_6.xyz * vec3(vec3(_WoundFlashStrength, _WoundFlashStrength, _WoundFlashStrength));
+    u_xlat16_6.xyz = _MaterialColor.xyz * vec3(_MaterialColorMultiplier) + u_xlat16_6.xyz;
+    u_xlat16_0.xyz = u_xlat16_6.xyz * _MaterialColor.www;
+    u_xlat16_6.x = (-_MaterialColor.w) + 1.0;
+    u_xlat16_40 = float(u_xlati4);
+    u_xlat16_40 = u_xlat16_40 * u_xlat16_6.x;
+    u_xlat16_40 = clamp(u_xlat16_40, 0.0, 1.0);
+    u_xlat16_74 = (-_AddBlend) + _AddBlend2;
+    u_xlat16_40 = u_xlat16_40 * u_xlat16_74 + _AddBlend;
+    u_xlat16_40 = u_xlat16_40 * _MaterialColor.w;
+    u_xlat16_0 = u_xlat16_1 * u_xlat16_6.xxxx + u_xlat16_0;
+    SV_Target0 = vec4(u_xlat16_40) * u_xlat16_0 + u_xlat16_2;
+_SCROLL_TEXTURES_ENABLED=
+UNITY_LOCATION(6) uniform mediump sampler2D _ScrollTexA;
+UNITY_LOCATION(7) uniform mediump sampler2D _ScrollTexB;
+UNITY_LOCATION(8) uniform mediump sampler2D _ScrollMask;
+    u_xlatb38.xyz = equal(vec4(_TexAUV, _TexBUV, _MaskUV, _MaskUV), vec4(1.0, 1.0, 1.0, 1.0)).xyz;
+    u_xlat2.x = (u_xlatb38.x) ? vs_TEXCOORD0.z : vs_TEXCOORD0.x;
+    u_xlat2.y = (u_xlatb38.x) ? vs_TEXCOORD0.w : vs_TEXCOORD0.y;
+    u_xlat2.z = (u_xlatb38.y) ? vs_TEXCOORD0.z : vs_TEXCOORD0.x;
+    u_xlat2.w = (u_xlatb38.y) ? vs_TEXCOORD0.w : vs_TEXCOORD0.y;
+    u_xlat38.xy = (u_xlatb38.z) ? vs_TEXCOORD0.zw : vs_TEXCOORD0.xy;
+    u_xlat93.xy = u_xlat2.zw * _ScrollTexB_ST.xy + _ScrollTexB_ST.zw;
+    u_xlat38.xy = u_xlat38.xy * _ScrollMask_ST.xy + _ScrollMask_ST.zw;
+    u_xlat34 = fract(_Time.x);
+    u_xlat25.xy = vec2(u_xlat34) * vec2(_ScrollSpeedAx, _ScrollSpeedAy) + u_xlat25.xy;
+    u_xlat25.xy = vec2(u_xlat34) * vec2(_ScrollSpeedBx, _ScrollSpeedBy) + u_xlat93.xy;
+    u_xlat16_34 = texture(_ScrollMask, u_xlat38.xy, _GlobalMipBias.x).x;
+    u_xlat16_108 = u_xlat16_2.w * _ScrollTexMultiplier;
+    u_xlat16_2 = u_xlat16_2 * vec4(u_xlat16_108);
+    u_xlat16_1 = vec4(u_xlat16_34) * u_xlat16_2 + u_xlat16_1;
+bool u_xlatb106;
+bool u_xlatb109;
+    u_xlat4 = max(u_xlat16_104, 0.00200000009);
+    u_xlat38.x = u_xlat4 * u_xlat16_5.w;
+    u_xlat34 = dot(u_xlat16_18.xyz, u_xlat2.xyz);
+    u_xlat34 = min(abs(u_xlat34), 1.0);
+    u_xlat34 = (-u_xlat34) + 1.0;
+    u_xlat38.xy = vec2(u_xlat34) * vec2(_FresnelColorMult, _FresnelAlphaMult) + vec2(_FresnelColorAdd, _FresnelAlphaAdd);
+    u_xlat38.xy = clamp(u_xlat38.xy, 0.0, 1.0);
+    u_xlat16_2.w = u_xlat38.y * _MaterialColor.w;
+    u_xlatb106 = _WoundTime<0.0;
+    u_xlatb109 = u_xlat34<0.0;
+    u_xlatb106 = u_xlatb106 || u_xlatb109;
+    u_xlat16_108 = (u_xlatb106) ? 1.0 : u_xlat34;
+    u_xlat16_17.xyz = (bool(u_xlatb34)) ? u_xlat0.xzw : vec3(0.0, 0.0, 0.0);
+    u_xlatb25.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey1)), vec4(u_xlat16_108)).xyz;
+    u_xlat16_3 = vec4(u_xlat16_108) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlat16_6.xyz = u_xlat7.xxx * u_xlat16_6.xyz + _ColorKey0.xyz;
+    u_xlat16_6.xyz = u_xlat16_6.xyz + u_xlat16_17.xyz;
+    u_xlat16_9.xyz = u_xlat7.zzz * u_xlat16_10.xyz + _ColorKey2.xyz;
+    u_xlatb5 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_108));
+    u_xlat34 = u_xlat4 * u_xlat16_3.w;
+    u_xlat7.xyz = u_xlat8.xyz * u_xlat16_9.xyz;
+    u_xlat16_9.xyz = u_xlat7.xxx * u_xlat16_12.xyz + _ColorKey4.xyz;
+    u_xlat16_9.xyz = u_xlat7.yyy * u_xlat16_13.xyz + _ColorKey5.xyz;
+    u_xlat16_9.xyz = u_xlat7.zzz * u_xlat16_15.xyz + _ColorKey6.xyz;
+    u_xlat16_6.xyz = u_xlat38.xxx * u_xlat16_16.xyz + u_xlat16_6.xyz;
+    u_xlat16_2.xyz = u_xlat16_2.www * u_xlat16_6.xyz;
+    u_xlat16_6.x = (-u_xlat38.y) * _MaterialColor.w + 1.0;
+    u_xlat16_40 = float(u_xlati0);
+    u_xlat16_40 = u_xlat16_2.w * u_xlat16_40;
+    u_xlat16_1 = u_xlat16_1 * u_xlat16_6.xxxx + u_xlat16_2;
+    SV_Target0 = vec4(u_xlat16_40) * u_xlat16_1 + u_xlat16_0;
+_MASK_ONf
+UNITY_LOCATION(6) uniform mediump sampler2D _MaskTex;
+int u_xlati34;
+    u_xlati34 = _VfxMaskUV;
+    u_xlat3 = vs_TEXCOORD0 * ImmCB_0[u_xlati34].xxyy;
+    u_xlat38.xy = u_xlat3.xy + u_xlat3.zw;
+    u_xlat38.xy = ImmCB_0[u_xlati34].zz * vs_TEXCOORD8.xy + u_xlat38.xy;
+    u_xlat38.xy = u_xlat38.xy + vec2(-0.5, -0.5);
+    u_xlat38.xy = u_xlat38.xy * _MaskTex_ST.xy + (-_MaskTex_ST.zw);
+    u_xlat38.xy = u_xlat38.xy + vec2(0.5, 0.5);
+    u_xlat38.xy = u_xlat38.xy + (-u_xlat25.xy);
+    u_xlati34 = _MaskRotate << (1 & int(0x1F));
+    u_xlat25.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati34 + 4].xy));
+    u_xlat93.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati34 + 5].xy));
+    u_xlat25.x = dot(u_xlat38.xy, u_xlat25.xy);
+    u_xlat25.y = dot(u_xlat38.xy, u_xlat93.xy);
+    u_xlat38.xy = u_xlat25.xy + vec2(0.5, 0.5);
+    u_xlat16_34 = texture(_MaskTex, u_xlat38.xy, _GlobalMipBias.x).x;
+    u_xlat16_16.xy = vec2(u_xlat16_34) * vec2(_MaskColorMult, _MaskAlphaMult) + vec2(_MaskColorAdd, _MaskAlphaAdd);
+    u_xlat38.xy = u_xlat38.xy * u_xlat16_16.xy;
+_MASKGRADIENT_ONf
+_VFX_FEATURES_ONl
+bvec4 u_xlatb7;
+float u_xlat68;
+    u_xlat3.x = (u_xlatb38.x) ? vs_TEXCOORD0.z : vs_TEXCOORD0.x;
+    u_xlat3.y = (u_xlatb38.x) ? vs_TEXCOORD0.w : vs_TEXCOORD0.y;
+    u_xlat3.z = (u_xlatb38.y) ? vs_TEXCOORD0.z : vs_TEXCOORD0.x;
+    u_xlat3.w = (u_xlatb38.y) ? vs_TEXCOORD0.w : vs_TEXCOORD0.y;
+    u_xlat93.xy = u_xlat3.zw * _ScrollTexB_ST.xy + _ScrollTexB_ST.zw;
+    u_xlat16_108 = u_xlat16_3.w * _ScrollTexMultiplier;
+    u_xlat16_3 = u_xlat16_3 * vec4(u_xlat16_108);
+    u_xlat16_1 = vec4(u_xlat16_34) * u_xlat16_3 + u_xlat16_1;
+    u_xlati34 = _DissolveUV;
+    u_xlat38.xy = u_xlat38.xy * _DissolveTex_ST.xy + (-_DissolveTex_ST.zw);
+    u_xlati34 = _DissolveRotate << (1 & int(0x1F));
+    u_xlat16_34 = texture(_DissolveTex, u_xlat38.xy, _GlobalMipBias.x).x;
+    u_xlat16_108 = max(_DissolveThickness, 0.00999999978);
+    u_xlat16_111 = u_xlat16_34 + -1.0;
+    u_xlat16_112 = float(1.0) / u_xlat16_108;
+    u_xlat16_112 = u_xlat16_112 + -1.0;
+    u_xlat16_108 = _MaterialDissolve / u_xlat16_108;
+    u_xlat16_108 = u_xlat16_111 * u_xlat16_112 + u_xlat16_108;
+    u_xlat16_111 = u_xlat16_108 * _DissolveColorMult + _DissolveColorAdd;
+    u_xlat16_108 = u_xlat16_108 * _DissolveAlphaMult + _DissolveAlphaAdd;
+    u_xlat34 = u_xlat38.x * u_xlat16_111;
+    u_xlat38.x = u_xlat38.y * u_xlat16_108;
+    u_xlat16_2.w = u_xlat38.x * _MaterialColor.w;
+    u_xlat72 = _Time.y + (-_WoundTime);
+    u_xlat72 = u_xlat72 / _WoundFlashDuration;
+    u_xlatb109 = u_xlat72<0.0;
+    u_xlat72 = u_xlat72;
+    u_xlat72 = clamp(u_xlat72, 0.0, 1.0);
+    u_xlat16_108 = (u_xlatb106) ? 1.0 : u_xlat72;
+    u_xlatb72 = _TimeKey0>=u_xlat16_108;
+    u_xlat16_17.xyz = (bool(u_xlatb72)) ? u_xlat0.xzw : vec3(0.0, 0.0, 0.0);
+    u_xlatb3 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_108));
+    u_xlatb0.xzw = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_108)).xzw;
+    u_xlat16_5 = vec4(u_xlat16_108) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlat16_9.xyz = (u_xlatb0.w) ? u_xlat16_9.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlatb7 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_108));
+    u_xlatb0.x = u_xlatb3.w && u_xlatb7.x;
+    u_xlat68 = u_xlat4.x * u_xlat16_5.w;
+    u_xlat68 = clamp(u_xlat68, 0.0, 1.0);
+    u_xlat16_9.xyz = vec3(u_xlat68) * u_xlat16_11.xyz + _ColorKey3.xyz;
+    u_xlatb0.xzw = lessThan(abs(vec4(_TimeKey4, _TimeKey4, _TimeKey5, _TimeKey6)), vec4(u_xlat16_108)).xzw;
+    u_xlatb0.x = u_xlatb7.y && u_xlatb0.x;
+    u_xlatb0.z = u_xlatb7.z && u_xlatb0.z;
+    u_xlatb0.w = u_xlatb7.w && u_xlatb0.w;
+    u_xlat4.xzw = u_xlat8.xyz * u_xlat16_9.xyz;
+    u_xlat16_9.xyz = u_xlat4.zzz * u_xlat16_13.xyz + _ColorKey5.xyz;
+    u_xlat16_9.xyz = u_xlat4.www * u_xlat16_15.xyz + _ColorKey6.xyz;
+    u_xlat16_6.xyz = vec3(u_xlat34) * u_xlat16_16.xyz + u_xlat16_6.xyz;
+    u_xlat16_6.x = (-u_xlat38.x) * _MaterialColor.w + 1.0;
+_VFX_FEATURES_ONA
+UNITY_LOCATION(7) uniform mediump sampler2D _EmissiveTexPrimary;
+vec2 u_xlat72;
+                u_xlat72.x = u_xlat16_72 * u_xlat24.y;
+                u_xlat38.x = u_xlat24.x * u_xlat16_38 + u_xlat72.x;
+        u_xlat72.x = dot(unity_LightIndices[int(u_xlatu72)], ImmCB_0[u_xlati106]);
+        u_xlati72 = int(u_xlat72.x);
+        u_xlat72.x = dot(u_xlat25.xyz, u_xlat25.xyz);
+        u_xlat72.x = max(u_xlat72.x, 1.17549435e-38);
+        u_xlat72.x = inversesqrt(u_xlat72.x);
+        u_xlat25.xyz = u_xlat72.xxx * u_xlat25.xyz;
+        u_xlat72.x = dot(u_xlat2.xyz, u_xlat25.xyz);
+        u_xlat72.x = clamp(u_xlat72.x, 0.0, 1.0);
+        u_xlat72.x = u_xlat72.x * u_xlat72.x;
+        u_xlat72.x = u_xlat72.x * u_xlat16_33.x + 1.00001001;
+        u_xlat72.x = u_xlat106 * u_xlat72.x;
+        u_xlat72.x = u_xlat16_114 * u_xlat72.x;
+        u_xlat72.x = u_xlat16_113 / u_xlat72.x;
+        u_xlat16_103 = u_xlat72.x + -6.10351562e-05;
+    u_xlat2 = vs_TEXCOORD0 * ImmCB_0[u_xlati34].xxyy;
+    u_xlat38.xy = u_xlat2.xy + u_xlat2.zw;
+    u_xlat72.xy = u_xlat2.xy + u_xlat2.zw;
+    u_xlat38.xy = ImmCB_0[u_xlati38].zz * vs_TEXCOORD8.xy + u_xlat72.xy;
+    u_xlat38.xy = u_xlat38.xy * _EmissiveTexPrimary_ST.xy + (-_EmissiveTexPrimary_ST.zw);
+    u_xlati106 = _EmissiveRotatePrimary << (1 & int(0x1F));
+    u_xlat25.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati106 + 4].xy));
+    u_xlat93.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati106 + 5].xy));
+    u_xlat16_38 = texture(_EmissiveTexPrimary, u_xlat38.xy, _GlobalMipBias.x).x;
+    u_xlat72.x = u_xlat16_38 * _EmissiveColorMultPrimary + _EmissiveColorAddPrimary;
+    u_xlat72.x = clamp(u_xlat72.x, 0.0, 1.0);
+    u_xlat38.x = u_xlat16_38 * _EmissiveAlphaMultPrimary + _EmissiveAlphaAddPrimary;
+    u_xlat16_108 = u_xlat72.x * u_xlat16_16.x;
+    u_xlat16_111 = u_xlat38.x * u_xlat16_16.y;
+    u_xlat16_2.w = u_xlat16_111 * _MaterialColor.w;
+    u_xlat16_112 = (u_xlatb38.x) ? 1.0 : u_xlat34;
+    u_xlat16_113 = u_xlat16_112 * -2.0 + 3.0;
+    u_xlat16_112 = u_xlat16_112 * u_xlat16_112;
+    u_xlat16_112 = (-u_xlat16_113) * u_xlat16_112 + 1.0;
+    u_xlatb34 = _TimeKey0>=u_xlat16_112;
+    u_xlatb0 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_112));
+    u_xlatb38.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey3)), vec4(u_xlat16_112)).xyz;
+    u_xlat16_3 = vec4(u_xlat16_112) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlat38.xyz = u_xlat7.xyz * u_xlat16_3.xyz;
+    u_xlatb5 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_112));
+    u_xlat34 = u_xlat4.x * u_xlat16_3.w;
+    u_xlatb0.xyz = lessThan(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey4)), vec4(u_xlat16_112)).xyz;
+    u_xlat16_9.xyz = vec3(u_xlat16_112) + -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6));
+    u_xlat16_6.xyz = vec3(u_xlat16_108) * u_xlat16_16.xyz + u_xlat16_6.xyz;
+    u_xlat16_6.x = (-u_xlat16_111) * _MaterialColor.w + 1.0;
+UNITY_LOCATION(6) uniform mediump sampler2D _DissolveTex;
+    u_xlati34 = _EmissiveUVPrimary;
+    u_xlati34 = _EmissiveRotatePrimary << (1 & int(0x1F));
+    u_xlat16_34 = texture(_EmissiveTexPrimary, u_xlat38.xy, _GlobalMipBias.x).x;
+    u_xlat38.x = u_xlat16_34 * _EmissiveColorMultPrimary + _EmissiveColorAddPrimary;
+    u_xlat34 = u_xlat16_34 * _EmissiveAlphaMultPrimary + _EmissiveAlphaAddPrimary;
+    u_xlat16_111 = u_xlat38.x * u_xlat16_111;
+    u_xlat16_108 = u_xlat34 * u_xlat16_108;
+    u_xlat16_2.w = u_xlat16_108 * _MaterialColor.w;
+    u_xlat16_6.xyz = vec3(u_xlat16_111) * u_xlat16_16.xyz + u_xlat16_6.xyz;
+    u_xlat16_6.x = (-u_xlat16_108) * _MaterialColor.w + 1.0;
+UNITY_LOCATION(7) uniform mediump sampler2D _EmissiveTexSecondary;
+mediump vec2 u_xlat16_84;
+    u_xlat72.xy = u_xlat3.xy + u_xlat3.zw;
+    u_xlat38.xy = u_xlat38.xy * _EmissiveTexSecondary_ST.xy + (-_EmissiveTexSecondary_ST.zw);
+    u_xlati106 = _EmissiveRotateSecondary << (1 & int(0x1F));
+    u_xlat16_38 = texture(_EmissiveTexSecondary, u_xlat38.xy, _GlobalMipBias.x).x;
+    u_xlat16_84.xy = vec2(u_xlat16_34) * vec2(_MaskColorMult, _MaskAlphaMult) + vec2(_MaskColorAdd, _MaskAlphaAdd);
+    u_xlat16_84.xy = clamp(u_xlat16_84.xy, 0.0, 1.0);
+    u_xlat16_16.xy = u_xlat16_84.xy * u_xlat16_16.xy;
+ivec3 u_xlati38;
+    u_xlat16_16.xy = (-u_xlat38.xy) + vec2(1.0, 1.0);
+    u_xlati38.xyz = ivec3(_GradColorCount, _GradAlphaCount, _AddBlendCount) + ivec3(int(0xFFFFFFFFu), int(0xFFFFFFFFu), int(0xFFFFFFFFu));
+    u_xlat16_84.xy = vec2(u_xlati38.xz);
+    u_xlat16_108 = u_xlat16_84.x * u_xlat16_16.x;
+    u_xlat16_108 = u_xlat16_108;
+    u_xlat16_17.xyz = vec3(u_xlat16_108) * u_xlat16_18.xyz + u_xlat16_17.xyz;
+    u_xlat16_19.xyz = u_xlat16_16.xxx * u_xlat16_84.xxx + vec3(-1.0, -2.0, -3.0);
+    u_xlati34 = max(u_xlati38.y, 1);
+    u_xlati34 = min(u_xlati34, 5);
+    u_xlat16_108 = float(u_xlati34);
+    u_xlat16_111 = u_xlat16_108 * u_xlat16_16.y;
+    u_xlat16_111 = min(u_xlat16_111, 1.0);
+    u_xlat16_112 = (-_MatAlpha1) + _MatAlpha2;
+    u_xlat16_111 = u_xlat16_111 * u_xlat16_112 + _MatAlpha1;
+    u_xlat16_16.xyz = u_xlat16_16.yyy * vec3(u_xlat16_108) + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_108 = (-u_xlat16_111) + _MatAlpha3;
+    u_xlat16_108 = u_xlat16_16.x * u_xlat16_108 + u_xlat16_111;
+    u_xlat16_111 = (-u_xlat16_108) + _MatAlpha4;
+    u_xlat16_108 = u_xlat16_16.y * u_xlat16_111 + u_xlat16_108;
+    u_xlat16_111 = (-u_xlat16_108) + _MatAlpha5;
+    u_xlat16_108 = u_xlat16_16.z * u_xlat16_111 + u_xlat16_108;
+    u_xlat16_111 = (u_xlatb38.x) ? 1.0 : u_xlat34;
+    u_xlat16_112 = u_xlat16_111 * -2.0 + 3.0;
+    u_xlat16_111 = u_xlat16_111 * u_xlat16_111;
+    u_xlat16_111 = (-u_xlat16_112) * u_xlat16_111 + 1.0;
+    u_xlatb34 = _TimeKey0>=u_xlat16_111;
+    u_xlat16_18.xyz = (bool(u_xlatb34)) ? u_xlat0.xzw : vec3(0.0, 0.0, 0.0);
+    u_xlatb0 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_111));
+    u_xlatb38.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey3)), vec4(u_xlat16_111)).xyz;
+    u_xlat16_3 = vec4(u_xlat16_111) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlat16_6.xyz = u_xlat16_6.xyz + u_xlat16_18.xyz;
+    u_xlatb5 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_111));
+    u_xlatb0.xyz = lessThan(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey4)), vec4(u_xlat16_111)).xyz;
+    u_xlat16_9.xyz = vec3(u_xlat16_111) + -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6));
+    u_xlat16_6.xyz = u_xlat16_17.xyz * u_xlat16_16.xyz + u_xlat16_6.xyz;
+    u_xlat16_40 = u_xlat16_84.y * u_xlat16_6.x;
+    u_xlat16_16.xy = (-u_xlat16_16.xy) * u_xlat38.xy + vec2(1.0, 1.0);
+_VFX_FEATURES_ONg
+UNITY_LOCATION(9) uniform mediump sampler2D _MaskTex;
+_VFX_FEATURES_ON8
+    u_xlat16_108 = (-u_xlat72.x) * u_xlat16_16.x + 1.0;
+    u_xlat16_111 = u_xlat16_108 * u_xlat16_16.x;
+    u_xlat16_111 = u_xlat16_111;
+    u_xlat16_17.xyz = vec3(u_xlat16_111) * u_xlat16_18.xyz + u_xlat16_17.xyz;
+    u_xlat16_19.xyz = vec3(u_xlat16_108) * u_xlat16_16.xxx + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_108 = (-u_xlat38.x) * u_xlat16_16.y + 1.0;
+    u_xlati34 = max(u_xlati25.y, 1);
+    u_xlat16_111 = float(u_xlati34);
+    u_xlat16_112 = u_xlat16_108 * u_xlat16_111;
+    u_xlat16_112 = min(u_xlat16_112, 1.0);
+    u_xlat16_113 = (-_MatAlpha1) + _MatAlpha2;
+    u_xlat16_112 = u_xlat16_112 * u_xlat16_113 + _MatAlpha1;
+    u_xlat16_16.xyw = vec3(u_xlat16_108) * vec3(u_xlat16_111) + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_108 = (-u_xlat16_112) + _MatAlpha3;
+    u_xlat16_108 = u_xlat16_16.x * u_xlat16_108 + u_xlat16_112;
+    u_xlat16_108 = u_xlat16_16.w * u_xlat16_111 + u_xlat16_108;
+    u_xlat16_6.xyz = u_xlat16_17.xyz * u_xlat16_16.xyw + u_xlat16_6.xyz;
+    u_xlat16_40 = u_xlat16_16.z * u_xlat16_6.x;
+    u_xlat16_111 = (-u_xlat38.x) * u_xlat16_111 + 1.0;
+    u_xlat16_16.xy = vec2(u_xlati38.xz);
+    u_xlat16_112 = u_xlat16_111 * u_xlat16_16.x;
+    u_xlat16_112 = u_xlat16_112;
+    u_xlat16_112 = clamp(u_xlat16_112, 0.0, 1.0);
+    u_xlat16_17.xyz = vec3(u_xlat16_112) * u_xlat16_18.xyz + u_xlat16_17.xyz;
+    u_xlat16_16.xzw = vec3(u_xlat16_111) * u_xlat16_16.xxx + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_108 = (-u_xlat34) * u_xlat16_108 + 1.0;
+    u_xlat16_17.xyz = vec3(u_xlat16_108) * vec3(u_xlat16_111) + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_108 = u_xlat16_17.x * u_xlat16_108 + u_xlat16_112;
+    u_xlat16_108 = u_xlat16_17.y * u_xlat16_111 + u_xlat16_108;
+    u_xlat16_108 = u_xlat16_17.z * u_xlat16_111 + u_xlat16_108;
+    u_xlat16_6.xyz = u_xlat16_16.xzw * u_xlat16_17.xyz + u_xlat16_6.xyz;
+    u_xlat16_40 = u_xlat16_16.y * u_xlat16_6.x;
+UNITY_LOCATION(6) uniform mediump sampler2D _EmissiveTexPrimary;
+    u_xlat72.x = dot(u_xlat16_18.xyz, u_xlat2.xyz);
+    u_xlat72.x = min(abs(u_xlat72.x), 1.0);
+    u_xlat72.x = (-u_xlat72.x) + 1.0;
+    u_xlat72.xy = u_xlat72.xx * vec2(_FresnelColorMult, _FresnelAlphaMult) + vec2(_FresnelColorAdd, _FresnelAlphaAdd);
+    u_xlat72.xy = clamp(u_xlat72.xy, 0.0, 1.0);
+    u_xlat16_108 = (-u_xlat38.x) * u_xlat72.x + 1.0;
+    u_xlat16_16.xzw = vec3(u_xlat16_108) * u_xlat16_16.xxx + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_108 = (-u_xlat34) * u_xlat72.y + 1.0;
+    u_xlat16_108 = (-u_xlat16_108) * u_xlat38.x + 1.0;
+    u_xlat16_112 = u_xlat16_108 * u_xlat16_16.x;
+    u_xlat16_108 = (-u_xlat16_111) * u_xlat38.y + 1.0;
+    u_xlat16_111 = (-u_xlat16_111) * u_xlat38.x + 1.0;
+    u_xlat16_108 = (-u_xlat16_108) * u_xlat38.y + 1.0;
+    u_xlat16_108 = (-u_xlat38.x) + 1.0;
+    u_xlat16_108 = (-u_xlat34) + 1.0;
+_VFX_FEATURES_ON)
+_VFX_FEATURES_ONH
+_VFX_FEATURES_ONm
+UNITY_LOCATION(6) uniform mediump sampler2D _EmissiveTexSecondary;
+    u_xlati34 = _EmissiveUVSecondary;
+    u_xlati34 = _EmissiveRotateSecondary << (1 & int(0x1F));
+    u_xlat16_34 = texture(_EmissiveTexSecondary, u_xlat38.xy, _GlobalMipBias.x).x;
+    u_xlat25.x = u_xlat16_34 * _EmissiveColorMultSecondary + _EmissiveColorAddSecondary;
+    u_xlat25.y = u_xlat16_34 * _EmissiveAlphaMultSecondary + _EmissiveAlphaAddSecondary;
+    u_xlati38.x = _EmissiveUVPrimary;
+    u_xlat2 = vs_TEXCOORD0 * ImmCB_0[u_xlati38.x].xxyy;
+    u_xlat38.xy = ImmCB_0[u_xlati38.x].zz * vs_TEXCOORD8.xy + u_xlat72.xy;
+    u_xlati38.x = _EmissiveUVSecondary;
+    u_xlat93.xy = _Time.yy * _EmissiveTexSecondary_ST.xy;
+    u_xlat93.xy = u_xlat93.xy * _EmissiveSpeedSecondary.xy;
+    u_xlat93.xy = fract(u_xlat93.xy);
+    u_xlat38.xy = u_xlat38.xy + (-u_xlat93.xy);
+    u_xlat93.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati106 + 4].xy));
+    u_xlat26.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati106 + 5].xy));
+    u_xlat27.x = dot(u_xlat38.xy, u_xlat93.xy);
+    u_xlat27.y = dot(u_xlat38.xy, u_xlat26.xy);
+    u_xlat38.xy = u_xlat27.xy + vec2(0.5, 0.5);
+    u_xlat16_16.xy = (-u_xlat16_16.xy) * u_xlat16_84.xy + vec2(1.0, 1.0);
+_VFX_FEATURES_ON6
+UNITY_LOCATION(7) uniform mediump sampler2D _DissolveTex;
+    u_xlati38.x = _DissolveUV;
+    u_xlati106 = _DissolveRotate << (1 & int(0x1F));
+    u_xlat16_38 = texture(_DissolveTex, u_xlat38.xy, _GlobalMipBias.x).x;
+    u_xlat16_111 = u_xlat16_34 * _MaskDissolveMult + _MaskDissolveAdd;
+    u_xlat16_111 = u_xlat16_111 * _MaterialDissolve;
+    u_xlat16_112 = u_xlat16_38 + -1.0;
+    u_xlat16_113 = float(1.0) / u_xlat16_108;
+    u_xlat16_113 = u_xlat16_113 + -1.0;
+    u_xlat16_108 = u_xlat16_111 / u_xlat16_108;
+    u_xlat16_108 = u_xlat16_112 * u_xlat16_113 + u_xlat16_108;
+    u_xlat16_111 = (-u_xlat16_16.x) * u_xlat16_111 + 1.0;
+    u_xlat16_16.xz = vec2(u_xlati38.xz);
+    u_xlat16_19.xyz = vec3(u_xlat16_111) * u_xlat16_16.xxx + vec3(-1.0, -2.0, -3.0);
+    u_xlat16_108 = (-u_xlat16_16.y) * u_xlat16_108 + 1.0;
+    u_xlat25.x = u_xlat16_34 * _EmissiveColorMultPrimary + _EmissiveColorAddPrimary;
+    u_xlat25.y = u_xlat16_34 * _EmissiveAlphaMultPrimary + _EmissiveAlphaAddPrimary;
+    u_xlat93.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati34 + 4].xy));
+    u_xlat26.xy = vec2(floatBitsToInt(ImmCB_0[u_xlati34 + 5].xy));
+    u_xlat26.x = u_xlat16_34 * _EmissiveColorMultSecondary + _EmissiveColorAddSecondary;
+    u_xlat26.y = u_xlat16_34 * _EmissiveAlphaMultSecondary + _EmissiveAlphaAddSecondary;
+                u_xlat38.x = fract(u_xlat38.x);
+                    u_xlat38.x = u_xlat38.x;
+                    u_xlat38.x = clamp(u_xlat38.x, 0.0, 1.0);
+                            u_xlat38.y = fract(u_xlat38.y);
+                                u_xlat38.y = u_xlat38.y;
+                                u_xlat38.y = clamp(u_xlat38.y, 0.0, 1.0);
+                            u_xlat16_38 = texture(_EmissiveTexPrimary, u_xlat38.xy, _GlobalMipBias.x).x;
+                            u_xlat72.x = u_xlat16_38 * _EmissiveColorMultPrimary + _EmissiveColorAddPrimary;
+                            u_xlat72.x = clamp(u_xlat72.x, 0.0, 1.0);
+                            u_xlat38.x = u_xlat16_38 * _EmissiveAlphaMultPrimary + _EmissiveAlphaAddPrimary;
+                            u_xlat38.x = clamp(u_xlat38.x, 0.0, 1.0);
+                            u_xlat16_16.xy = vec2(u_xlat16_34) * vec2(_MaskColorMult, _MaskAlphaMult) + vec2(_MaskColorAdd, _MaskAlphaAdd);
+                            u_xlat16_108 = u_xlat72.x * u_xlat16_16.x;
+                            u_xlat16_111 = u_xlat38.x * u_xlat16_16.y;
+                            u_xlat16_2.w = u_xlat16_111 * _MaterialColor.w;
+                            u_xlat34 = _Time.y + (-_WoundTime);
+                            u_xlat34 = u_xlat34 / _WoundFlashDuration;
+                            u_xlatb38.x = _WoundTime<0.0;
+                            u_xlatb72 = u_xlat34<0.0;
+                            u_xlatb38.x = u_xlatb72 || u_xlatb38.x;
+                            u_xlat34 = u_xlat34;
+                            u_xlat34 = clamp(u_xlat34, 0.0, 1.0);
+                            u_xlat16_112 = (u_xlatb38.x) ? 1.0 : u_xlat34;
+                            u_xlat16_113 = u_xlat16_112 * -2.0 + 3.0;
+                            u_xlat16_112 = u_xlat16_112 * u_xlat16_112;
+                            u_xlat16_112 = (-u_xlat16_113) * u_xlat16_112 + 1.0;
+                            u_xlatb34 = _TimeKey0>=u_xlat16_112;
+                            u_xlat16_17.xyz = (bool(u_xlatb34)) ? u_xlat0.xzw : vec3(0.0, 0.0, 0.0);
+                            u_xlatb0 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(u_xlat16_112));
+                            u_xlatb38.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey3)), vec4(u_xlat16_112)).xyz;
+                            u_xlatb0.x = u_xlatb0.x && u_xlatb38.x;
+                            u_xlatb0.y = u_xlatb0.y && u_xlatb38.y;
+                            u_xlatb0.z = u_xlatb0.z && u_xlatb38.z;
+                            u_xlat16_3 = vec4(u_xlat16_112) + -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3));
+                            u_xlat38.xyz = u_xlat7.xyz * u_xlat16_3.xyz;
+                            u_xlat38.xyz = clamp(u_xlat38.xyz, 0.0, 1.0);
+                            u_xlat16_6.xyz = u_xlat38.xxx * u_xlat16_6.xyz + _ColorKey0.xyz;
+                            u_xlat16_6.xyz = (u_xlatb0.x) ? u_xlat16_6.xyz : vec3(0.0, 0.0, 0.0);
+                            u_xlat16_6.xyz = u_xlat16_6.xyz + u_xlat16_17.xyz;
+                            u_xlat16_9.xyz = u_xlat38.yyy * u_xlat16_9.xyz + _ColorKey1.xyz;
+                            u_xlat16_6.xyz = u_xlat16_6.xyz + u_xlat16_9.xyz;
+                            u_xlat16_9.xyz = u_xlat38.zzz * u_xlat16_10.xyz + _ColorKey2.xyz;
+                            u_xlat16_9.xyz = (u_xlatb0.z) ? u_xlat16_9.xyz : vec3(0.0, 0.0, 0.0);
+                            u_xlatb5 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(u_xlat16_112));
+                            u_xlat34 = u_xlat4.x * u_xlat16_3.w;
+                            u_xlat16_9.xyz = vec3(u_xlat34) * u_xlat16_11.xyz + _ColorKey3.xyz;
+                            u_xlat16_9.xyz = (u_xlatb0.x) ? u_xlat16_9.xyz : vec3(0.0, 0.0, 0.0);
+                            u_xlatb0.xyz = lessThan(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey4)), vec4(u_xlat16_112)).xyz;
+                            u_xlat16_9.xyz = vec3(u_xlat16_112) + -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6));
+                            u_xlat4.xyz = u_xlat8.xyz * u_xlat16_9.xyz;
+                            u_xlat16_9.xyz = u_xlat4.xxx * u_xlat16_12.xyz + _ColorKey4.xyz;
+                            u_xlat16_9.xyz = u_xlat4.yyy * u_xlat16_13.xyz + _ColorKey5.xyz;
+                            u_xlat16_9.xyz = u_xlat4.zzz * u_xlat16_15.xyz + _ColorKey6.xyz;
+                            u_xlat16_6.xyz = u_xlat16_6.xyz * vec3(vec3(_TeamColorBrightness, _TeamColorBrightness, _TeamColorBrightness));
+                            u_xlat16_6.xyz = u_xlat16_6.xyz * vec3(vec3(_WoundFlashStrength, _WoundFlashStrength, _WoundFlashStrength));
+                            u_xlat16_6.xyz = vec3(u_xlat16_108) * u_xlat16_16.xyz + u_xlat16_6.xyz;
+                            u_xlat16_2.xyz = u_xlat16_2.www * u_xlat16_6.xyz;
+                            u_xlat16_6.x = (-u_xlat16_111) * _MaterialColor.w + 1.0;
+                            u_xlat16_40 = float(u_xlati0);
+                            u_xlat16_40 = u_xlat16_40 * u_xlat16_6.x;
+                            u_xlat16_40 = clamp(u_xlat16_40, 0.0, 1.0);
+                            u_xlat16_74 = (-_AddBlend) + _AddBlend2;
+                            u_xlat16_40 = u_xlat16_40 * u_xlat16_74 + _AddBlend;
+                            u_xlat16_40 = u_xlat16_2.w * u_xlat16_40;
+                            u_xlat16_1 = u_xlat16_1 * u_xlat16_6.xxxx + u_xlat16_2;
+                            SV_Target0 = vec4(u_xlat16_40) * u_xlat16_1 + u_xlat16_0;
+    u_xlat16_108 = (-vs_TEXCOORD6.x) + 1.0;
+    u_xlat16_16.xyz = vec3(u_xlat16_108) * unity_FogColor.xyz;
+_MASK_ON7
+_MASKGRADIENT_ON7
+_VFX_FEATURES_ON=
+_VFX_FEATURES_ONa
+_VFX_FEATURES_ON}
+_VFX_FEATURES_ON>
+_VFX_FEATURES_ONk
+_ZBufferParams
+_SilhouetteAlpha
+_SilhouetteDepth
+_SilhouetteGradient
+_CameraDepthTexture
+vec4 hlslcc_mtx4x4unity_MatrixV[4];
+vec4 Xhlslcc_UnusedXhlslcc_mtx4x4unity_WorldToObject[4];
+mediump vec4 Xhlslcc_UnusedXunity_WorldTransformParams;
+mediump vec4 Xhlslcc_UnusedXunity_LightData;
+mediump vec4 Xhlslcc_UnusedXunity_LightIndices[2];
+mediump vec4 Xhlslcc_UnusedXunity_SpecCube0_HDR;
+mediump vec4 Xhlslcc_UnusedXunity_SHAr;
+mediump vec4 Xhlslcc_UnusedXunity_SHAg;
+mediump vec4 Xhlslcc_UnusedXunity_SHAb;
+mediump vec4 Xhlslcc_UnusedXunity_SHBr;
+mediump vec4 Xhlslcc_UnusedXunity_SHBg;
+mediump vec4 Xhlslcc_UnusedXunity_SHBb;
+mediump vec4 Xhlslcc_UnusedXunity_SHC;
+layout(location = 0) out highp vec4 vs_TEXCOORD0;
+layout(location = 1) out highp vec2 vs_TEXCOORD1;
+vec3 u_xlat0;
+float u_xlat3;
+float u_xlat9;
+    u_xlat9 = u_xlat1.y * _ProjectionParams.x;
+    u_xlat2.w = u_xlat9 * 0.5;
+    u_xlat2.xz = u_xlat1.xw * vec2(0.5, 0.5);
+    vs_TEXCOORD0.zw = u_xlat1.zw;
+    vs_TEXCOORD0.xy = u_xlat2.zz + u_xlat2.xw;
+    u_xlat3 = u_xlat0.y * hlslcc_mtx4x4unity_MatrixV[1].z;
+    u_xlat0.x = hlslcc_mtx4x4unity_MatrixV[0].z * u_xlat0.x + u_xlat3;
+    u_xlat0.x = hlslcc_mtx4x4unity_MatrixV[2].z * u_xlat0.z + u_xlat0.x;
+    u_xlat0.x = u_xlat0.x + hlslcc_mtx4x4unity_MatrixV[3].z;
+    vs_TEXCOORD1.x = (-u_xlat0.x);
+    vs_TEXCOORD1.y = 0.0;
+vec4 _ZBufferParams;
+mediump float _SilhouetteAlpha;
+float _SilhouetteDepth;
+mediump float _SilhouetteGradient;
+UNITY_LOCATION(0) uniform highp sampler2D _CameraDepthTexture;
+layout(location = 0) in highp  vec4 vs_TEXCOORD0;
+layout(location = 1) in highp  vec2 vs_TEXCOORD1;
+layout(location = 0) out mediump vec4 SV_TARGET0;
+mediump vec3 u_xlat16_1;
+mediump vec3 u_xlat16_2;
+bvec3 u_xlatb4;
+float u_xlat6;
+bool u_xlatb18;
+mediump float u_xlat16_19;
+    u_xlat0.xyz = u_xlat0.xxx * _ColorKey0.xyz;
+    u_xlatb18 = _TimeKey0>=_SilhouetteGradient;
+    u_xlat16_1.xyz = (bool(u_xlatb18)) ? u_xlat0.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_2.xyz = (-_ColorKey0.xyz) + _ColorKey1.xyz;
+    u_xlat16_3.xyz = -abs(vec3(_TimeKey0, _TimeKey1, _TimeKey2)) + abs(vec3(_TimeKey1, _TimeKey2, _TimeKey3));
+    u_xlat0.xyz = max(u_xlat16_3.xyz, vec3(0.00200000009, 0.00200000009, 0.00200000009));
+    u_xlat0.xyz = vec3(1.0) / vec3(u_xlat0.xyz);
+    u_xlat16_3 = -abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)) + vec4(_SilhouetteGradient);
+    u_xlat0.xyz = u_xlat0.xyz * u_xlat16_3.xyz;
+    u_xlat0.xyz = clamp(u_xlat0.xyz, 0.0, 1.0);
+    u_xlat16_2.xyz = u_xlat0.xxx * u_xlat16_2.xyz + _ColorKey0.xyz;
+    u_xlatb4.xyz = greaterThanEqual(abs(vec4(_TimeKey1, _TimeKey2, _TimeKey3, _TimeKey1)), vec4(_SilhouetteGradient)).xyz;
+    u_xlatb5 = lessThan(abs(vec4(_TimeKey0, _TimeKey1, _TimeKey2, _TimeKey3)), vec4(_SilhouetteGradient));
+    u_xlat16_2.xyz = (u_xlatb4.x) ? u_xlat16_2.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_1.xyz = u_xlat16_1.xyz + u_xlat16_2.xyz;
+    u_xlat16_2.xyz = (-_ColorKey1.xyz) + _ColorKey2.xyz;
+    u_xlat16_2.xyz = u_xlat0.yyy * u_xlat16_2.xyz + _ColorKey1.xyz;
+    u_xlat16_2.xyz = (u_xlatb4.y) ? u_xlat16_2.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_2.xyz = (-_ColorKey2.xyz) + _ColorKey3.xyz;
+    u_xlat16_2.xyz = u_xlat0.zzz * u_xlat16_2.xyz + _ColorKey2.xyz;
+    u_xlat16_2.xyz = (u_xlatb4.z) ? u_xlat16_2.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_19 = -abs(_TimeKey3) + abs(_TimeKey4);
+    u_xlat0.x = max(u_xlat16_19, 0.00200000009);
+    u_xlat0.x = float(1.0) / float(u_xlat0.x);
+    u_xlat0.x = u_xlat0.x * u_xlat16_3.w;
+    u_xlat16_2.xyz = (-_ColorKey3.xyz) + _ColorKey4.xyz;
+    u_xlat16_2.xyz = u_xlat0.xxx * u_xlat16_2.xyz + _ColorKey3.xyz;
+    u_xlatb0 = greaterThanEqual(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey7)), vec4(_SilhouetteGradient));
+    u_xlatb0.x = u_xlatb0.x && u_xlatb5.w;
+    u_xlat16_2.xyz = (u_xlatb0.x) ? u_xlat16_2.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_2.xyz = -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6)) + abs(vec3(_TimeKey5, _TimeKey6, _TimeKey7));
+    u_xlat4.xyz = max(u_xlat16_2.xyz, vec3(0.00200000009, 0.00200000009, 0.00200000009));
+    u_xlat4.xyz = vec3(1.0) / vec3(u_xlat4.xyz);
+    u_xlat16_2.xyz = -abs(vec3(_TimeKey4, _TimeKey5, _TimeKey6)) + vec3(_SilhouetteGradient);
+    u_xlat4.xyz = u_xlat4.xyz * u_xlat16_2.xyz;
+    u_xlat16_2.xyz = (-_ColorKey4.xyz) + _ColorKey5.xyz;
+    u_xlat16_2.xyz = u_xlat4.xxx * u_xlat16_2.xyz + _ColorKey4.xyz;
+    u_xlatb5.xyz = lessThan(abs(vec4(_TimeKey4, _TimeKey5, _TimeKey6, _TimeKey4)), vec4(_SilhouetteGradient)).xyz;
+    u_xlatb0.x = u_xlatb0.y && u_xlatb5.x;
+    u_xlatb0.y = u_xlatb0.z && u_xlatb5.y;
+    u_xlatb0.z = u_xlatb0.w && u_xlatb5.z;
+    u_xlat16_2.xyz = (-_ColorKey5.xyz) + _ColorKey6.xyz;
+    u_xlat16_2.xyz = u_xlat4.yyy * u_xlat16_2.xyz + _ColorKey5.xyz;
+    u_xlat16_2.xyz = (u_xlatb0.y) ? u_xlat16_2.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat16_2.xyz = (-_ColorKey6.xyz) + _ColorKey7.xyz;
+    u_xlat16_2.xyz = u_xlat4.zzz * u_xlat16_2.xyz + _ColorKey6.xyz;
+    u_xlat16_2.xyz = (u_xlatb0.z) ? u_xlat16_2.xyz : vec3(0.0, 0.0, 0.0);
+    u_xlat0.xy = vs_TEXCOORD0.xy / vs_TEXCOORD0.ww;
+    u_xlat0.x = texture(_CameraDepthTexture, u_xlat0.xy, _GlobalMipBias.x).x;
+    u_xlat0.x = _ZBufferParams.z * u_xlat0.x + _ZBufferParams.w;
+    u_xlat0.x = float(1.0) / u_xlat0.x;
+    u_xlat0.x = (-u_xlat0.x) + vs_TEXCOORD1.x;
+    u_xlat0.x = (-_SilhouetteDepth) * 0.75 + u_xlat0.x;
+    u_xlat6 = _SilhouetteDepth * 0.25;
+    u_xlat6 = float(1.0) / u_xlat6;
+    u_xlat0.x = u_xlat6 * u_xlat0.x;
+    u_xlat6 = u_xlat0.x * -2.0 + 3.0;
+    u_xlat0.x = u_xlat0.x * u_xlat0.x;
+    u_xlat0.x = u_xlat0.x * u_xlat6;
+    SV_TARGET0.xyz = u_xlat16_1.xyz * u_xlat0.xxx;
+    SV_TARGET0.w = u_xlat0.x * _SilhouetteAlpha;
+    u_xlat9 = u_xlat1.z + _ProjectionParams.y;
+    u_xlat0.x = u_xlat9 / u_xlat0.x;
+    vs_TEXCOORD1.y = u_xlat0.x * unity_FogParams.z + unity_FogParams.w;
+    vs_TEXCOORD1.y = clamp(vs_TEXCOORD1.y, 0.0, 1.0);
+vec3 u_xlat6;
+    u_xlat6.x = _SilhouetteDepth * 0.25;
+    u_xlat6.x = float(1.0) / u_xlat6.x;
+    u_xlat0.x = u_xlat6.x * u_xlat0.x;
+    u_xlat6.x = u_xlat0.x * -2.0 + 3.0;
+    u_xlat0.x = u_xlat0.x * u_xlat6.x;
+    u_xlat6.xyz = u_xlat0.xxx * u_xlat16_1.xyz + (-unity_FogColor.xyz);
+    u_xlat0.xyz = vs_TEXCOORD1.yyy * u_xlat6.xyz + unity_FogColor.xyz;
+    SV_TARGET0.xyz = u_xlat0.xyz;
+$Globalsl
+_ShadowHeightOffset
+_ShadowBias
+_LightDirection
+unity_MatrixVP
+vec3 _ShadowHeightOffset;
+vec4 _ShadowBias;
+vec3 _LightDirection;
+in highp float in_COLOR0;
+layout(location = 0) out highp vec4 vs_COLOR0;
+    vs_COLOR0 = vec4(in_COLOR0);
+    u_xlat0.xyz = u_xlat0.xyz + _ShadowHeightOffset.xyz;
+    u_xlat0.xyz = _LightDirection.xyz * _ShadowBias.xxx + u_xlat0.xyz;
+    u_xlat6 = dot(u_xlat1.xyz, u_xlat1.xyz);
+    u_xlat6 = max(u_xlat6, 1.17549435e-38);
+    u_xlat6 = inversesqrt(u_xlat6);
+    u_xlat1.xyz = vec3(u_xlat6) * u_xlat1.xyz;
+    u_xlat6 = dot(_LightDirection.xyz, u_xlat1.xyz);
+    u_xlat6 = clamp(u_xlat6, 0.0, 1.0);
+    u_xlat6 = (-u_xlat6) + 1.0;
+    u_xlat6 = u_xlat6 * _ShadowBias.y;
+    u_xlat0.xyz = u_xlat1.xyz * vec3(u_xlat6) + u_xlat0.xyz;
+    gl_Position.z = max((-u_xlat0.w), u_xlat0.z);
+    gl_Position.xyw = u_xlat0.xyw;
+    SV_TARGET0 = vec4(0.0, 0.0, 0.0, 0.0);
+$Globals@
+    u_xlat0 = in_POSITION0.yyyy * hlslcc_mtx4x4unity_ObjectToWorld[1];
+    u_xlat0 = hlslcc_mtx4x4unity_ObjectToWorld[0] * in_POSITION0.xxxx + u_xlat0;
+    u_xlat0 = hlslcc_mtx4x4unity_ObjectToWorld[2] * in_POSITION0.zzzz + u_xlat0;
+    u_xlat0 = u_xlat0 + hlslcc_mtx4x4unity_ObjectToWorld[3];
+    gl_Position = hlslcc_mtx4x4unity_MatrixVP[3] * u_xlat0.wwww + u_xlat1;
+layout(location = 0) out mediump float SV_TARGET0;
+vec4 hlslcc_FragCoord = vec4(gl_FragCoord.xyz, 1.0/gl_FragCoord.w);
+    SV_TARGET0 = hlslcc_FragCoord.z;
+AdditionalLights
+LightShadows
+PGlobals2332124567
+VGlobals2332124567
+PGlobals260802942
+VGlobals260802942
+PGlobals2003040774
+VGlobals2003040774
+PGlobals2502540873
+VGlobals2502540873
+PGlobals2291994856
+VGlobals2291994856
+PGlobals3291080997
+VGlobals3291080997
+PGlobals2342975410
+VGlobals2342975410
+PGlobals464632919
+VGlobals464632919
+PGlobals2663444309
+VGlobals2663444309
+PGlobals78962509
+VGlobals78962509P
+VGlobals78962509
+PGlobals2880850214
+VGlobals2880850214
+PGlobals2473299424
+VGlobals2473299424
+PGlobals319660201
+VGlobals319660201
+PGlobals1191253491
+VGlobals1191253491
+PGlobals2700622484
+VGlobals2700622484
+PGlobals1876743601
+VGlobals1876743601
+PGlobals1912319216
+VGlobals1912319216
+PGlobals2707410063
+VGlobals2707410063
+PGlobals1335411163
+VGlobals1335411163
+PGlobals585805061
+VGlobals585805061
+PGlobals2978959321
+VGlobals2978959321
+PGlobals2800973517
+VGlobals2800973517
+PGlobals3831966357
+VGlobals3831966357
+PGlobals4094254459
+VGlobals4094254459
+PGlobals3827650362
+VGlobals3827650362
+PGlobals1436383817
+VGlobals1436383817
+PGlobals2578835993
+VGlobals2578835993
+PGlobals962846817
+VGlobals962846817
+PGlobals1507207257
+VGlobals1507207257
+PGlobals589960423
+VGlobals589960423
+_ProjectionParams
+unity_FogParams
+PGlobals2820950387
+VGlobals2820950387
+PGlobals51064685
+VGlobals51064685p
+VGlobals51064685
+PGlobals559641356
+VGlobals559641356
+PGlobals100752556
+VGlobals100752556
+PGlobals3044861958
+VGlobals3044861958
+PGlobals1989691044
+VGlobals1989691044
+PGlobals2846767966
+VGlobals2846767966
+PGlobals509237777
+VGlobals509237777
+PGlobals950946643
+VGlobals950946643
+PGlobals4047642649
+VGlobals4047642649
+PGlobals3975023732
+VGlobals3975023732
+PGlobals3012849993
+VGlobals3012849993
+PGlobals3315360877
+VGlobals3315360877
+PGlobals3911026468
+VGlobals3911026468
+PGlobals909216123
+VGlobals909216123
+PGlobals316834769
+VGlobals316834769
+PGlobals1762755558
+VGlobals1762755558
+PGlobals2946606405
+VGlobals2946606405
+PGlobals4213103095
+VGlobals4213103095
+PGlobals2086094451
+VGlobals2086094451
+PGlobals1276087732
+VGlobals1276087732
+PGlobals712445552
+VGlobals712445552
+PGlobals160596629
+VGlobals160596629
+PGlobals3284024657
+VGlobals3284024657
+PGlobals4086454334
+VGlobals4086454334
+PGlobals3297512085
+VGlobals3297512085
+PGlobals2511918115
+VGlobals2511918115
+PGlobals1588728449
+VGlobals1588728449
+PGlobals3735564394
+VGlobals3735564394
+PGlobals3028154464
+VGlobals3028154464
+PGlobals1757207561
+VGlobals1757207561
+PGlobals2388111892
+VGlobals2388111892
+PGlobals3740457583
+VGlobals3740457583
+PGlobals521748527
+VGlobals521748527
+PGlobals145186862
+VGlobals145186862
+PGlobals3571952375
+VGlobals3571952375
+PGlobals2025585857
+VGlobals2025585857
+PGlobals2034801539
+VGlobals2034801539
+PGlobals3646209590
+VGlobals3646209590
+PGlobals2857614587
+VGlobals2857614587
+PGlobals3160511389
+VGlobals3160511389
+PGlobals1409652694
+VGlobals1409652694
+PGlobals1113160286
+VGlobals1113160286
+PGlobals3079687954
+VGlobals3079687954
+PGlobals1741441531
+VGlobals1741441531
+PGlobals2687870195
+VGlobals2687870195
+PGlobals532461203
+VGlobals532461203
+PGlobals4238763206
+VGlobals4238763206
+PGlobals598049630
+VGlobals598049630
+PGlobals1820638183
+VGlobals1820638183
+PGlobals2595660954
+VGlobals2595660954
+PGlobals3383933168
+VGlobals3383933168
+PGlobals3991823625
+VGlobals3991823625
+PGlobals1172502454
+VGlobals1172502454
+PGlobals1052295905
+VGlobals1052295905
+PGlobals313760217
+VGlobals313760217
+PGlobals3157989713
+VGlobals3157989713
+PGlobals450923568
+VGlobals450923568
+PGlobals3207771163
+VGlobals3207771163
+PGlobals2968494165
+VGlobals2968494165
+PGlobals420366794
+VGlobals420366794
+PGlobals3324060494
+VGlobals3324060494
+PGlobals894941506
+VGlobals894941506
+PGlobals1153842078
+VGlobals1153842078
+PGlobals619635440
+VGlobals619635440
+PGlobals1318246411
+VGlobals1318246411
+PGlobals2508064556
+VGlobals2508064556
+PGlobals3356724236
+VGlobals3356724236
+PGlobals3089027670
+VGlobals3089027670
+PGlobals4243169544
+VGlobals4243169544
+PGlobals2152230729
+VGlobals2152230729
+PGlobals3600018480
+VGlobals3600018480
+PGlobals995296684
+VGlobals995296684
+PGlobals1501155850
+VGlobals1501155850
+PGlobals745617169
+VGlobals745617169
+PGlobals2425427954
+VGlobals2425427954
+PGlobals2200390834
+VGlobals2200390834
+PGlobals3082431289
+VGlobals3082431289
+PGlobals2688329444
+VGlobals2688329444
+PGlobals1977971214
+VGlobals1977971214
+PGlobals2155812728
+VGlobals2155812728
+PGlobals2814944834
+VGlobals2814944834
+PGlobals3069714956
+VGlobals3069714956
+PGlobals2231617484
+VGlobals2231617484
+GLSL.std.450
+vs_TEXCOORD0
+vs_TEXCOORD4
+vs_TEXCOORD5
+vs_TEXCOORD3
+vs_TEXCOORD7
+vs_TEXCOORD2
+vs_TEXCOORD1
+vs_TEXCOORD6
+vs_TEXCOORD8
+_MASK_ONx
+_MASKGRADIENT_ONx
+_VFX_FEATURES_ONz
+SR-hSD
+_VFX_FEATURES_ON^
+,NecNr
+_VFX_FEATURES_ON*
+_VFX_FEATURES_ON,
+_VFX_FEATURES_ON3
+_SCROLL_TEXTURES_ENABLEDL
+_VFX_FEATURES_ONM
+_VFX_FEATURES_ON"
+_VFX_FEATURES_ONt
+_VFX_FEATURES_ONW
+/r/^kF
+_VFX_FEATURES_ON;
+f^yhQc
+_VFX_FEATURES_ON@
+_VFX_FEATURES_ON/
+_VFX_FEATURES_ONGq
+_VFX_FEATURES_ONxu
+_VFX_FEATURES_ON.
+_VFX_FEATURES_ONW}
+_VFX_FEATURES_ON!
+_VFX_FEATURES_ONKy
+bGgU>/
+_VFX_FEATURES_ONC
+_VFX_FEATURES_ON?}
+_VFX_FEATURES_ON[~
+_VFX_FEATURES_ONEl
+_SCROLL_TEXTURES_ENABLEDfo
+_VFX_FEATURES_ONgm
+_VFX_FEATURES_ON:z
+_VFX_FEATURES_ON4w
+_VFX_FEATURES_ONcz
+_VFX_FEATURES_ONKv
+_VFX_FEATURES_ONn
+_VFX_FEATURES_ON!x
+PGlobals533990617
+VGlobals533990617
+unity_MatrixV
+PGlobals2348401037
+VGlobals2348401037
+VGlobals2869190087
+VGlobals2426867775

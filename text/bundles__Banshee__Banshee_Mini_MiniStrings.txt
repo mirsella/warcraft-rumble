@@ -1,0 +1,205 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "a2db9bc7620a7ee46a918502f2dd6872"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "e358e1f737524b84aa822da9860fd6ee"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "641fcbcbdd3845cd8402fca1117b1d07"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "878c296658d348279d2a736588c6865a"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "8aa4ff9e9da34df3863d74749154193b"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "b29f89121ad64f18a86c2a5b051075ca"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "d969a031a79147e4a9a7dc292caefb71"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "4f50be27e1e64f55aa406ba4ee9cabe4"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "a0c63a9b65f246dfb11d8b6bb5323352"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "441d46f859d045eaa88a98efeed93a38"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "cd57a10e71074243b012e0756eb98e12"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "03d992b9a12845c4b582aec4d0ec5e88"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "b62813927d4d4df4aac29d32e2c8e54f"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "2cda60adb778434b921c16671b565f1b"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Banshee_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "00dac42a738441558fc5d689401395a4"
+    },
+    {
+      "ObjectName": "Banshee_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "75416a835db64ae2a02b7968dec54da6"
+    },
+    {
+      "ObjectName": "Banshee_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "e31d4015f3974c3d8d8807668f925628"
+    },
+    {
+      "ObjectName": "Banshee_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "664e79df1cf54fd79d7fa7de1ca4b38c"
+    },
+    {
+      "ObjectName": "Banshee_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "d8f8a3dc06c644a2a4e4e226e3c6a585"
+    },
+    {
+      "ObjectName": "Banshee_DeathsGrasp_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "4dfff95d510744b7bdd803c759d39d0b"
+    },
+    {
+      "ObjectName": "Banshee_UnholyFrenzy_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "dc298bcd4fd24f2a9b2ccdd9333c60ca"
+    },
+    {
+      "ObjectName": "Banshee_VolatileBlood_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "71fd58810002415988a9673a6c80259f"
+    },
+    {
+      "ObjectName": "Banshee_DeathsGrasp_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "711e74a7f54d4d57ad83975dcd89b12d"
+    },
+    {
+      "ObjectName": "Banshee_UnholyFrenzy_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "96ae0ae100e1479098695ca6fad40347"
+    },
+    {
+      "ObjectName": "Banshee_VolatileBlood_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "5a45ed908def409b97f6a7978c51a47f"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "1cb603af05a34da3b1980831d8656951"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "8268a3b60412477cb016fb4725c8acad"
+    },
+    {
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "f6bcd0387eb548538766d9fee0c6bcc6"
+    },
+    {
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "2475f90bd60045919bab2ee6b66b6039"
+    },
+    {
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "f485d2437b1141d7bda48cae7ab8acdb"
+    },
+    {
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "36fa6c6b75b24afcbeb35273c9830f8a"
+    },
+    {
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "62e1d09d5df14494b6c9a0701644acac"
+    },
+    {
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "7aa305ca765643c88b656b24b8522df4"
+    },
+    {
+      "ObjectName": "Banshee_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "cb9c3801e7bc44f89e2afc757916f3ef"
+    },
+    {
+      "ObjectName": "Banshee_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "f8842e244c8f41558cba53c81142ae6e"
+    }
+  ],
+  "guid": "f907159c862f60a47abab1a0e5b8327e",
+  "name": "Banshee_Mini_MiniStrings"
+}

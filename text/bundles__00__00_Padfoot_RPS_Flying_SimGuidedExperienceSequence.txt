@@ -1,0 +1,34 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_abortOnGameEnd": true,
+  "m_subExperiences": [
+    {
+      "m_subExperienceReference": "d138ac29f2d2a4cf7bbaecc09b54cd7e"
+    },
+    {
+      "m_subExperienceReference": "b15ab2106a52d6e4587310b30d4555a9"
+    },
+    {
+      "m_subExperienceReference": "aa281f7b7d88a4d5ea824efd64cc3eef"
+    },
+    {
+      "m_subExperienceReference": "88e132589153c441cb456aa66ba7eba4"
+    },
+    {
+      "m_subExperienceReference": "f86cc868be725f940a026ddd92fc1efc"
+    },
+    {
+      "m_subExperienceReference": "74bdfb16f15524250abd6753989cf4ad"
+    },
+    {
+      "m_subExperienceReference": "6d90bbb57c879814887a2d0621566e8b"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "PlayerHasSpecificUnitAvailableToPlay",
+    "m_unitCheck": "1ccddad1cb65744afa22e0e97f394cc2"
+  },
+  "guid": "226ea3218e77ef942adfef47357f4da3",
+  "name": "00_Padfoot_RPS_Flying_SimGuidedExperienceSequence"
+}

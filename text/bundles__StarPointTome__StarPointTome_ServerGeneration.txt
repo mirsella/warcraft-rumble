@@ -1,0 +1,41 @@
+{
+  "$type": "Gryphon.Data.ServerRewardFunctionReference, Assembly-CSharp",
+  "m_contract": [
+    {
+      "m_key": "RewardCount",
+      "m_description": "The number of rewards to generate",
+      "m_type": "Int"
+    },
+    {
+      "m_key": "MiniType",
+      "m_description": "The type of minis to surface. Leaders or Troops"
+    },
+    {
+      "m_key": "BaseStarPointCount",
+      "m_description": "The base star point count.",
+      "m_type": "Int"
+    },
+    {
+      "m_key": "CriticalChancePercent",
+      "m_description": "The chance to critical hit when generating the tome per page",
+      "m_type": "Int",
+      "m_hasDefaultValue": true,
+      "m_defaultIntValue": 5
+    },
+    {
+      "m_key": "CriticalMultiplier",
+      "m_description": "Multiplies against the BaseStarPointCount value when critical is achieved",
+      "m_type": "Int",
+      "m_hasDefaultValue": true,
+      "m_defaultIntValue": 2
+    },
+    {
+      "m_key": "AllowNewMinis",
+      "m_description": "Allows new minis to be granted.",
+      "m_type": "Bool",
+      "m_defaultIntValue": 2
+    }
+  ],
+  "guid": "615b1b1247b78f04bb580b056fd54a21",
+  "name": "StarPointTome_ServerGeneration"
+}

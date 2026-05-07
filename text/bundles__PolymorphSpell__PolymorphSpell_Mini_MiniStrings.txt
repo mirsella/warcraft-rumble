@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "8ec3d4a6b5cd31e4ca34bc03e9b5e9ef"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "e1d68c4d4c5c4565bd9e88491c5367b0"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "7bcb6d4a737842cabdaad333654d4507"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "5d33423ead73450ba5862882670e2dc2"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "a5911badc7794da1bf1f658d93a0b386"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "f031d9b0736a444b88327ae0480630a3"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "cf9bdbff7a764ec49e485f3e54c942b0"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "22f35ba1231045749b71fc20e381a8d9"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "187a6eede24f495f81e3793cd12e3f41"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "2b3f25bfd05f4dcd98d88a96c83d5861"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "32d9f5378ce24d0ea6cfd04a7542a2f5"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "db42561a608f4741a087aacd0e59a560"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "2b82ff15ae5947898e172466138e4627"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "8c3cffc5afb64bee9afe52743f60cde9"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "PolymorphSpell_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "6580793dbecf455d8b9629e933768eb1"
+    },
+    {
+      "ObjectName": "PolymorphSpell_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "cbb39f9313c94e8db86d6883f99903b9"
+    },
+    {
+      "ObjectName": "PolymorphSpell_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "4f78775ebe744a2485faf9c8e509aec7"
+    },
+    {
+      "ObjectName": "PolymorphSheep_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "5864b1b5a31347d38241c3727afa40aa"
+    },
+    {
+      "ObjectName": "PolymorphSpell_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "85d723f473844801b6489f81d2131027"
+    },
+    {
+      "ObjectName": "PolymorphSheep_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "9e5260d7d85e49348742b645ce7642a4"
+    },
+    {
+      "ObjectName": "PolymorphSpell_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "a0f6959bde9f4cae9c4c080eef069948"
+    }
+  ],
+  "guid": "09657fc47f4e72642b11b7b2d13e2b97",
+  "name": "PolymorphSpell_Mini_MiniStrings"
+}

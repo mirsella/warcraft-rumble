@@ -1,0 +1,89 @@
+{
+  "asset_file": "CAB-70833c11679f0d1454ce8c565bb3d517",
+  "container_paths": [
+    "fdbb433dfac2f42cf8b63d56923daaea"
+  ],
+  "name": "PlayerNamingFTUEDisplaySequence",
+  "object_type": "MonoBehaviour",
+  "path_id": -5636557832793282021,
+  "typetree": {
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 2,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "1d626831486386348874a56f68a24b90",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "PlayerNamingFTUEDisplaySequence",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -5245919444507963373
+    },
+    "m_autoCompleteConditions": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 14,
+            "m_PathID": -8303008983858484005
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "m_background": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_bypassQueue": 0,
+    "m_clientProgressionTrackingModule": {
+      "<HasBeenCompleted>k__BackingField": 0,
+      "<PlayerProfileKey>k__BackingField": {
+        "assetReference": {
+          "m_FileID": 33,
+          "m_PathID": -4081097489038076311
+        },
+        "m_assetGuid": "91f88c9910a7b4cb58ce65cadb9c570e",
+        "m_dataType": 1,
+        "m_serializedVersion": 1
+      },
+      "<ShouldSavePartialProgress>k__BackingField": 1
+    },
+    "m_keysToMarkCompleted": [],
+    "m_localPrefKey": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_optionalModules": [],
+    "m_trackedQueueables": [
+      {
+        "m_millisecondTimeout": 0,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 7964100863397592919
+        },
+        "m_saveBehavior": 2
+      },
+      {
+        "m_millisecondTimeout": 0,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": -7685350517920294617
+        },
+        "m_saveBehavior": 2
+      }
+    ],
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

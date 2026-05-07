@@ -1,0 +1,25 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.6",
+      "m_operations": [
+        "04dda647f9d1f1845b9a0407a1bafe0a"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_periodSeconds": "1.1",
+  "m_totalAbilityTime": "6.0",
+  "m_losWorldMask": "Bounds",
+  "m_range": "3",
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityKnivesArea",
+  "guid": "7113d58c523d30141a9db779155a34ac",
+  "name": "Boss_Maiev_AbilityKnivesArea_AspectAbility"
+}

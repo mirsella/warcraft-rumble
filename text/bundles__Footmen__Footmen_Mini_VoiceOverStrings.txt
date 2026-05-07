@@ -1,0 +1,126 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "03c5b0f2805e6fd45a0e567e2fba72d3"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "d506316f14e7401289f325802d8f53e0"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "8aefe4a6ecfa448681527f072a11ff13"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "76266658905643569cc2d6f945db25b9"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "769d1267fcd0417198088a3b298b15f2"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "77ad3d47972040afbe6b4c47781990f3"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "399fb441e0ed4c4db7571baf1b631cfe"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "3764d9c4ba5c4eba8bd3e394d3f9feec"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "0533c6b601664df29be1a686848fc9b7"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "d37590fb485d4d1793f8b479d3ebeb81"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "bfbe11f112b84053a3e55831e322497d"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "23956fd6668346e3aa90f9f307046142"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "9321183dfab84ece99af839af1c6aed9"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "3425487a3f7c4cec9e81328850c9e99d"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Footmen",
+      "Gender": "Male",
+      "AudioFileName": "DX_Footmen_Ready_06.wav",
+      "ObjectName": "Footmen_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Standard alliance footmen / solider",
+      "Id": "4511f887b87047d4821cd8d9d8deee35"
+    },
+    {
+      "Speaker": "Footmen",
+      "Gender": "Male",
+      "AudioFileName": "DX_Footmen_Ready_03.wav",
+      "ObjectName": "Footmen_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Standard alliance footmen / solider",
+      "Id": "5444ad2031d044ccb5da2ffbeb100dbf"
+    },
+    {
+      "Speaker": "Footmen",
+      "Gender": "Male",
+      "AudioFileName": "DX_Footmen_Ready_05.wav",
+      "ObjectName": "Footmen_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Standard alliance footmen / solider",
+      "Id": "64b9356ef0434206b283c6b32ccc153e"
+    },
+    {
+      "Speaker": "Footmen",
+      "Gender": "Male",
+      "AudioFileName": "DX_Footmen_Ready_01.wav",
+      "ObjectName": "Footmen_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "a17cd1a53a3d44869bcba1011b255191"
+    },
+    {
+      "Speaker": "Footmen",
+      "Gender": "Male",
+      "AudioFileName": "DX_Footmen_Ready_04.wav",
+      "ObjectName": "Footmen_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Standard alliance footmen / solider",
+      "Id": "b617b44ab7b2432a9e2fb35e16b2d8f4"
+    },
+    {
+      "Speaker": "Footmen",
+      "Gender": "Male",
+      "AudioFileName": "DX_Footmen_Ready_02.wav",
+      "ObjectName": "Footmen_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "What's in game now. (low HIGH)",
+      "Id": "e6fa509e981c428488612a4a07314eb4"
+    }
+  ],
+  "guid": "fd2f32e42bff0144aa5b1689ccb7a4d3",
+  "name": "Footmen_Mini_VoiceOverStrings"
+}

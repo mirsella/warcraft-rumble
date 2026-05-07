@@ -1,0 +1,98 @@
+{
+  "$type": "Gryphon.Data.LevelProgressionData, Assembly-CSharp",
+  "m_collectionLevelRequirement": 50,
+  "m_maxCollectionLevel": 200,
+  "m_miniExperiencePerLevel": [
+    2,
+    5,
+    10,
+    20,
+    32,
+    50,
+    100,
+    150,
+    240,
+    350,
+    600,
+    1200,
+    1800,
+    3000,
+    12000,
+    16250,
+    37500,
+    90000,
+    200000
+  ],
+  "m_collectionLevelRewards": [
+    {
+      "m_levelMax": 200,
+      "m_rewards": [
+        "8db10daa322ac47e0a10ad6ed6b9f3b4"
+      ]
+    },
+    {
+      "m_levelMultiple": 5,
+      "m_levelMin": 55,
+      "m_levelMax": 200,
+      "m_rewards": [
+        "d2fd55042a091334ba390da0f719563a"
+      ]
+    }
+  ],
+  "m_expRewardPerMission": "1c15a6177a9464c30996397b440d2037",
+  "m_missionExpScaleDefeat": 0.5,
+  "m_missionExpScaleMinorVictory": 1,
+  "m_minMissionTimeForExpScale": "30.0",
+  "m_miniPlayCountScalePerGoldCost": [
+    "0.399902",
+    "0.399902",
+    "0.399902",
+    "0.399902",
+    "0.649902",
+    "0.75",
+    "0.899902",
+    "1",
+    "1"
+  ],
+  "m_leaderPlayCountScale": "1.300049",
+  "m_armyBoardCurrencyType": "9b00c3378c339bc47bd442ddfd0d1a56",
+  "m_storeCurrencyType": "e9c433015c337934c9890eb4e13ff3d3",
+  "m_miniStats": {},
+  "m_miniExpCutoff": {
+    "m_highestLevelMiniCount": 4,
+    "m_percentChanceToInclude": [
+      "50",
+      "10",
+      "0"
+    ]
+  },
+  "m_expCeiling": {
+    "m_total": 100000,
+    "m_questExp": 0,
+    "m_eogExp": 0
+  },
+  "m_sourcesCountedTowardsExpCeiling": [
+    "Campaign",
+    "Quest",
+    "Reward"
+  ],
+  "m_overflowConversion": {
+    "m_troopRarity": {
+      "m_currencyType": "85f8dc579c792453abcc2f9c900eb9d5",
+      "m_currencyAmountPerPointNumerator": 225,
+      "m_currencyAmountPerPointDenominator": 1
+    },
+    "m_leaderRarity": {
+      "m_currencyType": "85f8dc579c792453abcc2f9c900eb9d5",
+      "m_currencyAmountPerPointNumerator": 300,
+      "m_currencyAmountPerPointDenominator": 1
+    },
+    "m_xp": {
+      "m_currencyType": "85f8dc579c792453abcc2f9c900eb9d5",
+      "m_currencyAmountPerPointNumerator": 1,
+      "m_currencyAmountPerPointDenominator": 20
+    }
+  },
+  "guid": "af0e4629b3c1eb44fb08ee89f0d6bacf",
+  "name": "LevelProgressionData"
+}

@@ -1,0 +1,51 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Self",
+  "m_canAcquireSelf": true,
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_ignoreTaunter": true,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "2",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operations": [
+        "4bb0090fd3d5eca458bd65022115769b"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.8",
+      "m_operations": [
+        "684ab94ad197a3b4cae87e99f9b51f51",
+        "9795dbc8aa83686479f80c7b2b2ac23a",
+        "6bf1cfab250cc7d4b9f640c5228c21b2",
+        "21a29df7a91451b4c9692a8859a8dcd2"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.2",
+      "m_operations": [
+        "9f66a009e6391d948aa3de78d8d0344d"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_attachmentPoints": [
+    "Ref_Missile_Target"
+  ],
+  "m_checks": [
+    "eba6e4d97fae5524a8cf69ec46470608"
+  ],
+  "m_periodSeconds": "1.8",
+  "m_totalAbilityTime": "3.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "2",
+  "m_animParamName": "AbilityChainLightning",
+  "m_requiresCharges": true,
+  "m_priority": 2,
+  "guid": "0c6e1f606301dfa418c2f2cc3e160789",
+  "name": "Boss_Thrall_Shaman_AbilityTransformationBolt_AspectAbility"
+}

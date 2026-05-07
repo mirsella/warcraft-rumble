@@ -1,0 +1,146 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "427d19588799d574581e7b52ad64863d"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "ba8161c08d874ea88830f67e6bd05fe5"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "aa195ef8943042488716155a700d2d09"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "a2ab5079d58b4f9191d470f577fcc8a0"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "8827e384c691443d9d97802a235c72c0"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "3cc331b5c21b4244b69cb69d02357a15"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "252dfe0fc5aa40dab1343c28e680c37d"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "52c8c230f49242119a59b4cacd0cbb23"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "d0cb9f31c990412a88096bd8042c7bdc"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "be802bc41cc34b3a8cbad5f22040d7e2"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "43b1ea347aa940a4bdb613f63b2d72c8"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "02b7d7da801c4ce89f8f6f4192f9fc33"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "ee423fc6e9f34b93be5d531a81609cb7"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "459b3b2c24ce4593aa057ece542265ba"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Ysera",
+      "Gender": "Female",
+      "AudioFileName": "DX_Ysera_Intro_01.wav",
+      "ObjectName": "Ysera_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "33a178895a904a83b3de06de5ef85754"
+    },
+    {
+      "Speaker": "Ysera",
+      "Gender": "Female",
+      "AudioFileName": "DX_Ysera_BossWin_02.wav",
+      "ObjectName": "Boss_Ysera_EventCoop_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "4147a577f94147389c9c417a2ae2cc49"
+    },
+    {
+      "Speaker": "Ysera",
+      "Gender": "Female",
+      "AudioFileName": "DX_Ysera_PlayerWin_01.wav",
+      "ObjectName": "Ysera_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "6f25edc90617441e9f450554ca5ad132"
+    },
+    {
+      "Speaker": "Ysera",
+      "Gender": "Female",
+      "AudioFileName": "DX_Ysera_BossCaptureTower_02.wav",
+      "ObjectName": "Boss_Ysera_EventCoop_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "7fd2c720c75049119896418419027d89"
+    },
+    {
+      "Speaker": "Ysera",
+      "Gender": "Female",
+      "AudioFileName": "DX_Ysera_PlayerWin_01.wav",
+      "ObjectName": "Boss_Ysera_EventCoop_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "95ea2d8d7e644e269b9d96e4ca588e57"
+    },
+    {
+      "Speaker": "Ysera",
+      "Gender": "Female",
+      "AudioFileName": "DX_Ysera_Intro_01.wav",
+      "ObjectName": "Boss_Ysera_EventCoop_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "ac1bb33b15514122910cf727e67a7dd0"
+    },
+    {
+      "Speaker": "Ysera",
+      "Gender": "Female",
+      "AudioFileName": "DX_Ysera_BossCaptureTower_02.wav",
+      "ObjectName": "Ysera_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "f32ed72d7e954f5898a5899b965f38c0"
+    },
+    {
+      "Speaker": "Ysera",
+      "Gender": "Female",
+      "AudioFileName": "DX_Ysera_BossWin_02.wav",
+      "ObjectName": "Ysera_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "f761f8f259394fc09b6028e492a38489"
+    }
+  ],
+  "guid": "4fe938e20944cde4daf1d7f25dc23027",
+  "name": "Ysera_VOStrings"
+}

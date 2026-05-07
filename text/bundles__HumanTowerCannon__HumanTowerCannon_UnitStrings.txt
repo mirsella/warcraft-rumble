@@ -1,0 +1,108 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "UnitStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "55ba3699f3cc984418dfaa690117c569"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "088e6b9acfb547fd9edec2c4dceacd7d"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "5562794843644cfc9ffd41ebca864d5a"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "251fe9152e6a482896d01067419e99c4"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "d8745220deb541afa4cb91728a9f7f2c"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "fc7d7da935464a32a965df58bb4e491f"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "d44d4c03e9534587a8f8b92b8f516565"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "81afb3234582434ba8f6d662e2a531ac"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "0535d1ba5a264c4cadf1207fe8992c2d"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "7be1b1ffcaf442d4ad78f62b44c288ef"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "27121d60f4114e2faf69bee411fcd498"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "af5869756ff64a22b5128e2f8ed8a003"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "ebdcae1ad18e4d35bb67b1cfea556ff4"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "69ae1d0e810d452bb410dfce44e4ad81"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "HumanTowerCannon_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "cfb2cb005a6948e7a537022a2a50e961"
+    },
+    {
+      "ObjectName": "HumanTowerCannon_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "13adbddeee2b46d18478f793e090fa93"
+    },
+    {
+      "ObjectName": "HumanTowerGuard_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "5199d2f985f9474894c8b434d1f24796"
+    },
+    {
+      "ObjectName": "HumanTowerGuard_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "8e8a89ba830840b784069c67513316b9"
+    },
+    {
+      "ObjectName": "DynamicTowerCannon_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "a537e77fdc984e25921fdd3fa21bd74a"
+    },
+    {
+      "ObjectName": "DynamicTowerCannon_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "d8f04555acf9479685b7b0040c97ef6a"
+    }
+  ],
+  "guid": "05febf58d8d4df747b460b4107e416e5",
+  "name": "HumanTowerCannon_UnitStrings"
+}

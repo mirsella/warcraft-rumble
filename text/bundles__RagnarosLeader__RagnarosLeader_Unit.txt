@@ -1,0 +1,67 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspectSkin": "3ee6928ac383a794f813358f89da0ae9",
+  "m_aspects": [
+    "7bddba158845ab942996eaf8d9cb5b29",
+    "9809859b6ce8e574fb914fc157f5aaa0",
+    "ce4612dc3999a12468241a0726476767",
+    "93f0f6449c8c93e4dbf42d2608954d29",
+    "ae47ae00beb78024499b25d3ae9a6e0f",
+    "9044ba6174916bb4c8f8b44a9edd230f",
+    "7a888652c1a3cf047be0de44a0a73c16",
+    "06f973ba39b991242b39a80cd6b50880",
+    "dc8d453dcc506e442bbdf6d69e11d377",
+    "333ba25291012be42883701f045b31c8",
+    "18de5e5c6b1a1f348a0cb6680b86f989",
+    "0ac0a5528ad4e4f4eb82746ff59f3cfd",
+    "33c074749d69c624dbd8eb004354d399",
+    "3541ba9c150ea4a459143e35c49d41b3",
+    "9b72ecf6e681ec54bbeaedbd6a5428d7",
+    "a659fc5c8b631dc4daf411e1b3b0dbbc",
+    "175b33b4330efcd409cdb13c65e3f588",
+    "2449db88758bd9043bef8d351fef9b9e",
+    "ff6bc61a101730c4cab36ce17f9ac335",
+    "6a9fba2aec3effe4fbd2c1edd657b84b",
+    "d6d2d4283cd26c04ca9b6f552b6d6502"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Weapon_L",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Weapon_R",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "b13ebb6770e10b843aceefcda8c8724a",
+    "dd19c0760874f824c9b38e1f2fa8f263",
+    "73a511c290e22af4e95a7a4c643219ac",
+    "9e15c88fce012c84db1c55461d80d8b3"
+  ],
+  "m_unitFlags": "Creature,Leader,Stationary,SkinnableMini",
+  "m_talents": [
+    {
+      "m_talent": "1217400d396347e40a5ba4a180d3cebf",
+      "m_aspects": [
+        "46370af6b3802324495373aa89c0effc"
+      ]
+    },
+    {
+      "m_talent": "c19239d92dd67d948a9b41f6e89f9aa2",
+      "m_aspects": [
+        "8f001b8824fce134884e5c4a948b9084"
+      ]
+    }
+  ],
+  "guid": "c211522cae75ed24d98827001d5b09ec",
+  "name": "RagnarosLeader_Unit"
+}

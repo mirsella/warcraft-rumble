@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.OperationSpawn, Assembly-CSharp",
+  "m_locationSpawn": "Caster",
+  "m_useTeamDirection": true,
+  "m_projectionData": {},
+  "m_spawns": [
+    {
+      "m_assetReference": "a8a3902d0c0bd40c0b755bc05eb3c8a9",
+      "m_modifications": [
+        "a359cdf68daa2f942ae36ee039e12c9a",
+        "7eab88d752494ae499607a968289e33f",
+        "4a8f9e2ab69ce8e4287f6520d3183345"
+      ],
+      "m_offset": "4, 0"
+    },
+    {
+      "m_assetReference": "a8a3902d0c0bd40c0b755bc05eb3c8a9",
+      "m_modifications": [
+        "a359cdf68daa2f942ae36ee039e12c9a",
+        "7eab88d752494ae499607a968289e33f",
+        "4a8f9e2ab69ce8e4287f6520d3183345"
+      ],
+      "m_offset": "-4, 0"
+    }
+  ],
+  "m_applyArmyBoardModifications": true,
+  "m_clearCaster": true,
+  "guid": "581ab54b32eef3843ab87b29dfa8c0cf",
+  "name": "RagnarosLeader_TalentSonOfFlame_OperationSpawn"
+}

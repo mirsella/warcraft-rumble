@@ -1,0 +1,41 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireStealthed": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "12.5",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.35",
+      "m_operations": [
+        "768d251adc749b04ea79b45b8846a289"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.6",
+      "m_operations": [
+        "effcb8ca872ec6b4ab4035ac2944f495"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Hand_L"
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.7",
+  "m_totalAbilityTime": "4.1",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "12.5",
+  "m_animParamName": "AbilityChainLightning",
+  "m_favorNewAbilities": true,
+  "m_priority": 1,
+  "m_maxStacks": 1,
+  "guid": "f059d20ecea46b84493a802eed4f4515",
+  "name": "Boss_Thrall_Shaman_ChainLightning_GroundTarget_AspectAbility"
+}

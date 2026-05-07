@@ -1,0 +1,56 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "b864fe25ef94a0e4181409efb558dd6f",
+    "00d38828c4228fe49abf883b92800b31",
+    "a7eb8a22ce357f34ba37f576f6118b93",
+    "fedf632f689b72a4f9e9876f9d6f2eda",
+    "cde75d1918a9c5f45ad20853254eebae",
+    "7800ecdee394c2244902a6e704eba997",
+    "f8eeb2f10f7dcde4aa27ba6ae6637e4b",
+    "c33b26e0826f35341afc1fdf42b241a0",
+    "4be28410a6786a94f80520c43b6ce9c3",
+    "c8f84750ba57a3c4aa65d897f92eff76",
+    "8c14c5fc1cd5977478828d2c3f4c9040"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "-0.600098, 3, 1.080078",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "b469881c0ec94554e8dbb9e38cbc3717",
+    "66f2e2ab1f27a5a4f9f7e29752f60914",
+    "77fcc574d480f894d866670dba5d84bb",
+    "8bb9eefb1038efe4d81bae9b8be0d3e0",
+    "5754f43018ceba246801855573ec43e8"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_talent": "7ec9333b65e9644458ea6d82a3594c82",
+      "m_aspects": [
+        "5b69529941bd5bf47b303761257c966f"
+      ]
+    },
+    {
+      "m_talent": "deb44c78e74276847a11daf2067b61fd",
+      "m_aspects": [
+        "c1ba760fb895b6d429dd5d240fc3489c"
+      ]
+    }
+  ],
+  "m_scriptLines": [
+    "e7c11a494d534492aaa0c114c06af985"
+  ],
+  "guid": "54ae79d9ad7cf99459daa3cee0551768",
+  "name": "Necromancer_Unit"
+}

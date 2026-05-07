@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "TalentStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "f3cf1160a82fe55418410e94d56b91c3"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "7f03b2fb50dd4818b054df489d982def"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "b14a6cce33b8430682c37ad5312bdd81"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "e57cc022696a44249782509e1620067b"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "beda7ab9845745a1b308a6bdd6c5a2a4"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "cc3162524f5849d2abd127da00903f24"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "e9ad9299e2d94eb7bfbe3f79816a5836"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "7745e43029574dd1bff4ce5786390e43"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "757d99ecdb9245f48ca3ea6d6b01e133"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "b8daa8c8b5e949cfa4a81a1849778962"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "51c21996a487424bb85f5593cab8b534"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "378e9dc1999e493cbcd37b2c1245224d"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "851ec8fa3f2c477bb1396273bd5ec1f1"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "6171128ae8274e239bf134cef93a54a9"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Blizzard_TalentIcecrown.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "7757f523457b4260927be2ef388f0fbb"
+    },
+    {
+      "ObjectName": "Blizzard_TalentIcecrown.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "891fa7879b75425a9a5f4af70f091975"
+    }
+  ],
+  "guid": "65808b0ee534f9d468238125a7df61eb",
+  "name": "Blizzard_TalentIcecrown_TalentStrings"
+}

@@ -1,0 +1,94 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "TalentStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "5d5ed5a3f742f1443b74f51ab32a93ed"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "0b2964d41f4a4757acfa42fa48e55ebe"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "70a9c424b85c423090fbe16612c0d74f"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "1390f300fe6d425c9cb54a74bb86a09e"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "7bb2afab877047bfaf5542b0be2549ae"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "bc68e6326ef44039a15a15d6635335fa"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "a7d8f74b664f4a33bdfa9feb621d2557"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "8480b3c71bb24a609fae6ffafc487d17"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "9ed07c8e23d64957a36959998ed68b0f"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "38c5e87f16444cc59487b1daf271e449"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "1c44b721055544bab219582ec1835239"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "4899898430e24e0fb6ebd8d95a219359"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "dfbb4de57c844025b8d4819371d1842c"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "69ad63a9b74a488c95bc35eb3ee641f4"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Charlga_TalentToxicBloom.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "023e5987ca824e4ca3e262721d0853ca"
+    },
+    {
+      "ObjectName": "Charlga_TalentToxicBloom.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "12f5c9b2a54c4d44807450bd5f8f0a8d"
+    },
+    {
+      "ObjectName": "CharlgaLeader_TalentToxicBloom_TalentStrings.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "18fb66cd93014b81a44f3da1672b4f09"
+    },
+    {
+      "ObjectName": "CharlgaLeader_TalentToxicBloom_TalentStrings.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "f494303bd7bb45f5810b9d3f98f956a2"
+    }
+  ],
+  "guid": "2ba7cfa92d2553049ad4d91b13dfa40a",
+  "name": "CharlgaLeader_TalentSpiritPassage_TalentStrings"
+}

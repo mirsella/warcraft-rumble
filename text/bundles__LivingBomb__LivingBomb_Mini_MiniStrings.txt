@@ -1,0 +1,120 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "30dc13c69163be24588f357fcfc28383"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "177df01e34b64a0e9d18554ff81ee20d"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "21c407e6b79e4800bbe74027664a7bcd"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "719de7c35fa6401fb411f6abeb096bf2"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "96b532e2eb7a472c90f7907cd2f400dd"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "4424715308104352bf951be28e181749"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "d5fdddd72c49405aba419cf3031ccace"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "9162f03848ef4abfac02d92da6f894d9"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "57e1f28e4259434f95a517c302e6d5df"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "b6565584e993445b994acb734b23e72c"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "186095b9ab8b44fd806d7b6dd278369c"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "e63e0c4b61734dd99832854ea059ce27"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "aadb3a3b199a4c6e8fad8f358fdd6e3b"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "c60127f1fcee49a08a59c8f4b8d0edc7"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "LivingBomb_Stat_Radius2.data",
+      "KeyFilter": "UserFacingStringDataSource",
+      "Context": "Data",
+      "ContentCreatorComment": null,
+      "Id": "2936c52521674c3c9bc5b2c382d81cfe"
+    },
+    {
+      "ObjectName": "LivingBomb_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "7a750ef85ec14bffb50810cc8e3457fa"
+    },
+    {
+      "ObjectName": "LivingBomb_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "b1361eb13e7843d2b6c5b8d45d744b12"
+    },
+    {
+      "ObjectName": "LivingBomb_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "f5fbcd140f414038a4bf2553e90730aa"
+    },
+    {
+      "ObjectName": "LivingBomb_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "f2ebd05b2746474db915fc6e630df7d8"
+    },
+    {
+      "ObjectName": "LivingBomb_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "377ad47a58644eb1b9ee3ffc2268091b"
+    },
+    {
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "faa03b19a47847a2886d64d0b303527e"
+    },
+    {
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "db26c0a04be04865a63d4d7842e2e5dc"
+    }
+  ],
+  "guid": "56cb3ffb2133e2c43a9f22073646c133",
+  "name": "LivingBomb_Mini_MiniStrings"
+}

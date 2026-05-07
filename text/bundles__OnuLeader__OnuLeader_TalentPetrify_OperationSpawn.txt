@@ -1,0 +1,39 @@
+{
+  "$type": "Gryphon.Data.OperationSpawn, Assembly-CSharp",
+  "m_locationSpawn": "CasterTerrain",
+  "m_useTeamDirection": true,
+  "m_projectionData": {},
+  "m_spawns": [
+    {
+      "m_assetReference": "b604f8e040a62b940ba6870877db9654",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_assetReference": "e72fbbe01c8df6f4bb06e45e2d575192",
+      "m_modifications": [
+        "a359cdf68daa2f942ae36ee039e12c9a"
+      ],
+      "m_offset": "1, -1",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_assetReference": "e72fbbe01c8df6f4bb06e45e2d575192",
+      "m_modifications": [
+        "a359cdf68daa2f942ae36ee039e12c9a"
+      ],
+      "m_offset": "-1, -1",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_assetReference": "e72fbbe01c8df6f4bb06e45e2d575192",
+      "m_modifications": [
+        "a359cdf68daa2f942ae36ee039e12c9a"
+      ],
+      "m_offset": "0, 1",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_overrideSpawnsLocation": "Caster",
+  "guid": "e5e606b2a435a654d9e5c48cad056ed3",
+  "name": "OnuLeader_TalentPetrify_OperationSpawn"
+}

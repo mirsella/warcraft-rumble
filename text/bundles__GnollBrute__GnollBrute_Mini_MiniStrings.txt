@@ -1,0 +1,148 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "ba9af973ab117ce4d892a6662212dae4"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "dd36ef7987cd45a8847e9ae39b550499"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "376cd49758a64484ad050e8ead290ec0"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "c6026aca24e3486a81e6e001fabc7539"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "b956721c0bcc449486a256689ca69003"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "af9c5d517b85434a91b710e49a0c03f9"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "bb25c5ab6b2246bdb2f63f9be927e825"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "9a1c0edf16b14045951b2a9d7da52113"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "360feabde75f4b1997a8a04de589a8d8"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "f84f763dce2f473eb6e48c8b140fefc6"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "5506e07abcfb42db99c50262630cae9b"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "fe15d030c57144e6b7678846b2e2242f"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "125cdfb98b5b496185d61ede8a527293"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "c02ba2ac052c4bbe9f94a189c8456f90"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "GnollBrute_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "2703d78e47684697ab7002e5e006978f"
+    },
+    {
+      "ObjectName": "GnollBrute_DefaultSkin.data",
+      "KeyFilter": "Skin/Description",
+      "Context": "The description of what this skin.",
+      "ContentCreatorComment": "",
+      "Id": "7039eb69b805436ea87d9b06bc6a0a7a"
+    },
+    {
+      "ObjectName": "GnollBrute_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "9b7eee0d792741cbab714d4de012443e"
+    },
+    {
+      "ObjectName": "GnollBrute_DefaultSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "",
+      "Id": "bbc40422899e43babb41bd42140aaf16"
+    },
+    {
+      "ObjectName": "GnollBrute_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c58e8e064d5e4fd1b56d71b606bc0b1c"
+    },
+    {
+      "ObjectName": "GnollBrute_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "3db89767f2b54eb187b32a46f0098e62"
+    },
+    {
+      "ObjectName": "GnollBrute_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c2b8c21908e949d6a10d00bf6eeb9399"
+    },
+    {
+      "ObjectName": "GnollBrute_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "dca7a7dd8ee546c28fac15395d10e9df"
+    },
+    {
+      "ObjectName": "GnollBrute_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "d2951712650c4e618b35d7ed5bda8cef"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "9a8b2afa76c14280982667053b578ab5"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "4fcede5930ce431b9546acd7703d5cdc"
+    },
+    {
+      "ObjectName": "GnollBrute_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "ed8568b60cbd455da86a91b552ecbac4"
+    }
+  ],
+  "guid": "8e07e77b44015264ab7a7415accaebe3",
+  "name": "GnollBrute_Mini_MiniStrings"
+}

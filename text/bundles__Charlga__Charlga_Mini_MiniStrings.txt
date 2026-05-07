@@ -1,0 +1,122 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "08bb70a67f306e64a90b1eee5541185d"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "ea26a31650ff4f10b59aa6c50ac19ee1"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "94ca9a38d4ef47bfb36bc54f4dd2ee50"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "f2846e8281ae40268b0d493ce62b99d1"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "d92bdb2bcdaa43048e51cc47a04a45e8"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "929367eb28ce41b2aa904a2201c1d7cf"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "bf76d5a6f1e74e07b19aa8cae0786fa5"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "b1c70529d10140eb94cdd104f31b4a20"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "c189b432e7734337b4b91d16e5a3b853"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "3476fa804f5a4718954e074d519d8148"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "9e0cfa016f184e3582409c4ed773a526"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "7043a91ea6e347b6b6268fc4e68b9890"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "06086772a9f1432b80f1956f85e62199"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "5932d242638e4ab588106c93633625f0"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "CharlgaLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "5beff555fbeb41e3ad7106e705ae2cc5"
+    },
+    {
+      "ObjectName": "CharlgaLeader_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "07d02e98f98c45e9b5732876fb1df7b5"
+    },
+    {
+      "ObjectName": "CharlgaLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "f2f5136ebdd345ab865fb10bf793aa0a"
+    },
+    {
+      "ObjectName": "Charlga_OvergrowthTalent_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "1aaf03d1a7394c339f44e715b6671b27"
+    },
+    {
+      "ObjectName": "Charlga_OvergrowthTalent_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "21d337a7074e47a4976ac895b7e9d484"
+    },
+    {
+      "ObjectName": "CharlgaLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "6955e630e4444c4b86b47e05b4b7256f"
+    },
+    {
+      "ObjectName": "CharlgaLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "1ca82065249940ad908df4aadbf8ed13"
+    },
+    {
+      "ObjectName": "CharlgaLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": "",
+      "Id": "f9dc3a7d806e4c189999130019275e9c"
+    }
+  ],
+  "guid": "29a8bda8da208ef46b387106f362bf6f",
+  "name": "Charlga_Mini_MiniStrings"
+}

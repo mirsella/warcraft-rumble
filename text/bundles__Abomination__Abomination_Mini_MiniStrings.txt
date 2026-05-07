@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "09382814cfd45c94cb984a31b323cf3f"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "de6286b0d05a41b789e338623f18830c"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "ea7e49abc1ca4ee3b56c0a25bd69a40e"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "da2f73677f604aa29cb8e2bcb921f426"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "bf57e760fb384e5f9cc1b6d28823a06f"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "82d68281c7414cc98687290a571ff04c"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "22395c613f1a49289df629680afc90d7"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "a2c177b5fad04d99a7360a644a519802"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "5b7c7c5cb4ba4a0da7814d8e652c5a48"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "360c6aedbaf244b9a2d48d55e2fa7938"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "85b6b994b71e46109d310fc5355b1b8e"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "3b42f6a367854bc287d6bcbda34c3257"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "c9d820bec5a44fa5bdf2ae856c527ade"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "211c9e3040674690a87cada7a42ecf8e"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Abomination_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "0f43c9fbf2cb4447a4e699846dc5fe03"
+    },
+    {
+      "ObjectName": "Abomination_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "cabb8f6de9384500be838305a8c6fb9a"
+    },
+    {
+      "ObjectName": "Abomination_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "56b038575a8c4402aa855c198bf6c39d"
+    },
+    {
+      "ObjectName": "Abomination_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "5a8eed5833074dda8aee8dbbb0892ecb"
+    },
+    {
+      "ObjectName": "Abomination_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "84236b10c2994800b671e64308aea22e"
+    },
+    {
+      "ObjectName": "Abomination_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "dc683380cf9849c49bc8c76511605207"
+    },
+    {
+      "ObjectName": "Abomination_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "dc3d83a05b0c4176a57b27879118fb2d"
+    }
+  ],
+  "guid": "30300c972842bdc4b9525692655e8108",
+  "name": "Abomination_Mini_MiniStrings"
+}

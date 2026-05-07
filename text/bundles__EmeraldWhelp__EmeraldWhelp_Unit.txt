@@ -1,0 +1,39 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "52bdae946c30863419ca79a4d610a9e1",
+    "c81c35ec0f6e10f42ac10a6dbd134a9d",
+    "de040bb66916397459e71dc420114c5b",
+    "ed59e07c39a75894696a95884f992ef4",
+    "8f81270e1af205f47953c63a7c44b3c8",
+    "5d5b86523dba2054a84e2969d2ac83e6",
+    "83972c89b6b2fd44f920e1bed2028175",
+    "ddd7841986404174cb648d0527d11ea4",
+    "ddcfb1f4425792e4c91eda6f2c60eb07",
+    "e0340edaaf40325459f15f2b69c9e04b"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Head",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "f07ce502746277841b87f853776a31ee",
+    "971a9d3eec1584440b2c4fa3920521e8",
+    "6191da7540e9ba14daee528951b8c80f"
+  ],
+  "m_unitFlags": "Creature,FlyingUnit",
+  "m_prepoolCount": 1,
+  "m_balanceRoles": [
+    "a3d031992f6d346c087452977d4d8070"
+  ],
+  "guid": "fdfba30a215ce1648b345bdc24704a90",
+  "name": "EmeraldWhelp_Unit"
+}

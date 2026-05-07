@@ -1,0 +1,18 @@
+{
+  "$type": "Gryphon.Data.NumericDataSourceCombineAssetFields, Assembly-CSharp",
+  "m_combineData": {
+    "m_dataToCombine": [
+      {
+        "m_asset": "2d44eac4897cdaf41a0808bbb850624f",
+        "m_field": "m_amount"
+      },
+      {
+        "m_asset": "7dfa209c9337cb4438fe817c53de5b3e",
+        "m_field": "m_totalAbilityTime"
+      }
+    ],
+    "m_operation": "Div"
+  },
+  "guid": "17d5bc74510f740438428789ab469b9a",
+  "name": "Moonkin_Stat_HurricaneDPS"
+}

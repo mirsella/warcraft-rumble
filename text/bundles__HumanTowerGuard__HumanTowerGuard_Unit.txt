@@ -1,0 +1,45 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspectSkin": "a46b59e2b25dcb34c919194eaa534761",
+  "m_aspects": [
+    "b493d283d740a4e34b152eb111b42c0d",
+    "fcbb5f8ba147c46a1b4e35040204d2c2",
+    "35bc6ffc2b47bd64dbe7bd2d7063c949",
+    "8cb31047e981b48a7afc526a47b7798f",
+    "e093b7506902e934a87e55aa798dc70e",
+    "a855afac7a2224415abe2e2e48c59107",
+    "80eae462095034a08af9a9c5ac7a57e1",
+    "739ac125108394741955aad55e74295f",
+    "bdfa95a7c2eb8d845aeb8f72c087f244",
+    "4e6b6102e88154a0d98b9f08a0fd6b40",
+    "6dd12d382ad534b42a3cc5e0125921db",
+    "c2741465798bd314c968d0089a9e1ba2",
+    "cd719d71344d09842b37da02ab285337"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Turret_Yaw",
+      "m_position": "0, 3.100098, 0",
+      "m_rotation": "0, 1, 0, 0"
+    },
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_parent": "Ref_Turret_Yaw",
+      "m_position": "0, 1.5, 0",
+      "m_rotation": "0.087158, 0, 0, 0.996094"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "305c46b8cbd708445904b2fb677ac790",
+    "6be12a758035f7e4db3463a52b4d8d31"
+  ],
+  "m_unitFlags": "Building,Tower,SkinnableStructure",
+  "m_preventRotationFlipInPvP": true,
+  "guid": "e4dfd265cfc074cff945af8b033fb6ec",
+  "name": "HumanTowerGuard_Unit"
+}

@@ -1,0 +1,35 @@
+{
+  "$type": "Gryphon.Data.OperationSpawn, Assembly-CSharp",
+  "m_locationSpawn": "Caster",
+  "m_useTeamDirection": true,
+  "m_useProjection": true,
+  "m_projectionData": {
+    "m_start": "Target",
+    "m_fallbackStart": "Target",
+    "m_fixedDistance": "3",
+    "m_angle": "360"
+  },
+  "m_spawns": [
+    {
+      "m_assetReference": "ab27df92b4a8cfb478ca5f762f985180",
+      "m_modifications": [
+        "a359cdf68daa2f942ae36ee039e12c9a",
+        "52e3667f6d125d5469b4b613bbf458b1"
+      ],
+      "m_offset": "-2, 6"
+    },
+    {
+      "m_assetReference": "ab27df92b4a8cfb478ca5f762f985180",
+      "m_modifications": [
+        "a359cdf68daa2f942ae36ee039e12c9a",
+        "52e3667f6d125d5469b4b613bbf458b1"
+      ],
+      "m_offset": "2, 6"
+    }
+  ],
+  "m_checks": [
+    "2ab3cceddc8153b4cb2c31e79fe23fa5"
+  ],
+  "guid": "c111b5311e1a5a248ab721585e43d836",
+  "name": "Boss_Arthas_SkeletonFootmenArmy_OpPoiSpawn"
+}

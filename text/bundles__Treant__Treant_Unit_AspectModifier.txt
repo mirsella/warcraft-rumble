@@ -1,0 +1,16 @@
+{
+  "$type": "Gryphon.Data.AspectModifier, Assembly-CSharp",
+  "m_modifierList": [
+    {
+      "m_additiveMultiplier": "0.100098",
+      "m_modType": "MaxHealth"
+    },
+    {
+      "m_additiveMultiplier": "0.100098",
+      "m_modType": "DamageDealt"
+    }
+  ],
+  "m_flags": "RemoveOnDeath,KeepOnMorph",
+  "guid": "62f69632a2fff1e498070256da5dd4f7",
+  "name": "Treant_Unit_AspectModifier"
+}

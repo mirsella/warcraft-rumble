@@ -1,0 +1,77 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "52527ae7ce5240647995eaa68c4594f7",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.15,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "ba5f9a52242ed614c99b45239ddd7fa3"
+    }
+  ],
+  "m_gold": "3",
+  "m_spawns": [
+    {
+      "m_assetReference": "0536c6f57e227de49ab65a235c88637b",
+      "m_modifications": [
+        "a359cdf68daa2f942ae36ee039e12c9a"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "02d5cf81f23b6a9498da61ca8541056e",
+  "m_portraitImage": "067d1d730026e544bb4f2d434ed85214,Indicator_DruidOfTheClaw_Pose",
+  "m_collectionNameRef": "a0c0336264884dfab64a0b18f088dc88",
+  "m_wildcardNameRef": "aab6e1efee844ccaaa06acf0755eb0b0",
+  "m_balanceType": "27abf625c024e44dab45d2de69c69614",
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "m_descriptionRef": "bf9c9495b0b24cc78dd8bf5fc492a44e",
+  "m_shortSummaryRef": "09055235e8b545af95ba548206507a80",
+  "m_rewardStringRef": "ba080110c8c6425fb3ae62fa659fbb32",
+  "m_stats": "c9e842b234a7e3246bad6ffa05066005",
+  "m_traits": [
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "a9223ba9607f3eb4ebcdf3467de2b05a"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_DruidOfClaw",
+  "m_equipPermission": "6fcd132bc1181cd49bd259087e4db280",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchasePermission": "331f23fe0bb9d474e8a8d17f88ee6f28",
+  "m_usePurchasePermissionAfterSeason": "84112e220519db84c832b36d915d9d45",
+  "m_purchaseEvent": "ad0cd296ce0b82b4cba788d73804ed4b",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "5379478e2bbba934ba1dac92f4e1d743",
+    "50f5e8d3d943eea459631d2aef6c8401",
+    "d738b28e82759da4a8a137e6fcaee53d"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "5379478e2bbba934ba1dac92f4e1d743",
+      "m_overrideDeploysAndSpawns": false
+    },
+    {
+      "m_talent": "50f5e8d3d943eea459631d2aef6c8401",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "a9223ba9607f3eb4ebcdf3467de2b05a",
+        "29314f9de485b084f8aabd5c323b6431"
+      ]
+    },
+    {
+      "m_talent": "d738b28e82759da4a8a137e6fcaee53d",
+      "m_overrideDeploysAndSpawns": false
+    }
+  ],
+  "m_celebrationVoiceOver": {},
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "a70a364b4ca7166498afc565e1908cc7",
+  "name": "DruidOfClaw_Mini"
+}

@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MissionStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "73ecf9d5e291f244aaf578ebb6ddb4ca"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "2e9e3ff4e3204959bf4af174a8e65fcd"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "5be2dac67d834b9eb7e8fc45ebfd9622"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "510cc5c4386e4cbd8a34631a1b50d941"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "46b70c60493844eca5c29b03a9f1c054"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "18d66b7ae4994c85b387225dd7bafec5"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "fb41b8e5735849ef8ab000c847244170"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "300ae5878d8041f6951a05ac92851702"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "9a48696f2fbb4c82b53a9579793c9073"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "ab135dcc0490427e87e56667437f1d2c"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "9854aa2c53f34c34807d437028e87c5a"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "ab4f8ddb5afa453e8552bc9dad1dc8ba"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "32d9a363c9304b8e8928e605240fe901"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "4f8415bf693c486aba9c0e710b57806a"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "0110_ElwynnZone_GoldtoothV3_MissionGlueInfo.data",
+      "KeyFilter": "Mission/Glue/HeroicObjective",
+      "Context": "Shown for heroic variants in mission select and provides information on mission mechanics to expect.",
+      "ContentCreatorComment": null,
+      "Id": "15a4bb31539c4cac9e5a5211a9a9f52f"
+    },
+    {
+      "ObjectName": "0110_Elwynn_GoldtoothV3_MissionGlueInfo.data",
+      "KeyFilter": "Mission/Glue/Title",
+      "Context": "Shown in mission select and identifies the mission (Sometimes by Quest Name in WoW).",
+      "ContentCreatorComment": "",
+      "Id": "af1bb1736da64b839624ba6eead944e2"
+    },
+    {
+      "ObjectName": "0110_Elwynn_GoldtoothV3_MissionGlueInfo.data",
+      "KeyFilter": "Mission/Glue/Description",
+      "Context": "Shown in mission select and describes the boss and setting of the mission.",
+      "ContentCreatorComment": "",
+      "Id": "2bc1920d4b05431883d3274aef00dd93"
+    },
+    {
+      "ObjectName": "0110_Elwynn_GoldtoothV3_MissionGlueInfo.data",
+      "KeyFilter": "Mission/Glue/Objective",
+      "Context": "Shown in mission select and provides information on mission mechanics to expect.",
+      "ContentCreatorComment": "",
+      "Id": "c8e2cfb969ae4bcb9b7d52f385e9d792"
+    },
+    {
+      "ObjectName": "0110_Elwynn_GoldtoothV3_MissionGlueInfo.data",
+      "KeyFilter": "Mission/Glue/WorldPointOfInterest",
+      "Context": "Shown in mission select and indicates where in Azeroth this mission takes place (Specific area in Zone).",
+      "ContentCreatorComment": "",
+      "Id": "02b7f92f92dd4dc6b1092c8735d70513"
+    },
+    {
+      "ObjectName": "0110_Elwynn_GoldtoothV3_MissionGlueInfo.data",
+      "KeyFilter": "Mission/Glue/TypeDescriptor",
+      "Context": "(TEMP) Shown in mission select and describes what type of mission it is (Ex: Solo, Co-Op, Heroic)",
+      "ContentCreatorComment": "",
+      "Id": "fc0d2e1a95f941098bb33a14ffa43f60"
+    },
+    {
+      "ObjectName": "0110_Elwynn_GoldtoothV3_MissionVictoryInfo.data",
+      "KeyFilter": "Mission/Glue/Title",
+      "Context": "Shown in mission select and identifies the mission (Sometimes by Quest Name in WoW).",
+      "ContentCreatorComment": "",
+      "Id": "d0a4522ed2bf4fe0a2e9e4ae23b2c266"
+    }
+  ],
+  "guid": "a5e1bc823eb47e745b73f9cb20e89147",
+  "name": "GoldtoothV3_MissionStrings"
+}

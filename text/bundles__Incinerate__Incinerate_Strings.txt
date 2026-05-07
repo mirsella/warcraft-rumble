@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Incinerate_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "01bfa3561fa537642a6a76d23686fc25"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "c26f1d0bc40448e9a42235e452de2b76"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "fd4f186aec1342deaa2953b5d684301b"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "6a7f013ed7364e74b1321b9f11e448d6"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "9d60db567f5a4cb3a04be629e4e86e10"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "64e46ae6c4e34639bf0641d9b7e73ade"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "054fb714a8124668afbc1489d53aa67d"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "927172bbcb344e489577d6b6c7945dab"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "1b1babc5155342628dd6cd5766b9933e"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "3056b7062e99407d9918c1b888dff6ea"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "4c3a02fd7c604c5f91df3e008294c42b"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "94c2d6a595354a5bb0ececefa1fa374b"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "a090a958175a47b0bc4446bc5e512000"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "361d0bbce32240f19006d359d0a0eb1e"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "ThaurissanLeader_TalentIncinerate.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "1b88e4327ae6466f84a6d8ce428e9b4a"
+    },
+    {
+      "ObjectName": "ThaurissanLeader_TalentIncinerate.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": null,
+      "Id": "65862d8fd80a48208ee23411f5f5d0f4"
+    }
+  ],
+  "guid": "8791c52d5f7c17649bb692aad5b0280f",
+  "name": "Incinerate_Strings"
+}

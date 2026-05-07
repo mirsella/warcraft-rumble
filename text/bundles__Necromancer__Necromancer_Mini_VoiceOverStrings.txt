@@ -1,0 +1,86 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "d941708c692ddaa41bcbec9bcc77bf37"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "cea8d778d80c412db657655f461089ad"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "2d69f7e4227f4bb4bebf48a71919ff27"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "fb2f2110988e476490e87940e2f859b2"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "56cc3df6cb9a4d7681b3d1a64010bc59"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "649e27afd7a042adac802c80007612d5"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "da384ccd19a14f1b99aa82e9b403bd48"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "7ce70ea12e744afbbdfac958d9319874"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "77e21a0053644fa698a6cfbf2615b084"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "723bebda458547bd972188f164e2fee1"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "a3d76480685e4d5d861f3214aeb72125"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "77157e9cf6fb4fcd9274e013697715ec"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "c01f274354594c44a23bd1ae91ae81d2"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "c9b760503a6942408e3c3f076ba0ac63"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Necromancer",
+      "Gender": "Male",
+      "AudioFileName": "DX_Necromancer_Ready_02.wav",
+      "ObjectName": "Necromancer_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "d2214ca76119450a81f9a3b7f7fc3a99"
+    },
+    {
+      "Speaker": "Necromancer",
+      "Gender": "Male",
+      "AudioFileName": "DX_Necromancer_Ready_01.wav",
+      "ObjectName": "Necromancer_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "e7c11a494d534492aaa0c114c06af985"
+    }
+  ],
+  "guid": "0411672858cf253459ab1ea7b2f37a3a",
+  "name": "Necromancer_Mini_VoiceOverStrings"
+}

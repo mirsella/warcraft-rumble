@@ -1,0 +1,104 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Everyone",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "POI",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.53",
+      "m_operations": [
+        "b394e87cbb2b58d43a01748212c8bc66"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "b394e87cbb2b58d43a01748212c8bc66"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "b394e87cbb2b58d43a01748212c8bc66"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "cb4d09c9e4a487e4181bae8d0395e5c7",
+        "b394e87cbb2b58d43a01748212c8bc66"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_interruptionChecks": [
+        "80751cad61b774f35987f70b335986b8"
+      ],
+      "m_operations": [
+        "b394e87cbb2b58d43a01748212c8bc66"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "b394e87cbb2b58d43a01748212c8bc66"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "b394e87cbb2b58d43a01748212c8bc66"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "cb4d09c9e4a487e4181bae8d0395e5c7",
+        "b394e87cbb2b58d43a01748212c8bc66"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_interruptionChecks": [
+        "80751cad61b774f35987f70b335986b8"
+      ],
+      "m_operations": [
+        "b394e87cbb2b58d43a01748212c8bc66"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "b394e87cbb2b58d43a01748212c8bc66"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "b394e87cbb2b58d43a01748212c8bc66"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "cb4d09c9e4a487e4181bae8d0395e5c7",
+        "b394e87cbb2b58d43a01748212c8bc66"
+      ]
+    }
+  ],
+  "m_checks": [
+    "80751cad61b774f35987f70b335986b8"
+  ],
+  "m_periodSeconds": "3.0",
+  "m_totalAbilityTime": "3.0",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_retainTarget": false,
+  "m_animParamName": "AbilitySiegeHit",
+  "m_priority": 2,
+  "guid": "b1895183c4f030248b3112414e8be477",
+  "name": "SneedLeader_TalentMineIsMoneyFriend_AbilityMine_AspectAbility"
+}

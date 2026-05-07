@@ -1,0 +1,214 @@
+{
+  "asset_file": "resources.assets",
+  "container_paths": [],
+  "name": "Trans",
+  "object_type": "Sprite",
+  "path_id": 229,
+  "typetree": {
+    "m_AtlasTags": [
+      "Shared_FTUE_Atl_UI"
+    ],
+    "m_Bones": [],
+    "m_Border": {
+      "w": 0.0,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "m_Extrude": 1,
+    "m_IsPolygon": false,
+    "m_Name": "Trans",
+    "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "m_PhysicsShape": [],
+    "m_Pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "m_PixelsToUnits": 200.0,
+    "m_RD": {
+      "alphaTexture": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "atlasRectOffset": {
+        "x": -1.0,
+        "y": -1.0
+      },
+      "downscaleMultiplier": 1.0,
+      "m_Bindpose": [],
+      "m_IndexBuffer": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        2,
+        0,
+        1,
+        0,
+        3,
+        0
+      ],
+      "m_SubMeshes": [
+        {
+          "baseVertex": 0,
+          "firstByte": 0,
+          "firstVertex": 0,
+          "indexCount": 6,
+          "localAABB": {
+            "m_Center": {
+              "x": "0.0",
+              "y": "0.0",
+              "z": "0.0"
+            },
+            "m_Extent": {
+              "x": "0.0",
+              "y": "0.0",
+              "z": "0.0"
+            }
+          },
+          "topology": 0,
+          "vertexCount": 4
+        }
+      ],
+      "m_VertexData": {
+        "m_Channels": [
+          {
+            "dimension": 3,
+            "format": 0,
+            "offset": 0,
+            "stream": 0
+          },
+          {
+            "dimension": 0,
+            "format": 0,
+            "offset": 0,
+            "stream": 0
+          },
+          {
+            "dimension": 0,
+            "format": 0,
+            "offset": 0,
+            "stream": 0
+          },
+          {
+            "dimension": 0,
+            "format": 0,
+            "offset": 0,
+            "stream": 0
+          },
+          {
+            "dimension": 2,
+            "format": 0,
+            "offset": 0,
+            "stream": 1
+          },
+          {
+            "dimension": 0,
+            "format": 0,
+            "offset": 0,
+            "stream": 0
+          },
+          {
+            "dimension": 0,
+            "format": 0,
+            "offset": 0,
+            "stream": 0
+          },
+          {
+            "dimension": 0,
+            "format": 0,
+            "offset": 0,
+            "stream": 0
+          },
+          {
+            "dimension": 0,
+            "format": 0,
+            "offset": 0,
+            "stream": 0
+          },
+          {
+            "dimension": 0,
+            "format": 0,
+            "offset": 0,
+            "stream": 0
+          },
+          {
+            "dimension": 0,
+            "format": 0,
+            "offset": 0,
+            "stream": 0
+          },
+          {
+            "dimension": 0,
+            "format": 0,
+            "offset": 0,
+            "stream": 0
+          },
+          {
+            "dimension": 0,
+            "format": 0,
+            "offset": 0,
+            "stream": 0
+          },
+          {
+            "dimension": 0,
+            "format": 0,
+            "offset": 0,
+            "stream": 0
+          }
+        ],
+        "m_DataSize": {
+          "byte_length": 80
+        },
+        "m_VertexCount": 4
+      },
+      "secondaryTextures": [],
+      "settingsRaw": 64,
+      "texture": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "textureRect": {
+        "height": 4.0,
+        "width": 4.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "textureRectOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "uvTransform": {
+        "w": 2.0,
+        "x": 200.0,
+        "y": 2.0,
+        "z": 200.0
+      }
+    },
+    "m_Rect": {
+      "height": 4.0,
+      "width": 4.0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    "m_RenderDataKey": [
+      {
+        "data[0]": 592637017,
+        "data[1]": 1088437656,
+        "data[2]": 3606760621,
+        "data[3]": 3436493805
+      },
+      21300000
+    ],
+    "m_ScriptableObjects": [],
+    "m_SpriteAtlas": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  }
+}

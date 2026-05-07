@@ -1,0 +1,94 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "bd282c8777ecedf4db52036e9c743c5e"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "e1706970d59242aca9e33a505dd9241a"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "71f1935ce359488eb11f2e5526b9b07c"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "d8dbe50138fc417ba57f0edf931a132e"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "50367c8b4db24c2a8ccbf2a383c9215c"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "ca4f0ef836e645afa1fbd302d9cd319e"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "06d4a39f29f040bb95eba0884c83b679"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "fc06ca11b0744738b1e0e0f469cf6805"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "4a221e3a7d98404ca76ad96458a32a3f"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "453fe0ca68794093bb383d65554d37fd"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "2250981cce834e5da39cdf19e5828ad1"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "678b6feee1ab45af95bf421a1d7e5304"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "f2f0140261b6432595c00f63fb6687d4"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "f8b201b6bc5c48e89f6b6be38d2544e1"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "PumpkinSpice_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "2cd40b6a33064369a853b302d15c04ac"
+    },
+    {
+      "ObjectName": "PumpkinSpice_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "66651324ab89495db0561cea36c7cbba"
+    },
+    {
+      "ObjectName": "PumpkinSpice_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "83909b9ed0dc4a278a771f4d3a9213ac"
+    },
+    {
+      "ObjectName": "PumpkinSpice_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "d6a2141c90ab4115ab44d23f41fff770"
+    }
+  ],
+  "guid": "bf824e8ea7e8b054f981a69bb3ee5393",
+  "name": "Strings"
+}

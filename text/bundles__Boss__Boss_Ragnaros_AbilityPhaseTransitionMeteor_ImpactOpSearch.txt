@@ -1,0 +1,32 @@
+{
+  "$type": "Gryphon.Data.OperationSearch, Assembly-CSharp",
+  "m_radiusInclusionRule": "None",
+  "m_rings": [
+    {
+      "m_checks": [
+        "dd69380b5115fec4caf0b82912bdfd3a"
+      ],
+      "m_operations": [
+        "b356bc71b15f14545b72ba01f53d081f"
+      ],
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "14",
+      "m_relativeRadius": "10",
+      "m_teamAlignment": "Enemy"
+    },
+    {
+      "m_checks": [
+        "7623111507440cb4186c2fc06ff2aa71"
+      ],
+      "m_operations": [
+        "b356bc71b15f14545b72ba01f53d081f",
+        "a1657141a2ab4b04fa9e436b0f844fe0"
+      ],
+      "m_worldLayerMask": "Unit",
+      "m_relativeHeight": "1",
+      "m_teamAlignment": "Enemy"
+    }
+  ],
+  "guid": "0ad1a726efb718842be230f3fcf55a86",
+  "name": "Boss_Ragnaros_AbilityPhaseTransitionMeteor_ImpactOpSearch"
+}

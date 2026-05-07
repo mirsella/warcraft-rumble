@@ -1,0 +1,72 @@
+{
+  "$type": "Gryphon.Data.Missions.MissionArmyInfo, Assembly-CSharp",
+  "ReactorSets": [
+    "22038a35e1f74374e9954a5260cfdb1c"
+  ],
+  "Reactors": [
+    "06523d68b48f9e945810edf67bf4171a"
+  ],
+  "UnitRotation": {
+    "x": "0",
+    "y": "0",
+    "z": "0",
+    "w": "1"
+  },
+  "BoardMiniInfos": [
+    {
+      "MiniReference": "9085cfafc6ced4d97b590458dc179c62"
+    },
+    {
+      "MiniReference": "e63c9fb8027924c40a4dc3ea251ae368"
+    },
+    {
+      "MiniReference": "724ebbab65fd2477db54c91707f4a6d8"
+    },
+    {
+      "MiniReference": "8c2726f49cdf50843a71cd842e1abe96"
+    },
+    {
+      "MiniReference": "ff6780adbb31c4546bef2b035b67eeed"
+    }
+  ],
+  "ArmyBoardAssetGUID": "ec77edb95abb3c647bfe230ed5d78e08",
+  "CustomArmyPermission": "db20abe1f4bd2404bb57f080e75c5ad2",
+  "Variants": [
+    {
+      "MissionVariant": "Campaign",
+      "HandSize": 3,
+      "ShuffleArmy": "CustomArmy",
+      "AI": {}
+    },
+    {
+      "MissionVariant": "Surge",
+      "AI": {}
+    },
+    {
+      "MissionVariant": "QuestSolo",
+      "AI": {}
+    },
+    {
+      "MissionVariant": "QuestCooperative",
+      "AI": {}
+    },
+    {
+      "MissionVariant": "Heroic",
+      "AI": {}
+    }
+  ],
+  "IsPlayer": true,
+  "ForcePilePermission": "396033288cb49f84fbc2eb2aa5bd4c5d",
+  "ForcePile": [
+    {
+      "m_mini": "9085cfafc6ced4d97b590458dc179c62"
+    },
+    {},
+    {},
+    {
+      "m_mini": "e63c9fb8027924c40a4dc3ea251ae368"
+    }
+  ],
+  "guid": "64bea60804ee18b45b495b790b1eb544",
+  "name": "GoldtoothV3_MissionArmyInfo_ArmyPlayer"
+}

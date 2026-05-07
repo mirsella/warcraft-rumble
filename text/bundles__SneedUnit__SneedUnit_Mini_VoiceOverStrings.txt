@@ -1,0 +1,126 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "5d4423d045178344691f30e6ae821ece"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "64a5a170404f4a43a87329be6cfaccec"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "68f3e060857c47848ec97bd55e3cc8e0"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "7fb1503fdf6f447b82221a4ecb4a2518"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "cf1fed7758754deb82c53a21c9c05d5c"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "1d0482979e9842c1b4d69a3fec012453"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "a8dd5b0eddfe4324961ae02819e3d96d"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "9e4289441ac5436ca965939c24ca1ec6"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "7855f635007244e5b4406c6f3ffe70d9"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "5d62ecd0c2924316a19915476752cd1a"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "3b98a517c2db48a68efe0691fbf91ac8"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "9eab8909a5494c72ad0050a4950633de"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "4b3967e6d35747828ceb7aef6aff5429"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "fe686ec4ea3348f5bb81eebc236406a7"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Sneed",
+      "Gender": "Male",
+      "AudioFileName": "DX_Sneed_Intro_01.wav",
+      "ObjectName": "Boss_Sneed_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "6807505e669b4f9e8798db7a736c0eac"
+    },
+    {
+      "Speaker": "Sneed",
+      "Gender": "Male",
+      "AudioFileName": "DX_Sneed_PlayerWin_01.wav",
+      "ObjectName": "Boss_Sneed_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "68a7591b454340be90b2785c78576246"
+    },
+    {
+      "Speaker": "Sneed",
+      "Gender": "Male",
+      "AudioFileName": "DX_Sneed_BossCaptureTower_01.wav",
+      "ObjectName": "Boss_Sneed_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "88275b925b1c434dafe542e6d42bd09d"
+    },
+    {
+      "Speaker": "Sneed",
+      "Gender": "Male",
+      "AudioFileName": "DX_Sneed_Ready_01.wav",
+      "ObjectName": "SneedUnit_ReadyReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "c2caa3b4bd4941e4a2cc2f75dd200a4c"
+    },
+    {
+      "Speaker": "Sneed",
+      "Gender": "Male",
+      "AudioFileName": "DX_Sneed_BossWin_01.wav",
+      "ObjectName": "Boss_Sneed_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "f08a1f2ba0b44a22ac40980013f2820d"
+    },
+    {
+      "Speaker": "Sneed",
+      "Gender": "Male",
+      "AudioFileName": "DX_Sneed_Ready_02.wav",
+      "ObjectName": "Boss_Sneed_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Goblin-y",
+      "Id": "ffc99b7e3eff4bac8ab70f825af51fd9"
+    }
+  ],
+  "guid": "18b24c96535be3547bea214a67fdc184",
+  "name": "SneedUnit_Mini_VoiceOverStrings"
+}

@@ -1,0 +1,76 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "c433a708038efab4a9a1d03e961211f2"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "bd97ef62a4e144d89f9bc74222845ace"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "5c28239f6a6d4ed09399f810d1d0ba21"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "d97bd3f142ea4246af8fbfd916d5185c"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "96ad36e0bfbb4e758abcf57fe209dc89"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "5e4bde0c859d40e9844985813338fdd2"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "062de675426a4f5dac8f434056cf540a"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "fea46cd640634cea97e987616d734abd"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "82d2fa8b9c3c433aa5b543695c5a08c4"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "b64e4f109211490a8d6caf0e95f93f2b"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "b993cc8f7a424528a428eaaf1bb23b19"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "fc15f72bba624045a6a3ba89bd272175"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "d70df69a1134423c862418fbb98c2f4e"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "3f3e516a298c41b685ab460b7428d365"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Dark Iron Miner",
+      "Gender": "Male",
+      "AudioFileName": "DX_DarkIronDwarf_Ready_01.wav",
+      "ObjectName": "DarkIronMiner_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "Slur together / drop r's  (scottish accent)",
+      "Id": "5200e32b32524eae8ebd7469a04bedd3"
+    }
+  ],
+  "guid": "e440e8168a9dd784d9d2e074100e2ed2",
+  "name": "DarkIronMiner_Mini_VoiceOverStrings"
+}

@@ -1,0 +1,312 @@
+{
+  "asset_file": "CAB-b80005ccdce42f13d137e10cea85ab42",
+  "container_paths": [
+    "12dee9b0c8b8647a098c8220ba00de39"
+  ],
+  "name": "Prototype_WelderLogic",
+  "object_type": "MonoBehaviour",
+  "path_id": -5728652636649200230,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Prototype_WelderLogic",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 5798056210155189106
+    },
+    "m_contractGroup": {
+      "m_contracts": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 8519545520340950547
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -8473777900981190295
+        }
+      ]
+    },
+    "m_functionGroups": [
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Actions.WelderActionSetText, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'object', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"caf27e5a8eb94135a6d9b97ea947a4f7\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'value', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.Types.WelderLocalizedTextRef, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 3, 'm_literalType': 'Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_value': '\"bool_2={0}<br>float literal={1}<br>mini_name={2}\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'value', 'm_parameterType': 'System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"95fb9318dde2469a80ddd0adf555d586\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': 'Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'value', 'm_parameterType': 'System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 3, 'm_literalType': 'System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_value': '23.45', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': 'Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'value', 'm_parameterType': 'Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 2, 'm_literalType': '', 'm_value': '\"ff4a319a0b8b42ceb061c639a7b8a42d\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': 'Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventButtonClick, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'button', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"2bbc32d7b8e847158eee6af5d41608ca\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "text_format"
+      },
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Actions.WelderActionSetText, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'object', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"caf27e5a8eb94135a6d9b97ea947a4f7\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'value', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.Types.WelderLocalizedTextRef, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 4, 'm_literalType': '', 'm_value': '\"27ca6e40663545a0a27410cd1237711e\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'value', 'm_parameterType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 3, 'm_literalType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_value': '1234', 'm_dynamicId': {'m_idString': '9d629c08c9a64318a851a69c1dfccd1d'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': 'Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventButtonClick, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'button', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"0517d6973b134d50bd0f3f98445faf4b\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "text_definition"
+      },
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.Framework.RumbleWeld.Prototype.WelderPrototypePresenter'"
+            },
+            "m_functionType": "SetInt3_ListSum",
+            "m_parameterValues": [
+              "{'m_parameterId': 'valueList', 'm_parameterType': 'System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"e0bdbce5086e4a4292e2292b718303fb\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 2
+          },
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.Framework.RumbleWeld.Prototype.WelderPrototypePresenter'"
+            },
+            "m_functionType": "SetTestInt3",
+            "m_parameterValues": [
+              "{'m_parameterId': 'value', 'm_parameterType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"e0bdbce5086e4a4292e2292b718303fb\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'value', 'm_parameterType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"1d8d6929a4244eeb878fe51ba182ffb7\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': 'System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 2
+          },
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.Framework.RumbleWeld.Prototype.WelderPrototypePresenter'"
+            },
+            "m_functionType": "SetString3_MiniIndex",
+            "m_parameterValues": [
+              "{'m_parameterId': 'miniList', 'm_parameterType': 'System.Collections.Generic.List`1[[Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"b8893fa5be22476aad5a03cf6d59d385\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'index', 'm_parameterType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"66dbcaf8de7145608d1718b25e7e9df8\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 2
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [],
+        "m_name": "test_lists"
+      },
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.Framework.RumbleWeld.Prototype.WelderPrototypePresenter'"
+            },
+            "m_functionType": "SetString3_ComplexParams",
+            "m_parameterValues": [
+              "{'m_parameterId': 'miniRef', 'm_parameterType': 'Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 2, 'm_literalType': '', 'm_value': '\"23a78ff6baed4e50b7864d744a187088\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'miniRef', 'm_parameterType': 'System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"0421002bb01b48dab6b6b9680c3cb13e\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': 'System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'uintValue', 'm_parameterType': 'System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"1d8d6929a4244eeb878fe51ba182ffb7\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 2
+          },
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.Framework.RumbleWeld.Prototype.WelderPrototypePresenter'"
+            },
+            "m_functionType": "SetString4_MiniDictionary",
+            "m_parameterValues": [
+              "{'m_parameterId': 'miniDict', 'm_parameterType': 'System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"23a78ff6baed4e50b7864d744a187088\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 2
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [],
+        "m_name": "test_dictionaries"
+      },
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.Framework.RumbleWeld.Prototype.WelderPrototypePresenter'"
+            },
+            "m_functionType": "SetString3_ComplexParams",
+            "m_parameterValues": [
+              "{'m_parameterId': 'miniRef', 'm_parameterType': 'Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 2, 'm_literalType': '', 'm_value': '\"7a71c8eac1304d288f01fdfec7d24155\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'miniRef', 'm_parameterType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 3, 'm_literalType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_value': '1', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': 'Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': 'ListNested'}",
+              "{'m_parameterId': 'uintValue', 'm_parameterType': 'System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 3, 'm_literalType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_value': '2', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 2
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventButtonClick, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'button', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"2bbc32d7b8e847158eee6af5d41608ca\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "test_complex_list"
+      },
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Actions.WelderActionSetText, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'object', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"caf27e5a8eb94135a6d9b97ea947a4f7\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'value', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.Types.WelderLocalizedTextRef, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 3, 'm_literalType': 'Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_value': '\"nested dynamic values<br>{0}<br>{1}\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'value', 'm_parameterType': 'System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"e0bdbce5086e4a4292e2292b718303fb\"', 'm_dynamicId': {'m_idString': '09a49fbbed4a44478206b7b61fadb986'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': 'Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_dynamicTargetType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'value', 'm_parameterType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"66dbcaf8de7145608d1718b25e7e9df8\"', 'm_dynamicId': {'m_idString': '52ec90d1eade48feb00bd4cca6dd1228'}, 'm_dynamicParentId': {'m_idString': '09a49fbbed4a44478206b7b61fadb986'}, 'm_dynamicSourceType': 'System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'value', 'm_parameterType': 'System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"23a78ff6baed4e50b7864d744a187088\"', 'm_dynamicId': {'m_idString': '4fd591f20b8d4fe2991db1eedc8a6f71'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': 'Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_dynamicTargetType': 'Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'value', 'm_parameterType': 'System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 3, 'm_literalType': 'System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_value': '\"horde\"', 'm_dynamicId': {'m_idString': 'cf2db12b471d483e997345caa550c8fb'}, 'm_dynamicParentId': {'m_idString': '4fd591f20b8d4fe2991db1eedc8a6f71'}, 'm_dynamicSourceType': 'System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[Gryphon.Data.Mini+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventButtonClick, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'button', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"39a70ed91c674297b4ad7ad452ce982c\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "test_nested_dynamic"
+      },
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Actions.WelderActionSendSignal, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'signal', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"cfccb532d92d47c99bd4d82fcb7691ec\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventButtonClick, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'button', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"2bbc32d7b8e847158eee6af5d41608ca\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "send_signal_01"
+      },
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Actions.WelderActionSendSignal, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'signal', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"8909d64472574d0b8573a038da7b63f4\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventButtonClick, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'button', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"0517d6973b134d50bd0f3f98445faf4b\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "send_signal_02"
+      },
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Actions.WelderActionSendSignal, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'signal', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"0bdd7bc308c246acafab2b385b3b3c14\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventButtonClick, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'button', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"39a70ed91c674297b4ad7ad452ce982c\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "send_signal_03"
+      }
+    ]
+  }
+}

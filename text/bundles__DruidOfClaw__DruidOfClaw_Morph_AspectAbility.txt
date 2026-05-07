@@ -1,0 +1,49 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Self",
+  "m_canAcquireSelf": true,
+  "m_acquireStealthed": true,
+  "m_ignoreTaunter": true,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestTurnAngle",
+  "m_acquireRadius": "360",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.4",
+      "m_phasePeriodSeconds": "0.8",
+      "m_animParamName": "AbilityMorph",
+      "m_endsWindup": false
+    },
+    {
+      "m_phasePeriodSeconds": "0.2",
+      "m_operations": [
+        "9c21c161043542140a243fd38ce62645",
+        "d3ca773b42a336841aa4daf4506ea6a0",
+        "d976f476a6c0d0042984f17970c79e62",
+        "011c0f64cccb89e4391e9e7048d828b7"
+      ],
+      "m_endsWindup": false
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_rotateTowardsTarget": false,
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "2.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_range": "0.399902",
+  "m_ignorePathing": true,
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityMorph",
+  "m_favorNewAbilities": true,
+  "m_requiresCharges": true,
+  "m_initialCharges": 1,
+  "m_updateCooldownWithNoCharges": false,
+  "m_maximumCharges": 1,
+  "m_priority": 8,
+  "m_flags": "RemoveOnMorph",
+  "m_initialDuration": "1.0",
+  "guid": "750d1f9b183419b4185ef251776de2de",
+  "name": "DruidOfClaw_Morph_AspectAbility"
+}

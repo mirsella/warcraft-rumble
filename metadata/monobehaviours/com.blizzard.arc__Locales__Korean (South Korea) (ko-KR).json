@@ -1,0 +1,54 @@
+{
+  "asset_file": "CAB-ea2fc7faea72f95c66120c39aa59f91f",
+  "container_paths": [
+    "Assets/AppLocalization/Locales/Korean (South Korea) (ko-KR).asset"
+  ],
+  "name": "Korean (South Korea) (ko-KR)",
+  "object_type": "MonoBehaviour",
+  "path_id": 7365874145466870392,
+  "typetree": {
+    "m_CustomFormatCultureCode": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Identifier": {
+      "m_Code": "ko-KR"
+    },
+    "m_LocaleName": "Korean (South Korea) (ko-KR)",
+    "m_Metadata": {
+      "m_Items": [
+        {
+          "rid": 82197781918253058
+        }
+      ]
+    },
+    "m_Name": "Korean (South Korea) (ko-KR)",
+    "m_Script": {
+      "m_FileID": 1,
+      "m_PathID": -4806130755568216638
+    },
+    "m_SortOrder": 7,
+    "m_UseCustomFormatter": 0,
+    "references": {
+      "RefIds": [
+        {
+          "data": {
+            "m_Locale": {
+              "m_FileID": "0",
+              "m_PathID": "-5766703441167733928"
+            }
+          },
+          "rid": 82197781918253058,
+          "type": {
+            "asm": "Unity.Localization",
+            "class": "FallbackLocale",
+            "ns": "UnityEngine.Localization.Metadata"
+          }
+        }
+      ],
+      "version": 2
+    }
+  }
+}

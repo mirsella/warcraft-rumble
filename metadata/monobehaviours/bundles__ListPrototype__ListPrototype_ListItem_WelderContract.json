@@ -1,0 +1,74 @@
+{
+  "asset_file": "CAB-b80005ccdce42f13d137e10cea85ab42",
+  "container_paths": [
+    "551742e4c257047a58dcbdb1e254372a"
+  ],
+  "name": "ListPrototype_ListItem_WelderContract",
+  "object_type": "MonoBehaviour",
+  "path_id": -8852307706176158720,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "ListPrototype_ListItem_WelderContract",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 6244205544174755609
+    },
+    "m_containerType": {
+      "m_path": "Gryphon.Client.Framework.RumbleWeld.Prototype.WelderListPrototypeItemData"
+    },
+    "m_fieldDefinitions": [
+      {
+        "m_fieldId": {
+          "m_idString": "19c919a63dc04b649750c6143349c9eb"
+        },
+        "m_fieldType": {
+          "m_path": "UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "MyColor",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "MyColor"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "605ba0ccea084b5b8e970abe5cb1f78e"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "MyId",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "MyId"
+        }
+      }
+    ],
+    "m_objectDefinitions": [
+      {
+        "m_name": "ReportMyIdButton",
+        "m_objectId": {
+          "m_idString": "533e7ec7675f4c0e87766b01f2b31523"
+        },
+        "m_objectType": 1
+      },
+      {
+        "m_name": "ListItemReactiveAnimator",
+        "m_objectId": {
+          "m_idString": "1285c061a7354895899096b4504518cf"
+        },
+        "m_objectType": 4
+      }
+    ],
+    "m_signalDefinitions": [],
+    "m_textDefinitions": []
+  }
+}

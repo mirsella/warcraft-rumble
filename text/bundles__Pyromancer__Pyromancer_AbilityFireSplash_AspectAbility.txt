@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.45",
+      "m_operations": [
+        "928666e36216a47489e226c398824536",
+        "227402b064d6fbf48ae57d104cc52c21"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Hand_L",
+    "Ref_Hand_R"
+  ],
+  "m_periodSeconds": "0.8",
+  "m_totalAbilityTime": "1.5",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8",
+  "m_animParamName": "AbilityFireSplash",
+  "m_attachmentSelector": "Alternate",
+  "guid": "49b3cfea73c863044935fd22705bce50",
+  "name": "Pyromancer_AbilityFireSplash_AspectAbility"
+}

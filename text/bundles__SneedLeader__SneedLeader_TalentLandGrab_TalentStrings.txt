@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "TalentStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "6df61f7c3e7d0df488af0d45c5f0646b"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "3fa6fefa3fc7421196dbe334685f4742"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "7d510ee665044f13b01bd3729b505f3f"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "3dee27a0f139466b948f4e2723cc917f"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "0d7276b644e141f6b432ea94879cab4c"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "a0c33786014a4e08ae9d3f901621873f"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "962e79c4f50841b889f1444199bf561a"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "5eda7fc769ab48288c4826b67d1cf2a7"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "c2555b89b1f5430db0e78c58d351b0a9"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "a5af57cada464c6faac434da046828e9"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "e04e19623caa46978462460cd79c846c"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "3c79d5bf832b4c0189bb63dffb5d81d3"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "1d35184adb57483ab001cdfe9d5c669c"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "7f02de382bbd4f1d9907ebbd3140fff8"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "SneedLeader_TalentLandGrab_TalentStrings.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "45ecb1b237d84e4fb49f23df42d464d0"
+    },
+    {
+      "ObjectName": "SneedLeader_TalentLandGrab.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "9f30f81072d542abbabb4cfde85324f2"
+    }
+  ],
+  "guid": "bd0564da7a848ba4eb14609e580a6f9b",
+  "name": "SneedLeader_TalentLandGrab_TalentStrings"
+}

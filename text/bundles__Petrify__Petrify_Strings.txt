@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Petrify_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "efd84a6b1f882f54789177e67ce28598"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "fe861aec069647d7951ce8028a6cd15f"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "84f3a22a8ffe4c44ad4ad7738de0fa6e"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "dcba9279a44241c8b55150d6d4f7b170"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "c30f5d5a3112459e8d5c91fe9aff4aa1"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "610777b8cd72434f878e7879bc19b3e6"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "a8847b1625b744f3bb2462c9721f992a"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "9af5a9baa8594df39e2681eb824a3049"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "04a86f0e34cd4027986859528fbc6b4c"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "5d829bb48aca436b85b4bcf5d1527d2e"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "c367dfab7b814130a26c223fafb0b9ad"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "8d5819895e7f49b28d55734bb4418aee"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "2c2d5d6046134adb868986ace93d299c"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "a6d0cca28eb6403f9512374f4113cab3"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "OnuLeader_TalentPetrify.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": null,
+      "Id": "d483f76b2eb24c288138554f3fc2e12d"
+    },
+    {
+      "ObjectName": "OnuLeader_TalentPetrify.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "d63e9f146fd14eb28eeb2a484014777c"
+    }
+  ],
+  "guid": "12d92bb4ad5c9584a816f8859aa10587",
+  "name": "Petrify_Strings"
+}

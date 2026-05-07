@@ -1,0 +1,54 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "231a5c34294a7fd4bbe6b7d0fcd62934",
+    "4137960b74ee825469c467d8158e98bb",
+    "78ae7cb486ce3cc44a6791c9d0632d27",
+    "0da1c0038ea785346b560f9efae3d42a",
+    "d279c9e6c7c8f4646a014d8d755d57dc",
+    "cc051c49c10ed8d4ebb21628b6d28628",
+    "5af8755ab95e5354ba4ee5c114cd7cbb",
+    "37c0cb821817a144ca0ee8c7ad532c0e",
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "b4c10c5e147d4574d99c620a9f99b542",
+    "d089a90281c623e4a9971fde954490ce",
+    "0ea73fce12b57464c842431e7523ce72",
+    "899685779d2977a4fa137cb8737fa73a",
+    "6a9fba2aec3effe4fbd2c1edd657b84b"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 2, 0.25",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_R",
+      "m_position": "0.469971, 3.833008, 1.850098",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "7eee4a9c2e3f73844b7876da98643cb8",
+    "4f36aed44cae50946ae94ed2b9a1b235",
+    "19538d95dac2ff142bb00cdd43b45b7e",
+    "d9354137e7a8be34a8197404833b805f"
+  ],
+  "m_unitFlags": "Creature,Leader",
+  "m_talents": [
+    {
+      "m_talent": "50eab789a93f8884abab5b25a94967cb",
+      "m_aspects": [
+        "517a24f7173540b40a885a61ef87e1b8"
+      ]
+    },
+    {
+      "m_talent": "422164cf1896deb438d89539a2a4ca68",
+      "m_aspects": [
+        "37ca2cba64e50e040b3b133fb8ebf707"
+      ]
+    }
+  ],
+  "guid": "5847e2dc0f3bf35459f582e844fd2f19",
+  "name": "CenariusLeader_Unit"
+}

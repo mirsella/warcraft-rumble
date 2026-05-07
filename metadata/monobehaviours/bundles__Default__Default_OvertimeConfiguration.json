@@ -1,0 +1,91 @@
+{
+  "asset_file": "CAB-d10c149721a59c2a215fb215d2180320",
+  "container_paths": [
+    "96ab592c1f8f1b5438b69919bd36194e"
+  ],
+  "name": "Default_OvertimeConfiguration",
+  "object_type": "MonoBehaviour",
+  "path_id": -538765535399412211,
+  "typetree": {
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 18,
+      "m_PathID": -3057748011369535185
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Default_OvertimeConfiguration",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 9003755065716219911
+    },
+    "m_alerts": [
+      {
+        "Name": "Alert",
+        "m_audioPrefab": {
+          "m_FileID": 0,
+          "m_PathID": -4922745277387014653
+        },
+        "m_duration": {
+          "m_milliseconds": 3500
+        },
+        "m_prefab": {
+          "m_FileID": 0,
+          "m_PathID": -433825978078717423
+        },
+        "m_requirement": {
+          "m_milliseconds": 60000
+        }
+      },
+      {
+        "Name": "Alert",
+        "m_audioPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 8934346491871301449
+        },
+        "m_duration": {
+          "m_milliseconds": 2500
+        },
+        "m_prefab": {
+          "m_FileID": 0,
+          "m_PathID": 2193690549876855584
+        },
+        "m_requirement": {
+          "m_milliseconds": 30000
+        }
+      },
+      {
+        "Name": "Alert",
+        "m_audioPrefab": {
+          "m_FileID": 0,
+          "m_PathID": -5726725410355690798
+        },
+        "m_duration": {
+          "m_milliseconds": 10000
+        },
+        "m_prefab": {
+          "m_FileID": 0,
+          "m_PathID": 3186590465662242941
+        },
+        "m_requirement": {
+          "m_milliseconds": 10000
+        }
+      }
+    ],
+    "m_optionalModules": [],
+    "m_overlay": {
+      "Name": "Overlay",
+      "m_prefab": {
+        "m_FileID": 0,
+        "m_PathID": -3104669637011586252
+      }
+    },
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

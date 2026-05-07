@@ -1,0 +1,388 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "WarchestUIStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "9f0b1fbdaaaa8dd408596715677ad49f"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "8ca1a45cf124420b9c960a298ff5ba89"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "acf5bf9ccc27490f9494a8809f910391"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "863944da032f4327b4b5a11e9d41828a"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "ad45b1f6bbe442fe92a4babb21c2ab28"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "0d7dfb38e8fc416f8e939715cc648a7b"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "5278045618ee42238893ba6e372bd3b1"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "d16385c63b9243bd93f3ff4780139a00"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "03dfae127d444844aa451420d95d5546"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "57263bde368b40abad070363fe63f724"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "896ef6b5d73547ca845ffcdb19f15436"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "3693b0e287ea4815aa58555ae3e9cf03"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "ec33f025954f43e8ad3e2046a2179d31"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "39c3b65aa72649f9852ea3bb87598dd1"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "WarchestSeason_09.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "087acea83d7e40a39828e7e357a5da1e"
+    },
+    {
+      "ObjectName": "WarchestSeason_16.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "12818172e7dd49a388438cd59b3c7bf0"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Warchest_Fab_Main/DialogAnchor/DialogGroup/Scroll View /Viewport/Content/Global_Fab_ExitButton_Var/ExitButtonGroup/ButtonGroup",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "for accessibility screen reader",
+      "Id": "140b6d324288401dac659b6685487961"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Warchest_Fab_FamilyTomeItem_Cenarion_Var/ToolTips_Fab_Base/Container/Content/Title",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Warhcest Locked Cenarion Family Tooltip ",
+      "Id": "142b9d6c4cb040db8dc6e00e41818c03"
+    },
+    {
+      "ObjectName": "WarchestSeason02.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "19434cda3e3441dd8f351f5c69e9475d"
+    },
+    {
+      "ObjectName": "WarchestSeason_20.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "208dbbdefdf64861864a1eb81d6c0d6d"
+    },
+    {
+      "ObjectName": "WarchestSeason_III.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "Warchest Season 01",
+      "Id": "20a5e3ba409c49ec8bed9e6af81aaf30"
+    },
+    {
+      "ObjectName": "WarchestSeason_06.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "23a749c90164484fa7b66b6c71a07644"
+    },
+    {
+      "ObjectName": "WarchestInfo_InfoPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Warchest Info Popup Second String",
+      "Id": "28a8645008724e4982f5051c97f0cdc9"
+    },
+    {
+      "ObjectName": "WarchestSeason_21.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "325f95f24e814eb6a2c50e6ad59c7529"
+    },
+    {
+      "ObjectName": "WarchestSeason_19.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "3ab2494aeb634cab94d7bbcd0f9a5839"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Warchest_Fab_Main/DialogAnchor/DialogGroup/Scroll View /Viewport/Content/Header/SubTitleLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Feature title Warchest",
+      "Id": "3bfd99b22791450fbe3f26e0c9042c62"
+    },
+    {
+      "ObjectName": "WarchestSeason_08.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "525a01aa46c448f08a210b78f13bb14b"
+    },
+    {
+      "ObjectName": "WarchestSeason_07.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "54c7e6847bf04745b4259a24122912c3"
+    },
+    {
+      "ObjectName": "WarchestInfo_InfoPopupDataModel",
+      "KeyFilter": "UI/TutorialPopups",
+      "Context": "Info popup button",
+      "ContentCreatorComment": "Warchest Info Popup Button String",
+      "Id": "584dbd6bb03642b089a807b30bc29fa6"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Warchest_Fab_GuildMemberItem",
+      "KeyFilter": "WarchestIndividualPointsViewItem/m_formerMemberStringReference",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "The title we show on the warchest contribution entry for people who have left the guild.",
+      "Id": "5a9303fe48ba436d9184e2f0f542d95c"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Warchest_Fab_FamilyTomeTooltip_Var/Container/Content/FamilyTomeLayout/Text_Points",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "The point progress for a family tome warchest reward.",
+      "Id": "5af207dde596484788bf60b1274e54c8"
+    },
+    {
+      "ObjectName": "WarchestSeason_05.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "5d0dd3e796ca4bb1872ce22eb3f5a383"
+    },
+    {
+      "ObjectName": "WarchestSeason_I.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "Warchest Season 01",
+      "Id": "64f512539b6b486d9b115d097bbf4c04"
+    },
+    {
+      "ObjectName": "Warchest_FTUE_2_PopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Chat bubble in the warchest FTUE. ",
+      "Id": "70658f4bf6884c53b1b3ab81e62e3740"
+    },
+    {
+      "ObjectName": "WarchestSeason_14.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "71e8cf11b5cf4c15beff49b5e002039e"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Warchest_Fab_GuildMemberItem",
+      "KeyFilter": "UI/Warchest",
+      "Context": "Empty string that we can pass player names into.",
+      "ContentCreatorComment": "For passing in the player name on warchest UI.",
+      "Id": "78a13ef4a1f54aec9a9e26a4005d9233"
+    },
+    {
+      "ObjectName": "WarchestSeason_18.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "7f495a36fb0d4ad5a264fb34ec1797e5"
+    },
+    {
+      "ObjectName": "Warchest_FTUE_1_PopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "The label on the first warchest FTUE chat bubble. ",
+      "Id": "82fd42a97208465b865ea93170082f43"
+    },
+    {
+      "ObjectName": "Warchest_FTUE_2_PopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Chat bubble on the warchest FTUE. ",
+      "Id": "830076e4ef27438daff23ba80bdedaa7"
+    },
+    {
+      "ObjectName": "WarchestSeason_04.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "83dbfed4b5054ac6a08f8018b28a42d0"
+    },
+    {
+      "ObjectName": "WarchestSeason-1.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "93a38081355c4ba9af31f9b092be1a17"
+    },
+    {
+      "ObjectName": "WarchestSeason-2.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "9bf0c4d000c34ee58ad71caebfce3bd3"
+    },
+    {
+      "ObjectName": "WarchestSeason.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "Warchest Season 01",
+      "Id": "a0716fced4ac42d4b1f053cfc192821b"
+    },
+    {
+      "ObjectName": "WarchestSeason_15.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "a0c9a8cc84f74305a88b01179e483edb"
+    },
+    {
+      "ObjectName": "WarchestInfo_InfoPopupDataModel",
+      "KeyFilter": "UI/TutorialPopups",
+      "Context": "Info popup title",
+      "ContentCreatorComment": "Warchest Info Popup Title String",
+      "Id": "aa28a3c235574a7797cd1b4289908826"
+    },
+    {
+      "ObjectName": "WarchestSeason_II.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "Warchest Season 01",
+      "Id": "ab72b336836e41c5a31e8f815b41e45b"
+    },
+    {
+      "ObjectName": "Prefab Mode in Context/Global_Fab_ClaimTooltip/Anchor/Text_Claim",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Text on the warchest reward claim tooltip.",
+      "Id": "af174f5bb29043339441b09ab9c8d0e6"
+    },
+    {
+      "ObjectName": "WarchestSeason03.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "b22577b195a94953bb4d774ac9830b87"
+    },
+    {
+      "ObjectName": "WarchestInfo_InfoPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Warchest Info Popup Days Remainging String",
+      "Id": "b5df1eaf07d74167aee9ce89181a8b3b"
+    },
+    {
+      "ObjectName": "WarchestSeason_13.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "b61a9e5e279042eb964543e17bc18aaa"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/GuildChatView/GuildViewAnchor/GuildMemberViewGroup/GuildChatHeaderSubViewGroup/WarchestGroup/Warchest_Fab_HeaderButton",
+      "KeyFilter": "UI/Global",
+      "Context": "Used to pass strings into the LocalizationManager for the screen reader.",
+      "ContentCreatorComment": "Accessible Button Text",
+      "Id": "beb614fb411147bcad1fad7d164bdccb"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Warchest_Fab_FamilyTomeTooltip_Var/Container/Content/FamilyTomeLayout/Text_TomeTitle",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "The header text on the top of the family tome reward tooltip that says the family name.",
+      "Id": "c40b1c910017433fbe8992fcfe642307"
+    },
+    {
+      "ObjectName": "WarchestSeason_02.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "c526a1cb846a4eebb63b6a8427425b77"
+    },
+    {
+      "ObjectName": "WarchestSeason_12.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "c6df3e6c93d34297885ab968b9ed72da"
+    },
+    {
+      "ObjectName": "WarchestSeason_03.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "cb7cbca99d17400c8a6988559034a2fa"
+    },
+    {
+      "ObjectName": "WarchestSeason_17.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "ced84a646b8944879acc2bddd3c06a0a"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/Warchest_Fab_Main/DialogAnchor/DialogGroup/Scroll View /Viewport/Content/Header/Text_RemaingingTime",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Time remaining string on warchest UI. ",
+      "Id": "d362fa2142684dc0b4339593b724c315"
+    },
+    {
+      "ObjectName": "WarchestInfo_InfoPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Warchest Info Popup Description String",
+      "Id": "ddd914d716594a5ab470baef228c8f8e"
+    },
+    {
+      "ObjectName": "WarchestSeason_11.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "e7a92e80ea4d428e9c03ae1b1ae02227"
+    },
+    {
+      "ObjectName": "WarchestSeason_010.data",
+      "KeyFilter": "WarchestSeason/Name",
+      "Context": "The name of the season",
+      "ContentCreatorComment": "",
+      "Id": "f34c8bab214b46adac007064e0038c80"
+    }
+  ],
+  "guid": "80d2df4a34e90334c8a5f1889894b9df",
+  "name": "WarchestUIStrings"
+}

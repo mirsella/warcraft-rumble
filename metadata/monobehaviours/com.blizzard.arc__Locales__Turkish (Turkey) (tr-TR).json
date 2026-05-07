@@ -1,0 +1,54 @@
+{
+  "asset_file": "CAB-ea2fc7faea72f95c66120c39aa59f91f",
+  "container_paths": [
+    "Assets/AppLocalization/Locales/Turkish (Turkey) (tr-TR).asset"
+  ],
+  "name": "Turkish (Turkey) (tr-TR)",
+  "object_type": "MonoBehaviour",
+  "path_id": -1551788082875596020,
+  "typetree": {
+    "m_CustomFormatCultureCode": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Identifier": {
+      "m_Code": "tr-TR"
+    },
+    "m_LocaleName": "Turkish (Turkey) (tr-TR)",
+    "m_Metadata": {
+      "m_Items": [
+        {
+          "rid": 4476754469059297303
+        }
+      ]
+    },
+    "m_Name": "Turkish (Turkey) (tr-TR)",
+    "m_Script": {
+      "m_FileID": 1,
+      "m_PathID": -4806130755568216638
+    },
+    "m_SortOrder": 11,
+    "m_UseCustomFormatter": 0,
+    "references": {
+      "RefIds": [
+        {
+          "data": {
+            "m_Locale": {
+              "m_FileID": "0",
+              "m_PathID": "-5766703441167733928"
+            }
+          },
+          "rid": 4476754469059297303,
+          "type": {
+            "asm": "Unity.Localization",
+            "class": "FallbackLocale",
+            "ns": "UnityEngine.Localization.Metadata"
+          }
+        }
+      ],
+      "version": 2
+    }
+  }
+}

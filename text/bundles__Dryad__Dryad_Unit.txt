@@ -1,0 +1,66 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "409be34a9173c9645bc42422e2602e1d",
+    "5ce13e073acb02b4d8e544e9f00435b4",
+    "0722335550d0d6c40bfc1e98485458c1",
+    "af20ebc2562ecb545a0e73798fb26330",
+    "b27585b90e1083645abb5e3e77e80529",
+    "ed00a197647e16c42b21e3c6fd3cefe1",
+    "54dc6ca5d59c37048935cce2297aeb90",
+    "a4cc50a5c1b18ee43bf669e66ebb0ed1"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "1, 4.300049, 2.600098",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "2b17d57aaac056d4cbd39ac1058747cd",
+    "cf7aae2d02f165246b6351808075719b",
+    "c41e9ef2fdf035a438da5a6c97748b87",
+    "758af86cdb3e4714ab7d6d962cb58872"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "db014f59fb762eb49a6b9c40b60a128b"
+      ]
+    },
+    {
+      "m_talent": "e47165734bc7d98429e461f691271628",
+      "m_aspects": [
+        "245f934cd9a45cb4c941e35788e7f2fd"
+      ]
+    },
+    {
+      "m_talent": "05b807401d1bc1e4f8c27041d136a92b",
+      "m_aspects": [
+        "db014f59fb762eb49a6b9c40b60a128b",
+        "a7d1b41600d91fb498cfeef4e83b04d0",
+        "66d07d640156e6443b1a70e87bb60843",
+        "d4675b74358c736449f1ef4d78874496"
+      ]
+    },
+    {
+      "m_talent": "bdeb500260504b343aae5c1daa80e3d4",
+      "m_aspects": [
+        "db014f59fb762eb49a6b9c40b60a128b",
+        "fa36f2888662fcf48b8399568c913431"
+      ],
+      "m_reactors": [
+        "cf768a23323e2c04ab5ff181de1e2ac5"
+      ]
+    }
+  ],
+  "guid": "29fb6e91a05e5aa49aeca4a7047a1645",
+  "name": "Dryad_Unit"
+}

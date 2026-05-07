@@ -1,0 +1,23 @@
+{
+  "$type": "Gryphon.Data.AspectMissile, Assembly-CSharp",
+  "m_useProjectionForImpact": true,
+  "m_impactProjectionData": {
+    "m_start": "Source",
+    "m_additionalDistance": "3",
+    "m_randomFullArcLength": "45",
+    "m_clampToTerrainHeight": false
+  },
+  "m_ballisticHeight": "4",
+  "m_fixedTravelTime": true,
+  "m_fixedTravelTimeDuration": "1.2",
+  "m_bounce": {},
+  "m_retarget": {
+    "m_retargetTimeSeconds": "2.0"
+  },
+  "m_impactOperations": [
+    "4df19059cddc1ff49a5b8f7db9e2d1bf"
+  ],
+  "m_destroyMissileOnDetach": false,
+  "guid": "ab15f28bfeaf8e24992010b7822ac1c3",
+  "name": "Heroic_Knockback_HarvestGolem_Ability_AspectKnockbackMissile"
+}

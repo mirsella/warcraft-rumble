@@ -1,0 +1,23 @@
+{
+  "$type": "Gryphon.Data.AspectMoveTo, Assembly-CSharp",
+  "m_range": "1.600098",
+  "m_inRangeOperations": [
+    "925cdee40e943fa42886bac6ecbadddb"
+  ],
+  "m_destinationProjectionData": {},
+  "m_retarget": {
+    "m_rings": [
+      {
+        "m_range": "5",
+        "m_locationExcluded": "Caster",
+        "m_teamAlignment": "Enemy",
+        "m_worldLayer": "Unit,Building"
+      }
+    ]
+  },
+  "m_interruptChecks": [
+    "f5ad7be8b2ab36d47ada47a6d6a7f3f7"
+  ],
+  "guid": "529fea5f0581849da9a8d49a567b2275",
+  "name": "StonehoofTauren_AbilityCharge_AspectMoveTo"
+}

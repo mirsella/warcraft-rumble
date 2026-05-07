@@ -1,0 +1,11 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceWaitForTrigger, Assembly-CSharp",
+  "m_trigger": {
+    "m_trigger": "GameplayEndedWithResult",
+    "m_supportedEogResults": [
+      "Victory"
+    ]
+  },
+  "guid": "b5a9cf198150b4fbda345aa068fdeda5",
+  "name": "Shared_WaitForVictory_SimGuidedExperienceWaitForTrigger"
+}

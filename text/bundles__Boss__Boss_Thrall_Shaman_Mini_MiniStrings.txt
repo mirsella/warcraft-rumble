@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Boss_Thrall_Shaman_Mini_MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "c9d27b674b68de14aa7cde63b27c394a"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "0f34c7d1d42446f982eedda9654c9379"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "d72d772b1c2b48aca3f48044658abf9d"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "f365cc87129c439197232f0696fb32ca"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "3db3c98ed0914be39203ace6c3bc4f03"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "338bbc9d34e1490cb2268ab461760b16"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "c70549dcced14a54ba359a0a0801e5f1"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "814d041613554f8f8d1d7fe7a1eaf28e"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "48c7e7a1c5364b6bad3e12ae6402dc0a"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "f09801e151474cfb9c707f110a673ca9"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "01034ec4381841cb863cd8468a77a8b8"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "87d7d6e2e7384d82a1b04918f31cc553"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "0876af7b78724c3bb2cdbe6a5b4a4ca8"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "51842bd0e08e4b419eeed67153a388c2"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Boss_Thrall_Shaman_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "b97da3bddae7450bb0192b346f71033a"
+    },
+    {
+      "ObjectName": "Boss_Thrall_Shaman_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "d02bca3e2ec74c3cbde548242449ed11"
+    }
+  ],
+  "guid": "a54e26563ffc1b94c9975cdf4395c9c5",
+  "name": "Boss_Thrall_Shaman_Mini_MiniStrings"
+}

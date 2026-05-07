@@ -1,0 +1,129 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "a0c0b9237cd6e1440b2a6bd1365ab9d8"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "6942421e20e148178361b9098c9d0f5c"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "bff9c96724384fa6b4285aa4cd93e227"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "9995c3e7f686477fba33fa250b8ae956"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "48c51ac8aa434a7cb3467c59c595648c"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "ac92c8771bf141dd880b92d029da3fe4"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "3d7825e7b2314acaa1863ec631f77733"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "9297862d54824bd382200934120032a7"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "fd543f173ee14cdab730e8f15a181989"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "e8b6bbe8ad564fec99dfedf41bfb2bf2"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "3477200621364830ae19ea940d7893bd"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "5652e44214874639937229e292561c4c"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "f4db2d0ca419497aab62cf194c36e857"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "8dd69a3c87984ab5abf83ad684a99b82"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Prowler_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "5bce4f7a23b94577a6a2249519b9fc72"
+    },
+    {
+      "ObjectName": "Prowler_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "649e3ce1e747439fbd7587ed86fb793e"
+    },
+    {
+      "ObjectName": "Prowler_TalentDenMother_Pup__AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "6c966b025c7f4f99bbdc912054713585"
+    },
+    {
+      "ObjectName": "Prowler_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "8d3a29d17d524fed93ce7c4c263a5f82"
+    },
+    {
+      "ObjectName": "Prowler_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "e24c40dbaae4479a97d4e628652b917a"
+    },
+    {
+      "ObjectName": "Prowler_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "bd2d972e86884f84aaf040509d80439e"
+    },
+    {
+      "ObjectName": "Prowler_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "73beaa2b98564212b2a3ca91f4f9e874"
+    },
+    {
+      "ObjectName": "Prowler_TalentDenMother_Pup__AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "e0ab4b3ede214c7a9073b0624f048163"
+    },
+    {
+      "ObjectName": "Prowler_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "f5c79b061e4d41b0a9619534b7b58bf6"
+    }
+  ],
+  "guid": "42231f694b70d0a4fb314538096a3678",
+  "name": "Prowler_Mini_MiniStrings"
+}

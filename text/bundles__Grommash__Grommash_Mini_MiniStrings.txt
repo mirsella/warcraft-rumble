@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "a0aff60479285394f8983c26ed332126"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "da9b24c4a7024764b71fa81d86708072"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "22e5b4fead334fcd814ba7bbce2cc42c"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "e3ffec45ead24cf78cfb65f8bc688646"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "7430d58c9a6c4d6fafafed11fbc2920a"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "d7b7af80dffd479e9ec482ef4c1f0092"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "8dec897082c245abb054287b1d94a698"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "06d6ae52e5154743bdd1598d227799b4"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "4431a9c78de94f158cc33026ca2b11ff"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "de9ab97918b940a98e692807137c77e9"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "e615d7359d674ff2904cbf0c15bac074"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "de09f7bbd2bc4518a47bbd70e6ee039f"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "2468d170f4ac4fbaa6a74753e74d1931"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "0abc5db47bb749b0b2cadc6fbe445560"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "GrommashLeader_DefaultSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "",
+      "Id": "12fd6e2eb4ca4be79ff06bc143d348d5"
+    },
+    {
+      "ObjectName": "GrommashLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "42a45dfc40a8471fbd7c6ca9cbacaa23"
+    },
+    {
+      "ObjectName": "GrommashLeader_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "10d5ab302bf44374bef1e5218315527f"
+    },
+    {
+      "ObjectName": "GrommashLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "8e0513003b8142a19feeb86516cba677"
+    },
+    {
+      "ObjectName": "GrommashLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "8bcd3092429949ea91808ce01e27e0ad"
+    },
+    {
+      "ObjectName": "GrommashLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "f8977a4e60044301ada98a65511f9771"
+    },
+    {
+      "ObjectName": "GrommashLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": "",
+      "Id": "378daee7767a4fbd8ffc79a5d3eddcca"
+    }
+  ],
+  "guid": "37451207339c66643b97dc96aa6ed635",
+  "name": "Grommash_Mini_MiniStrings"
+}

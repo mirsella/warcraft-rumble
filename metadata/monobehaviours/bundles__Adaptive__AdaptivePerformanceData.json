@@ -1,0 +1,65 @@
+{
+  "asset_file": "CAB-c77e092bceaa3250d31efe56c70e575a",
+  "container_paths": [
+    "8f79e50951e04529822e1796b8b85ab5"
+  ],
+  "name": "AdaptivePerformanceData",
+  "object_type": "MonoBehaviour",
+  "path_id": 8237153327374742185,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "AdaptivePerformanceData",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -7510000597318230038
+    },
+    "m_adaptiveFrameRateMappings": [
+      {
+        "m_adaptiveFrameRate": 20,
+        "m_tierIndex": 0,
+        "m_warningLevel": 1
+      },
+      {
+        "m_adaptiveFrameRate": 20,
+        "m_tierIndex": 0,
+        "m_warningLevel": 2
+      },
+      {
+        "m_adaptiveFrameRate": 20,
+        "m_tierIndex": 10,
+        "m_warningLevel": 1
+      },
+      {
+        "m_adaptiveFrameRate": 20,
+        "m_tierIndex": 10,
+        "m_warningLevel": 2
+      },
+      {
+        "m_adaptiveFrameRate": 30,
+        "m_tierIndex": 20,
+        "m_warningLevel": 1
+      },
+      {
+        "m_adaptiveFrameRate": 20,
+        "m_tierIndex": 20,
+        "m_warningLevel": 2
+      },
+      {
+        "m_adaptiveFrameRate": 30,
+        "m_tierIndex": 30,
+        "m_warningLevel": 1
+      },
+      {
+        "m_adaptiveFrameRate": 30,
+        "m_tierIndex": 30,
+        "m_warningLevel": 2
+      }
+    ],
+    "m_largeScreenRenderScaleAdjustment": -0.10000000149011612,
+    "m_throttledRenderScaleAdjustment": 0.8500000238418579
+  }
+}

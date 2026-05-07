@@ -1,0 +1,62 @@
+{
+  "$type": "Gryphon.Data.StoreOffer, Assembly-CSharp",
+  "m_grantedItems": [
+    "1870ef692f76041169054277e7ae5c3c"
+  ],
+  "m_dynamicGrantType": "ActiveMiniXp",
+  "m_bonusQualityTiming": "8e62ab18239ac4e4f83562ad1fcaf026",
+  "m_bonusQualityDeck": "a026949911c1b4d96b3cc37eb0b22aaa",
+  "m_bonusOffers": [
+    "1cb2b9757a3894d80b384491366194e4",
+    "033fac6acc8a945ec9749d241d5c05c0",
+    "6a28899975ab94964b0078b7782fdf00",
+    "e05caa2c5999b4e488f6f9c88a3b7640"
+  ],
+  "m_chainOfferConfig": {
+    "m_delayAfterParentOffer": {}
+  },
+  "m_timing": "3d27749b59c18413dbd9dd060f217db9",
+  "m_productionStatus": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_offerTitle": "ec8f42db5dc44a8996004acf66775d6d",
+  "m_offerTitleColor": "1, 0.7764706, 0.1490196, 1",
+  "m_subtitleConfig": {
+    "m_displayRarityXPBoostInfo": true,
+    "m_subtitleColorConfig": {
+      "m_source": "OfferBonusQuality",
+      "m_fallbackOfferBonusColorRef": "ed8e1c81af94f3a46ae86bc8906664ce"
+    }
+  },
+  "m_descriptions": [
+    "266913087223433e89f9813b742577bb"
+  ],
+  "m_descriptionColorConfig": {
+    "m_source": "OfferBonusQuality",
+    "m_fallbackOfferBonusColorRef": "ed8e1c81af94f3a46ae86bc8906664ce"
+  },
+  "m_backgroundConfig": {
+    "m_bgImageGlowColorConfig": {
+      "m_source": "OfferBonusQuality",
+      "m_fallbackOfferBonusColorRef": "ed8e1c81af94f3a46ae86bc8906664ce"
+    },
+    "m_bgShelfColorConfig": {
+      "m_source": "OfferBonusQuality",
+      "m_fallbackOfferBonusColorRef": "ed8e1c81af94f3a46ae86bc8906664ce"
+    },
+    "m_bgVfxConfig": {
+      "m_source": "OfferBonusQuality",
+      "m_fallBackOfferBonusVfxPrefab": "bd723393a60e8b4488cac27a63eafdff"
+    },
+    "m_doorOpeningConfig": {
+      "m_source": "OfferBonusQuality",
+      "m_fallBackOfferBonusVfxPrefab": "605e693638543104b987758cf55372ea"
+    },
+    "m_doorOpeningBackConfig": {
+      "m_source": "OfferBonusQuality",
+      "m_fallBackOfferBonusVfxPrefab": "0d3fa7d5492b427419d9037229795a58"
+    },
+    "m_limitedOfferFrameColor": "1, 1, 1, 1"
+  },
+  "m_complianceRegionFilter": {},
+  "guid": "c236cda40482944a08d5b1711a765732",
+  "name": "FreeGift_DynamicStoreOffer"
+}

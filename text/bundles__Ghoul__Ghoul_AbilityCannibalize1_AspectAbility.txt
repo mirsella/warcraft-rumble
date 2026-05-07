@@ -1,0 +1,40 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Ally",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "GoldCorpse",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operations": [
+        "c0824edba400d3c48af453c6e097bd87",
+        "ee655f513cdb918428ece574fd424fcb",
+        "4ac3d6f821ed62b4ea9569596b2c7084",
+        "185442058f28499438f2283803ab2dc9"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.3",
+      "m_operations": [
+        "c086cef74b51f7d4291ded737f159520"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_checks": [
+    "3feae68f9c3f6e6479c99ae18f541daf",
+    "76a2e9056ae73df408bb1cd96488b40e"
+  ],
+  "m_periodSeconds": "1.6",
+  "m_totalAbilityTime": "1.6",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.5",
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityCannibalize",
+  "m_priority": 1,
+  "guid": "02895aa8a257eb748b124aa89a9af94a",
+  "name": "Ghoul_AbilityCannibalize1_AspectAbility"
+}

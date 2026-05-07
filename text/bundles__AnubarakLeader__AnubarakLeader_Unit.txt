@@ -1,0 +1,51 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "ee2dbf47399d9aa4faafcf40a191ba0b",
+    "8337edc2b00debd4aa9cdc0540291dff",
+    "745fdb3a52f9db843ae19f60fbb09a28",
+    "ef56e6815f0ed604bbf9a3f8848c7c8a",
+    "b43f249a8a5cacb45be8e4814a4ace2b",
+    "776c7640d1f8d704e86bb85ff52fb30e",
+    "258cc0bfdc8ffe549a5db812b0af4e17",
+    "7ab743889b5498d4793efdbc88555e3e",
+    "242a1fea73e55e2488ac2cb6ea36936c",
+    "1e671b43716ea93469e6025f361a1ccb",
+    "eb13b843367b66f4e8b0b7a703403509",
+    "be31690f7ad56487f9c0719c1efa82da",
+    "a32b89bef43867c478878fb671a21daf"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_L",
+      "m_position": "-0.5, 2, 1.5",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_R",
+      "m_position": "0.5, 2, 1.5",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "783675dd931f5274fa5de6e1b57fbc66",
+    "4fa958b3c5bef2d4797472e33b2a4ea6"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_talent": "56293f40f53546040a3b57800231ba30",
+      "m_aspects": [
+        "c5343c0c6087aee44894477fd11777c2",
+        "3b89dabef0ee0414599ffe4328c6270e"
+      ]
+    }
+  ],
+  "guid": "99f231f1863e1ca4ba468142bed02dca",
+  "name": "AnubarakLeader_Unit"
+}

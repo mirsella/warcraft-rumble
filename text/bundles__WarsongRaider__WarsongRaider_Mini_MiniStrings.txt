@@ -1,0 +1,143 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "c42b0e29691abb44dba4633ce0274914"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "9db5f1298f9c4683bb9ed89828e8af30"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "bc767de3de4b457e825f7ef526f99dca"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "7ae956abfacf46d688d6e4883df99e0e"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "89edbc930b3543bfa76d7a4d766f01dc"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "147ab57cebcf4e088c86d6764ad0705c"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "ec880f62a7384821a2079290ce4c6426"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "bcbeb0327a4a4422b90c7710cd76f3be"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "627a2c96ad6946879f5963c18115c9de"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "27dd6efecc57472d8b1fd8b0ef78a138"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "4d5f59db399f43c0b9e6d0aea6afd15f"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "9a70eae44c7f4ec7954197430569968f"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "6e9aca81e7af48c8b9a8056fd46ee3b7"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "526f22bdc00f466fb6fb0c31acfaad40"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "WarsongRaider_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "15d3865b80694619babda76a0b4cdd51"
+    },
+    {
+      "ObjectName": "WarsongRaider_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "fb110718381042a1a5873dccbd4c9a7d"
+    },
+    {
+      "ObjectName": "WarsongRaider_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "2c430e0182b54fbbb13b265298a2ff1a"
+    },
+    {
+      "ObjectName": "WarsongRaider_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "389a5ce062b54a28bfd2a63114d65fce"
+    },
+    {
+      "ObjectName": "WarsongRaider_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "52d10d1f757c440d9a85e0fedff8b49a"
+    },
+    {
+      "ObjectName": "WarsongRaider_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "aaac326129d443fa8f85500d6417cc5a"
+    },
+    {
+      "ObjectName": "WarsongRaider_SingleMindedFury_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "9b6d2cf867d449819daca41a290516f2"
+    },
+    {
+      "ObjectName": "WarsongRaider_SunderingStrikes_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "b12c755dfd744f27ac1eae9350a1ebda"
+    },
+    {
+      "ObjectName": "WarsongRaider_SunderingStrikes_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "565ef8d75008404f8212cc3a1c4c4983"
+    },
+    {
+      "ObjectName": "WarsongRaider_SingleMindedFury_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "d61d244dfe4044e993ec1cf953bb3874"
+    },
+    {
+      "ObjectName": "WarsongRaider_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "dc8914e0543a4fad8bfd269abbb4f8cc"
+    }
+  ],
+  "guid": "4aec9fab58670a042853c8e5f3aa25bb",
+  "name": "WarsongRaider_Mini_MiniStrings"
+}

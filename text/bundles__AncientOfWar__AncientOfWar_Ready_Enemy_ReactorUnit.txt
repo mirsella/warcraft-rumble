@@ -1,0 +1,15 @@
+{
+  "$type": "Gryphon.Data.ReactorUnit, Assembly-CSharp",
+  "m_onPlayedOverrideEvent": {
+    "m_eventName": "Play_Unit_AncientOfWar_Ready_Enemy",
+    "m_bankName": "Unit_AncientOfWar"
+  },
+  "m_requireTeamAlignment": true,
+  "m_alignmentRelativeToLocalArmy": "Enemy",
+  "m_wwiseEvent": {
+    "m_eventName": "Play_Unit_AncientOfWar_Ready_Enemy",
+    "m_bankName": "Unit_AncientOfWar"
+  },
+  "guid": "7ab85cfb2597e5e49af621bd7bba87b8",
+  "name": "AncientOfWar_Ready_Enemy_ReactorUnit"
+}

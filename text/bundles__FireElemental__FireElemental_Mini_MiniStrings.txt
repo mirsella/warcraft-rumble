@@ -1,0 +1,145 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "216572ed1f3d6ed44842f45d9fe794b4"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "704bf3e780034c739b51d3cc6204659d"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "a11f0adff50f41d9864fa90376d0aee1"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "401ec44ebd3f41fca7e6a55f094bbe09"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "4abf4e37c8be45ec939ca8efa8d00b98"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "71c85cf01dde42378b78c55ec01e8fa9"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "b942091a74834dafa5e3b91ffc8fc0ad"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "90be333bdfc44856a78b763a33445973"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "770c3dfa74974555a70d580de525bcf0"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "21ced921251646938ab0fd5a4702cdcc"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "9e80af40a193492ca4e92429745ae599"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "8bff19a35cb540d1b3a9f475665aa46b"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "9e98b41ce1df4988905e9c437fe2bffb"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "226cd82b555f4efb8c13f818fff11bf2"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "FireElemental_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "1ee659e97a6945b6b5e994b911554871"
+    },
+    {
+      "ObjectName": "FireElemental_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "71ed3dd4e6844b2597ea52cad7e99ff1"
+    },
+    {
+      "ObjectName": "FireElemental_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "f94d2fd51aaa4792bd2a7a32dec83821"
+    },
+    {
+      "ObjectName": "FireElemental_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "3efad511700f46818a461bfd284f0334"
+    },
+    {
+      "ObjectName": "FireElemental_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "9599849ef94441a18b214d5baf625561"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "3d890922c2234af89e8a68d2b7af553b"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "ebb9f6739d7a4fc6a99f2167257761c1"
+    },
+    {
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "dfc721bee7db4f18afbd9c8e72ed38e2"
+    },
+    {
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "299db6faf0bb4ea79056b03f1d694f65"
+    },
+    {
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "94933566f7fe48cfa6b789f05a90eea2"
+    },
+    {
+      "ObjectName": "FireElemental_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "a129a816e5904e9b8beda06d59e6cd09"
+    },
+    {
+      "ObjectName": "FireElemental_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "c6ae896e974d4cabbddb60c43f39d1a6"
+    }
+  ],
+  "guid": "4cc6c8a76455ed14cad931523b1d9314",
+  "name": "FireElemental_Mini_MiniStrings"
+}

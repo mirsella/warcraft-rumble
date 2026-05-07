@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.2",
+      "m_operations": [
+        "569632cd697c5034a8f8a6d7c5b5de89"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604",
+    "0ff9e9eaafedf124495eaebbd8885ee7"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.7",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "ClawHit",
+  "m_priority": 1,
+  "guid": "1119cc452d4abff429c3cc7ba4d3496e",
+  "name": "Shaman_Duelist_AbilityClawHit_AspectAbility"
+}

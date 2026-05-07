@@ -1,0 +1,297 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "AccountActionedStringTable",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "841dd5b098298c64baaa948d54213c6e"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "4bbab45a00dd49608c11c23fe546cab9"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "4647d0d8c4554b7b86a2523fd5e66341"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "29566d0735244cab822ba192c31f855c"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "e1faa73b872440639e21830b2af3d049"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "5a748cd077ef4597aa6a7eeab69d7a6d"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "f3d020e53cdf4900bbc47bfa4dddc69f"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "123c427e9d8a4f2bacb522a688bce0dd"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "66f315f3ec5546beba0534b701be8163"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "88006777da704fdb94c028100fbd6017"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "b93f71bd192a4c01b4f5185267f01053"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "4c62b37d450d4dc79c73516d037e9489"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "d0668c8cc06045f9b7709de552d27181"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "2609035907f1484cb6bd0bbf90a4aef1"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/AccountSilencedTitle",
+      "Context": "Account Silenced Title",
+      "ContentCreatorComment": "Account Silenced Title",
+      "Id": "06a0bb1bd469494798f29e17910687c5"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AccountActionedPopup/DialogAnchor/DialogGroup/BnetLoginButtonGroup/Global_Button_Bnet/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Account Info",
+      "Id": "084f58be0a6c4e51aad3cd75b83c03ee"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AccountActionedPopup/DialogAnchor/DialogGroup/CreateAccountButtonGroup/Global_Button_Continue/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Customer Support",
+      "Id": "16d8821a64604f32a083e021e9ef215d"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/LockedDescription",
+      "Context": "Locked Description",
+      "ContentCreatorComment": "Locked Description",
+      "Id": "308f1a0b55894d9fbeaa2449d028858b"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/SuspensionWarningTitle",
+      "Context": "Suspension Warning Title",
+      "ContentCreatorComment": "Suspension Warning Title",
+      "Id": "34ce15fae5d14749831c88f2bd35ff3f"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/BanDescription",
+      "Context": "Ban Description",
+      "ContentCreatorComment": "Ban Description",
+      "Id": "40bf056168814f9d9c59fb5b64e75986"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AccountActionedPopup/DialogAnchor/DialogGroup/CreateAccountButtonGroup/Global_Button_Continue/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Customer Support",
+      "Id": "50fe1573a3f0400a8c1aac2c3bbf80d6"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/SessionKickedTitle",
+      "Context": "Sessiom Kicked Title",
+      "ContentCreatorComment": "Error dialog title informing the player of being disconnected.",
+      "Id": "5191cd8799874d3f8c10aebca901ae3a"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/UnderageTitle",
+      "Context": "Underage Title",
+      "ContentCreatorComment": "Account actioned underage title",
+      "Id": "5354f1b4bc594bd590cbab0690921501"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/RestrictedDescription",
+      "Context": "Restricted Description",
+      "ContentCreatorComment": "Restricted Description",
+      "Id": "563bb7f9766c48cf8ea871b00cd8ab93"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/SessionKickedDescription",
+      "Context": "Session Kicked Description",
+      "ContentCreatorComment": "Error dialog content informing the player of being disconnected for non-specified reason.",
+      "Id": "5d0aa9a3824149e8a0cf39dd64e42e05"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/IdlePlayerKickedDescription",
+      "Context": "Idle Player Kicked Description",
+      "ContentCreatorComment": "Dialog content to inform the player of a disconnection due to inactivity.",
+      "Id": "666e11bb0f3d452ab292406ff82a7433"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/RestrictedTitle",
+      "Context": "Restricted Title",
+      "ContentCreatorComment": "Restricted Title",
+      "Id": "6f3210f79f74416cabf6f4d469c2ff2b"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/IdlePlayerKickedTitle",
+      "Context": "Idle Player Kicked Title",
+      "ContentCreatorComment": "Dialog title to inform the player that they have lost connection to the game server.",
+      "Id": "7559baf75495452fb9fc5bbbb8903dba"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/EarlyAccountActionedErrorPopup/DialogAnchor/DialogGroup/TermsOfServiceButtonGroup/Global_Button_Bnet/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Account actioned Terms of Service button",
+      "Id": "81773aaef7634c9780b336660b2bcfc3"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/AccountSilencedTimer",
+      "Context": "Silenced Timer",
+      "ContentCreatorComment": "Silenced Timer",
+      "Id": "8f7af102064c4a2eaedc70a98471908d"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/ReportConfirmationTitle",
+      "Context": "Report Confirmation Title",
+      "ContentCreatorComment": "Report Confimration Title",
+      "Id": "93243cc0d72347b79689dc7c6895d29c"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/SuspensionDescription",
+      "Context": "Suspension Description",
+      "ContentCreatorComment": "Suspension Decription",
+      "Id": "992e19a5a6c64f1d9c98f44dbc6e03d6"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/ReportConfirmationDescription",
+      "Context": "Report Confirmation Description",
+      "ContentCreatorComment": "Report Confirmation Description",
+      "Id": "a1ba8eb91a5447108f13ff8b03e6849b"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AccountActionedPopup/DialogAnchor/DialogGroup/CreateAccountButtonGroup/Global_Button_Continue/ButtonGroup",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Customer Support Button",
+      "Id": "a3a8154afe5145f4a71b8311490845fa"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/SuspensionWarningDescription",
+      "Context": "Suspension Warning Description",
+      "ContentCreatorComment": "Suspension Warning Description",
+      "Id": "a5205b891ff2458f9abed6c09b93a8d1"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/ExitGameButtonText",
+      "Context": "Exit Game Button Text",
+      "ContentCreatorComment": "Exit Game",
+      "Id": "a56814a98ebf4aa595039c70e1d64b3b"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/RestrictionWarningTitle",
+      "Context": "Restriction Warning Title",
+      "ContentCreatorComment": "Account restriction warning title",
+      "Id": "b7cf8b3b21434ac19f8a6e534cf383f9"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/AccountSilencedDescription",
+      "Context": "Account Silenced Description",
+      "ContentCreatorComment": "Account Silenced Description",
+      "Id": "c6675fd533b44657993f43a7fd04b1be"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/SuspensionTitle",
+      "Context": "Suspension Title",
+      "ContentCreatorComment": "Suspension Title",
+      "Id": "d24b746aaecc4335a362e7b1e4ba1983"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AccountActionedPopup/DialogAnchor/DialogGroup/BnetLoginButtonGroup/Global_Button_Bnet/ButtonGroup",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Account Info",
+      "Id": "d8fd877e8fed4c35a8801f0c09fc2d6b"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/RestrictionWarningTimer",
+      "Context": "Restriction Warning Timer",
+      "ContentCreatorComment": "Account restriction warning timer",
+      "Id": "dca38207bc7545da8dd11c94a413275a"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/SuspensionTimer",
+      "Context": "Suspension Timer",
+      "ContentCreatorComment": "Suspension Timer",
+      "Id": "e8c51745588e4c7da5af1dc84307003e"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/RestrictionWarningDescription",
+      "Context": "Restriction Warning Description",
+      "ContentCreatorComment": "Account restriction warning popup description",
+      "Id": "ec73c09997424d2fbff2265bd7c02946"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/okButtonText",
+      "Context": "Ok Button Text",
+      "ContentCreatorComment": "Ok Button Text",
+      "Id": "efe6c8b049c3489eb36457a0f5e43626"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/UnderageDescription",
+      "Context": "Underage Description",
+      "ContentCreatorComment": "Account actioned underage description",
+      "Id": "f7fba08d24c04b0cb777dc9136557d8d"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/BanTitle",
+      "Context": "Ban Title",
+      "ContentCreatorComment": "Ban Title",
+      "Id": "fafde7ecb96c49218fb3f04371b626a2"
+    },
+    {
+      "ObjectName": "AccountActionedDataAsset",
+      "KeyFilter": "AccountActionedView/LockedTitle",
+      "Context": "Locked Title",
+      "ContentCreatorComment": "Locked Title",
+      "Id": "fbb8e46494d349079e4c082637d38ce8"
+    }
+  ],
+  "guid": "f561e5ba68abc7d48a42ededc809b1e7",
+  "name": "AccountActionedStringTable"
+}

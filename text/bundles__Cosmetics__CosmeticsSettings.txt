@@ -1,0 +1,44 @@
+{
+  "$type": "Gryphon.Data.CosmeticsSettings, Assembly-CSharp",
+  "m_requiredPermission": "8f7a022c676ba5547a58f38d1cae70ab",
+  "m_defaultEmotes": [
+    "961287b9f3ea3af4eb7ad0890690b6f8",
+    "96284782967542440bf8917b204ea6cb",
+    "3d2ac2a69db706b429d301b6bf8dca44",
+    "2a66c4ee09d609542974deea77a79eb8",
+    "ccbbd6df76df0c34f80000cb046982c2",
+    "b39dd3ce1833c7f4caee0875038b5e49"
+  ],
+  "m_defaultMiniSkins": [
+    "53501ae22874c4a4781eb89fcae3e0ba",
+    "3faa3c8c4ae6c0c41ab1d324cb0a283c",
+    "8cd174f8c5b71d24ca926d0714f70f1f",
+    "f6b21bf1ced49ad4fa56af75620f01fc",
+    "5046fb14d56f1334798d6c0d509b87b7"
+  ],
+  "m_defaultMinerSkin": "5e96532812f832944b9e1341eb16d61e",
+  "m_defaultTowerSkin": "6e96f26ac918f2c4a98388187d282fc3",
+  "m_skinRarityMapping": [
+    {
+      "m_material": "3ebfb87b95812364bb5a0816f5a8696d"
+    },
+    {
+      "m_rarity": "Uncommon",
+      "m_material": "3ec4c5feaa984a141b70431c0e2f560d"
+    },
+    {
+      "m_rarity": "Rare",
+      "m_material": "2fd3c385688494248a05522b574b5c54"
+    },
+    {
+      "m_rarity": "Epic",
+      "m_material": "7e5e69a8c7999d04ea9c96c7d20aa97d"
+    },
+    {
+      "m_rarity": "Legendary",
+      "m_material": "dbcd7f472a831aa448ae3be4c1685fdf"
+    }
+  ],
+  "guid": "22a78c9cd75e96a438b1a37632fc88fd",
+  "name": "CosmeticsSettings"
+}

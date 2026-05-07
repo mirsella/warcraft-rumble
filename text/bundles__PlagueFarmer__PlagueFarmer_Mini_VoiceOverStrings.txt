@@ -1,0 +1,76 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "b27bcbbcb85d55c4699313c6008d5cab"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "e324b6aaf2744c7ca7634455b71b8be6"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "01684a93a2314e5b81beec48fc699a2e"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "160b272e1f394f29bec6b1dbd76bb4b7"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "60f58a1e0e3a40658c8360706b05e284"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "bd7b104d71f64c91802108b081b43a77"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "8308c3baa261481ab98a4ea9c13c4edd"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "bbc0705d035b4269b1072f4c831f710a"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "e4d3073c756f4958bb33751df27e5d4d"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "f24127b54c91495e89ec14aa74c9f78c"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "56a272892a5741398b51a8c1a9736cde"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "dbae5347ce4e452393e7500716042ea6"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "1c81c9bb50514a5480b42c71d7f8789f"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "5724cff9b438448b85d0c1ce635d2257"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Plague Farmer",
+      "Gender": "Male",
+      "AudioFileName": "DX_PlagueFarmer_Ready_01.wav",
+      "ObjectName": "PlagueFarmer_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "angry old man, \"get off my lawn\" vibe",
+      "Id": "f88973a87b8148a2a589e612f89ed5a5"
+    }
+  ],
+  "guid": "91e9a6d0f6c09034e887d8bf86607076",
+  "name": "PlagueFarmer_Mini_VoiceOverStrings"
+}

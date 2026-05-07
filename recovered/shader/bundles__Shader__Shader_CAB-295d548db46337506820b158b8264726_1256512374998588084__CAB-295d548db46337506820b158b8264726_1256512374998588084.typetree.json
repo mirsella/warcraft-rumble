@@ -1,0 +1,1764 @@
+{
+  "asset_file": "CAB-295d548db46337506820b158b8264726",
+  "container_paths": [
+    "45198b29154a453481767cc02c24272c"
+  ],
+  "name": "shader",
+  "object_type": "Shader",
+  "path_id": 1256512374998588084,
+  "typetree": {
+    "compressedBlob": {
+      "item_count": 517452,
+      "preview": [
+        34,
+        168,
+        0,
+        1,
+        0,
+        83,
+        140,
+        6,
+        0,
+        0,
+        1,
+        8,
+        0,
+        34,
+        168,
+        8
+      ]
+    },
+    "compressedLengths": [
+      [
+        1405,
+        47584,
+        48416,
+        49183,
+        8010
+      ],
+      [
+        1445,
+        188836,
+        172573
+      ]
+    ],
+    "decompressedLengths": [
+      [
+        2020,
+        1036996,
+        1041044,
+        1038304,
+        52960
+      ],
+      [
+        2164,
+        1039964,
+        820776
+      ]
+    ],
+    "m_AssetGUID": {
+      "data[0]": 2461569364,
+      "data[1]": 1129620561,
+      "data[2]": 214394648,
+      "data[3]": 3262268098
+    },
+    "m_Dependencies": [],
+    "m_Name": "",
+    "m_NonModifiableTextures": [],
+    "m_ParsedForm": {
+      "m_CustomEditorForRenderPipelines": [],
+      "m_CustomEditorName": "Gryphon.Editor.DecalVFXShaderGUI",
+      "m_Dependencies": [],
+      "m_DisableNoSubshadersMessage": false,
+      "m_FallbackName": "",
+      "m_KeywordFlags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "m_KeywordNames": [
+        "STEREO_INSTANCING_ON",
+        "UNITY_SINGLE_PASS_STEREO",
+        "STEREO_MULTIVIEW_ON",
+        "STEREO_CUBEMAP_RENDER_ON",
+        "_OPAQUE_ON",
+        "_RGBTEX_ON",
+        "_NORMAL_ON",
+        "_NORMAL_TEX_ON",
+        "_NORMALGRADIENT_ON",
+        "_MASK_ON",
+        "_MASKGRADIENT_ON",
+        "_DISSOLVE_ON",
+        "_DISTORT_ON",
+        "_POLAR_COORDINATES",
+        "_VERTICALFADE_ON",
+        "_RGBTEX_WRAP_ON",
+        "_EMISSIVE_WRAP_ON",
+        "_NORMAL_WRAP_ON",
+        "_MASK_WRAP_ON",
+        "_DISSOLVE_WRAP_ON",
+        "_DISTORT_WRAP_ON",
+        "_TEAMCOLOR_RING_ON",
+        "_EDITOR_ONLY_TIME",
+        "FOG_LINEAR",
+        "FOG_EXP",
+        "FOG_EXP2"
+      ],
+      "m_Name": "Gryphon/VFXDecal",
+      "m_PropInfo": {
+        "m_Props": [
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.5,
+            "m_DefValue[1]": 0.5,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Center",
+            "m_Flags": 0,
+            "m_Name": "_PolarCenter",
+            "m_Type": 1
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Radial Scale",
+            "m_Flags": 0,
+            "m_Name": "_PolarRadialScale",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Length Scale",
+            "m_Flags": 0,
+            "m_Name": "_PolarLengthScale",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Material Color Multiplier",
+            "m_Flags": 0,
+            "m_Name": "_MaterialColorMultiplier",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 1.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 1.0,
+            "m_Description": "Material Color",
+            "m_Flags": 0,
+            "m_Name": "_MaterialColor",
+            "m_Type": 0
+          },
+          {
+            "m_Attributes": [
+              "'Enum(2 Point,2, 3 Point,3, 4 Point,4, 5 Point,5)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 3.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Gradient Color Count",
+            "m_Flags": 0,
+            "m_Name": "_GradColorCount",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 1.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 1.0,
+            "m_Description": "Grad Color 1",
+            "m_Flags": 0,
+            "m_Name": "_MatColor1",
+            "m_Type": 0
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.875,
+            "m_DefValue[2]": 0.5,
+            "m_DefValue[3]": 1.0,
+            "m_Description": "Grad Color 2",
+            "m_Flags": 0,
+            "m_Name": "_MatColor2",
+            "m_Type": 0
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.5,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 1.0,
+            "m_Description": "Grad Color 3",
+            "m_Flags": 0,
+            "m_Name": "_MatColor3",
+            "m_Type": 0
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 1.0,
+            "m_Description": "Grad Color 4",
+            "m_Flags": 0,
+            "m_Name": "_MatColor4",
+            "m_Type": 0
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 1.0,
+            "m_Description": "Grad Color 5",
+            "m_Flags": 0,
+            "m_Name": "_MatColor5",
+            "m_Type": 0
+          },
+          {
+            "m_Attributes": [
+              "'Enum(2 Point,2, 3 Point,3, 4 Point,4, 5 Point,5)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 2.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Gradient Alpha Count",
+            "m_Flags": 0,
+            "m_Name": "_GradAlphaCount",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Grad Alpha 1",
+            "m_Flags": 0,
+            "m_Name": "_MatAlpha1",
+            "m_Type": 3
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Grad Alpha 2",
+            "m_Flags": 0,
+            "m_Name": "_MatAlpha2",
+            "m_Type": 3
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Grad Alpha 3",
+            "m_Flags": 0,
+            "m_Name": "_MatAlpha3",
+            "m_Type": 3
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Grad Alpha 4",
+            "m_Flags": 0,
+            "m_Name": "_MatAlpha4",
+            "m_Type": 3
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Grad Alpha 5",
+            "m_Flags": 0,
+            "m_Name": "_MatAlpha5",
+            "m_Type": 3
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "'white'",
+              "m_TexDim": "2"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Color",
+            "m_Flags": 0,
+            "m_Name": "_RgbTex",
+            "m_Type": 4
+          },
+          {
+            "m_Attributes": [
+              "'Enum(UV0,0, UV1,1)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Color UV",
+            "m_Flags": 0,
+            "m_Name": "_RgbUV",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Off,0, U,1, V,2, UV,3)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Particle Offset",
+            "m_Flags": 0,
+            "m_Name": "_RgbOffset",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "UV Scroll",
+            "m_Flags": 0,
+            "m_Name": "_RgbSpeed",
+            "m_Type": 1
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Rot 0,0, Rot 90,1, Rot 180,2, Rot 270,3)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Rotation",
+            "m_Flags": 0,
+            "m_Name": "_RgbRotate",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Use Texture Settings,0, Repeat,1, Clamp,2)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Wrap U",
+            "m_Flags": 0,
+            "m_Name": "_RgbTexWrapU",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Use Texture Settings,0, Repeat,1, Clamp,2)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Wrap V",
+            "m_Flags": 0,
+            "m_Name": "_RgbTexWrapV",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(1 Point,1, 2 Point,2)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Additive-Blend Count",
+            "m_Flags": 0,
+            "m_Name": "_AddBlendCount",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Additive-Blend 1",
+            "m_Flags": 0,
+            "m_Name": "_AddBlend",
+            "m_Type": 3
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Additive-Blend 2",
+            "m_Flags": 0,
+            "m_Name": "_AddBlend2",
+            "m_Type": 3
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "'white'",
+              "m_TexDim": "2"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Emissive",
+            "m_Flags": 0,
+            "m_Name": "_EmissiveTex",
+            "m_Type": 4
+          },
+          {
+            "m_Attributes": [
+              "'Enum(UV0,0, UV1,1)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Emissive UV",
+            "m_Flags": 0,
+            "m_Name": "_EmissiveUV",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "UV Scroll",
+            "m_Flags": 0,
+            "m_Name": "_EmissiveSpeed",
+            "m_Type": 1
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Rot 0,0, Rot 90,1, Rot 180,2, Rot 270,3)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Rotation",
+            "m_Flags": 0,
+            "m_Name": "_EmissiveRotate",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Color Mult",
+            "m_Flags": 0,
+            "m_Name": "_EmissiveColorMult",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Color Add",
+            "m_Flags": 0,
+            "m_Name": "_EmissiveColorAdd",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Alpha Mult",
+            "m_Flags": 0,
+            "m_Name": "_EmissiveAlphaMult",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Alpha Add",
+            "m_Flags": 0,
+            "m_Name": "_EmissiveAlphaAdd",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Use Texture Settings,0, Repeat,1, Clamp,2)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Wrap U",
+            "m_Flags": 0,
+            "m_Name": "_EmissiveWrapU",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Use Texture Settings,0, Repeat,1, Clamp,2)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Wrap V",
+            "m_Flags": 0,
+            "m_Name": "_EmissiveWrapV",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Normal Mult",
+            "m_Flags": 0,
+            "m_Name": "_EmissiveNormalMult",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Normal Add",
+            "m_Flags": 0,
+            "m_Name": "_EmissiveNormalAdd",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "'bump'",
+              "m_TexDim": "2"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Normal",
+            "m_Flags": 0,
+            "m_Name": "_NormalTex",
+            "m_Type": 4
+          },
+          {
+            "m_Attributes": [
+              "'Enum(UV0,0, UV1,1)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Normal UV",
+            "m_Flags": 0,
+            "m_Name": "_NormalUV",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Off,0, U,1, V,2, UV,3)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Particle Offset",
+            "m_Flags": 0,
+            "m_Name": "_NormalOffset",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "UV Scroll",
+            "m_Flags": 0,
+            "m_Name": "_NormalSpeed",
+            "m_Type": 1
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Rot 0,0, Rot 90,1, Rot 180,2, Rot 270,3)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Normal Rotate",
+            "m_Flags": 0,
+            "m_Name": "_NormalRotate",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Use Texture Settings,0, Repeat,1, Clamp,2)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Wrap U",
+            "m_Flags": 0,
+            "m_Name": "_NormalWrapU",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Use Texture Settings,0, Repeat,1, Clamp,2)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Wrap V",
+            "m_Flags": 0,
+            "m_Name": "_NormalWrapV",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Normal Midtone Value",
+            "m_Flags": 0,
+            "m_Name": "_NormalMidValue",
+            "m_Type": 3
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Normal Shadow Value",
+            "m_Flags": 0,
+            "m_Name": "_NormalShadowValue",
+            "m_Type": 3
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Normal Color Mult",
+            "m_Flags": 0,
+            "m_Name": "_NormalColorMult",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(UV0,0, UV1,1)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "UV",
+            "m_Flags": 0,
+            "m_Name": "_NormalGradientUV",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Gradient Color Mult",
+            "m_Flags": 0,
+            "m_Name": "_NormalGradientColorMult",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(World,0, Prefab,1, Object,2, View,3)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Normal Light Space",
+            "m_Flags": 0,
+            "m_Name": "_LightSpace",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Direction,0, Position,1)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Normal Light Type",
+            "m_Flags": 0,
+            "m_Name": "_LightType",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 1.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Normal Light Vector XYZ",
+            "m_Flags": 0,
+            "m_Name": "_LightVector",
+            "m_Type": 1
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "'white'",
+              "m_TexDim": "2"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Mask",
+            "m_Flags": 0,
+            "m_Name": "_MaskTex",
+            "m_Type": 4
+          },
+          {
+            "m_Attributes": [
+              "'Enum(UV0,0, UV1,1)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "UV",
+            "m_Flags": 0,
+            "m_Name": "_MaskUV",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Rot 0,0, Rot 90,1, Rot 180,2, Rot 270,3)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Rotate",
+            "m_Flags": 0,
+            "m_Name": "_MaskRotate",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Mask Speed XY",
+            "m_Flags": 0,
+            "m_Name": "_MaskSpeed",
+            "m_Type": 1
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Mask Color Mult",
+            "m_Flags": 0,
+            "m_Name": "_MaskColorMult",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Mask Color Add",
+            "m_Flags": 0,
+            "m_Name": "_MaskColorAdd",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Mask Alpha Mult",
+            "m_Flags": 0,
+            "m_Name": "_MaskAlphaMult",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Mask Alpha Add",
+            "m_Flags": 0,
+            "m_Name": "_MaskAlphaAdd",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Mask Dissolve Mult",
+            "m_Flags": 0,
+            "m_Name": "_MaskDissolveMult",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Mask Dissolve Add",
+            "m_Flags": 0,
+            "m_Name": "_MaskDissolveAdd",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Use Texture Settings,0, Repeat,1, Clamp,2)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Wrap U",
+            "m_Flags": 0,
+            "m_Name": "_MaskWrapU",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Use Texture Settings,0, Repeat,1, Clamp,2)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Wrap V",
+            "m_Flags": 0,
+            "m_Name": "_MaskWrapV",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(UV0,0, UV1,1)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "UV",
+            "m_Flags": 0,
+            "m_Name": "_MaskGradientUV",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Rot 0,0, Rot 90,1, Rot 180,2, Rot 270,3)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Rotate",
+            "m_Flags": 0,
+            "m_Name": "_MaskGradientRotate",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Gradient Color Mult",
+            "m_Flags": 0,
+            "m_Name": "_MaskGradientColorMult",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Gradient Color Add",
+            "m_Flags": 0,
+            "m_Name": "_MaskGradientColorAdd",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Gradient Alpha Mult",
+            "m_Flags": 0,
+            "m_Name": "_MaskGradientAlphaMult",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Gradient Alpha Add",
+            "m_Flags": 0,
+            "m_Name": "_MaskGradientAlphaAdd",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Gradient Dissolve Mult",
+            "m_Flags": 0,
+            "m_Name": "_MaskGradientDissolveMult",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Gradient Dissolve Add",
+            "m_Flags": 0,
+            "m_Name": "_MaskGradientDissolveAdd",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Gradient Distort Mult",
+            "m_Flags": 0,
+            "m_Name": "_MaskGradientDistortMult",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Gradient Distort Add",
+            "m_Flags": 0,
+            "m_Name": "_MaskGradientDistortAdd",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Material Dissolve",
+            "m_Flags": 0,
+            "m_Name": "_MaterialDissolve",
+            "m_Type": 3
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.5,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Dissolve Thickness",
+            "m_Flags": 0,
+            "m_Name": "_DissolveThickness",
+            "m_Type": 3
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "'white'",
+              "m_TexDim": "2"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Dissolve",
+            "m_Flags": 0,
+            "m_Name": "_DissolveTex",
+            "m_Type": 4
+          },
+          {
+            "m_Attributes": [
+              "'Enum(UV0,0, UV1,1)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Dissolve UV",
+            "m_Flags": 0,
+            "m_Name": "_DissolveUV",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Rot 0,0, Rot 90,1, Rot 180,2, Rot 270,3)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": " ",
+            "m_Flags": 0,
+            "m_Name": "_DissolveRotate",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Dissolve Speed",
+            "m_Flags": 0,
+            "m_Name": "_DissolveSpeed",
+            "m_Type": 1
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Dissolve Color Mult",
+            "m_Flags": 0,
+            "m_Name": "_DissolveColorMult",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Dissolve Color Add",
+            "m_Flags": 0,
+            "m_Name": "_DissolveColorAdd",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Dissolve Alpha Mult",
+            "m_Flags": 0,
+            "m_Name": "_DissolveAlphaMult",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Dissolve Alpha Add",
+            "m_Flags": 0,
+            "m_Name": "_DissolveAlphaAdd",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Use Texture Settings,0, Repeat,1, Clamp,2)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Wrap U",
+            "m_Flags": 0,
+            "m_Name": "_DissolveWrapU",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Use Texture Settings,0, Repeat,1, Clamp,2)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Wrap V",
+            "m_Flags": 0,
+            "m_Name": "_DissolveWrapV",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.05000000074505806,
+            "m_DefValue[1]": 0.05000000074505806,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Distort Strength",
+            "m_Flags": 0,
+            "m_Name": "_DistortStrength",
+            "m_Type": 1
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "'bump'",
+              "m_TexDim": "2"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Distort",
+            "m_Flags": 0,
+            "m_Name": "_DistortTex",
+            "m_Type": 4
+          },
+          {
+            "m_Attributes": [
+              "'Enum(UV0,0, UV1,1)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Distort UV",
+            "m_Flags": 0,
+            "m_Name": "_DistortUV",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Rot 0,0, Rot 90,1, Rot 180,2, Rot 270,3)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Distort Rotate",
+            "m_Flags": 0,
+            "m_Name": "_DistortRotate",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 1.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Distort Speed",
+            "m_Flags": 0,
+            "m_Name": "_DistortSpeed",
+            "m_Type": 1
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Use Texture Settings,0, Repeat,1, Clamp,2)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Wrap U",
+            "m_Flags": 0,
+            "m_Name": "_DistortWrapU",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [
+              "'Enum(Use Texture Settings,0, Repeat,1, Clamp,2)'"
+            ],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Wrap V",
+            "m_Flags": 0,
+            "m_Name": "_DistortWrapV",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 2.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Deploy Zone Stencil Value",
+            "m_Flags": 1,
+            "m_Name": "_DeployZoneStencilValue",
+            "m_Type": 2
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.8999999761581421,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Team Color RadiusMin",
+            "m_Flags": 0,
+            "m_Name": "_TeamColorRingRadiusMin",
+            "m_Type": 3
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Team Color RadiusMax",
+            "m_Flags": 0,
+            "m_Name": "_TeamColorRingRadiusMax",
+            "m_Type": 3
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 1.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 1.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Team Color Blend",
+            "m_Flags": 0,
+            "m_Name": "_TeamColorRingBlend",
+            "m_Type": 3
+          },
+          {
+            "m_Attributes": [],
+            "m_DefTexture": {
+              "m_DefaultName": "''",
+              "m_TexDim": "1"
+            },
+            "m_DefValue[0]": 0.0,
+            "m_DefValue[1]": 0.0,
+            "m_DefValue[2]": 0.0,
+            "m_DefValue[3]": 0.0,
+            "m_Description": "Team Color - C# controlled",
+            "m_Flags": 0,
+            "m_Name": "_TeamColorRingColor",
+            "m_Type": 0
+          }
+        ]
+      },
+      "m_SubShaders": [
+        {
+          "m_LOD": 300,
+          "m_Passes": [
+            {
+              "m_HasInstancingVariant": "False",
+              "m_HasProceduralInstancingVariant": "False",
+              "m_Name": "''",
+              "m_NameIndices": "[('UnityPerDraw', 0), ('unity_ObjectToWorld', 1), ('unity_WorldToObject', 2)]",
+              "m_ProgramMask": "6",
+              "m_State": "{'m_Name': 'Default', 'rtBlend0': {'srcBlend': {'val': 1.0, 'name': '<noninit>'}, 'destBlend': {'val': 10.0, 'name': '<noninit>'}, 'srcBlendAlpha': {'val': 1.0, 'name': '<noninit>'}, 'destBlendAlpha': {'val': 10.0, 'name': '<noninit>'}, 'blendOp': {'val': 0.0, 'name': '<noninit>'}, 'blendOpAlpha': {'val': 0.0, 'name': '<noninit>'}, 'colMask': {'val': 14.0, 'name': '<noninit>'}}, 'rtBlend1': {'srcBlend': {'val': 1.0, 'name': '<noninit>'}, 'destBlend': {'val': 0.0, 'name': '<noninit>'}, 'srcBlendAlpha': {'val': 1.0, 'name': '<noninit>'}, 'destBlendAlpha': {'val': 0.0, 'name': '<noninit>'}, 'blendOp': {'val': 0.0, 'name': '<noninit>'}, 'blendOpAlpha': {'val': 0.0, 'name': '<noninit>'}, 'colMask': {'val': 15.0, 'name': '<noninit>'}}, 'rtBlend2': {'srcBlend': {'val': 1.0, 'name': '<noninit>'}, 'destBlend': {'val': 0.0, 'name': '<noninit>'}, 'srcBlendAlpha': {'val': 1.0, 'name': '<noninit>'}, 'destBlendAlpha': {'val': 0.0, 'name': '<noninit>'}, 'blendOp': {'val': 0.0, 'name': '<noninit>'}, 'blendOpAlpha': {'val': 0.0, 'name': '<noninit>'}, 'colMask': {'val': 15.0, 'name': '<noninit>'}}, 'rtBlend3': {'srcBlend': {'val': 1.0, 'name': '<noninit>'}, 'destBlend': {'val': 0.0, 'name': '<noninit>'}, 'srcBlendAlpha': {'val': 1.0, 'name': '<noninit>'}, 'destBlendAlpha': {'val': 0.0, 'name': '<noninit>'}, 'blendOp': {'val': 0.0, 'name': '<noninit>'}, 'blendOpAlpha': {'val': 0.0, 'name': '<noninit>'}, 'colMask': {'val': 15.0, 'name': '<noninit>'}}, 'rtBlend4': {'srcBlend': {'val': 1.0, 'name': '<noninit>'}, 'destBlend': {'val': 0.0, 'name': '<noninit>'}, 'srcBlendAlpha': {'val': 1.0, 'name': '<noninit>'}, 'destBlendAlpha': {'val': 0.0, 'name': '<noninit>'}, 'blendOp': {'val': 0.0, 'name': '<noninit>'}, 'blendOpAlpha': {'val': 0.0, 'name': '<noninit>'}, 'colMask': {'val': 15.0, 'name': '<noninit>'}}, 'rtBlend5': {'srcBlend': {'val': 1.0, 'name': '<noninit>'}, 'destBlend': {'val': 0.0, 'name': '<noninit>'}, 'srcBlendAlpha': {'val': 1.0, 'name': '<noninit>'}, 'destBlendAlpha': {'val': 0.0, 'name': '<noninit>'}, 'blendOp': {'val': 0.0, 'name': '<noninit>'}, 'blendOpAlpha': {'val': 0.0, 'name': '<noninit>'}, 'colMask': {'val': 15.0, 'name': '<noninit>'}}, 'rtBlend6': {'srcBlend': {'val': 1.0, 'name': '<noninit>'}, 'destBlend': {'val': 0.0, 'name': '<noninit>'}, 'srcBlendAlpha': {'val': 1.0, 'name': '<noninit>'}, 'destBlendAlpha': {'val': 0.0, 'name': '<noninit>'}, 'blendOp': {'val': 0.0, 'name': '<noninit>'}, 'blendOpAlpha': {'val': 0.0, 'name': '<noninit>'}, 'colMask': {'val': 15.0, 'name': '<noninit>'}}, 'rtBlend7': {'srcBlend': {'val': 1.0, 'name': '<noninit>'}, 'destBlend': {'val': 0.0, 'name': '<noninit>'}, 'srcBlendAlpha': {'val': 1.0, 'name': '<noninit>'}, 'destBlendAlpha': {'val': 0.0, 'name': '<noninit>'}, 'blendOp': {'val': 0.0, 'name': '<noninit>'}, 'blendOpAlpha': {'val': 0.0, 'name': '<noninit>'}, 'colMask': {'val': 15.0, 'name': '<noninit>'}}, 'rtSeparateBlend': False, 'zClip': {'val': 1.0, 'name': '<noninit>'}, 'zTest': {'val': 4.0, 'name': '<noninit>'}, 'zWrite': {'val': 0.0, 'name': '<noninit>'}, 'culling': {'val': 2.0, 'name': '<noninit>'}, 'conservative': {'val': 0.0, 'name': '<noninit>'}, 'offsetFactor': {'val': 0.0, 'name': '<noninit>'}, 'offsetUnits': {'val': 0.0, 'name': '<noninit>'}, 'alphaToMask': {'val': 0.0, 'name': '<noninit>'}, 'stencilOp': {'pass': {'val': 0.0, 'name': '<noninit>'}, 'fail': {'val': 0.0, 'name': '<noninit>'}, 'zFail': {'val': 0.0, 'name': '<noninit>'}, 'comp': {'val': 7.0, 'name': '<noninit>'}}, 'stencilOpFront': {'pass': {'val': 0.0, 'name': '<noninit>'}, 'fail': {'val': 0.0, 'name': '<noninit>'}, 'zFail': {'val': 0.0, 'name': '<noninit>'}, 'comp': {'val': 8.0, 'name': '<noninit>'}}, 'stencilOpBack': {'pass': {'val': 0.0, 'name': '<noninit>'}, 'fail': {'val': 0.0, 'name': '<noninit>'}, 'zFail': {'val': 0.0, 'name': '<noninit>'}, 'comp': {'val': 8.0, 'name': '<noninit>'}}, 'stencilReadMask': {'val': 255.0, 'name': '<noninit>'}, 'stencilWriteMask': {'val': 255.0, 'name': '<noninit>'}, 'stencilRef': {'val': 0.0, 'name': '_DeployZoneStencilValue'}, 'fogStart': {'val': 0.0, 'name': 'unity_FogStart'}, 'fogEnd': {'val': 0.0, 'name': 'unity_FogEnd'}, 'fogDensity': {'val': 0.0, 'name': 'unity_FogDensity'}, 'fogColor': {'x': {'val': 0.0, 'name': '<noninit>'}, 'y': {'val': 0.0, 'name': '<noninit>'}, 'z': {'val': 0.0, 'name': '<noninit>'}, 'w': {'val': 0.0, 'name': '<noninit>'}, 'name': 'unity_FogColor'}, 'fogMode': -1, 'gpuProgramID': 25793, 'm_Tags': {'tags': [('DisableBatching', 'true'), ('FORCENOSHADOWCASTING', 'true'), ('IGNOREPROJECTOR', 'true'), ('PreviewType', 'Plane'), ('QUEUE', 'Transparent'), ('RenderPipeline', 'UniversalPipeline'), ('RenderType', 'Transparent')]}, 'm_LOD': 300, 'lighting': False}",
+              "m_Tags": "{'tags': []}",
+              "m_TextureName": "''",
+              "m_Type": "0",
+              "m_UseName": "''",
+              "progDomain": "{'m_SubPrograms': [], 'm_PlayerSubPrograms': [], 'm_ParameterBlobIndices': [], 'm_CommonParameters': {'m_VectorParams': [], 'm_MatrixParams': [], 'm_TextureParams': [], 'm_BufferParams': [], 'm_ConstantBuffers': [], 'm_ConstantBufferBindings': [], 'm_UAVParams': [], 'm_Samplers': []}, 'm_SerializedKeywordStateMask': []}",
+              "progFragment": "{'m_SubPrograms': [], 'm_PlayerSubPrograms': [], 'm_ParameterBlobIndices': [], 'm_CommonParameters': {'m_VectorParams': [], 'm_MatrixParams': [], 'm_TextureParams': [], 'm_BufferParams': [], 'm_ConstantBuffers': [], 'm_ConstantBufferBindings': [], 'm_UAVParams': [], 'm_Samplers': []}, 'm_SerializedKeywordStateMask': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]}",
+              "progGeometry": "{'m_SubPrograms': [], 'm_PlayerSubPrograms': [], 'm_ParameterBlobIndices': [], 'm_CommonParameters': {'m_VectorParams': [], 'm_MatrixParams': [], 'm_TextureParams': [], 'm_BufferParams': [], 'm_ConstantBuffers': [], 'm_ConstantBufferBindings': [], 'm_UAVParams': [], 'm_Samplers': []}, 'm_SerializedKeywordStateMask': []}",
+              "progHull": "{'m_SubPrograms': [], 'm_PlayerSubPrograms': [], 'm_ParameterBlobIndices': [], 'm_CommonParameters': {'m_VectorParams': [], 'm_MatrixParams': [], 'm_TextureParams': [], 'm_BufferParams': [], 'm_ConstantBuffers': [], 'm_ConstantBufferBindings': [], 'm_UAVParams': [], 'm_Samplers': []}, 'm_SerializedKeywordStateMask': []}",
+              "progRayTracing": "{'m_SubPrograms': [], 'm_PlayerSubPrograms': [], 'm_ParameterBlobIndices': [], 'm_CommonParameters': {'m_VectorParams': [], 'm_MatrixParams': [], 'm_TextureParams': [], 'm_BufferParams': [], 'm_ConstantBuffers': [], 'm_ConstantBufferBindings': [], 'm_UAVParams': [], 'm_Samplers': []}, 'm_SerializedKeywordStateMask': []}",
+              "progVertex": "{'m_SubPrograms': [], 'm_PlayerSubPrograms': [[], [], [], [{'m_BlobIndex': 44, 'm_KeywordIndices': [], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 45, 'm_KeywordIndices': [11], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 46, 'm_KeywordIndices': [9, 11], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 47, 'm_KeywordIndices': [7, 9, 11], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 48, 'm_KeywordIndices': [10, 11], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 49, 'm_KeywordIndices': [9, 10, 11], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 50, 'm_KeywordIndices': [11, 12], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 51, 'm_KeywordIndices': [6, 7, 11, 12], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 52, 'm_KeywordIndices': [9, 11, 12], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 53, 'm_KeywordIndices': [13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 54, 'm_KeywordIndices': [9, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 55, 'm_KeywordIndices': [11, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 56, 'm_KeywordIndices': [9, 11, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 57, 'm_KeywordIndices': [10, 11, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 58, 'm_KeywordIndices': [9, 10, 11, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 59, 'm_KeywordIndices': [9, 11, 12, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 60, 'm_KeywordIndices': [7, 9, 11, 12, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 61, 'm_KeywordIndices': [10, 11, 12, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 62, 'm_KeywordIndices': [9, 10, 11, 12, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 63, 'm_KeywordIndices': [14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 64, 'm_KeywordIndices': [7, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 65, 'm_KeywordIndices': [11, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 66, 'm_KeywordIndices': [7, 11, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 67, 'm_KeywordIndices': [9, 11, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 68, 'm_KeywordIndices': [7, 9, 11, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 69, 'm_KeywordIndices': [10, 12, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 70, 'm_KeywordIndices': [11, 12, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 71, 'm_KeywordIndices': [6, 7, 11, 12, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 72, 'm_KeywordIndices': [9, 11, 12, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 73, 'm_KeywordIndices': [10, 11, 12, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 74, 'm_KeywordIndices': [9, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 75, 'm_KeywordIndices': [9, 10, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 76, 'm_KeywordIndices': [9, 11, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 77, 'm_KeywordIndices': [6, 9, 11, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 78, 'm_KeywordIndices': [10, 11, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 79, 'm_KeywordIndices': [9, 10, 11, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 80, 'm_KeywordIndices': [7, 9, 10, 11, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 81, 'm_KeywordIndices': [9, 12, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 82, 'm_KeywordIndices': [9, 11, 12, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 83, 'm_KeywordIndices': [9, 10, 11, 12, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 84, 'm_KeywordIndices': [9, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 85, 'm_KeywordIndices': [11, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 86, 'm_KeywordIndices': [9, 11, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 87, 'm_KeywordIndices': [10, 11, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 88, 'm_KeywordIndices': [9, 10, 11, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 89, 'm_KeywordIndices': [9, 10, 12, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 90, 'm_KeywordIndices': [11, 12, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 91, 'm_KeywordIndices': [9, 11, 12, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 92, 'm_KeywordIndices': [10, 11, 12, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 93, 'm_KeywordIndices': [9, 10, 11, 12, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 94, 'm_KeywordIndices': [9, 11, 13, 18], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 95, 'm_KeywordIndices': [9, 10, 11, 13, 18], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 96, 'm_KeywordIndices': [9, 11, 12, 13, 14, 18], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 97, 'm_KeywordIndices': [9, 11, 13, 16, 18], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 98, 'm_KeywordIndices': [9, 10, 13, 14, 16, 18], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 99, 'm_KeywordIndices': [9, 11, 14, 16, 18, 19], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 100, 'm_KeywordIndices': [10, 11, 12, 20], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 101, 'm_KeywordIndices': [9, 12, 16, 20], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 102, 'm_KeywordIndices': [7, 9, 10, 11, 12, 13, 18, 20], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 103, 'm_KeywordIndices': [10, 11, 12, 13, 16, 18, 20], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 104, 'm_KeywordIndices': [9, 11, 12, 21], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 105, 'm_KeywordIndices': [10, 11, 12, 13, 16, 21], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 106, 'm_KeywordIndices': [23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 107, 'm_KeywordIndices': [11, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 108, 'm_KeywordIndices': [9, 11, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 109, 'm_KeywordIndices': [7, 9, 11, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 110, 'm_KeywordIndices': [10, 11, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 111, 'm_KeywordIndices': [9, 10, 11, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 112, 'm_KeywordIndices': [11, 12, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 113, 'm_KeywordIndices': [6, 7, 11, 12, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 114, 'm_KeywordIndices': [9, 11, 12, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 115, 'm_KeywordIndices': [13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 116, 'm_KeywordIndices': [9, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 117, 'm_KeywordIndices': [11, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 118, 'm_KeywordIndices': [9, 11, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 119, 'm_KeywordIndices': [10, 11, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 120, 'm_KeywordIndices': [9, 10, 11, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 121, 'm_KeywordIndices': [9, 11, 12, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 122, 'm_KeywordIndices': [7, 9, 11, 12, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 123, 'm_KeywordIndices': [10, 11, 12, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 124, 'm_KeywordIndices': [9, 10, 11, 12, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 125, 'm_KeywordIndices': [14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 126, 'm_KeywordIndices': [7, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 127, 'm_KeywordIndices': [11, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 128, 'm_KeywordIndices': [7, 11, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 129, 'm_KeywordIndices': [9, 11, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 130, 'm_KeywordIndices': [7, 9, 11, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 131, 'm_KeywordIndices': [10, 12, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 132, 'm_KeywordIndices': [11, 12, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 133, 'm_KeywordIndices': [6, 7, 11, 12, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 134, 'm_KeywordIndices': [9, 11, 12, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 135, 'm_KeywordIndices': [10, 11, 12, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 136, 'm_KeywordIndices': [9, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 137, 'm_KeywordIndices': [9, 10, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 138, 'm_KeywordIndices': [9, 11, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 139, 'm_KeywordIndices': [6, 9, 11, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 140, 'm_KeywordIndices': [10, 11, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 141, 'm_KeywordIndices': [9, 10, 11, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 142, 'm_KeywordIndices': [7, 9, 10, 11, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 143, 'm_KeywordIndices': [9, 12, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 144, 'm_KeywordIndices': [9, 11, 12, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 145, 'm_KeywordIndices': [9, 10, 11, 12, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 146, 'm_KeywordIndices': [9, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 147, 'm_KeywordIndices': [11, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 148, 'm_KeywordIndices': [9, 11, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 149, 'm_KeywordIndices': [10, 11, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 150, 'm_KeywordIndices': [9, 10, 11, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 151, 'm_KeywordIndices': [9, 10, 12, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 152, 'm_KeywordIndices': [11, 12, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 153, 'm_KeywordIndices': [9, 11, 12, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 154, 'm_KeywordIndices': [10, 11, 12, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 155, 'm_KeywordIndices': [9, 10, 11, 12, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 156, 'm_KeywordIndices': [9, 11, 13, 18, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 157, 'm_KeywordIndices': [9, 10, 11, 13, 18, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 158, 'm_KeywordIndices': [9, 11, 12, 13, 14, 18, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 159, 'm_KeywordIndices': [9, 11, 13, 16, 18, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 160, 'm_KeywordIndices': [9, 10, 13, 14, 16, 18, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 161, 'm_KeywordIndices': [9, 11, 14, 16, 18, 19, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 162, 'm_KeywordIndices': [10, 11, 12, 20, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 163, 'm_KeywordIndices': [9, 12, 16, 20, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 164, 'm_KeywordIndices': [7, 9, 10, 11, 12, 13, 18, 20, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 165, 'm_KeywordIndices': [10, 11, 12, 13, 16, 18, 20, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 166, 'm_KeywordIndices': [9, 11, 12, 21, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 167, 'm_KeywordIndices': [10, 11, 12, 13, 16, 21, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 3}, {'m_BlobIndex': 56, 'm_KeywordIndices': [], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 57, 'm_KeywordIndices': [11], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 58, 'm_KeywordIndices': [9, 11], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 59, 'm_KeywordIndices': [7, 9, 11], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 60, 'm_KeywordIndices': [10, 11], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 61, 'm_KeywordIndices': [9, 10, 11], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 62, 'm_KeywordIndices': [11, 12], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 63, 'm_KeywordIndices': [6, 7, 11, 12], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 64, 'm_KeywordIndices': [9, 11, 12], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 65, 'm_KeywordIndices': [13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 66, 'm_KeywordIndices': [9, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 67, 'm_KeywordIndices': [11, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 68, 'm_KeywordIndices': [9, 11, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 69, 'm_KeywordIndices': [10, 11, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 70, 'm_KeywordIndices': [9, 10, 11, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 71, 'm_KeywordIndices': [9, 11, 12, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 72, 'm_KeywordIndices': [7, 9, 11, 12, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 73, 'm_KeywordIndices': [10, 11, 12, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 74, 'm_KeywordIndices': [9, 10, 11, 12, 13], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 75, 'm_KeywordIndices': [14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 76, 'm_KeywordIndices': [7, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 77, 'm_KeywordIndices': [11, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 78, 'm_KeywordIndices': [7, 11, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 79, 'm_KeywordIndices': [9, 11, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 80, 'm_KeywordIndices': [7, 9, 11, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 81, 'm_KeywordIndices': [10, 12, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 82, 'm_KeywordIndices': [11, 12, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 83, 'm_KeywordIndices': [6, 7, 11, 12, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 84, 'm_KeywordIndices': [9, 11, 12, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 85, 'm_KeywordIndices': [10, 11, 12, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 86, 'm_KeywordIndices': [9, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 87, 'm_KeywordIndices': [9, 10, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 88, 'm_KeywordIndices': [9, 11, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 89, 'm_KeywordIndices': [6, 9, 11, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 90, 'm_KeywordIndices': [10, 11, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 91, 'm_KeywordIndices': [9, 10, 11, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 92, 'm_KeywordIndices': [7, 9, 10, 11, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 93, 'm_KeywordIndices': [9, 12, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 94, 'm_KeywordIndices': [9, 11, 12, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 95, 'm_KeywordIndices': [9, 10, 11, 12, 13, 14], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 96, 'm_KeywordIndices': [9, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 97, 'm_KeywordIndices': [11, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 98, 'm_KeywordIndices': [9, 11, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 99, 'm_KeywordIndices': [10, 11, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 100, 'm_KeywordIndices': [9, 10, 11, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 101, 'm_KeywordIndices': [9, 10, 12, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 102, 'm_KeywordIndices': [11, 12, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 103, 'm_KeywordIndices': [9, 11, 12, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 104, 'm_KeywordIndices': [10, 11, 12, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 105, 'm_KeywordIndices': [9, 10, 11, 12, 13, 16], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 106, 'm_KeywordIndices': [9, 11, 13, 18], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 107, 'm_KeywordIndices': [9, 10, 11, 13, 18], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 108, 'm_KeywordIndices': [9, 11, 12, 13, 14, 18], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 109, 'm_KeywordIndices': [9, 11, 13, 16, 18], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 110, 'm_KeywordIndices': [9, 10, 13, 14, 16, 18], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 111, 'm_KeywordIndices': [9, 11, 14, 16, 18, 19], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 112, 'm_KeywordIndices': [10, 11, 12, 20], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 113, 'm_KeywordIndices': [9, 12, 16, 20], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 114, 'm_KeywordIndices': [7, 9, 10, 11, 12, 13, 18, 20], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 115, 'm_KeywordIndices': [10, 11, 12, 13, 16, 18, 20], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 116, 'm_KeywordIndices': [9, 11, 12, 21], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 117, 'm_KeywordIndices': [10, 11, 12, 13, 16, 21], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 118, 'm_KeywordIndices': [23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 119, 'm_KeywordIndices': [11, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 120, 'm_KeywordIndices': [9, 11, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 121, 'm_KeywordIndices': [7, 9, 11, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 122, 'm_KeywordIndices': [10, 11, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 123, 'm_KeywordIndices': [9, 10, 11, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 124, 'm_KeywordIndices': [11, 12, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 125, 'm_KeywordIndices': [6, 7, 11, 12, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 126, 'm_KeywordIndices': [9, 11, 12, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 127, 'm_KeywordIndices': [13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 128, 'm_KeywordIndices': [9, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 129, 'm_KeywordIndices': [11, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 130, 'm_KeywordIndices': [9, 11, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 131, 'm_KeywordIndices': [10, 11, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 132, 'm_KeywordIndices': [9, 10, 11, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 133, 'm_KeywordIndices': [9, 11, 12, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 134, 'm_KeywordIndices': [7, 9, 11, 12, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 135, 'm_KeywordIndices': [10, 11, 12, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 136, 'm_KeywordIndices': [9, 10, 11, 12, 13, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 137, 'm_KeywordIndices': [14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 138, 'm_KeywordIndices': [7, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 139, 'm_KeywordIndices': [11, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 140, 'm_KeywordIndices': [7, 11, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 141, 'm_KeywordIndices': [9, 11, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 142, 'm_KeywordIndices': [7, 9, 11, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 143, 'm_KeywordIndices': [10, 12, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 144, 'm_KeywordIndices': [11, 12, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 145, 'm_KeywordIndices': [6, 7, 11, 12, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 146, 'm_KeywordIndices': [9, 11, 12, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 147, 'm_KeywordIndices': [10, 11, 12, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 148, 'm_KeywordIndices': [9, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 149, 'm_KeywordIndices': [9, 10, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 150, 'm_KeywordIndices': [9, 11, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 151, 'm_KeywordIndices': [6, 9, 11, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 152, 'm_KeywordIndices': [10, 11, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 153, 'm_KeywordIndices': [9, 10, 11, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 154, 'm_KeywordIndices': [7, 9, 10, 11, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 155, 'm_KeywordIndices': [9, 12, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 156, 'm_KeywordIndices': [9, 11, 12, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 157, 'm_KeywordIndices': [9, 10, 11, 12, 13, 14, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 158, 'm_KeywordIndices': [9, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 159, 'm_KeywordIndices': [11, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 160, 'm_KeywordIndices': [9, 11, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 161, 'm_KeywordIndices': [10, 11, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 162, 'm_KeywordIndices': [9, 10, 11, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 163, 'm_KeywordIndices': [9, 10, 12, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 164, 'm_KeywordIndices': [11, 12, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 165, 'm_KeywordIndices': [9, 11, 12, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 166, 'm_KeywordIndices': [10, 11, 12, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 167, 'm_KeywordIndices': [9, 10, 11, 12, 13, 16, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 168, 'm_KeywordIndices': [9, 11, 13, 18, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 169, 'm_KeywordIndices': [9, 10, 11, 13, 18, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 170, 'm_KeywordIndices': [9, 11, 12, 13, 14, 18, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 171, 'm_KeywordIndices': [9, 11, 13, 16, 18, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 172, 'm_KeywordIndices': [9, 10, 13, 14, 16, 18, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 173, 'm_KeywordIndices': [9, 11, 14, 16, 18, 19, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 174, 'm_KeywordIndices': [10, 11, 12, 20, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 175, 'm_KeywordIndices': [9, 12, 16, 20, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 176, 'm_KeywordIndices': [7, 9, 10, 11, 12, 13, 18, 20, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 177, 'm_KeywordIndices': [10, 11, 12, 13, 16, 18, 20, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 178, 'm_KeywordIndices': [9, 11, 12, 21, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}, {'m_BlobIndex': 179, 'm_KeywordIndices': [10, 11, 12, 13, 16, 21, 23], 'm_ShaderRequirements': 1101803, 'm_GpuProgramType': 25}]], 'm_ParameterBlobIndices': [[], [], [], [0, 1, 2, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 14, 15, 16, 0, 0, 1, 1, 2, 2, 17, 5, 6, 7, 18, 9, 19, 11, 20, 12, 13, 13, 21, 14, 16, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 0, 1, 2, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 14, 15, 16, 0, 0, 1, 1, 2, 2, 17, 5, 6, 7, 18, 9, 19, 11, 20, 12, 13, 13, 21, 14, 16, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 0, 1, 2, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 14, 15, 16, 17, 17, 18, 18, 19, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 0, 1, 2, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 14, 15, 16, 17, 17, 18, 18, 19, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55]], 'm_CommonParameters': {'m_VectorParams': [], 'm_MatrixParams': [], 'm_TextureParams': [], 'm_BufferParams': [], 'm_ConstantBuffers': [{'m_NameIndex': 0, 'm_MatrixParams': [{'m_NameIndex': 1, 'm_Index': 0, 'm_ArraySize': 0, 'm_Type': 0, 'm_RowCount': 4}, {'m_NameIndex': 2, 'm_Index': 64, 'm_ArraySize': 0, 'm_Type': 0, 'm_RowCount': 4}], 'm_VectorParams': [], 'm_StructParams': [], 'm_Size': 720, 'm_IsPartialCB': True}], 'm_ConstantBufferBindings': [], 'm_UAVParams': [], 'm_Samplers': []}, 'm_SerializedKeywordStateMask': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]}"
+            }
+          ],
+          "m_Tags": {
+            "tags": [
+              "('DisableBatching', 'true')",
+              "('FORCENOSHADOWCASTING', 'true')",
+              "('IGNOREPROJECTOR', 'true')",
+              "('PreviewType', 'Plane')",
+              "('QUEUE', 'Transparent')",
+              "('RenderPipeline', 'UniversalPipeline')",
+              "('RenderType', 'Transparent')"
+            ]
+          }
+        }
+      ]
+    },
+    "m_ShaderIsBaked": true,
+    "offsets": [
+      [
+        0,
+        1405,
+        48989,
+        97405,
+        146588
+      ],
+      [
+        154598,
+        156043,
+        344879
+      ]
+    ],
+    "platforms": [
+      9,
+      18
+    ],
+    "stageCounts": [
+      1,
+      1
+    ]
+  }
+}

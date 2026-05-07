@@ -1,0 +1,84 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "6088d9e378b97c14986ea7daf9f72b3b",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.3636363,
+    "m_maximum": 0.9164618
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "6e4c9b01194b7084fb00e89f605daee4"
+    }
+  ],
+  "m_gold": "5",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "3c5e4381e6cec4298821d454ef694970",
+      "m_modifications": [
+        "a359cdf68daa2f942ae36ee039e12c9a"
+      ],
+      "m_offset": "-1, 1"
+    },
+    {
+      "m_assetReference": "3c5e4381e6cec4298821d454ef694970",
+      "m_modifications": [
+        "a359cdf68daa2f942ae36ee039e12c9a"
+      ],
+      "m_offset": "1, 1"
+    },
+    {
+      "m_assetReference": "3c5e4381e6cec4298821d454ef694970",
+      "m_modifications": [
+        "a359cdf68daa2f942ae36ee039e12c9a"
+      ],
+      "m_offset": "1, -1",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_assetReference": "3c5e4381e6cec4298821d454ef694970",
+      "m_modifications": [
+        "a359cdf68daa2f942ae36ee039e12c9a"
+      ],
+      "m_offset": "-1, -1"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "27c24c99cf6e342fcab4504c82ad8998",
+  "m_portraitImage": "ec0412a2190792943bfb9026ac5a4902,Indicator_Footmen_Pose",
+  "m_defaultSkin": "9121df45cb1ebf648b42c9b8c31678f2",
+  "m_collectionNameRef": "5471fb21c07c414082e25f4d38638d42",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "5ccb2f5632e7c47d3846eead9eab9e13",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "6bd5934cf7924e2eb1a7d924d0b1bb03",
+  "m_shortSummaryRef": "2ac368df55f84ad09889be06e7938bca",
+  "m_rewardStringRef": "b3e64408a2b8490fbc0f872a70fecfdb",
+  "m_stats": "e66ab3d37c5b8384696b2cfd417f9bce",
+  "m_traits": [
+    "bc3250b64554fc94f8aecb3da7aec320",
+    "6190bce9bf4db024d9a3748ff119128e",
+    "e66fe3a41f3def249b0c325daf824291"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Footman",
+  "m_equipPermission": "927e0fcfc677c4bdabb4cda9eea5abfc",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchaseEvent": "af3904f32029244c08cb2e07bf8aeafd",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "d4a8364c60de703449e7a0ea2463f3da",
+    "dd6cd6b294887cd43bf5cc8fe98d1c21",
+    "a889a980ee174f54a9edc38a154816f9"
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_Footmen_Celebration",
+    "m_bankName": "DX_Unit_Footmen"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "a1b157c1b64d4446f987596e5cda8777",
+  "name": "Footmen_Mini"
+}

@@ -1,0 +1,165 @@
+{
+  "asset_file": "CAB-10596abe3f0ceb1b6a2d071440dcc24a",
+  "container_paths": [
+    "c9e8fd3389bfadb4c8c4a62cde47274a"
+  ],
+  "name": "SigilRoad_WelderContract",
+  "object_type": "MonoBehaviour",
+  "path_id": 7916567296813031657,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "SigilRoad_WelderContract",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 6244205544174755609
+    },
+    "m_containerType": {
+      "m_path": "Gryphon.Client.UI.SkullRoad.SigilRoadPresenter"
+    },
+    "m_fieldDefinitions": [
+      {
+        "m_fieldId": {
+          "m_idString": "a55010b4fc794892b18dfeff746e2004"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "Title_Loc",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "Title"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "1ca23d4198aa4b62b4de8a43de480e32"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "SigilAmount_Current_Int",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "CurrentSigilRoadAmount"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "be8c8fc2cf834b3e9f9a2f1030c7532a"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "SigilAmount_Total_Int",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TotalSigilRoadAmount"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "2b260a41c13a413ea5ae781440160981"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Client.Framework.RumbleWeld.WelderListItemDataShell, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "ListItemDataShell",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "ListItemDataShell"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "ad55798f82d64bf9b7a39ca6851e588a"
+        },
+        "m_fieldType": {
+          "m_path": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "StartingItemIndex",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "StartingItemIndex"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "a8f012bc7ff047aa933be76698f75236"
+        },
+        "m_fieldType": {
+          "m_path": "System.Collections.Generic.List`1[[Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "TooltipStrings",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "TooltipStrings"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "8a086a9ac612441e92054feac968f6fd"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Client.UI.SkullRoad.SigilRoadPresenter+TooltipTransformData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "TooltipTransformData",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "Tooltip"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "81ff9cec0152495eac5ffb1659320c7d"
+        },
+        "m_fieldType": {
+          "m_path": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "BlockTooltip",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "BlockTooltip"
+        }
+      }
+    ],
+    "m_objectDefinitions": [],
+    "m_signalDefinitions": [],
+    "m_textDefinitions": [
+      {
+        "m_name": "loc_sigilamount",
+        "m_textId": {
+          "m_idString": "6bdd74125177403bbe3493fd304f44e0"
+        },
+        "m_textValue": {
+          "assetReference": {
+            "m_FileID": 13,
+            "m_PathID": 6731509945952384801
+          },
+          "m_assetGuid": "45d55a3def344c90b4bc7a94fca38353",
+          "m_dataType": 2,
+          "m_serializedVersion": 1
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "364b329b95026524eb6dfd15990c4df1"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "b2476d7551584434a446ba18829577db"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "d4fef6b0b3594c698450a9a44a0ccb72"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "08ccd3a09c814a1ebc3b0da692f42ade"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "655200f724d7467ea9fbdd4f234a4d08"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "6cc4318d42c2429a9c40c307dc9665a2"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "722e326c8200401c8d36fca806204bbe"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "b4f388b7a3704bc4a752e0afcac0cacd"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "72b5527856e447af9ba132c1aa77e5a0"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "707d5e1748244e1e88c0b3aaf7b26c5a"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "d96f81f849e04bf389ba702cdf545e21"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "a53e11f621b446958551d85c02342fd4"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "fcc3d754b3a54efc9ee7f317a9223d26"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "9f1d1e412ff14afd9baef9d001236c32"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Abomination",
+      "Gender": "Male",
+      "AudioFileName": "DX_Abomination_Ready_01.wav",
+      "ObjectName": "Abomination_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "91158e68f8804c1a97408df996b17997"
+    }
+  ],
+  "guid": "3afcb04f998dc854e93660dd5e28237f",
+  "name": "Abomination_Mini_VoiceOverStrings"
+}

@@ -1,0 +1,153 @@
+{
+  "$type": "Gryphon.Data.Missions.MissionArmyInfo, Assembly-CSharp",
+  "ReactorSets": [
+    "c57e6a5f60aeb774ab83ebef47e6fd3f"
+  ],
+  "UnitRotation": {
+    "x": "0",
+    "y": "1",
+    "z": "0",
+    "w": "0"
+  },
+  "BoardMiniInfos": [
+    {
+      "MiniReference": "f6379dec39f4447b483eb7b6a672597e",
+      "CohortReference": "8e689642e9080c94abdfe8d25b8f423a",
+      "HeroicMiniReference": "f6379dec39f4447b483eb7b6a672597e",
+      "TalentModifications": [
+        {
+          "TalentReference": "906bf0f651033fe4e89f7c4d0a80c7fe",
+          "EnabledIn": "Heroic"
+        }
+      ]
+    },
+    {
+      "MiniReference": "af242a8c5fe2242dabfaab2a6e2174c2",
+      "CohortReference": "6360a45a78392df408da7a42ff96d9c9",
+      "HeroicMiniReference": "af242a8c5fe2242dabfaab2a6e2174c2",
+      "TalentModifications": [
+        {
+          "TalentReference": "ff2db354d9405374eb00c6bc91989553",
+          "EnabledIn": "Heroic"
+        }
+      ]
+    },
+    {
+      "MiniReference": "724ebbab65fd2477db54c91707f4a6d8",
+      "CohortReference": "901504ab30eb79c49bdf73d49c4d20b0",
+      "HeroicMiniReference": "724ebbab65fd2477db54c91707f4a6d8",
+      "TalentModifications": [
+        {
+          "TalentReference": "baab700ba9fd80940af5102a0c7754e7",
+          "EnabledIn": "Heroic"
+        }
+      ]
+    },
+    {
+      "MiniReference": "e63c9fb8027924c40a4dc3ea251ae368",
+      "CohortReference": "eea6c869e5c0b3e49ba87022291c834d",
+      "HeroicMiniReference": "e63c9fb8027924c40a4dc3ea251ae368",
+      "TalentModifications": [
+        {
+          "TalentReference": "999be8b70ba4db94bb95ea673fb776ec",
+          "EnabledIn": "Heroic"
+        }
+      ]
+    },
+    {
+      "CohortReference": "ecab4c5f6114cd94ea3002a33df74304",
+      "HeroicMiniReference": "d6df87a31e7c2ae44aafe5d70fda7322",
+      "TalentModifications": [
+        {
+          "TalentReference": "bbae4f098e1016846811a50a1e02cbb7",
+          "EnabledIn": "Heroic"
+        }
+      ]
+    },
+    {
+      "CohortReference": "486d1ec80f699d74d8692bb484ea8e7c",
+      "HeroicMiniReference": "9085cfafc6ced4d97b590458dc179c62",
+      "TalentModifications": [
+        {
+          "TalentReference": "8ee7bc3a7216c5446bd3122ea2f4bf3c",
+          "EnabledIn": "Heroic"
+        }
+      ]
+    },
+    {
+      "CohortReference": "8e84d7a77714e1d44934a38d29e3ca3f",
+      "LevelDelta": "-1"
+    },
+    {
+      "HeroicMiniReference": "d8382e21b7209419192aa9de55d95a08",
+      "TalentModifications": [
+        {
+          "TalentReference": "46f7b9e7fa69e0647952f2b7e5f13d1c",
+          "EnabledIn": "Heroic"
+        }
+      ]
+    }
+  ],
+  "ArmyBoardAssetGUID": "9426c9d6176625546b8458fbc337ce05",
+  "Variants": [
+    {
+      "MissionVariant": "Campaign",
+      "GoldPerSecond": "0.100098",
+      "InitialGold": 0,
+      "HandSize": 2,
+      "ShuffleArmy": "Never",
+      "AI": {
+        "Enabled": true,
+        "InitialDelaySeconds": "5.0",
+        "DeployDelaySeconds": "3.0",
+        "PlayIntoCounters": true
+      }
+    },
+    {
+      "MissionVariant": "Surge",
+      "GoldPerSecond": "0.26001",
+      "InitialGold": 8,
+      "ShuffleArmy": "Never",
+      "AI": {
+        "Enabled": true,
+        "InitialDelaySeconds": "5.0",
+        "DeployDelaySeconds": "3.0"
+      }
+    },
+    {
+      "MissionVariant": "QuestSolo",
+      "GoldPerSecond": "0.27002",
+      "InitialGold": 8,
+      "ShuffleArmy": "Never",
+      "AI": {
+        "Enabled": true,
+        "InitialDelaySeconds": "5.0",
+        "DeployDelaySeconds": "3.0"
+      }
+    },
+    {
+      "MissionVariant": "QuestCooperative",
+      "GoldPerSecond": "0.550049",
+      "InitialGold": 9,
+      "ShuffleArmy": "Never",
+      "AI": {
+        "Enabled": true,
+        "InitialDelaySeconds": "5.0",
+        "DeployDelaySeconds": "3.0"
+      }
+    },
+    {
+      "MissionVariant": "Heroic",
+      "GoldPerSecond": "0.26001",
+      "HandSize": 2,
+      "ShuffleArmy": "Never",
+      "AI": {
+        "Enabled": true,
+        "InitialDelaySeconds": "5.0",
+        "DeployDelaySeconds": "3.0"
+      }
+    }
+  ],
+  "guid": "9828164efa835334aaf88b07662c119f",
+  "name": "0110_GoldtoothV3_MissionArmyInfo_ArmyEnemy"
+}

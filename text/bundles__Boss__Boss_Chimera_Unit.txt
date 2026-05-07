@@ -1,0 +1,44 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "1d1ee7d58c46ac442af7e4bfc0b78b23",
+    "f0b5bfaae75fb844c907b8a67e6ea0e6",
+    "2c43d0a30d935ea48af3eec33a7079a5",
+    "89d4b818e0ae0db43be2244bc2189752",
+    "9147a1d5545ad8c4aaa51ce8759cb171",
+    "2287394f507e02c4baa9c8efb7db54bd",
+    "1aa751c44ba30074fb100f1c76cfa196",
+    "08da992f5b89494418f7449bb357220f",
+    "65efd1f5b4d1de649a4c5b9f18d62c6f",
+    "52bdae946c30863419ca79a4d610a9e1",
+    "5c1952a681c534f2da07ef656f2893eb",
+    "cfbccbb10a5d3a440bc26c046545ee2a",
+    "2e24548669c47ba408b00aeba9870490"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 3, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Weapon_L",
+      "m_position": "-0.399902, 6, 3",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Weapon_R",
+      "m_position": "0.5, 6, 3",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "73ba8fc09c3bfff438f595e2d1e7a1c2",
+    "3e80b12b104dd3c4498dd05c9cdd5a10",
+    "ad1f2fc117bd9504184fab9d925e77ea"
+  ],
+  "m_unitFlags": "Creature,Boss,FlyingUnit",
+  "m_prepoolCount": 1,
+  "guid": "ace69257344f14a4eaf5e99b0f5246eb",
+  "name": "Boss_Chimera_Unit"
+}

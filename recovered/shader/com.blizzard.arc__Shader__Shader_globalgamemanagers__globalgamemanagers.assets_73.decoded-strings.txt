@@ -1,0 +1,77 @@
+$Globals0
+_BlitTexture_TexelSize
+_BlitMipLevel
+_Iteration
+_BlurParams
+_BlitTexture
+$Globals
+#ifdef VERTEX
+#version 300 es
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+#if HLSLCC_ENABLE_UNIFORM_BUFFERS
+#define UNITY_UNIFORM
+#define UNITY_UNIFORM uniform
+#endif
+#define UNITY_SUPPORTS_UNIFORM_LOCATION 1
+#if UNITY_SUPPORTS_UNIFORM_LOCATION
+#define UNITY_LOCATION(x) layout(location = x)
+#define UNITY_BINDING(x) layout(binding = x, std140)
+#define UNITY_LOCATION(x)
+#define UNITY_BINDING(x) layout(std140)
+uniform 
+vec4 _BlitScaleBias;
+out highp vec2 vs_TEXCOORD0;
+vec2 u_xlat0;
+uvec3 u_xlatu0;
+int int_bitfieldInsert(int base, int insert, int offset, int bits) {
+    uint mask = uint(~(int(~0) << uint(bits)) << uint(offset));
+    return int((uint(base) & ~mask) | ((uint(insert) << uint(offset)) & mask));
+void main()
+    u_xlatu0.x =  uint(int(int_bitfieldInsert(0, gl_VertexID, 1 & int(0x1F), 1)));
+    u_xlatu0.z = uint(uint(gl_VertexID) & 2u);
+    u_xlat0.xy = vec2(u_xlatu0.xz);
+    gl_Position.xy = u_xlat0.xy * vec2(2.0, 2.0) + vec2(-1.0, -1.0);
+    vs_TEXCOORD0.xy = u_xlat0.xy * _BlitScaleBias.xy + _BlitScaleBias.zw;
+    gl_Position.zw = vec2(-1.0, 1.0);
+    return;
+#ifdef FRAGMENT
+#ifdef GL_EXT_shader_texture_lod
+#extension GL_EXT_shader_texture_lod : enable
+precision highp float;
+precision highp int;
+vec4 _BlitTexture_TexelSize;
+float _BlitMipLevel;
+int _Iteration;
+mediump vec4 _BlurParams;
+UNITY_LOCATION(0) uniform mediump sampler2D _BlitTexture;
+in highp  vec2 vs_TEXCOORD0;
+layout(location = 0) out mediump vec4 SV_Target0;
+mediump vec4 u_xlat16_0;
+vec2 u_xlat1;
+mediump vec4 u_xlat16_1;
+mediump vec4 u_xlat16_2;
+mediump vec4 u_xlat16_3;
+mediump vec2 u_xlat16_4;
+    u_xlat16_0.x = float(_Iteration);
+    u_xlat16_0.x = u_xlat16_0.x * _BlurParams.w;
+    u_xlat16_4.x = float(1.0) / float(_BlurParams.z);
+    u_xlat1.xy = u_xlat16_4.xx * _BlitTexture_TexelSize.yx;
+    u_xlat16_4.xy = u_xlat1.xy * _BlurParams.xx;
+    u_xlat16_2.xy = u_xlat16_4.xy * vec2(0.5, 0.5);
+    u_xlat16_0.xy = u_xlat16_4.xy * u_xlat16_0.xx + u_xlat16_2.xy;
+    u_xlat16_1.zw = u_xlat16_0.xy + vs_TEXCOORD0.yx;
+    u_xlat16_1.xy = (-u_xlat16_0.yx) + vs_TEXCOORD0.xy;
+    u_xlat16_0 = textureLod(_BlitTexture, u_xlat16_1.wz, _BlitMipLevel);
+    u_xlat16_2 = textureLod(_BlitTexture, u_xlat16_1.xz, _BlitMipLevel);
+    u_xlat16_3 = textureLod(_BlitTexture, u_xlat16_1.wy, _BlitMipLevel);
+    u_xlat16_1 = textureLod(_BlitTexture, u_xlat16_1.xy, _BlitMipLevel);
+    u_xlat16_0 = u_xlat16_0 + u_xlat16_2;
+    u_xlat16_0 = u_xlat16_3 + u_xlat16_0;
+    u_xlat16_0 = u_xlat16_1 + u_xlat16_0;
+    SV_Target0 = u_xlat16_0 * vec4(0.25, 0.25, 0.25, 0.25);
+UnityDisplayOrientationPreTransform
+PGlobals768731209
+VGlobals768731209
+_BlitScaleBias
+GLSL.std.450
+vs_TEXCOORD0

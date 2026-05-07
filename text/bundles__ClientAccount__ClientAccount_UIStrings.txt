@@ -1,0 +1,108 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "ClientAccount_UIStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "7e86a61a1d7a4674b8da7671aaa99fe9"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "6fa895201059452dad9636665c39747a"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "7db7bc7ba2334ee0ba1a9cf55ab1e10d"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "648f796fc1d5486f83c5a6d25ee69f7b"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "2894fefe08374b3b960ef43db3e58193"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "932af06f351441d0a33206678ba8210f"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "30c7632f6c454d8a9871898e173d38d4"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "5ee71eefc7164bd8990d6de18aeb53d0"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "06fd9ca452a04fd284ae34ba8bcca787"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "9ca2c522baf14048b09074f3344f9add"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "0b5ad6e3afc44a91a6a7d0d549a61dea"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "bd9a5a73ef254958b7a64de99f500b2a"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "e4e857ac99584f02a4b428de714acc6c"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "0726a0c803724e06b15facae07aa5755"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfileInformationSubview/Scroll View/Viewport/ProfileGroupList/BnetAccountAnchor",
+      "KeyFilter": "BnetAccountAnchor/m_connectToBnetString",
+      "Context": "Connect to bnet for guest account",
+      "ContentCreatorComment": "",
+      "Id": "00102c2726e7405382dae1dc684c80c7"
+    },
+    {
+      "ObjectName": "BattleNetAccountFlowTrigger",
+      "KeyFilter": "BattleNetAccountFlowTrigger/m_defaultNameReference",
+      "Context": "Default guest account name",
+      "ContentCreatorComment": "",
+      "Id": "1880a5dc101e4fa9bc83c9234ba5bcdc"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/PlayerProfileInformationSubview/Scroll View/Viewport/ProfileGroupList/BnetAccountAnchor",
+      "KeyFilter": "BnetAccountAnchor/m_connectedToBnetString",
+      "Context": "Connected to bnet for hard account",
+      "ContentCreatorComment": "",
+      "Id": "431516cbd65f434d8e8a7db0d4c412cd"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AccountActionedPopup",
+      "KeyFilter": "RemainingTimeDisplay/m_remainingTimeFormatRef",
+      "Context": "Account silenced duration",
+      "ContentCreatorComment": "Account silenced duration",
+      "Id": "5c0c3607a3f744e5a546d72a9a9588f6"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/ReportFeedbackPopup/DialogAnchor/DialogGroup/BodyLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Body Text on ReportFeedback Popup",
+      "Id": "74bdb3037b604d7ca6e9d29921840da2"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/NameChangedPopup/DialogAnchor/DialogGroup/BodyLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Name Changed Body Description",
+      "Id": "cc96ed27e22a40ba94923c586bfcd6e6"
+    }
+  ],
+  "guid": "85f84a11a2ebc7a41915c7ef0712acd0",
+  "name": "ClientAccount_UIStrings"
+}

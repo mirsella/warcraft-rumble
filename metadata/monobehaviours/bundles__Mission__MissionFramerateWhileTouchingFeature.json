@@ -1,0 +1,33 @@
+{
+  "asset_file": "CAB-c77e092bceaa3250d31efe56c70e575a",
+  "container_paths": [
+    "1e527a8f462e14b08972b8bf426c0b85"
+  ],
+  "name": "MissionFramerateWhileTouchingFeature",
+  "object_type": "MonoBehaviour",
+  "path_id": 5313106578579621609,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "MissionFramerateWhileTouchingFeature",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -2665504454724378161
+    },
+    "m_data": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_description": "Adjusts the framerate when the screen is being touched and other specific interactions such as the camera panning.",
+    "m_featureAvailable": 0,
+    "m_tierValues": [
+      30,
+      30,
+      60,
+      60
+    ]
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "47e19a9c57e4f8743a2a79e0b40cebe4"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "d6f92f7a415a4261adda0a2f65b118b6"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "c290436c92e64feea67691049d8a8a17"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "139fd84940a54d0babf7eaf7990b3970"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "08fe8c1d9ce845d0a23925fb74ba6e08"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "dc914a8535f7400a9ad1eefa88da68c2"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "e757283ea46a40d78b754414c9265960"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "077f8afe1b754b65b8284e47541c3b80"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "52d72ef8bf6a4ce78902a579a67cecb9"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "1123ad9d21264119b297728e22f70f8d"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "ece1a58894cd4f3180849058441ad88e"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "a5d1b541d6fb4efbb8af0e05b0660779"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "b732f489ad404014acd72f2aa4333bcb"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "c7b004b079a54e20bd0c7bac4506ab70"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "StonehoofTauren_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "33861de14899428a9540b107d635e13a"
+    },
+    {
+      "ObjectName": "StonehoofTauren_SeeingRed_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "9a96a47016384782bd19df4f38dc8ac5"
+    },
+    {
+      "ObjectName": "StonehoofTauren_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "d07a4bc9680d4a8fb77e3ac37c848ab4"
+    },
+    {
+      "ObjectName": "StonehoofTauren_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "32c300c9e1b9413880f433ecb21fb24a"
+    },
+    {
+      "ObjectName": "StonehoofTauren_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c99cd2c6815d480f8b656a62dacd215f"
+    },
+    {
+      "ObjectName": "StonehoofTauren_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "5644f7f39f5a4a38a155926af7f33187"
+    },
+    {
+      "ObjectName": "StonehoofTauren_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "9a49e85cfee7409bb7b07eff0a740770"
+    },
+    {
+      "ObjectName": "StonehoofTauren_BullRush_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "13ccb9f1d6d74e35bd48a135f2acb3d0"
+    },
+    {
+      "ObjectName": "StonehoofTauren_SeeingRed_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "35c0f7e891f04f3c90f1656aa560cec5"
+    },
+    {
+      "ObjectName": "StonehoofTauren_SeeingRed_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "b4dd89c61b3f4b59bf920483645cb4e2"
+    },
+    {
+      "ObjectName": "StonehoofTauren_BullRush_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "c970141e3f664b3b9a38d16f836cf1c9"
+    },
+    {
+      "ObjectName": "StonehoofTauren_SeeingRed_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "c432802d659545cb914b1371d65f7297"
+    },
+    {
+      "ObjectName": "StonehoofTauren_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "e4fd0a44dbd941ccac901e55e8b813de"
+    }
+  ],
+  "guid": "2a3144c5a3fa9534e9120a7edf000684",
+  "name": "StonehoofTauren_Mini_MiniStrings"
+}

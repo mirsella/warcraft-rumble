@@ -1,0 +1,1025 @@
+{
+  "asset_file": "CAB-13a3fd0b71f3bbe7526429afc09ce3b3",
+  "container_paths": [
+    "410e8f46b236f44429f1e1af9e58e178"
+  ],
+  "name": "Font_Header",
+  "object_type": "MonoBehaviour",
+  "path_id": -8062466140212317703,
+  "typetree": {
+    "InternalDynamicOS": 0,
+    "atlas": {
+      "m_FileID": 0,
+      "m_PathID": 1390773660701226721
+    },
+    "boldSpacing": 0.0,
+    "boldStyle": 0.0,
+    "fallbackFontAssets": [],
+    "italicStyle": 35,
+    "m_AtlasHeight": 512,
+    "m_AtlasPadding": 10,
+    "m_AtlasPopulationMode": 1,
+    "m_AtlasRenderMode": 4165,
+    "m_AtlasTextureIndex": 0,
+    "m_AtlasTextures": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 1390773660701226721
+      }
+    ],
+    "m_AtlasWidth": 1024,
+    "m_CharacterTable": [],
+    "m_ClearDynamicDataOnBuild": 1,
+    "m_CreationSettings": {
+      "atlasHeight": 512,
+      "atlasWidth": 1024,
+      "characterSequence": "32 - 126, 160 - 255, 8192 - 8303, 8364, 8482, 9633",
+      "characterSetSelectionMode": 1,
+      "faceIndex": 0,
+      "fontStyle": 0,
+      "fontStyleModifier": 0.0,
+      "includeFontFeatures": 0,
+      "packingMode": 0,
+      "padding": 10,
+      "paddingMode": 0,
+      "pointSize": 50,
+      "pointSizeSamplingMode": 1,
+      "referencedFontAssetGUID": "",
+      "referencedTextAssetGUID": "",
+      "renderMode": 4165,
+      "sourceFontFileGUID": "082efb0a01066a2458b61b13dc3590f6",
+      "sourceFontFileName": ""
+    },
+    "m_Enabled": 1,
+    "m_FaceInfo": {
+      "m_AscentLine": 38.0,
+      "m_Baseline": 0.0,
+      "m_CapLine": 34.0,
+      "m_DescentLine": 2.0,
+      "m_FaceIndex": 0,
+      "m_FamilyName": "Mondo",
+      "m_LineHeight": 48.0,
+      "m_MeanLine": 26.0,
+      "m_PointSize": 50.0,
+      "m_Scale": 1.2000000476837158,
+      "m_StrikethroughOffset": 10.0,
+      "m_StrikethroughThickness": 2.5,
+      "m_StyleName": "Black",
+      "m_SubscriptOffset": -17.600000381469727,
+      "m_SubscriptSize": 0.5,
+      "m_SuperscriptOffset": 51.400001525878906,
+      "m_SuperscriptSize": 0.5,
+      "m_TabWidth": 10.0,
+      "m_UnderlineOffset": -5.0,
+      "m_UnderlineThickness": 2.5,
+      "m_UnitsPerEM": 1000
+    },
+    "m_FallbackFontAssetTable": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 3829038722299264077
+      }
+    ],
+    "m_FontFeatureTable": {
+      "m_GlyphPairAdjustmentRecords": {
+        "item_count": 7751,
+        "preview": [
+          {
+            "m_FeatureLookupFlags": 1128202240,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-4.599999904632568",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 85,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": 0,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-4.599999904632568",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 86,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": -1,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-4.599999904632568",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 87,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": 0,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-4.599999904632568",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 88,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": 261,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-4.599999904632568",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 89,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": 1139146752,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-5.25",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 99,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": 1132068864,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-3.1000001430511475",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 100,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": 286,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-3.1000001430511475",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 101,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": 0,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-3.1000001430511475",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 102,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": 0,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-3.1000001430511475",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 103,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": 0,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-3.1000001430511475",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 104,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": 0,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-5.5",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 106,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": 0,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-5.5",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 107,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": 0,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-5.5",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 108,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": 0,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-5.5",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 109,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          },
+          {
+            "m_FeatureLookupFlags": 0,
+            "m_FirstAdjustmentRecord": {
+              "m_GlyphIndex": 609,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "-5.5",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            },
+            "m_SecondAdjustmentRecord": {
+              "m_GlyphIndex": 110,
+              "m_GlyphValueRecord": {
+                "m_XAdvance": "0.0",
+                "m_XPlacement": "0.0",
+                "m_YAdvance": "0.0",
+                "m_YPlacement": "0.0"
+              }
+            }
+          }
+        ]
+      },
+      "m_LigatureSubstitutionRecords": [
+        {
+          "m_ComponentGlyphIDs": [
+            75,
+            2
+          ],
+          "m_LigatureGlyphID": 341
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            75,
+            23
+          ],
+          "m_LigatureGlyphID": 342
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            75,
+            39
+          ],
+          "m_LigatureGlyphID": 343
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            75,
+            62
+          ],
+          "m_LigatureGlyphID": 344
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            75,
+            75
+          ],
+          "m_LigatureGlyphID": 345
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            75,
+            90
+          ],
+          "m_LigatureGlyphID": 346
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            152,
+            133
+          ],
+          "m_LigatureGlyphID": 350
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            152,
+            157
+          ],
+          "m_LigatureGlyphID": 351
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            152,
+            168
+          ],
+          "m_LigatureGlyphID": 353
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            152,
+            169
+          ],
+          "m_LigatureGlyphID": 354
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            152,
+            206
+          ],
+          "m_LigatureGlyphID": 356
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            152,
+            227
+          ],
+          "m_LigatureGlyphID": 357
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            133
+          ],
+          "m_LigatureGlyphID": 348
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            157
+          ],
+          "m_LigatureGlyphID": 358
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            168
+          ],
+          "m_LigatureGlyphID": 359
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            169
+          ],
+          "m_LigatureGlyphID": 360
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            206
+          ],
+          "m_LigatureGlyphID": 361
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            227
+          ],
+          "m_LigatureGlyphID": 362
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            152,
+            159
+          ],
+          "m_LigatureGlyphID": 352
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            152,
+            171
+          ],
+          "m_LigatureGlyphID": 355
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            152
+          ],
+          "m_LigatureGlyphID": 349
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            159
+          ],
+          "m_LigatureGlyphID": 363
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            152,
+            171
+          ],
+          "m_LigatureGlyphID": 364
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            200,
+            193
+          ],
+          "m_LigatureGlyphID": 365
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            200,
+            206
+          ],
+          "m_LigatureGlyphID": 366
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            134,
+            206
+          ],
+          "m_LigatureGlyphID": 347
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            50,
+            2
+          ],
+          "m_LigatureGlyphID": 335
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            50,
+            23
+          ],
+          "m_LigatureGlyphID": 336
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            50,
+            39
+          ],
+          "m_LigatureGlyphID": 337
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            50,
+            50
+          ],
+          "m_LigatureGlyphID": 338
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            50,
+            62
+          ],
+          "m_LigatureGlyphID": 339
+        },
+        {
+          "m_ComponentGlyphIDs": [
+            50,
+            90
+          ],
+          "m_LigatureGlyphID": 340
+        }
+      ],
+      "m_MarkToBaseAdjustmentRecords": {
+        "item_count": 988,
+        "preview": [
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 8.90000057220459,
+              "m_YCoordinate": 31.200000762939453
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 730,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -9.300000190734863,
+              "m_YPositionAdjustment": 25.0
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 8.90000057220459,
+              "m_YCoordinate": 31.200000762939453
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 731,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -13.550000190734863,
+              "m_YPositionAdjustment": 25.0
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 8.90000057220459,
+              "m_YCoordinate": 31.200000762939453
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 732,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -13.300000190734863,
+              "m_YPositionAdjustment": 25.0
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 8.90000057220459,
+              "m_YCoordinate": 31.200000762939453
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 733,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -14.800000190734863,
+              "m_YPositionAdjustment": 25.0
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 8.90000057220459,
+              "m_YCoordinate": 31.200000762939453
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 734,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -12.15000057220459,
+              "m_YPositionAdjustment": 25.0
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 8.90000057220459,
+              "m_YCoordinate": 31.200000762939453
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 735,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -12.850000381469727,
+              "m_YPositionAdjustment": 25.0
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 8.90000057220459,
+              "m_YCoordinate": 31.200000762939453
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 736,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -12.5,
+              "m_YPositionAdjustment": 25.0
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 8.90000057220459,
+              "m_YCoordinate": 31.200000762939453
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 737,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -14.25,
+              "m_YPositionAdjustment": 25.0
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 8.90000057220459,
+              "m_YCoordinate": 31.200000762939453
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 738,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -13.550000190734863,
+              "m_YPositionAdjustment": 25.0
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 8.90000057220459,
+              "m_YCoordinate": 31.200000762939453
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 739,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -12.949999809265137,
+              "m_YPositionAdjustment": 25.0
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 8.90000057220459,
+              "m_YCoordinate": 31.200000762939453
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 740,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -13.600000381469727,
+              "m_YPositionAdjustment": 25.0
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 8.90000057220459,
+              "m_YCoordinate": 31.200000762939453
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 741,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -10.100000381469727,
+              "m_YPositionAdjustment": 25.0
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 115.30000305175781,
+              "m_YCoordinate": 115.5999984741211
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 742,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -9.550000190734863,
+              "m_YPositionAdjustment": 0.0
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 115.30000305175781,
+              "m_YCoordinate": 115.5999984741211
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 743,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -12.600000381469727,
+              "m_YPositionAdjustment": 0.0
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 15.850000381469727,
+              "m_YCoordinate": 0.0
+            },
+            "m_BaseGlyphID": 39,
+            "m_MarkGlyphID": 744,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -10.550000190734863,
+              "m_YPositionAdjustment": 0.15000000596046448
+            }
+          },
+          {
+            "m_BaseGlyphAnchorPoint": {
+              "m_XCoordinate": 16.100000381469727,
+              "m_YCoordinate": 31.200000762939453
+            },
+            "m_BaseGlyphID": 75,
+            "m_MarkGlyphID": 730,
+            "m_MarkPositionAdjustment": {
+              "m_XPositionAdjustment": -9.300000190734863,
+              "m_YPositionAdjustment": 25.0
+            }
+          }
+        ]
+      },
+      "m_MarkToMarkAdjustmentRecords": [],
+      "m_MultipleSubstitutionRecords": []
+    },
+    "m_FontWeightTable": [
+      {
+        "italicTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "regularTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "italicTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "regularTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "italicTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "regularTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "italicTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "regularTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "italicTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "regularTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "italicTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "regularTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "italicTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "regularTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "italicTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "regularTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "italicTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "regularTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "italicTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "regularTypeface": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    ],
+    "m_FreeGlyphRects": [
+      {
+        "m_Height": 511,
+        "m_Width": 1023,
+        "m_X": 0,
+        "m_Y": 0
+      }
+    ],
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_GetFontFeatures": 1,
+    "m_GlyphTable": [],
+    "m_IsMultiAtlasTexturesEnabled": 1,
+    "m_KerningTable": {
+      "kerningPairs": []
+    },
+    "m_Material": {
+      "m_FileID": 0,
+      "m_PathID": -7524855900247058933
+    },
+    "m_Name": "Font_Header",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 560532488646354119
+    },
+    "m_ShouldReimportFontFeatures": 0,
+    "m_SourceFontFile": {
+      "m_FileID": 0,
+      "m_PathID": 3192191458748774054
+    },
+    "m_SourceFontFileGUID": "082efb0a01066a2458b61b13dc3590f6",
+    "m_SourceFontFilePath": "",
+    "m_UsedGlyphRects": [],
+    "m_Version": "1.1.0",
+    "m_fontInfo": {
+      "Ascender": 69.28125,
+      "AtlasHeight": 512.0,
+      "AtlasWidth": 512.0,
+      "Baseline": 0.0,
+      "CapHeight": 49.0625,
+      "CenterLine": 0.0,
+      "CharacterCount": 96,
+      "Descender": 0.0,
+      "LineHeight": 86.25,
+      "Name": "Belwe",
+      "Padding": 4.0,
+      "PointSize": 72.0,
+      "Scale": 1.0,
+      "SubSize": 0.5,
+      "SubscriptOffset": -9.503999710083008,
+      "SuperscriptOffset": 69.28125,
+      "TabWidth": 183.75,
+      "Underline": -9.503999710083008,
+      "UnderlineThickness": 5.904000282287598,
+      "strikethrough": 19.011363983154297,
+      "strikethroughThickness": 5.904000282287598
+    },
+    "m_glyphInfoList": [],
+    "normalSpacingOffset": -1.5,
+    "normalStyle": 0.0,
+    "tabSize": 10
+  }
+}

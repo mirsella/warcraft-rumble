@@ -1,0 +1,143 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "18829878c700c654b9e2d0396b3d3ad9"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "1a5367a1272d437a90547befba0d0665"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "9b119a208c6b441cbce5e38c36dd4efc"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "ed17f3f308f445d98b91e2361a2e7a6d"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "3505f173c39c498ab7a7a2e02bf5bfd9"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "d9c763d44cf74850b6a95bb854507c4d"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "4cbd00e7bded4dbcb1e184258ecf2bd7"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "35bf7e4dbf654e859e8b4d2e270a4bfd"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "f4d56297c7d64f49a0549316455843bd"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "62c09ceae9d64c4b83f02a4aca279251"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "269e88128d644827801261c365523d66"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "5afb989861d94832988bd137cc9fa88e"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "f0b72854f3724f838f76ffad5b9bbb13"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "5a5b0a7343e242f895dc0922f20f1473"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "SkeletonParty_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "01063c83d96940e2b5b1fed7faef975c"
+    },
+    {
+      "ObjectName": "SkeletonParty_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "0c3d45d343664401b70d0c805a1b0db9"
+    },
+    {
+      "ObjectName": "SkeletonParty_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "0c67ae9a2a9a41a5812d8fb524e5c809"
+    },
+    {
+      "ObjectName": "SkeletonParty_Talent5Man_Priest_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "25f454bf8bdc46969570928099e83b8c"
+    },
+    {
+      "ObjectName": "SkeletonParty_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "486596171035473d9ea6efde505c60af"
+    },
+    {
+      "ObjectName": "SkeletonMage_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "28ac8e1ae49c4db8965bf0d23bf02abf"
+    },
+    {
+      "ObjectName": "SkeletonParty_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "33720927dc80449c87d8cf4ed8fc899b"
+    },
+    {
+      "ObjectName": "SkeletonParty_Talent5Man_Tank_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "66e0fc3058f44a96865a2396e7486592"
+    },
+    {
+      "ObjectName": "SkeletonParty_Talent5Man_Tank_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "713977e888ad4949b680d79a8f3b7b97"
+    },
+    {
+      "ObjectName": "SkeletonParty_Talent5Man_Priest_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "da5a10cc7d1440ff8a171bb09704914b"
+    },
+    {
+      "ObjectName": "SkeletonMage_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "f00a780bd542444691db64c31696ce98"
+    }
+  ],
+  "guid": "cca0d9168a442ae4b98f01c227342cad",
+  "name": "SkeletonParty_Mini_MiniStrings"
+}

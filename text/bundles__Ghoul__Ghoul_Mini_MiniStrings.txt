@@ -1,0 +1,129 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "159c7e00fa10e15459beaabc6dc196b9"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "bb82ba3f41c44ecbaa1be91c631a33a8"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "fc72d4aeb8f34bc1a9eea6338d72e16b"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "741e285c4816406a81d722e56efaca67"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "73d80f94a24c42e29c43e6daf19198fa"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "17b1ee293a554e1ebf94015b70cea77e"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "e76b5ef9437b41c589bf991b7382c081"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "8bc5dc5699594c8f8825574dbb5e5e99"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "839906c9e3f94c9daf6ee8b6ff9c03e4"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "44e4107c71314cf9bcb0b173ace9d65f"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "db1dc7901c6a4f91acdee43be7f7fcc5"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "747fbf76fbe249589f77a583fe216ab8"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "2c6e7af25e11449388cc899534d105c0"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "680559dc1dcd495ab1ca70224651a6d3"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Ghoul_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "73c656ca98af42d5bceac8c0ce29ef57"
+    },
+    {
+      "ObjectName": "Ghoul_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "b3d11cbec7ca4a59b782d150352a6b2d"
+    },
+    {
+      "ObjectName": "Ghoul_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "9fe5a4fcb4e9475aaac527f3f17626cc"
+    },
+    {
+      "ObjectName": "Ghoul_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "27eac822bd284db9998f0537a29aa0e6"
+    },
+    {
+      "ObjectName": "GhoulTutorial_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "a7f08e71d5d94b728cafe17e2cc51aef"
+    },
+    {
+      "ObjectName": "GhoulTutorial_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "f2a3aa07d8be4b67b6b2c74caf3f3fbe"
+    },
+    {
+      "ObjectName": "Ghoul_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "e365964306a643b699b0fb3f4ef96ae5"
+    },
+    {
+      "ObjectName": "Ghoul_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "2540059f10894566ab968be101b62b78"
+    },
+    {
+      "ObjectName": "Ghoul_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "cee8bad9a35e4c0bab3db694e16c1708"
+    }
+  ],
+  "guid": "3149d1a4d1ce4f94899ec65e3a1c6503",
+  "name": "Ghoul_Mini_MiniStrings"
+}

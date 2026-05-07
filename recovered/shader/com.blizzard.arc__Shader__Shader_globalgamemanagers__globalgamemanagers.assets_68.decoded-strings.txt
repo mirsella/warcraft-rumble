@@ -1,0 +1,391 @@
+$Globals@
+_GlobalMipBias
+_RTHandleScale
+_LensFlareScreenSpaceBloomMipTexture_TexelSize
+_LensFlareScreenSpaceParams4
+_LensFlareScreenSpaceBloomMipTexture
+$Globals
+#ifdef VERTEX
+#version 300 es
+out highp vec2 vs_TEXCOORD0;
+vec4 u_xlat0;
+float u_xlat1;
+int u_xlati1;
+uint u_xlatu1;
+uint u_xlatu3;
+int u_xlati5;
+int u_xlati6;
+uint u_xlatu6;
+void main()
+    u_xlat0.z = 1.0;
+    u_xlati1 = int(uint(uint(gl_VertexID) & 1u));
+    u_xlatu3 = uint(uint(gl_VertexID) >> (1u & uint(0x1F)));
+    u_xlati5 = (-u_xlati1) + (-int(u_xlatu3));
+    u_xlati1 = u_xlati1 + int(u_xlatu3);
+    u_xlat0.x = float(u_xlatu3);
+    u_xlatu1 = uint(uint(u_xlati1) & 1u);
+    u_xlat1 = float(u_xlatu1);
+    u_xlat0.w = (-u_xlat1) + 1.0;
+    vs_TEXCOORD0.xy = u_xlat0.xw;
+    u_xlati6 = u_xlati5 + 1;
+    u_xlatu6 = uint(uint(u_xlati6) & 1u);
+    u_xlat0.y = float(u_xlatu6);
+    gl_Position = u_xlat0.xyzz * vec4(2.0, 2.0, -1.0, 1.0) + vec4(-1.0, -1.0, -0.0, -0.0);
+    return;
+#endif
+#ifdef FRAGMENT
+precision highp float;
+precision highp int;
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+#if HLSLCC_ENABLE_UNIFORM_BUFFERS
+#define UNITY_UNIFORM
+#define UNITY_UNIFORM uniform
+#define UNITY_SUPPORTS_UNIFORM_LOCATION 1
+#if UNITY_SUPPORTS_UNIFORM_LOCATION
+#define UNITY_LOCATION(x) layout(location = x)
+#define UNITY_BINDING(x) layout(binding = x, std140)
+#define UNITY_LOCATION(x)
+#define UNITY_BINDING(x) layout(std140)
+uniform 
+vec2 _GlobalMipBias;
+vec4 _RTHandleScale;
+vec4 _LensFlareScreenSpaceBloomMipTexture_TexelSize;
+vec4 _LensFlareScreenSpaceParams4;
+UNITY_LOCATION(0) uniform mediump sampler2D _LensFlareScreenSpaceBloomMipTexture;
+in highp  vec2 vs_TEXCOORD0;
+layout(location = 0) out highp vec4 SV_Target0;
+vec3 u_xlat0;
+mediump vec3 u_xlat16_0;
+bool u_xlatb0;
+vec2 u_xlat1;
+mediump vec3 u_xlat16_1;
+vec2 u_xlat2;
+vec2 u_xlat3;
+bool u_xlatb3;
+vec2 u_xlat6;
+float u_xlat9;
+    u_xlat0.x = floor(_LensFlareScreenSpaceParams4.z);
+    u_xlat3.x = u_xlat0.x + u_xlat0.x;
+    u_xlatb3 = u_xlat3.x>=(-u_xlat3.x);
+    u_xlat3.xy = (bool(u_xlatb3)) ? vec2(2.0, 0.5) : vec2(-2.0, -0.5);
+    u_xlat0.x = u_xlat3.y * u_xlat0.x;
+    u_xlat0.x = fract(u_xlat0.x);
+    u_xlat0.x = u_xlat0.x * u_xlat3.x;
+    u_xlatb0 = u_xlat0.x==0.0;
+    u_xlat3.x = fract(_LensFlareScreenSpaceParams4.z);
+    u_xlat6.x = (-u_xlat3.x) + 1.0;
+    u_xlat3.x = (u_xlatb0) ? u_xlat3.x : (-u_xlat6.x);
+    u_xlat9 = (-u_xlat6.x) + 1.0;
+    u_xlat0.x = (u_xlatb0) ? (-u_xlat6.x) : (-u_xlat9);
+    u_xlat1.y = (-u_xlat0.x) * _LensFlareScreenSpaceBloomMipTexture_TexelSize.y + vs_TEXCOORD0.y;
+    u_xlat1.y = clamp(u_xlat1.y, 0.0, 1.0);
+    u_xlat2.y = u_xlat0.x * _LensFlareScreenSpaceBloomMipTexture_TexelSize.y + vs_TEXCOORD0.y;
+    u_xlat2.y = clamp(u_xlat2.y, 0.0, 1.0);
+    u_xlat1.x = (-u_xlat3.x) * _LensFlareScreenSpaceBloomMipTexture_TexelSize.x + vs_TEXCOORD0.x;
+    u_xlat1.x = clamp(u_xlat1.x, 0.0, 1.0);
+    u_xlat2.x = u_xlat3.x * _LensFlareScreenSpaceBloomMipTexture_TexelSize.x + vs_TEXCOORD0.x;
+    u_xlat2.x = clamp(u_xlat2.x, 0.0, 1.0);
+    u_xlat0.xy = (-_LensFlareScreenSpaceBloomMipTexture_TexelSize.xy) * vec2(0.5, 0.5) + _RTHandleScale.xy;
+    u_xlat6.xy = min(u_xlat0.xy, u_xlat1.xy);
+    u_xlat0.xy = min(u_xlat0.xy, u_xlat2.xy);
+    u_xlat16_1.xyz = texture(_LensFlareScreenSpaceBloomMipTexture, u_xlat0.xy, _GlobalMipBias.x).xyz;
+    u_xlat16_0.xyz = texture(_LensFlareScreenSpaceBloomMipTexture, u_xlat6.xy, _GlobalMipBias.x).xyz;
+    u_xlat0.xyz = u_xlat16_1.xyz + u_xlat16_0.xyz;
+    u_xlat0.xyz = u_xlat0.xyz * vec3(0.5, 0.5, 0.5);
+    u_xlat9 = max(u_xlat0.z, u_xlat0.y);
+    u_xlat9 = max(u_xlat9, u_xlat0.x);
+    u_xlat1.x = u_xlat9 + (-_LensFlareScreenSpaceParams4.w);
+    u_xlat9 = max(u_xlat9, 9.99999975e-05);
+    u_xlat1.x = max(u_xlat1.x, 0.0);
+    u_xlat9 = u_xlat1.x / u_xlat9;
+    SV_Target0.xyz = vec3(u_xlat9) * u_xlat0.xyz;
+    SV_Target0.w = 1.0;
+$Globalsd
+_ScreenSize
+_LensFlareScreenSpaceStreakTex_TexelSize
+_LensFlareScreenSpaceParams5
+_LensFlareScreenSpaceMipLevel
+_LensFlareScreenSpaceStreakTex
+vec4 _ScreenSize;
+vec4 _LensFlareScreenSpaceStreakTex_TexelSize;
+vec4 _LensFlareScreenSpaceParams5;
+int _LensFlareScreenSpaceMipLevel;
+UNITY_LOCATION(0) uniform mediump sampler2D _LensFlareScreenSpaceStreakTex;
+vec4 u_xlat1;
+vec3 u_xlat2;
+mediump vec3 u_xlat16_2;
+vec4 u_xlat3;
+vec2 u_xlat4;
+bool u_xlatb4;
+vec2 u_xlat8;
+float u_xlat12;
+    u_xlat4.x = u_xlat0.x + u_xlat0.x;
+    u_xlatb4 = u_xlat4.x>=(-u_xlat4.x);
+    u_xlat4.xy = (bool(u_xlatb4)) ? vec2(2.0, 0.5) : vec2(-2.0, -0.5);
+    u_xlat0.x = u_xlat4.y * u_xlat0.x;
+    u_xlat0.x = u_xlat0.x * u_xlat4.x;
+    u_xlat4.x = fract(_LensFlareScreenSpaceParams4.z);
+    u_xlat8.x = (-u_xlat4.x) + 1.0;
+    u_xlat4.x = (u_xlatb0) ? u_xlat4.x : (-u_xlat8.x);
+    u_xlat0.y = u_xlat4.x * _LensFlareScreenSpaceStreakTex_TexelSize.y;
+    u_xlat12 = (-u_xlat8.x) + 1.0;
+    u_xlat0.x = (u_xlatb0) ? (-u_xlat8.x) : (-u_xlat12);
+    u_xlat0.x = u_xlat0.x * _LensFlareScreenSpaceStreakTex_TexelSize.x;
+    u_xlat0.xy = u_xlat0.xy * _LensFlareScreenSpaceParams4.yy;
+    u_xlat8.x = float(_LensFlareScreenSpaceMipLevel);
+    u_xlat8.x = u_xlat8.x + 1.0;
+    u_xlat0.xy = u_xlat8.xx * u_xlat0.xy;
+    u_xlat0.xy = u_xlat0.xy / _LensFlareScreenSpaceParams5.xx;
+    u_xlat1.xz = (-u_xlat0.xx) * vec2(5.0, 3.0) + vs_TEXCOORD0.xx;
+    u_xlat1.xz = clamp(u_xlat1.xz, 0.0, 1.0);
+    u_xlat1.yw = (-u_xlat0.yy) * vec2(5.0, 3.0) + vs_TEXCOORD0.yy;
+    u_xlat1.yw = clamp(u_xlat1.yw, 0.0, 1.0);
+    u_xlat8.xy = (-_ScreenSize.zw) * vec2(0.5, 0.5) + _RTHandleScale.xy;
+    u_xlat1 = min(u_xlat8.xyxy, u_xlat1);
+    u_xlat16_2.xyz = texture(_LensFlareScreenSpaceStreakTex, u_xlat1.zw, _GlobalMipBias.x).xyz;
+    u_xlat16_1.xyz = texture(_LensFlareScreenSpaceStreakTex, u_xlat1.xy, _GlobalMipBias.x).xyz;
+    u_xlat2.xyz = u_xlat16_2.xyz * vec3(0.166666672, 0.166666672, 0.166666672);
+    u_xlat1.xyz = u_xlat16_1.xyz * vec3(0.0833333358, 0.0833333358, 0.0833333358) + u_xlat2.xyz;
+    u_xlat2.xy = (-u_xlat0.xy) + vs_TEXCOORD0.xy;
+    u_xlat2.xy = clamp(u_xlat2.xy, 0.0, 1.0);
+    u_xlat2.xy = min(u_xlat8.xy, u_xlat2.xy);
+    u_xlat16_2.xyz = texture(_LensFlareScreenSpaceStreakTex, u_xlat2.xy, _GlobalMipBias.x).xyz;
+    u_xlat1.xyz = u_xlat16_2.xyz * vec3(0.25, 0.25, 0.25) + u_xlat1.xyz;
+    u_xlat3.xz = u_xlat0.xx * vec2(3.0, 5.0) + vs_TEXCOORD0.xx;
+    u_xlat3.xz = clamp(u_xlat3.xz, 0.0, 1.0);
+    u_xlat2.xy = u_xlat0.xy + vs_TEXCOORD0.xy;
+    u_xlat3.yw = u_xlat0.yy * vec2(3.0, 5.0) + vs_TEXCOORD0.yy;
+    u_xlat3.yw = clamp(u_xlat3.yw, 0.0, 1.0);
+    u_xlat3 = min(u_xlat8.xyxy, u_xlat3);
+    u_xlat0.xy = min(u_xlat8.xy, u_xlat2.xy);
+    u_xlat16_0.xyz = texture(_LensFlareScreenSpaceStreakTex, u_xlat0.xy, _GlobalMipBias.x).xyz;
+    u_xlat0.xyz = u_xlat16_0.xyz * vec3(0.25, 0.25, 0.25) + u_xlat1.xyz;
+    u_xlat16_1.xyz = texture(_LensFlareScreenSpaceStreakTex, u_xlat3.xy, _GlobalMipBias.x).xyz;
+    u_xlat16_2.xyz = texture(_LensFlareScreenSpaceStreakTex, u_xlat3.zw, _GlobalMipBias.x).xyz;
+    u_xlat0.xyz = u_xlat16_1.xyz * vec3(0.166666672, 0.166666672, 0.166666672) + u_xlat0.xyz;
+    SV_Target0.xyz = u_xlat16_2.xyz * vec3(0.0833333358, 0.0833333358, 0.0833333358) + u_xlat0.xyz;
+    u_xlat3.x = u_xlat3.x * _LensFlareScreenSpaceStreakTex_TexelSize.y;
+    u_xlat3.x = u_xlat3.x * _LensFlareScreenSpaceParams4.y;
+    u_xlat0.y = u_xlat3.x * 1.5;
+    u_xlat0.x = u_xlat0.x * _LensFlareScreenSpaceParams4.y;
+    u_xlat6.x = float(_LensFlareScreenSpaceMipLevel);
+    u_xlat6.x = u_xlat6.x + 1.0;
+    u_xlat0.xy = u_xlat6.xx * u_xlat0.xy;
+    u_xlat0.x = u_xlat0.x * 1.5;
+    u_xlat1.xy = (-u_xlat0.xy) + vs_TEXCOORD0.xy;
+    u_xlat1.xy = clamp(u_xlat1.xy, 0.0, 1.0);
+    u_xlat0.xy = (-_ScreenSize.zw) * vec2(0.5, 0.5) + _RTHandleScale.xy;
+    u_xlat16_1.xyz = texture(_LensFlareScreenSpaceStreakTex, u_xlat6.xy, _GlobalMipBias.x).xyz;
+    u_xlat6.xy = vs_TEXCOORD0.xy;
+    u_xlat6.xy = clamp(u_xlat6.xy, 0.0, 1.0);
+    u_xlat6.xy = min(u_xlat0.xy, u_xlat6.xy);
+    u_xlat16_2.xyz = texture(_LensFlareScreenSpaceStreakTex, u_xlat0.xy, _GlobalMipBias.x).xyz;
+    u_xlat16_0.xyz = texture(_LensFlareScreenSpaceStreakTex, u_xlat6.xy, _GlobalMipBias.x).xyz;
+    u_xlat0.xyz = u_xlat16_0.xyz * vec3(0.5, 0.5, 0.5);
+    u_xlat0.xyz = u_xlat16_1.xyz * vec3(0.25, 0.25, 0.25) + u_xlat0.xyz;
+    SV_Target0.xyz = u_xlat16_2.xyz * vec3(0.25, 0.25, 0.25) + u_xlat0.xyz;
+_LensFlareScreenSpaceParams1
+_LensFlareScreenSpaceParams2
+_LensFlareScreenSpaceParams3
+_LensFlareScreenSpaceTintColor
+vec4 _LensFlareScreenSpaceParams1;
+vec4 _LensFlareScreenSpaceParams2;
+vec4 _LensFlareScreenSpaceParams3;
+vec3 _LensFlareScreenSpaceTintColor;
+UNITY_LOCATION(1) uniform mediump sampler2D _LensFlareScreenSpaceBloomMipTexture;
+vec4 u_xlat2;
+bool u_xlatb2;
+vec3 u_xlat5;
+vec3 u_xlat6;
+vec3 u_xlat7;
+vec3 u_xlat8;
+vec3 u_xlat9;
+bool u_xlatb9;
+vec2 u_xlat10;
+mediump vec3 u_xlat16_10;
+vec4 u_xlat11;
+mediump float u_xlat16_12;
+float u_xlat15;
+bvec3 u_xlatb15;
+vec2 u_xlat22;
+bool u_xlatb22;
+mediump float u_xlat16_25;
+vec2 u_xlat27;
+vec2 u_xlat30;
+vec2 u_xlat35;
+bool u_xlatb35;
+mediump float u_xlat16_38;
+float u_xlat39;
+bool u_xlatb39;
+float u_xlat40;
+int u_xlati44;
+float u_xlat45;
+float u_xlat46;
+bool u_xlatb46;
+float u_xlat47;
+bool u_xlatb47;
+mediump float u_xlat16_51;
+    u_xlatb0 = 0.0<_LensFlareScreenSpaceParams4.x;
+    if(u_xlatb0){
+        u_xlatb0 = 0.0<_LensFlareScreenSpaceParams3.z;
+        if(u_xlatb0){
+            u_xlat0 = vs_TEXCOORD0.xyxy * vec4(2.0, 2.0, 2.0, 2.0) + vec4(-1.0, -1.0, -1.0, -1.0);
+            u_xlat1.x = dot(u_xlat0.zw, u_xlat0.zw);
+            u_xlat0 = u_xlat0 * u_xlat1.xxxx;
+            u_xlat0 = u_xlat0 * _LensFlareScreenSpaceParams3.zzzz;
+            u_xlat1 = (-_ScreenSize.zwzw) * vec4(0.5, 0.5, 0.5, 0.5) + vec4(1.0, 1.0, 1.0, 1.0);
+            u_xlat2.xy = min(u_xlat1.zw, vs_TEXCOORD0.xy);
+            u_xlat2.xy = u_xlat2.xy * _RTHandleScale.xy;
+            u_xlat16_2.x = texture(_LensFlareScreenSpaceStreakTex, u_xlat2.xy, _GlobalMipBias.x).x;
+            u_xlat0 = u_xlat0 * vec4(-0.333333343, -0.333333343, -0.666666687, -0.666666687) + vs_TEXCOORD0.xyxy;
+            u_xlat0 = min(u_xlat1, u_xlat0);
+            u_xlat0 = u_xlat0 * _RTHandleScale.xyxy;
+            u_xlat16_2.y = texture(_LensFlareScreenSpaceStreakTex, u_xlat0.xy, _GlobalMipBias.x).y;
+            u_xlat16_2.z = texture(_LensFlareScreenSpaceStreakTex, u_xlat0.zw, _GlobalMipBias.x).z;
+        } else {
+            u_xlat0.xy = (-_ScreenSize.zw) * vec2(0.5, 0.5) + vec2(1.0, 1.0);
+            u_xlat0.xy = min(u_xlat0.xy, vs_TEXCOORD0.xy);
+            u_xlat0.xy = u_xlat0.xy * _RTHandleScale.xy;
+            u_xlat16_2.xyz = texture(_LensFlareScreenSpaceStreakTex, u_xlat0.xy, _GlobalMipBias.x).xyz;
+        }
+        u_xlat0.xyz = u_xlat16_2.xyz * vec3(_LensFlareScreenSpaceTintColor.x, _LensFlareScreenSpaceTintColor.y, _LensFlareScreenSpaceTintColor.z);
+        u_xlat0.xyz = u_xlat0.xyz * _LensFlareScreenSpaceParams4.xxx;
+    } else {
+        u_xlat0.x = float(0.0);
+        u_xlat0.y = float(0.0);
+        u_xlat0.z = float(0.0);
+    u_xlatb39 = 0.0<_LensFlareScreenSpaceParams1.x;
+    if(u_xlatb39){
+        u_xlat1.xy = vs_TEXCOORD0.xy + vec2(-0.5, -0.5);
+        u_xlat2 = vs_TEXCOORD0.xyxy * vec4(2.0, 2.0, 2.0, 2.0) + vec4(-1.0, -1.0, -1.0, -1.0);
+        u_xlat27.xy = max(abs(u_xlat2.xy), vec2(5.96046448e-08, 5.96046448e-08));
+        u_xlat27.xy = u_xlat27.xy * u_xlat27.xy;
+        u_xlat27.xy = min(u_xlat27.xy, vec2(1.0, 1.0));
+        u_xlat39 = u_xlat27.y + u_xlat27.x;
+        u_xlat39 = max(u_xlat39, 5.96046448e-08);
+        u_xlat39 = u_xlat39 * u_xlat39;
+        u_xlat39 = min(u_xlat39, 1.0);
+        u_xlat39 = u_xlat39 + -1.0;
+        u_xlat39 = _LensFlareScreenSpaceParams2.x * u_xlat39 + 1.0;
+        u_xlat40 = max(abs(_LensFlareScreenSpaceParams3.y), 5.96046448e-08);
+        u_xlat40 = log2(u_xlat40);
+        u_xlatb2 = 0.0<_LensFlareScreenSpaceParams3.z;
+        u_xlat15 = dot(u_xlat2.zw, u_xlat2.zw);
+        u_xlat3 = vec4(u_xlat15) * u_xlat2.zwzw;
+        u_xlat3 = u_xlat3 * _LensFlareScreenSpaceParams3.zzzz;
+        u_xlatb15.xyz = lessThan(vec4(0.0, 0.0, 0.0, 0.0), _LensFlareScreenSpaceParams1.zyww).xyz;
+        u_xlat4.xy = (-_LensFlareScreenSpaceBloomMipTexture_TexelSize.xy) * vec2(0.5, 0.5) + vec2(1.0, 1.0);
+        u_xlat30.xy = (-_ScreenSize.zw) * vec2(0.5, 0.5) + vec2(1.0, 1.0);
+        u_xlat5.xyz = _LensFlareScreenSpaceParams1.zyw * vec3(0.100000001, 0.100000001, 0.100000001);
+        u_xlat6.x = float(0.0);
+        u_xlat6.y = float(0.0);
+        u_xlat6.z = float(0.0);
+        u_xlat7.x = float(0.0);
+        u_xlat7.y = float(0.0);
+        u_xlat7.z = float(0.0);
+        u_xlat8.x = float(0.0);
+        u_xlat8.y = float(0.0);
+        u_xlat8.z = float(0.0);
+        u_xlati44 = 0;
+        while(true){
+            u_xlat45 = float(u_xlati44);
+            u_xlatb46 = u_xlat45>=_LensFlareScreenSpaceParams3.x;
+            if(u_xlatb46){break;}
+            u_xlat46 = u_xlat45 + _LensFlareScreenSpaceParams2.y;
+            u_xlat46 = max(abs(u_xlat46), 5.96046448e-08);
+            u_xlat46 = log2(u_xlat46);
+            u_xlat46 = u_xlat46 * _LensFlareScreenSpaceParams2.z;
+            u_xlat46 = exp2(u_xlat46);
+            u_xlat45 = u_xlat40 * u_xlat45;
+            u_xlat45 = exp2(u_xlat45);
+            if(u_xlatb15.x){
+                u_xlat47 = u_xlat5.x * u_xlat45;
+                u_xlatb9 = (-u_xlat46)<0.0;
+                u_xlat22.x = float(1.0) / u_xlat46;
+                u_xlat22.xy = u_xlat1.xy * u_xlat22.xx + vec2(0.5, 0.5);
+                u_xlat10.xy = (-u_xlat22.xy) + vec2(1.0, 1.0);
+                u_xlat9.xy = (bool(u_xlatb9)) ? u_xlat10.xy : u_xlat22.xy;
+                if(u_xlatb2){
+                    u_xlat35.xy = min(u_xlat4.xy, u_xlat9.xy);
+                    u_xlat35.xy = u_xlat35.xy * _RTHandleScale.xy;
+                    u_xlat16_10.x = texture(_LensFlareScreenSpaceBloomMipTexture, u_xlat35.xy, _GlobalMipBias.x).x;
+                    u_xlat11 = u_xlat3 * vec4(-0.333333343, -0.333333343, -0.666666687, -0.666666687) + u_xlat9.xyxy;
+                    u_xlat11 = min(u_xlat4.xyxy, u_xlat11);
+                    u_xlat11 = u_xlat11 * _RTHandleScale.xyxy;
+                    u_xlat16_10.y = texture(_LensFlareScreenSpaceBloomMipTexture, u_xlat11.xy, _GlobalMipBias.x).y;
+                    u_xlat16_10.z = texture(_LensFlareScreenSpaceBloomMipTexture, u_xlat11.zw, _GlobalMipBias.x).z;
+                } else {
+                    u_xlat9.xy = min(u_xlat30.xy, u_xlat9.xy);
+                    u_xlat9.xy = u_xlat9.xy * _RTHandleScale.xy;
+                    u_xlat16_10.xyz = texture(_LensFlareScreenSpaceBloomMipTexture, u_xlat9.xy, _GlobalMipBias.x).xyz;
+                }
+                u_xlat9.xyz = u_xlat16_10.xyz * vec3(_LensFlareScreenSpaceTintColor.x, _LensFlareScreenSpaceTintColor.y, _LensFlareScreenSpaceTintColor.z);
+                u_xlat6.xyz = u_xlat9.xyz * vec3(u_xlat47) + u_xlat6.xyz;
+            }
+            if(u_xlatb15.y){
+                u_xlat47 = u_xlat5.y * u_xlat45;
+                u_xlatb9 = u_xlat46!=1.0;
+                u_xlat9.xy = (bool(u_xlatb9)) ? u_xlat22.xy : vs_TEXCOORD0.xy;
+                u_xlat7.xyz = u_xlat9.xyz * vec3(u_xlat47) + u_xlat7.xyz;
+            if(u_xlatb15.z){
+                u_xlat45 = u_xlat5.z * u_xlat45;
+                u_xlatb47 = (-u_xlat46)<0.0;
+                u_xlat46 = float(1.0) / float(u_xlat46);
+                u_xlat46 = u_xlat46 + u_xlat46;
+                u_xlat9.xy = u_xlat1.xy * vec2(u_xlat46);
+                u_xlat9.xy = u_xlat9.xy * _LensFlareScreenSpaceParams5.yz;
+                u_xlat35.xy = max(abs(u_xlat9.xy), vec2(5.96046448e-08, 5.96046448e-08));
+                u_xlat35.xy = u_xlat35.xy * u_xlat35.xy;
+                u_xlat46 = u_xlat35.y + u_xlat35.x;
+                u_xlat16_12 = sqrt(u_xlat46);
+                u_xlat46 = u_xlat16_12 * 0.707106769;
+                u_xlat46 = min(u_xlat46, 1.0);
+                u_xlat16_12 = u_xlat9.x / u_xlat9.y;
+                u_xlatb35 = abs(u_xlat16_12)<1.0;
+                u_xlat16_25 = float(1.0) / abs(u_xlat16_12);
+                u_xlat16_25 = (u_xlatb35) ? abs(u_xlat16_12) : u_xlat16_25;
+                u_xlat16_38 = u_xlat16_25 * u_xlat16_25;
+                u_xlat16_51 = u_xlat16_38 * 0.0872929022 + -0.301894993;
+                u_xlat16_38 = u_xlat16_51 * u_xlat16_38 + 1.0;
+                u_xlat16_51 = u_xlat16_25 * u_xlat16_38;
+                u_xlat16_25 = (-u_xlat16_38) * u_xlat16_25 + 1.57079637;
+                u_xlat16_25 = (u_xlatb35) ? u_xlat16_51 : u_xlat16_25;
+                u_xlatb35 = u_xlat16_12<0.0;
+                u_xlat16_12 = (u_xlatb35) ? (-u_xlat16_25) : u_xlat16_25;
+                u_xlatb9 = u_xlat9.x>=0.0;
+                u_xlatb22 = u_xlat9.y<0.0;
+                u_xlat9.x = (u_xlatb9) ? 3.14159274 : -3.14159274;
+                u_xlat16_25 = (u_xlatb22) ? u_xlat9.x : 0.0;
+                u_xlat16_12 = u_xlat16_25 + u_xlat16_12;
+                u_xlat9.x = u_xlat16_12 * 0.159154937 + 0.5;
+                u_xlat9.x = clamp(u_xlat9.x, 0.0, 1.0);
+                u_xlat9.x = (-u_xlat9.x) + 1.0;
+                u_xlat35.x = (-u_xlat46) + 1.0;
+                u_xlat9.y = (u_xlatb47) ? u_xlat35.x : u_xlat46;
+                u_xlat8.xyz = u_xlat9.xyz * vec3(u_xlat45) + u_xlat8.xyz;
+            u_xlati44 = u_xlati44 + 1;
+        u_xlat1.xyw = u_xlat6.xyz + u_xlat7.xyz;
+        u_xlat2.xyz = u_xlat27.xxx * u_xlat8.xyz;
+        u_xlat1.xyz = u_xlat1.xyw * vec3(u_xlat39) + u_xlat2.xyz;
+        u_xlat1.x = float(0.0);
+        u_xlat1.y = float(0.0);
+        u_xlat1.z = float(0.0);
+    u_xlat0.xyz = u_xlat0.xyz + u_xlat1.xyz;
+    u_xlat0.w = 1.0;
+    SV_Target0 = u_xlat0 * _LensFlareScreenSpaceParams1.xxxx;
+$Globals0
+_LensFlareScreenSpaceResultTexture
+UNITY_LOCATION(0) uniform mediump sampler2D _LensFlareScreenSpaceResultTexture;
+layout(location = 0) out mediump vec4 SV_Target0;
+vec2 u_xlat0;
+    u_xlat0.xy = min(u_xlat0.xy, vs_TEXCOORD0.xy);
+    u_xlat16_0.xyz = texture(_LensFlareScreenSpaceResultTexture, u_xlat0.xy, _GlobalMipBias.x).xyz;
+    SV_Target0.xyz = u_xlat16_0.xyz;
+UnityDisplayOrientationPreTransform
+PGlobals1976523783
+GLSL.std.450
+vs_TEXCOORD0
+PGlobals3838926988
+PGlobals2349801273
+PGlobals3940566617
+PGlobals1804162525

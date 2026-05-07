@@ -1,0 +1,13 @@
+{
+  "$type": "Gryphon.Data.AspectModifier, Assembly-CSharp",
+  "m_modifierList": [
+    {
+      "m_additiveMultiplier": "0.75",
+      "m_modType": "DamageDealt"
+    }
+  ],
+  "m_flags": "RemoveOnDeath,PropagateToSpawns,KeepOnMorph",
+  "m_maxStacks": 1,
+  "guid": "1deaba52cb236b842bdcc70e3902f332",
+  "name": "DoomhammerLeader_FirstBlood_AspectModifier"
+}

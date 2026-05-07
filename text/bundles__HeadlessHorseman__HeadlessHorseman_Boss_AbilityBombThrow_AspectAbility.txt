@@ -1,0 +1,37 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "7",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.6",
+      "m_phasePeriodSeconds": "1.0",
+      "m_operations": [
+        "2e30956498642f94ebad0e412e268418"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Missile_Target"
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604",
+    "0609fbae45c79894480819cc2818af9a",
+    "a218f94bbf7cd5c4ab44866a6af3e492"
+  ],
+  "m_periodSeconds": "1.6",
+  "m_totalAbilityTime": "4.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8",
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityPumpkinToss",
+  "m_favorNewAbilities": true,
+  "m_priority": 5,
+  "guid": "cef52257a585d42419a218f8a2623b70",
+  "name": "HeadlessHorseman_Boss_AbilityBombThrow_AspectAbility"
+}

@@ -1,0 +1,108 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "TalentStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "544228c17811b944587e11e377806b8a"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "3d98133d51bf4959927ee9dea42cd2f9"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "651a12e72c574ec4a89fe1e433635264"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "ffb0c647ed0c4c51acc96ddc164f0545"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "382d0cec67fb4a9f91ef00a502b554c2"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "dabf0491b0d44866897de38fbff2a226"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "a7e426147c8b452bbebe1b7a26b7bd55"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "0ee4d58d24c945aa8d1891f1155db706"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "b1feb8cc3f9b4808bb9963d9d2972e5f"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "b72a7eefac7840888c95913be8a02761"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "c84c40e97f8448fe887e90460d21d0ee"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "5b6f157f80774a61a5709b1d2235582c"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "08a4b470f0a8430ab19136e9cf0776c8"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "d2fd23b96bde401785d312e2ef3d0ba8"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "GrommashLeader_TalentBloodRage_TalentStrings.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "29600702ed474e13aa7dd159cba78fe2"
+    },
+    {
+      "ObjectName": "GrommashLeader_TalentMirrorImage_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "430caf2df8e04a60aa110769b595fb9c"
+    },
+    {
+      "ObjectName": "GrommashLeader_TalentMirrorImage_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "9e92cc47f5474b44b29271eb4958c57b"
+    },
+    {
+      "ObjectName": "GrommashLeader_TalentBloodRage_TalentStrings.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "9f2b67ab8af246de93091e76acf352d7"
+    },
+    {
+      "ObjectName": "Grommash_TalentBloodRage.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "e54971dc8deb48e48fe27649b4644bb2"
+    },
+    {
+      "ObjectName": "Grommash_TalentBloodRage.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "f602342cf24e4842a9498c8d18d5da3f"
+    }
+  ],
+  "guid": "91dff2b9e6c286c4f9d3460816e14712",
+  "name": "GrommashLeader_TalentBloodRage_TalentStrings"
+}

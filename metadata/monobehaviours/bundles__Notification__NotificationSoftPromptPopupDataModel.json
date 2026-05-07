@@ -1,0 +1,156 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "52809d39d6587964db6bc4ad50d32ffc"
+  ],
+  "name": "NotificationSoftPromptPopupDataModel",
+  "object_type": "MonoBehaviour",
+  "path_id": 11291488161868630,
+  "typetree": {
+    "<BypassQueue>k__BackingField": 1,
+    "<OnPopupHidden>k__BackingField": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "<OnRequestShowPopup>k__BackingField": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "<PermanentUIElement>k__BackingField": 0,
+    "<PopupParentLocation>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 3220085697206229132
+    },
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "OnHideEvent": {
+      "m_eventName": "OnHideEvent",
+      "m_id": "35c647be-5846-4f45-9a41-a05c83f55acd",
+      "m_requiredEvent": 1
+    },
+    "OnRequestShowEvent": {
+      "m_eventName": "OnRequestShowEvent",
+      "m_id": "4e9c68cc-eb9e-4470-b101-9038312ee4d9",
+      "m_requiredEvent": 1
+    },
+    "OnShowEvent": {
+      "m_eventName": "OnShowEvent",
+      "m_id": "e3038b3e-ed08-44e0-9d38-d07e98e6e1a6",
+      "m_requiredEvent": 1
+    },
+    "Preload": 1,
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "NotificationSoftPromptPopupDataModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -6301033698149499921
+    },
+    "m_additionalButtons": [],
+    "m_additionalTextRefs": [
+      {
+        "m_userFacingStringRef": {
+          "assetReference": {
+            "m_FileID": 56,
+            "m_PathID": 7656227564184863931
+          },
+          "m_assetGuid": "ccf16d57e0ac45d19b31a396a95a8838",
+          "m_dataType": 0,
+          "m_serializedVersion": 1
+        }
+      }
+    ],
+    "m_allowEarlyClose": 0,
+    "m_blockForceClose": 1,
+    "m_buttonRef": {
+      "assetReference": {
+        "m_FileID": 56,
+        "m_PathID": 7656227564184863931
+      },
+      "m_assetGuid": "7002c13b2be349c0a6fd2ee5a66c594b",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_deprecatedPopupPrefab": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_disableDismissPopupOnTap": 0,
+    "m_disableFullScreenInputBlocker": 0,
+    "m_disableGlueScreenSelectorToggleFunctionality": 0,
+    "m_enforceUIStateModel": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_eventRegistry": {
+      "m_events": [],
+      "m_popupContext": {
+        "m_FileID": 0,
+        "m_PathID": 11291488161868630
+      }
+    },
+    "m_hideOverlaySocialBarVisibility": 0,
+    "m_isFullscreen": 0,
+    "m_isModal": 0,
+    "m_linkDisplay": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_linkUrl": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_lockOverlaidSocialBar": 0,
+    "m_optOutOfRealtimeBlur": 0,
+    "m_optionalModules": [],
+    "m_overlayGlueScreenSelector": 0,
+    "m_overlaySocialBar": 0,
+    "m_popupPrefabReference": "1f3cadd00fcb4574db349c089efb377a",
+    "m_requiredConditionsToClose": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [],
+      "m_shouldCloseImmediatelyOnAllConditionsMet": 0
+    },
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": -3922649709105897548
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "m_titleRef": {
+      "assetReference": {
+        "m_FileID": 56,
+        "m_PathID": 7656227564184863931
+      },
+      "m_assetGuid": "94e91082c75b47409408d99116be56ba",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

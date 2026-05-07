@@ -1,0 +1,143 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "DoomhammerLeader_Mini_MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "e6afdcf316d589546a7c5460bb940954"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "b9e6cb0daab5479fa5259f1b8cadcded"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "00c511ba84984c25922245041f1d6e67"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "baaa5f994fb74e02877fa38df8e74a0d"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "3ebc1e8afac1425abe7f21cfc8f4463f"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "c3084d25bd38456abe26921136bf2c53"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "07bf8e4b6ab7463683efb557785a5bd3"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "76335eabab04433aadf5853b844d9a68"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "f2a3c631c0c34bbcb25ea476e7e14a87"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "cbd3128caf044511aaa69534d04dd5f3"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "50ac3227e6c14b418b30384bf99c8889"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "0f37df17c65348e194189a2221a9c81c"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "0110bcd24c3a4713b27366aa3e94b5cd"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "3bf52ac59bdb4f83a1153b6727fa6398"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "DoomhammerLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "03f64dfddc134e09917b4fca6f05df40"
+    },
+    {
+      "ObjectName": "DoomhammerLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": null,
+      "Id": "172eef6aec4a490d9b552cd14ff06cc9"
+    },
+    {
+      "ObjectName": "DoomhammerLeader_Hooded_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "422034481ee846d994df7fefdfd83916"
+    },
+    {
+      "ObjectName": "DoomhammerLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "4c9e99774db54d388529d61c6d1aba3c"
+    },
+    {
+      "ObjectName": "DoomhammerLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "5567dc7d0d684b57ab57203f6b33c5a0"
+    },
+    {
+      "ObjectName": "DoomhammerLeader_Revealed_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "5782ea6e040244c58ced4ecd15c24d73"
+    },
+    {
+      "ObjectName": "DoomhammerLeader_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "67e1ebd2ce0a4b66929f0cee341a904f"
+    },
+    {
+      "ObjectName": "DoomhammerLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "7820ce78166f485785baf752aea24846"
+    },
+    {
+      "ObjectName": "DoomhammerLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "91b2bc0e01ad4d1786c5afb3b9014317"
+    },
+    {
+      "ObjectName": "Player_Doomhammer_ArmyBoard.data",
+      "KeyFilter": "ArmyBoard/BoardName",
+      "Context": "The name of the army board",
+      "ContentCreatorComment": null,
+      "Id": "e11e29b0fd414077b9d0c6fbe904a1bd"
+    },
+    {
+      "ObjectName": "DoomhammerLeader_Hooded_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "ec05e268d7a847c3bc1bc1f5693759d3"
+    }
+  ],
+  "guid": "cb593e96f635cb542bb3120da624d02a",
+  "name": "DoomhammerLeader_Mini_MiniStrings"
+}

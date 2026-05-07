@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.4",
+      "m_operations": [
+        "899f8806192fa4a17965a39dd3d1dff3"
+      ]
+    }
+  ],
+  "m_checks": [
+    "db4f7d5e9dbab4e4fbb6db0b9b12f660"
+  ],
+  "m_periodSeconds": "1.06",
+  "m_totalAbilityTime": "1.5",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityMeleeAttack",
+  "m_priority": 1,
+  "guid": "2e568d9b500ac42a2b94eb6714bfc26e",
+  "name": "NPC_Priestess_AbilityMeleeAttack_AspectAbility"
+}

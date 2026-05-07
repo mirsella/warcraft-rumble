@@ -1,0 +1,69 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "3",
+  "m_phases": [
+    {
+      "m_operations": [
+        "dd9952a97feb80448a629e641c848acd",
+        "70c1f7adcfe60bd4daa9d68bd57145c0"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.25",
+      "m_operations": [
+        "dd9952a97feb80448a629e641c848acd"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.25",
+      "m_operations": [
+        "dd9952a97feb80448a629e641c848acd"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.25",
+      "m_operations": [
+        "dd9952a97feb80448a629e641c848acd"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.25",
+      "m_operations": [
+        "dd9952a97feb80448a629e641c848acd"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.25",
+      "m_operations": [
+        "dd9952a97feb80448a629e641c848acd"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.25",
+      "m_operations": [
+        "dd9952a97feb80448a629e641c848acd"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.25",
+      "m_operations": [
+        "dd9952a97feb80448a629e641c848acd"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "2.0",
+  "m_totalAbilityTime": "2.0",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_animParamName": "AbilityRam",
+  "m_priority": 1,
+  "guid": "26ac27e567d32ea4a8d220fded0eb6ba",
+  "name": "MeatWagon_AbilityGrind_AspectAbility"
+}

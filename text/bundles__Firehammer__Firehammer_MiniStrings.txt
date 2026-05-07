@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "be449734fc8a4874d9e0caf4249e8eb2"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "7a208ef3712b4628a0f91d63c2897cf6"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "4d3846ae2988488da79c57e93ec4cf30"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "c6032cfa39fb4d9ba1d3b4971ef04bbe"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "1f01337de31e445dab65573b81411714"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "28e112575e7041a7930f69742ee5c033"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "c6d8cd1b37384dbe93a700206c6631e4"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "40c1fe6bd8f949599db75c2e66103b12"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "fe7adcc3b8bd49faa170a6095e82ad57"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "4f9c0f080390496fa8a677b293b80f17"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "aaa1a4c0c0c3416d9cd5f5b6fa458666"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "4867e8e4f2f3403fae048604e8f574e1"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "b381b25d7927402aa1e144b1b257128e"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "6538f432c6904f47b8d72f93916f0fac"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Firehammer_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "304bbb3dd43248d993f3ff7f1cfd54d5"
+    },
+    {
+      "ObjectName": "Firehammer_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "4ea3ff6727f846edbf3b5f7ddf1eaa7f"
+    },
+    {
+      "ObjectName": "Firehammer_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c1e5e8827e5943bbafe1f2d959b30e15"
+    },
+    {
+      "ObjectName": "Firehammer_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "f1c1373037b74174904f4e56dc47bfdb"
+    },
+    {
+      "ObjectName": "FireHammer_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "c0605013602742f2bb4b5d26bf532be1"
+    },
+    {
+      "ObjectName": "FireHammer_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "2db0c839e6664a479301ecc71f49ce19"
+    },
+    {
+      "ObjectName": "Firehammer_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "3ebd80bd08ee4e5eaa165a674bc2072e"
+    }
+  ],
+  "guid": "754e044f417acaf42be39705c6b0848f",
+  "name": "Firehammer_MiniStrings"
+}

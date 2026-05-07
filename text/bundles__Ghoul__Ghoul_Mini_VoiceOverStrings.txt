@@ -1,0 +1,76 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "ea4d484955904dc4ebec47c65c4c0d75"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "7fc0d6b5ebdd4441b131b1aeda6387a5"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "02c07a716f1649bda40cca5a40f8221b"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "50761f797c8c4a07a5a4c53ff2d5d7bc"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "54e166c32ccb42e48a37d5d803dc8f5b"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "6a3f50bffa804057809121cab35f85ea"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "8b390fb4633841049d170dbef5a60600"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "819a29500a14490c98f9cfbb2df630bb"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "fc45ad1999934f42a08d4b562df62d5e"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "99e101eb9d4a49aea564022365063860"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "4afa8efd0fbc493e8072923502771e0e"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "0347969d71e8401897ca9a5f95a9190a"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "c9ffb3c56eec48ac93e37a0a4d50024a"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "ea48ffee32ca4324b8b6dce288e4909c"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Ghoul",
+      "Gender": "Male",
+      "AudioFileName": "DX_Ghoul_Ready_01.wav",
+      "ObjectName": "Ghoul_ReadyReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "695dab6686a646f490cad09e3a403669"
+    }
+  ],
+  "guid": "662682b31851f9845b83d27d30a1ad02",
+  "name": "Ghoul_Mini_VoiceOverStrings"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "11",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.4",
+      "m_operations": [
+        "fb5afd0b3e58e4de88bfc0b3aa1d5bc7"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.7",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "11",
+  "m_animParamName": "AbilitySpearThrow",
+  "guid": "3772fb7eda939f4448f6e915719aa937",
+  "name": "NPC_Hogger_MurlocTidehunters_AbilitySpearThrow_AspectAbility"
+}

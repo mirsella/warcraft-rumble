@@ -1,0 +1,34 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.0",
+      "m_operations": [
+        "3a36f1b2782773841a5a7fbd5634c3be",
+        "a042777932bec8145b1b42ac45f3a33c",
+        "10ea0b90716cee94e971eb0068b32254",
+        "4b720ad4fa7f8c249839fb04ea97dbed",
+        "cada5ce7571838941aac9fe12fc535ce"
+      ]
+    }
+  ],
+  "m_checks": [
+    "40b8610551401004099b8196380e9132"
+  ],
+  "m_periodSeconds": "1.8",
+  "m_totalAbilityTime": "2.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.800049",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityMelee",
+  "m_priority": 2,
+  "guid": "35d9f83836e5188429596e03f6e20099",
+  "name": "SwollTroll_Melee_SingleTarget_AspectAbility"
+}

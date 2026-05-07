@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.7",
+      "m_phasePeriodSeconds": "0.7",
+      "m_operations": [
+        "8160e0bd3967baf42b7ef27928d711e1"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "8.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "3",
+  "m_animParamName": "AbilityGroundSlam",
+  "guid": "01e985e0a04a85047ba3e197d8b1fac4",
+  "name": "zOld_Boss_Cairne_GroundSlam_AspectAbility"
+}

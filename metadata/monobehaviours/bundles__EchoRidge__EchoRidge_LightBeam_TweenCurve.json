@@ -1,0 +1,152 @@
+{
+  "asset_file": "CAB-2873c6b9b3c55d03d8f44e03b7ee7213",
+  "container_paths": [
+    "9347b4f8f4c0ecc4197ecfad0d3db73a"
+  ],
+  "name": "EchoRidge_LightBeam_TweenCurve",
+  "object_type": "MonoBehaviour",
+  "path_id": 3970076575621141023,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "EchoRidge_LightBeam_TweenCurve",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -8964340780790793769
+    },
+    "m_materialCurve": {
+      "m_Curve": [],
+      "m_PostInfinity": 2,
+      "m_PreInfinity": 2,
+      "m_RotationOrder": 4
+    },
+    "m_materialCurveMagnitude": 0.0,
+    "m_particleCurve": {
+      "m_Curve": [],
+      "m_PostInfinity": 2,
+      "m_PreInfinity": 2,
+      "m_RotationOrder": 4
+    },
+    "m_particleCurveMagnitude": 0.0,
+    "m_positionCurves": {
+      "m_randomizeXCurve": 0,
+      "m_randomizeYCurve": 0,
+      "m_randomizeZCurve": 0,
+      "m_xCurve": {
+        "m_Curve": [],
+        "m_PostInfinity": 2,
+        "m_PreInfinity": 2,
+        "m_RotationOrder": 4
+      },
+      "m_xCurveMagnitude": 1.0,
+      "m_yCurve": {
+        "m_Curve": [],
+        "m_PostInfinity": 2,
+        "m_PreInfinity": 2,
+        "m_RotationOrder": 4
+      },
+      "m_yCurveMagnitude": 1.0,
+      "m_zCurve": {
+        "m_Curve": [],
+        "m_PostInfinity": 2,
+        "m_PreInfinity": 2,
+        "m_RotationOrder": 4
+      },
+      "m_zCurveMagnitude": 1.0
+    },
+    "m_rotateTowards": 0,
+    "m_rotationCurves": {
+      "m_randomizeXCurve": 0,
+      "m_randomizeYCurve": 0,
+      "m_randomizeZCurve": 0,
+      "m_xCurve": {
+        "m_Curve": [
+          {
+            "inSlope": 0.0,
+            "inWeight": 0.0,
+            "outSlope": 0.0,
+            "outWeight": 0.0,
+            "time": 0.0,
+            "value": 1.0,
+            "weightedMode": 0
+          },
+          {
+            "inSlope": 0.0,
+            "inWeight": 0.0,
+            "outSlope": 0.0,
+            "outWeight": 0.0,
+            "time": 1.0,
+            "value": 1.0,
+            "weightedMode": 0
+          }
+        ],
+        "m_PostInfinity": 2,
+        "m_PreInfinity": 2,
+        "m_RotationOrder": 4
+      },
+      "m_xCurveMagnitude": 1.0,
+      "m_yCurve": {
+        "m_Curve": [
+          {
+            "inSlope": -360.0,
+            "inWeight": 0.0,
+            "outSlope": -360.0,
+            "outWeight": 0.3333333432674408,
+            "time": 0.0,
+            "value": 0.0,
+            "weightedMode": 0
+          },
+          {
+            "inSlope": -360.0,
+            "inWeight": 0.3333333432674408,
+            "outSlope": -360.0,
+            "outWeight": 0.0,
+            "time": 1.0,
+            "value": -360.0,
+            "weightedMode": 0
+          }
+        ],
+        "m_PostInfinity": 1,
+        "m_PreInfinity": 1,
+        "m_RotationOrder": 4
+      },
+      "m_yCurveMagnitude": 1.0,
+      "m_zCurve": {
+        "m_Curve": [],
+        "m_PostInfinity": 2,
+        "m_PreInfinity": 2,
+        "m_RotationOrder": 4
+      },
+      "m_zCurveMagnitude": 1.0
+    },
+    "m_scaleCurves": {
+      "m_randomizeXCurve": 0,
+      "m_randomizeYCurve": 0,
+      "m_randomizeZCurve": 0,
+      "m_xCurve": {
+        "m_Curve": [],
+        "m_PostInfinity": 2,
+        "m_PreInfinity": 2,
+        "m_RotationOrder": 4
+      },
+      "m_xCurveMagnitude": 1.0,
+      "m_yCurve": {
+        "m_Curve": [],
+        "m_PostInfinity": 2,
+        "m_PreInfinity": 2,
+        "m_RotationOrder": 4
+      },
+      "m_yCurveMagnitude": 1.0,
+      "m_zCurve": {
+        "m_Curve": [],
+        "m_PostInfinity": 2,
+        "m_PreInfinity": 2,
+        "m_RotationOrder": 4
+      },
+      "m_zCurveMagnitude": 1.0
+    }
+  }
+}

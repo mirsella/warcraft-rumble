@@ -1,0 +1,31 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.37",
+      "m_phasePeriodSeconds": "1.5",
+      "m_operations": [
+        "b5b47e06476049f43aa8011ff31c1e1f"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604",
+    "6cb13d2935c0cf44fbef52ca414208da"
+  ],
+  "m_periodSeconds": "1.5",
+  "m_totalAbilityTime": "2.5",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_animParamName": "AbilityGroundSlam",
+  "m_favorNewAbilities": true,
+  "guid": "fe7d1aab86dcff947bc154661cb4ee7a",
+  "name": "Boss_Cairne_AbilityShockwave_AspectAbility"
+}

@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.45",
+      "m_operations": [
+        "a55482f60b8c1e9458dc3e3d094731a7"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Hand_L",
+    "Ref_Hand_R"
+  ],
+  "m_periodSeconds": "1.4",
+  "m_totalAbilityTime": "1.4",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "9",
+  "m_animParamName": "AbilityHammer",
+  "m_attachmentSelector": "Alternate",
+  "guid": "93566e26a0ff72c4a995ecb91c30f590",
+  "name": "Firehammer_AbilityHammer_AspectAbility"
+}

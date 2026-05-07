@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.Missions.MissionArmyInfo, Assembly-CSharp",
+  "UnitRotation": {
+    "x": "0",
+    "y": "1",
+    "z": "0",
+    "w": "0"
+  },
+  "ArmyBoardAssetGUID": "ec77edb95abb3c647bfe230ed5d78e08",
+  "Variants": [
+    {
+      "MissionVariant": "Campaign",
+      "AI": {}
+    },
+    {
+      "MissionVariant": "Surge",
+      "AI": {}
+    },
+    {
+      "MissionVariant": "QuestSolo",
+      "AI": {}
+    },
+    {
+      "MissionVariant": "QuestCooperative",
+      "AI": {}
+    }
+  ],
+  "guid": "8fd46f56073056e4b8f16c17bfdd330a",
+  "name": "GoldtoothV3_MissionArmyInfo_ArmyCreep"
+}

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<nlog>
+  <targets>
+    <target name="UnityConsole" type="UnityConsole" layout="&lt;color=olive&gt;[${level}] ${callsite}&lt;/color&gt;${newline}&lt;color=grey&gt;${message}&lt;/color&gt;${newline}&lt;color=red&gt;${exception}&lt;/color&gt;" />
+  </targets>
+  <rules>
+    <logger name="*" namespace="*" target="UnityConsole" />
+  </rules>
+</nlog>

@@ -1,0 +1,26 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-10",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.633",
+      "m_operations": [
+        "78f66af0aab5f2f49aae9ed87cb4a060"
+      ]
+    }
+  ],
+  "m_periodSeconds": "1.6",
+  "m_totalAbilityTime": "1.8",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.800049",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilitySpearHit",
+  "m_priority": 1,
+  "guid": "b62c87e98b15e4b458132b7541a3938b",
+  "name": "Boss_Drakkisath_AbilityMelee_AspectAbility"
+}

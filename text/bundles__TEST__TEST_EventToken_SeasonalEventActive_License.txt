@@ -1,0 +1,14 @@
+{
+  "$type": "Gryphon.Data.CommerceLicense, Assembly-CSharp",
+  "m_grant": {
+    "$type": "Gryphon.Data.CurrencyGrant, Assembly-CSharp",
+    "m_currencyType": "0c6d981755f2d43f28921e60e9555871",
+    "m_currencyAmount": 1000,
+    "m_grantsOfferCredit": true
+  },
+  "m_grantType": "Currency",
+  "m_dynamicCurrencySource": "SeasonalEventStoreOfferBonus",
+  "m_dependOnSeasonalEvent": true,
+  "guid": "a5b90141764a14143a347c11114332f7",
+  "name": "TEST_EventToken_SeasonalEventActive_License"
+}

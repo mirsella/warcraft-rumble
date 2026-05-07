@@ -1,0 +1,150 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MalfurionLeader_Mini_MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "67a2aa1dd3de4774b98a1f0038733135"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "b61b9bdb937d4233a3c5713aa64df5fd"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "13ebf3f99f734958a22bb2a51adbcae1"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "6f8a5c3705fd420db1e23a0032cbdc7d"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "cf5c503a048d4b1d96ee212f516bae9f"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "cc6e2faa4a474af98cf561da58155e7f"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "2977dd16f18f48b89ae9c18d03ed99d3"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "3283bf156d204a6baaa183cf02cb6f72"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "98f8b0e605994cebbe313a281d6feffe"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "5123a6e679fd41048125753fec5fca89"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "bece9c354bca47a2b3b8680935749160"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "dab8007876da4b71bae62448b7cb7a53"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "5542b72deb804fcb91cd23f309bd52d5"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "23ad3fa5f7084e8b890996b657d5fe4e"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "MalfurionLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "0b25b46609fc4a238c1800279d48c634"
+    },
+    {
+      "ObjectName": "Player_Malfurion_ArmyBoard.data",
+      "KeyFilter": "ArmyBoard/BoardName",
+      "Context": "The name of the army board",
+      "ContentCreatorComment": null,
+      "Id": "0e77769506e9428eb865a8da5cfd9fe1"
+    },
+    {
+      "ObjectName": "MalfurionLeader_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "36304a940e6b4a3891f5e5bc11f12ea2"
+    },
+    {
+      "ObjectName": "MalfurionLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "4b42efa8d5bb4715af7df7c73b161dd9"
+    },
+    {
+      "ObjectName": "MalfurionLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display in areas like the Grid.",
+      "ContentCreatorComment": null,
+      "Id": "731e00862e3f4445a020c112c8344376"
+    },
+    {
+      "ObjectName": "MalfurionLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "87bf06f94fd14bccbe749e7fe21e6fe9"
+    },
+    {
+      "ObjectName": "MalfurionLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "8d5c9bde34f94cb98d9995b3f1876da5"
+    },
+    {
+      "ObjectName": "MalfurionLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": null,
+      "Id": "a552f7e3b32049318417eef1b4c1a4ee"
+    },
+    {
+      "ObjectName": "MalfurionLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": null,
+      "Id": "bf1c031e58be43a5ad3b351029cb0b4a"
+    },
+    {
+      "ObjectName": "MalfurionLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "d4cc250a7e8442a184c8f2347a64ed2a"
+    },
+    {
+      "ObjectName": "MalfurionLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "e157a526045b4304810300638144269a"
+    },
+    {
+      "ObjectName": "MalfurionLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "faaeac2d05a341a69446ba10702ef03f"
+    }
+  ],
+  "guid": "4de8f630f8d5a1e4e98acae3640e01c5",
+  "name": "MalfurionLeader_Mini_MiniStrings"
+}

@@ -1,0 +1,99 @@
+{
+  "$type": "Gryphon.Data.ProgressionRewardTableValues, Assembly-CSharp",
+  "m_progressionType": "PlayerLevel",
+  "m_fullRewardTable": [
+    35,
+    65,
+    100,
+    130,
+    165,
+    195,
+    230,
+    270,
+    305,
+    345,
+    390,
+    440,
+    500,
+    555,
+    620,
+    690,
+    770,
+    845,
+    935,
+    1025,
+    1130,
+    1230,
+    1345,
+    1460,
+    1590,
+    1715,
+    1860,
+    2000,
+    2155,
+    2315,
+    2475,
+    2640,
+    2850,
+    3025,
+    3245,
+    3420,
+    3650,
+    3880,
+    4115,
+    4355,
+    4500,
+    4600,
+    4650,
+    4700,
+    4750,
+    4800,
+    4850,
+    4900,
+    4950,
+    5000
+  ],
+  "m_sparseRewardTable": [
+    {
+      "m_rewardValue": 10
+    },
+    {
+      "m_progressionValue": 10,
+      "m_rewardValue": 30
+    },
+    {
+      "m_progressionValue": 15,
+      "m_rewardValue": 60
+    },
+    {
+      "m_progressionValue": 20,
+      "m_rewardValue": 90
+    },
+    {
+      "m_progressionValue": 25,
+      "m_rewardValue": 120
+    },
+    {
+      "m_progressionValue": 30,
+      "m_rewardValue": 200
+    },
+    {
+      "m_progressionValue": 35,
+      "m_rewardValue": 300
+    },
+    {
+      "m_progressionValue": 40,
+      "m_rewardValue": 500
+    },
+    {
+      "m_progressionValue": 45,
+      "m_rewardValue": 1000
+    },
+    {
+      "m_progressionValue": 50,
+      "m_rewardValue": 2000
+    }
+  ],
+  "guid": "1af69241fe42046ebb542854ffb0e17e",
+  "name": "TomePageMega_RewardTable"
+}

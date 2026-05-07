@@ -1,0 +1,27 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.5",
+      "m_operations": [
+        "4f4579c3cc9665b438e996b153d1099b"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Hand_L"
+  ],
+  "m_periodSeconds": "1.4",
+  "m_totalAbilityTime": "2.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8",
+  "m_animParamName": "AbilityRanged",
+  "guid": "5528a775b0d084146921f813f164251b",
+  "name": "MalfurionLeader_AbilityWrath_AspectAbility"
+}

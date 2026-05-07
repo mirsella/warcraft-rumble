@@ -1,0 +1,26 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "9",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.43",
+      "m_operations": [
+        "314bc297d484b0a4f9cc79908ea5b90f"
+      ]
+    }
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.8",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilitySwordHit",
+  "m_globalCooldown": "0.8",
+  "guid": "cded41939bf67bd40b048a96b9205c33",
+  "name": "Heroic_Boss_Tirion_AbilityCleave_AspectAbility"
+}

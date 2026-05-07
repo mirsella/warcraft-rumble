@@ -1,0 +1,136 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "a028619c12696d243a2d41cb8ef36b3b"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "656c2b7423884240924fc77de1459ece"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "0837fdf2b0e341349939e09f2c3cbe09"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "1339630775f34f05a48d0e80a5feddfc"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "7511f5fa946f44cd8bad7030b6b90a36"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "6febe5da299e4d4787e4edf450c51b32"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "dda86704e5cc4fe1b409965f1bad81e1"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "ec9493025c8a45839158fc91765439af"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "0f247f25f19146e78bf21969092f3158"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "43195a7afad54f53a1d760dfa38bde37"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "93e4c10ccb944794b289e9ce6353b36f"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "27cf119b0d0041f2866ae057f1116ee5"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "8bbd812dbcc143b5989d29910c3312e1"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "551a47d41ab14a8d91e3dfbed876a6c7"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Rend Blackhand",
+      "Gender": "Male",
+      "AudioFileName": "DX_RendBlackhand_BossCaptureTower_01.wav",
+      "ObjectName": "Boss_Rend_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "00d052e9a14c4202a396a21467ed5e94"
+    },
+    {
+      "Speaker": "Rend Blackhand",
+      "Gender": "Male",
+      "AudioFileName": "DX_RendBlackhand_PlayerWin_01.wav",
+      "ObjectName": "Boss_Rend_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "24e9c1bfafe64d50b264803cab3f61cc"
+    },
+    {
+      "Speaker": "Rend Blackhand",
+      "Gender": "Male",
+      "AudioFileName": "DX_RendBlackhand_Death_01.wav",
+      "ObjectName": "Rend_Death_ReactorLife.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "52b755e7f6ce4177b2878fc4869db469"
+    },
+    {
+      "Speaker": "Rend Blackhand",
+      "Gender": "Male",
+      "AudioFileName": "DX_RendBlackhand_Ready_02.wav",
+      "ObjectName": "Rend_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "56d99936185d48ec98ea6801113a7d31"
+    },
+    {
+      "Speaker": "Rend Blackhand",
+      "Gender": "Male",
+      "AudioFileName": "DX_RendBlackhand_Intro_01.wav",
+      "ObjectName": "Boss_Rend_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "8e63108abc2d429590fe2d8ad5173c99"
+    },
+    {
+      "Speaker": "Rend Blackhand",
+      "Gender": "Male",
+      "AudioFileName": "DX_RendBlackhand_BossWin_01.wav",
+      "ObjectName": "Boss_Rend_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "adf65a30c5914822afe860934e6b733d"
+    },
+    {
+      "Speaker": "Rend Blackhand",
+      "Gender": "Male",
+      "AudioFileName": "DX_RendBlackhand_Ready_01.wav",
+      "ObjectName": "Boss_Rend_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "bacbfe5d1f7e42188a28cad09b65d227"
+    }
+  ],
+  "guid": "8d26d48a90b36b249892884a462a13cb",
+  "name": "Rend_Mini_VoiceOverStrings"
+}

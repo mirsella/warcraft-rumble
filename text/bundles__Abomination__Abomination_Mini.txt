@@ -1,0 +1,99 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "d7c03e929925541409684a26f2eaca9e",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.1,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "c39478c02833bd74eaef0c1eefe0eee7"
+    }
+  ],
+  "m_gold": "6",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "c3438b5794613a2418ca1f290bc27f6f",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "a2fd38ce4e6534788a5dadf60aa8e238",
+  "m_portraitImage": "cc523d87ad14fca46a138324f8075f54,Indicator_Abomination_Pose",
+  "m_collectionNameRef": "0f43c9fbf2cb4447a4e699846dc5fe03",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "56b038575a8c4402aa855c198bf6c39d",
+  "m_shortSummaryRef": "84236b10c2994800b671e64308aea22e",
+  "m_rewardStringRef": "5a8eed5833074dda8aee8dbbb0892ecb",
+  "m_stats": "5d876d3042bb7a04f9c152296249bd34",
+  "m_traits": [
+    "6190bce9bf4db024d9a3748ff119128e",
+    "484118601beeb734a815dc599e506a88",
+    "e66fe3a41f3def249b0c325daf824291"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Abomination_MOS",
+  "m_equipPermission": "6b75a0f6f39fe446bb250a1548ddd939",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchasePermission": "15c70d0ce1016564b9e73eae4610386f",
+  "m_purchaseEvent": "463efa78af11c448bbdb6065a32008c2",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "7102bce3c17cea249b4a93c2865dcc36",
+    "832016daf97d7344f90db348e810b9f6",
+    "512da27ece760ee40ab0f1e7a8b6d26a"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "7102bce3c17cea249b4a93c2865dcc36",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "6190bce9bf4db024d9a3748ff119128e",
+        "484118601beeb734a815dc599e506a88",
+        "e66fe3a41f3def249b0c325daf824291",
+        "6bec13104f77a0044a92730cea10aded"
+      ]
+    },
+    {
+      "m_talent": "832016daf97d7344f90db348e810b9f6",
+      "m_deploys": [
+        {
+          "m_assetReference": "d5c896ef3374d524ea2e77a771fcd061"
+        }
+      ],
+      "m_spawns": [
+        {
+          "m_assetReference": "c3438b5794613a2418ca1f290bc27f6f",
+          "m_modifications": [
+            "0a4a90e466cf3c6408eefa5abf8fdff9",
+            "384026885ca1b3745a8f3d95894ef7e5"
+          ]
+        }
+      ],
+      "m_overrideTraits": true,
+      "m_traits": [
+        "6190bce9bf4db024d9a3748ff119128e",
+        "484118601beeb734a815dc599e506a88",
+        "e66fe3a41f3def249b0c325daf824291",
+        "21b9e401a040db14e9206760d350821a"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_Abomination_Celebration",
+    "m_bankName": "DX_Unit_Abomination"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "4662e633273a0d149b61d23732a5ed53",
+  "name": "Abomination_Mini"
+}

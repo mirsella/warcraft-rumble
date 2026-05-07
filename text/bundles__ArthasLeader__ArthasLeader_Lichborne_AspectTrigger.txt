@@ -1,0 +1,22 @@
+{
+  "$type": "Gryphon.Data.AspectTrigger, Assembly-CSharp",
+  "m_height": "30",
+  "m_radius": "12",
+  "m_teamAlignment": "Ally",
+  "m_checks": [
+    "261e42607aae6b044b95b2287ba8f507",
+    ""
+  ],
+  "m_layerMask": "Unit",
+  "m_onEntrance": [
+    "6019185fc81d21a4ba8f7f9adc01d7b5"
+  ],
+  "m_onExit": [
+    "e48fe711ebe31794ca809698611c8a94"
+  ],
+  "m_resetOnCapture": true,
+  "m_flags": "KeepOnMorph,KeepOnTransform",
+  "m_maxStacks": 1,
+  "guid": "e07ada411d22e3146ae40a2ad2d7afd7",
+  "name": "ArthasLeader_Lichborne_AspectTrigger"
+}

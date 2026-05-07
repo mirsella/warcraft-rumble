@@ -1,0 +1,101 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "BogBeast_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "40161f17c85f6504ea7b24cad77a6467"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "ce725a5f517d43c0b2392036ba080a3b"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "3b21ad06c97c4bd0bfa4a2f234bdb23e"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "5e08e3c7f5494aa28863480b25a110e2"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "bd343a6933c24b7a814280408ad2ee95"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "5ec08c0251184d068b24645d4d153796"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "41c0bb64486543bc8e331b44c230e232"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "fe38fd71d196432882e58257f33be02d"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "5a01b8a59a4f4d0ba9b45cf316ddbbd8"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "5420507ad9d441c28bc830c7710679e2"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "d1afea59a22841c7a513d938bfe03f2a"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "736fd62c6a13454ea30e8c6ac04531d1"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "25a4436d2fe84c6e92216a96b9bc11d6"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "f09f63c3fc2347e79b3c8ab872c5f2a6"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "BogBeast_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": null,
+      "Id": "2aa2fdd1900b422a9ea0831230b8db12"
+    },
+    {
+      "ObjectName": "BogBeast_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "c5db12438d89463898e7263cb3e4c129"
+    },
+    {
+      "ObjectName": "BogBeast_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": null,
+      "Id": "d25497035bad4559be967dc60bd401a1"
+    },
+    {
+      "ObjectName": "BogBeast_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "d375453ed19c4f4c953477810788dff1"
+    },
+    {
+      "ObjectName": "BogBeast_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display in areas like the Grid.",
+      "ContentCreatorComment": null,
+      "Id": "d82a9b0ef96940a3aedaee5fe95f1f55"
+    }
+  ],
+  "guid": "3aeb75c1988fc6b4196431ddeefd0484",
+  "name": "BogBeast_Strings"
+}

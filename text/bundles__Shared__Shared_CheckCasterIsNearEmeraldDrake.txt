@@ -1,0 +1,19 @@
+{
+  "$type": "Gryphon.Data.CheckSearch, Assembly-CSharp",
+  "m_locationSearch": "Caster",
+  "m_rings": [
+    {
+      "m_checks": [
+        "4af7af0f0a846304bb0dd51ca31e3804"
+      ],
+      "m_worldLayerMask": "Unit",
+      "m_relativeHeight": "10",
+      "m_relativeRadius": "7.5",
+      "m_teamAlignment": "Ally"
+    }
+  ],
+  "m_value": 1,
+  "m_compare": "GreaterThanOrEqualTo",
+  "guid": "aabc2dd08e22db540b22555221933a81",
+  "name": "Shared_CheckCasterIsNearEmeraldDrake"
+}

@@ -1,0 +1,22 @@
+{
+  "$type": "Gryphon.Data.AspectTrigger, Assembly-CSharp",
+  "m_height": "20",
+  "m_radius": "6",
+  "m_teamAlignment": "Ally",
+  "m_checks": [
+    "78d4ef4401c462e44a9a3d1a534cd849"
+  ],
+  "m_layerMask": "Unit",
+  "m_onEntrance": [
+    "7e30ce46b7697b144a0d3612631299aa"
+  ],
+  "m_onExit": [
+    "fe35dc1acc3219240800f54ad702f163"
+  ],
+  "m_pulseInterval": "2.5",
+  "m_pulseOperations": [
+    "7e30ce46b7697b144a0d3612631299aa"
+  ],
+  "guid": "b49f9e85176b66644b51738aebf3a0d0",
+  "name": "ThrallLeader_WarchiefsPresence_AspectTrigger"
+}

@@ -1,0 +1,101 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "c4b44b4038536ef46a032d1b5039b879"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "50ff8b44e7744368afad4a0e429050e8"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "cfe6aa83bfef4a7187a70f22e199e15f"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "83158049b7d249498154cd77d8f62dba"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "b78e9db52a684aa9a454790095488ae1"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "d07f6b405f424e43b52610b8dcace433"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "2ecf681599c344c7ac910ef01ae54b93"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "757c724d1eb443cfa73f799fb8d7d9c6"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "ed0b397d4ce9439e903d889cf2a514b3"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "c1565a21e08c4ca7b69fe004cd8ce6ff"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "ade4ae9703704b5ea510c9dbec5305f5"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "a443e02d93f845129051411fc4be26df"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "c2940664de384af0823c4de46a1fba71"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "0e23f593ec4045a387b5ba29c649ccb2"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "SmokeBombSpell_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "34e13c5f57ef40438b62cd1e37033043"
+    },
+    {
+      "ObjectName": "SmokeBombSpell_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c4e4cdddc6384e879023fc9a5a7ce2a9"
+    },
+    {
+      "ObjectName": "SmokeBombSpell_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "0560e134864544a2919f8a909d66138e"
+    },
+    {
+      "ObjectName": "SmokeBombSpell_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "9087262ba18949b28a852918ed475d65"
+    },
+    {
+      "ObjectName": "SmokeBombSpell_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "e0a0c11b641b4bc78b79efa6a6816503"
+    }
+  ],
+  "guid": "83fa2a19eb90b7c4089f7e75b4c0cb82",
+  "name": "SmokeBombSpell_Mini_MiniStrings"
+}

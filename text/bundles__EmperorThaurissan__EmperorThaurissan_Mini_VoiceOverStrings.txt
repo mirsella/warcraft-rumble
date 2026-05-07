@@ -1,0 +1,156 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "686d74583cf05514a981a99671f31fb4"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "ce19987ea0ac4395827cfa5458a9dbfa"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "ef5e58b8f9fb43999724e67c278286b8"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "e6ed1d96b5554bd0bc975d4a50c2c293"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "360a5a7c05794326bdb1f76694465d52"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "040fe1c6e47d44b78cd1a558bca6f083"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "881f41993a094d189993993ca63a172a"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "4b7222d7b47e46ff86410722313e7df4"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "6cf1118636d64a77ba7df7b989bdbb7b"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "b5ad7bd778fc4cd884e24fee0d4bb8a7"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "8ca7bc7e820846e7aeae6a4b43138315"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "a9d57984ee1f4e13872a4f58e638c657"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "8b9181be2e734fdfaf8ea308b34046db"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "cd88af54a9a943578f4fc650533556dd"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Emperor Thaurissan",
+      "Gender": "Male",
+      "AudioFileName": "DX_EmperorThaurissan_Intro_01.wav",
+      "ObjectName": "Boss_Thaurissan_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "4753a39151b641cbb5c7fda40fe71233"
+    },
+    {
+      "Speaker": "Thaurissan",
+      "Gender": "Male",
+      "AudioFileName": "DX_Thaurissan_Intro_01.wav",
+      "ObjectName": "ThaurissanLeader_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": null,
+      "Id": "52ca2b1fe17b42bc8169cfbb8712fc3e"
+    },
+    {
+      "Speaker": "Emperor Thaurissan",
+      "Gender": "Male",
+      "AudioFileName": "DX_EmperorThaurissan_Intro_01.wav",
+      "ObjectName": "Boss_Thaurissan_Rockstar_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "5c1033bfca144c38a5ee299b10c43a10"
+    },
+    {
+      "Speaker": "Emperor Thaurissan",
+      "Gender": "Male",
+      "AudioFileName": "DX_EmperorThaurissan_BossCaptureTower_01.wav",
+      "ObjectName": "Boss_Thaurissan_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "6ab1b8ffb641430c9fae3a484efb2fa1"
+    },
+    {
+      "Speaker": "Emperor Thaurissan",
+      "Gender": "Male",
+      "AudioFileName": "DX_EmperorThaurissan_BossWin_01.wav",
+      "ObjectName": "Boss_Thaurissan_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "89d3c85fd68d46ec90bbc97addcf7428"
+    },
+    {
+      "Speaker": "Emperor Thaurissan",
+      "Gender": "Male",
+      "AudioFileName": "DX_EmperorThaurissan_PlayerWin_01.wav",
+      "ObjectName": "Boss_Thaurissan_Rockstar_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "9689d27b6cb94cad9d30679161bdb731"
+    },
+    {
+      "Speaker": "Emperor Thaurissan",
+      "Gender": "Male",
+      "AudioFileName": "DX_EmperorThaurissan_BossWin_01.wav",
+      "ObjectName": "Boss_Thaurissan_Rockstar_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "9efefecebc474290bb56a0c021a491a3"
+    },
+    {
+      "Speaker": "Emperor Thaurissan",
+      "Gender": "Male",
+      "AudioFileName": "DX_EmperorThaurissan_BossCaptureTower_01.wav",
+      "ObjectName": "Boss_Thaurissan_Rockstar_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "a6606aafd97943c8a0d51836ea2d1099"
+    },
+    {
+      "Speaker": "Emperor Thaurissan",
+      "Gender": "Male",
+      "AudioFileName": "DX_EmperorThaurissan_PlayerWin_01.wav",
+      "ObjectName": "Boss_Thaurissan_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "fc8a8ee1e05247bfb051e62d8fcd20ca"
+    }
+  ],
+  "guid": "b357c20bdee91964ca32457ef46dd3a5",
+  "name": "EmperorThaurissan_Mini_VoiceOverStrings"
+}

@@ -1,0 +1,33 @@
+{
+  "asset_file": "CAB-ba46b918fe8f67c3ef32140d550afc78",
+  "container_paths": [
+    "42976ac9eb8de5e43897a29e9b1fdedc"
+  ],
+  "name": "ArmyInventory_TooltipSoundRegistry",
+  "object_type": "MonoBehaviour",
+  "path_id": 6926668144508531540,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "ArmyInventory_TooltipSoundRegistry",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -6649077126522831197
+    },
+    "m_onButtonClicked": {
+      "m_bankName": "UI_Glue",
+      "m_eventName": "UI_Inventory_Unit_Tap_Menu_Open"
+    },
+    "m_onHideEvent": {
+      "m_bankName": "UI_Glue",
+      "m_eventName": "UI_Inventory_Unit_Tap_Menu_Close"
+    },
+    "m_onShowEvent": {
+      "m_bankName": "UI_Glue",
+      "m_eventName": "UI_Inventory_Unit_Tap_Menu_Open"
+    }
+  }
+}

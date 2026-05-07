@@ -1,0 +1,101 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "4e1aefff135196048b244ebbf89f20f5"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "b8164e1911b84f4d9ec45220a572fe9f"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "6adfba8866144b80916a0ab889230f50"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "15d6d0efda63427dbbc37b93b06a9d73"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "cac6ede4a23c48e7b62bda53de72a987"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "3afe2594f69c4dc69f18bc09c69eade1"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "ac5433b9c50d4da180c15cf33acb239a"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "916b53df92f14299b530dc3f122984c6"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "39f330ca81214c4abcf05eab18bdfffd"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "f8783ddc425446ce9ff3206ed439960b"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "52794bae781a43839fc9751aa3570ad9"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "c785068d5fa0493482872e202f18323c"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "809ba5913ee24c36b370c3285700fc02"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "f1d36f6cd2a044c3abcbfe59b6cff717"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "CheatDeath_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "0e14aefa97d34d4794a1cff2645c3487"
+    },
+    {
+      "ObjectName": "CheatDeath_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "e2b83dc8d4194546b6d0a70411c80ff1"
+    },
+    {
+      "ObjectName": "CheatDeath_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "94614270dee04548a89652d61e0c3212"
+    },
+    {
+      "ObjectName": "CheatDeath_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "36285ba02f124b168d3b40f150eb5739"
+    },
+    {
+      "ObjectName": "CheatDeath_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "5e5e5c1764d74ab5ace4e71562c2a272"
+    }
+  ],
+  "guid": "268504cc0e1b8b8409f95b3b70f744d9",
+  "name": "CheatDeath_Mini_MiniStrings"
+}

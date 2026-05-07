@@ -1,0 +1,76 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "dbfc6db5a073b4645920b4c47bf30ee5"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "7201190579d54a2eb87020b67094d51d"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "e66f2621a37342a2b264d94215fea7d7"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "b2236384eb214969ba6014478cd3aa20"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "ee6c3377d4ab4f36825f32f9f6e0ffa5"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "62f23a1fa5984e01b62e796f1dfb8d90"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "dfe536e8edf4491188340b8d3c5904f1"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "d17f56cd87074897a7b5910a5dfa0586"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "7383cb91f81c47c9af365f0fd559e37c"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "a6fec705039a416aa752319de219a830"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "9bd11e1dbfbf40d6aed8a35704dcf545"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "2bd4fa6d3e89466e89971e10bba805ab"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "53cdb97986394b5db46bb1b56ea278c6"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "a3613bb424d447d58bf271dbb27288dc"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Warsong Grunts",
+      "Gender": "Male",
+      "AudioFileName": "DX_WarsongGrunts_Ready_01.wav",
+      "ObjectName": "WarsongGrunts_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "558677a4464047229929005472fd0091"
+    }
+  ],
+  "guid": "236c7ca43f5cb0546897cd599f5a26fa",
+  "name": "WarsongGrunts_Mini_VoiceOverStrings"
+}

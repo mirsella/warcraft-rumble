@@ -1,0 +1,47 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Ally",
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-10",
+  "m_acquireStealthed": true,
+  "m_abilityAcquisition": "POI,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "300",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_phasePeriodSeconds": "0.9",
+      "m_operations": [
+        "43e023e2a43f0894b92b9a3648e7d7e9",
+        "0b6e8fc69a743334fa0211da24635967",
+        "bb8d8ad8d2daf204bbed12d508c7fc89"
+      ],
+      "m_endsWindup": false
+    },
+    {
+      "m_phasePeriodSeconds": "0.1",
+      "m_endsWindup": false
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_rotateTowardsTarget": false,
+  "m_checks": [
+    "a218f94bbf7cd5c4ab44866a6af3e492",
+    "ed6ecca850785434bae3e3efc70f7f42",
+    "25dc6a07b20ca974ebc294e4c5682e40",
+    "62ea1c353022501498346c49b35b3985"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_range": "300",
+  "m_retainTarget": false,
+  "m_async": true,
+  "m_requiresCharges": true,
+  "m_initialCharges": 1,
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 5,
+  "guid": "22563453b0964e241a4d40bf37f7f119",
+  "name": "RagnarosLeader_Puddle_AspectAbility"
+}

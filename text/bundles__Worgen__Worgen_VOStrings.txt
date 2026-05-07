@@ -1,0 +1,76 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "fd3535613ac07644bb4e20fe685254ff"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "9990b2bc5764471bb84cb69f9b582658"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "82dabec7c4f84dc7a3728e34ac8257f0"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "a6ba2cd3cbf441879427b8dd19a08a9d"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "ffbc322044984f37b789eb3850c60dce"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "92ed5cce26a849d0ae62ec14610574fd"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "17a415a1de5441a7b36f84a2742b0252"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "dcf427bf2d4e461cad50d8b69393d41a"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "e4ace225294c42b19a817fc964b3f57b"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "3ac89282f2aa4e12ac3d40d2c48f1a96"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "74a858aba40f448d8a4d81e18cac6209"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "70604976b1f34faeaa453713eb8bcf7a"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "86238002f9974381bfecff8a4531edcb"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "ede5be7f3f1a4eae8cb12e5496cae8b5"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Worgen",
+      "Gender": "Male",
+      "AudioFileName": "DX_Worgen_Ready_01.wav",
+      "ObjectName": "Worgen_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "02ef9f91d9514a128c0ea1af140858d5"
+    }
+  ],
+  "guid": "1bc8e3218bb60e0429b3c6d7f401f8c8",
+  "name": "Worgen_VOStrings"
+}

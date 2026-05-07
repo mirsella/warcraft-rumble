@@ -1,0 +1,27 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_subExperiences": [
+    {
+      "m_subExperienceReference": "bcedc4cf79b104013bfaf44bb79a5761"
+    },
+    {
+      "m_subExperienceReference": "39cc36045071442bbbe4700ab55f5f16"
+    },
+    {
+      "m_subExperienceReference": "85e1aefb7c2db4b6291b3095c11a5405"
+    },
+    {
+      "m_subExperienceReference": "2417ffbb58f064077afc2d8d9535d6d2"
+    },
+    {
+      "m_subExperienceReference": "92caa389adcb64b0ea0dc8ca811cf7a5"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "PlayerHasSpecificUnitAvailableToPlay",
+    "m_unitCheck": "aba46d56d4f5d48edb4bad580143e9a4"
+  },
+  "guid": "b644e16cb0f5341ab98ab0e96b329a6f",
+  "name": "01_Goldtooth_Ranged_Unit_SimGuidedExperienceSequence"
+}

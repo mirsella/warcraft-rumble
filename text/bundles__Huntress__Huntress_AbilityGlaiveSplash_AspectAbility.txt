@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "7.5",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.46",
+      "m_operations": [
+        "82125e84d6aec4e1388c10029fbdef9a",
+        "2cc7906ef0854cf46aa3f4570d3cb229"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.4",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "7.5",
+  "m_animParamName": "AbilityGlaiveSplash",
+  "m_priority": 1,
+  "guid": "aaef5b336a0214c7a89175f97e74b296",
+  "name": "Huntress_AbilityGlaiveSplash_AspectAbility"
+}

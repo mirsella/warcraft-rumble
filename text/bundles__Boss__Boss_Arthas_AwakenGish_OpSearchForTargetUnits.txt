@@ -1,0 +1,41 @@
+{
+  "$type": "Gryphon.Data.OperationSearch, Assembly-CSharp",
+  "m_locationSearch": "Caster",
+  "m_rings": [
+    {
+      "m_checks": [
+        "efe5e1cc92363184e9c16bf17a048194"
+      ],
+      "m_operations": [
+        "9faedeb2115e9d24aaf3a8c0f12f8800",
+        "d594d01daccddaa448e05e480c025a4d",
+        "6de638d309c866644a68dea96360b3e1",
+        "31a85aae8a33fdc4a8f500f0fbf85ae9",
+        "c5caa34fa364efa43adab0fa58b8cc59",
+        "beae5746cace1cd44bff04e389aa3f91"
+      ],
+      "m_worldLayerMask": "Unit",
+      "m_relativeHeight": "10",
+      "m_relativeRadius": "100",
+      "m_teamAlignment": "Ally"
+    },
+    {
+      "m_checks": [
+        "57b7ed43d8c59ad4aaa7ef75fd9742b0"
+      ],
+      "m_operations": [
+        "9faedeb2115e9d24aaf3a8c0f12f8800",
+        "d594d01daccddaa448e05e480c025a4d",
+        "6de638d309c866644a68dea96360b3e1",
+        "3c7fa4d97fe5d5241a2c4eb42f22e051",
+        "cb296412dff2a7b4fab8c4f5ec032a08"
+      ],
+      "m_worldLayerMask": "Unit",
+      "m_relativeHeight": "1",
+      "m_teamAlignment": "Ally"
+    }
+  ],
+  "m_aquireUnacquirable": true,
+  "guid": "11fb7a750e9e6554b8ebe1e7782f5db6",
+  "name": "Boss_Arthas_AwakenGish_OpSearchForTargetUnits"
+}

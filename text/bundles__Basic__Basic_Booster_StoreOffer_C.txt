@@ -1,0 +1,54 @@
+{
+  "$type": "Gryphon.Data.StoreOffer, Assembly-CSharp",
+  "m_costType": "RealMoney",
+  "m_product": {
+    "m_nonAbGroupValue": "a701ef2b2cb4dc0488023dd55ab267c6"
+  },
+  "m_chainOfferConfig": {
+    "m_requiredParentOffer": "7c8e5ccdfffc7cd408a2b406205551ef",
+    "m_delayAfterParentOffer": {},
+    "m_setParentOwnedOnPurchase": true,
+    "m_allowActiveParentPurchaseBypass": true
+  },
+  "m_timing": "03267cf6fc53b40cab306eebd22252b2",
+  "m_productionStatus": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_bannerImage": "9ab2ff2a2df0c2044aef42df7d36b3fc,ArclightBoosterTrial_Store_Tex_Bundle_Art",
+  "m_offerTitle": "14cf76748ce14ab383d3f47b9c6ebfc9",
+  "m_toastText": "d1735d46e2c24d6d9a899831afe174c7",
+  "m_toastDetails": "5b8fdb68686c44b9a92acb4b86930bb0",
+  "m_offerTitleColor": "1, 1, 1, 0.8509804",
+  "m_subtitleConfig": {
+    "m_subtitleColorConfig": {}
+  },
+  "m_descriptions": [
+    "300a552878cf4762a45cad79c9de265d",
+    "9d80b019bc1a4214a7c2cd653c60c819",
+    "0814e2f17a7648a1b6d3feb7e8d8a885",
+    "9a2c0d2974cf4e36a24efed580dcd856",
+    "7fd88edc1fa04c6d8e72ee573c390da5"
+  ],
+  "m_descriptionColorConfig": {},
+  "m_backgroundConfig": {
+    "m_bgImageGlowColorConfig": {},
+    "m_bgShelfColorConfig": {},
+    "m_bgVfxConfig": {},
+    "m_doorOpeningConfig": {},
+    "m_doorOpeningBackConfig": {}
+  },
+  "m_offerPrefab": "582aba06fbc6f60448caefbab7b9251c",
+  "m_bundleTemplatePrefab": "84f28f7882507f54b89de5e7681b3fe8",
+  "m_profileOfferPrefab": "0915dc86fba33d2468b76e1d8ddafc50",
+  "m_infoPopupAction": "5a4b8db9bd4d34cabb34c0fe78d40f8c",
+  "m_toastPopupModel": "155484225c54a4b23aef5a9febc717ab",
+  "m_purchaseButtonBehaviour": "DetailPopup_Purchase",
+  "m_limitedOfferDetailPopupDataModel": "6f0d85e412c6fbb4b8b58ff36a1751a7",
+  "m_infoSections": [
+    "6bc1ab6fa51d6df45ab63fc5a1d5257b",
+    "9b8cf84322133124eba868c626abc45e",
+    "fcdef56fb5bf4cf46a1aeba36a3245ac"
+  ],
+  "m_complianceRegionFilter": {},
+  "m_isBoosterOffer": true,
+  "guid": "c19fc475841422d4882b3a9566d709de",
+  "name": "Basic_Booster_StoreOffer_C"
+}

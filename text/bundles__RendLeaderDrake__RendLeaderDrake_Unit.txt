@@ -1,0 +1,58 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspectSkin": "74db473ea61e9184b9d1a504b24fdf09",
+  "m_aspects": [
+    "39a775503f02a87479b689a5a68111f6",
+    "bff1887ef662c42498c08fb519ae0c7f",
+    "0e952842b51e6a0479e69d49cbeca7b0",
+    "cd3fec215881dfd499237b13f398b16e",
+    "a740f997a9067fa4f973e10d6f67745e",
+    "c0b541f587859564ba33bbdd09bbb957",
+    "f2007767bc237614d93f6a30309f7914",
+    "52bdae946c30863419ca79a4d610a9e1",
+    "0dbb23e34a420ed4d911610cd4514637",
+    "6400b780951b3424795f8458da18bdc3",
+    "5d0d504f7f254ed49a9d9ac9ac2a85f4"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "4b86d08679c90a74fa00ced97e19a2d8",
+    "58a83073dcec40848a2c05faa4e1ebd4",
+    "40a3c2fe31ea1d24488baefd22d6d50d"
+  ],
+  "m_unitFlags": "Creature,FlyingUnit,Leader,SkinnableMini",
+  "m_talents": [
+    {
+      "m_talent": "e8cdb3cee4e69e543acdd1ac39cd2b9b",
+      "m_aspects": [
+        "6a9fba2aec3effe4fbd2c1edd657b84b",
+        "a1bfcf1c1a76eab43b71b20d0b1a08b4"
+      ]
+    },
+    {
+      "m_talent": "90a9dcdecd50814409491d4051c3c086",
+      "m_aspects": [
+        "d17e0e171d0c42340ab82125a173908d"
+      ]
+    },
+    {
+      "m_talent": "90d87fe88a536a1488df3805355b70c3",
+      "m_aspects": [
+        "a1bfcf1c1a76eab43b71b20d0b1a08b4"
+      ]
+    },
+    {
+      "m_aspects": [
+        "a1bfcf1c1a76eab43b71b20d0b1a08b4"
+      ]
+    }
+  ],
+  "guid": "955b61b9e2e2b74458097def38734e7e",
+  "name": "RendLeaderDrake_Unit"
+}

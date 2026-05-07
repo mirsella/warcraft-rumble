@@ -1,0 +1,86 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "419e081fb82dd2045813a2362a68553c"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "5c2403f5b187440a8f26926ab727923d"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "86b482fd0a3c4d5f9eb70ab277447a57"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "55242d2686d940d89781377ecf3c9d6b"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "7505575d32a0497b9dbd1e2f18fb0b03"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "aa2b48fb86494f1c9717411e1d4d7f7f"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "212c9d3c08b4445a90b9ae4df8e15337"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "03ef6f9cbf384b5f9f9488e36e4fd27d"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "88eb72adae0e42f2a67c414d90e47563"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "a602723af421475a928bba53d2de037f"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "b9d8a1a729d34b93953de00009e573fc"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "8f07601cc19d4caf8e2a0e337a08e719"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "b5495e2cfef64146919da8126ba0ad4c"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "caee63fcdfc34463991c98de13c4b398"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Frostwolf Shaman",
+      "Gender": "Male",
+      "AudioFileName": "DX_FrostwolfShaman_Ready_03.wav",
+      "ObjectName": "Shaman_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "e749283b3b7c47d5b970d6d8bbbf1c40"
+    },
+    {
+      "Speaker": "Frostwolf Shaman",
+      "Gender": "Female",
+      "AudioFileName": "DX_FrostwolfShaman_Ready_01.wav",
+      "ObjectName": "Shaman_ReadyReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "efb48b095e2a4ee7ac1dd28212fb1946"
+    }
+  ],
+  "guid": "a69ca328d5917ec49b7c97ab8af95adf",
+  "name": "Shaman_Mini_VoiceOverStrings"
+}

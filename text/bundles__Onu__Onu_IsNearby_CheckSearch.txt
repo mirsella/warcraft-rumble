@@ -1,0 +1,20 @@
+{
+  "$type": "Gryphon.Data.CheckSearch, Assembly-CSharp",
+  "m_locationSearch": "Source",
+  "m_rings": [
+    {
+      "m_checks": [
+        "7bb8295ac3ded224692dd95fc2c833b1"
+      ],
+      "m_worldLayerMask": "Unit",
+      "m_relativeHeight": "10",
+      "m_relativeRadius": "7",
+      "m_teamAlignment": "Ally"
+    }
+  ],
+  "m_value": 1,
+  "m_compare": "GreaterThanOrEqualTo",
+  "m_locationAlignment": "Source",
+  "guid": "8784916b06eb2a94392daa087cd41a93",
+  "name": "Onu_IsNearby_CheckSearch"
+}

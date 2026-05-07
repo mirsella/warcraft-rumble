@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.4",
+      "m_operations": [
+        "1da3530f1491a4c49ab8aabfd8cf8bc7"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon"
+  ],
+  "m_periodSeconds": "1.4",
+  "m_totalAbilityTime": "1.6",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "6.5",
+  "m_acquirePathLimit": "14",
+  "m_acquirePathConeOffset": "-6",
+  "m_animParamName": "AbilitySpearThrow",
+  "guid": "72754b8f04354e54ba04210b4c4cae08",
+  "name": "OldMurkEyeLeader_AbilityRanged_AspectAbility"
+}

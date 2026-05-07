@@ -1,0 +1,143 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Rarity_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "d4961ba74ba068d47b6c20dcdb11c143"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "02dc4b077f0041aa86f0abd6c8e9f1d8"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "c6e45a19d8ae4a3fae7aafd057341db2"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "0901f32ad53d49a8bc27569c28550def"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "95dd89d9bcc946ecb0e7f3a31a974792"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "165187c5122c4e2fa1abf90c92857ca9"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "c57ba253736b456bbfc7f9533b094bc6"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "afcdc3693e934b5f8edac3805de65273"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "673a121ba1ac4ad9bdf89382d4d2d0aa"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "09a863cef03745b4abeaa82615cc289f"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "b99ef16db9c0440dbedd9e10ce8ddd55"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "f2dbe80b3c414e9c9cef1001a27d36d6"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "cca06cef4d9c40cbaadccfbbe8b2b91b"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "72a85af21ebb4b0fba551cafba773996"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "LegendaryRarity_Troop.data",
+      "KeyFilter": "Rarity/Title",
+      "Context": "The title for this rarity.",
+      "ContentCreatorComment": "Legendary Rarity Troop Title",
+      "Id": "0d2527aadfa740f3a7fe80c9d4d003d4"
+    },
+    {
+      "ObjectName": "LegendaryRarity_Leader.data",
+      "KeyFilter": "Rarity/Title",
+      "Context": "The title for this rarity.",
+      "ContentCreatorComment": "Legendary Rarity Leader Title",
+      "Id": "12c820fc43e9464d98d784dad8c9a7bb"
+    },
+    {
+      "ObjectName": "EpicRarity_Leader.data",
+      "KeyFilter": "Rarity/Title",
+      "Context": "The title for this rarity.",
+      "ContentCreatorComment": "Epic Rarity Leader Title",
+      "Id": "2523aa890c73446a8bab3f9d33f13f1a"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/MiniInfo_Fab_MiniUpgrade/DialogAnchor/InfoArea/CostArea/CostLayoutGroup/Cost_Stars/Global_InfoButton/InfoButtonGroup/ButtonGroup/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Upgrade store buttons ",
+      "Id": "2e43e5e4b1784b3b97c89de97320cb91"
+    },
+    {
+      "ObjectName": "EpicRarity_Troop.data",
+      "KeyFilter": "Rarity/Title",
+      "Context": "The title for this rarity.",
+      "ContentCreatorComment": "Epic Rarity title",
+      "Id": "2e9d0882429b4036b6fecf98f4f26a7a"
+    },
+    {
+      "ObjectName": "RareRarity_Troop.data",
+      "KeyFilter": "Rarity/Title",
+      "Context": "The title for this rarity.",
+      "ContentCreatorComment": "Rare Rarity Troop Title",
+      "Id": "3dc044b21aea4cdb8a959746c33b2d3f"
+    },
+    {
+      "ObjectName": "UncommonRarity_Troop.data",
+      "KeyFilter": "Rarity/Title",
+      "Context": "The title for this rarity.",
+      "ContentCreatorComment": "Uncommon Rarity Troop Title",
+      "Id": "4debed24725140e18a81a07a5f47dafb"
+    },
+    {
+      "ObjectName": "RareRarity_Leader.data",
+      "KeyFilter": "Rarity/Title",
+      "Context": "The title for this rarity.",
+      "ContentCreatorComment": "Rare Rarity Leader Title",
+      "Id": "556485da173c4b6390387bbedf28c69b"
+    },
+    {
+      "ObjectName": "UncommonRarity_Leader.data",
+      "KeyFilter": "Rarity/Title",
+      "Context": "The title for this rarity.",
+      "ContentCreatorComment": "Uncommon Rarity Leader Title",
+      "Id": "6dcf00684296469abc180c0d5f072fa9"
+    },
+    {
+      "ObjectName": "CommonRarity_Leader.data",
+      "KeyFilter": "Rarity/Title",
+      "Context": "The title for this rarity.",
+      "ContentCreatorComment": "Common Rarity Leader Title",
+      "Id": "86f7bd8486564ac0826b7853dcb7ee17"
+    },
+    {
+      "ObjectName": "CommonRarity_Troop.data",
+      "KeyFilter": "Rarity/Title",
+      "Context": "The title for this rarity.",
+      "ContentCreatorComment": "Common Rarity Troop Title",
+      "Id": "ad8e6d5e672f4e258612cfc3e79a3811"
+    }
+  ],
+  "guid": "141e1a6ccb1c6274fac164f5a5658c27",
+  "name": "Rarity_Strings"
+}

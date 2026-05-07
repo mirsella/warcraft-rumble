@@ -1,0 +1,79 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "bfb277118e4214c4cb7fce6cc6c977eb",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.1463759,
+    "m_maximum": 1
+  },
+  "m_flags": "DeployAnywhere",
+  "m_deploys": [
+    {
+      "m_assetReference": "dcf04741c13644f3fbaad4b4d461df35"
+    }
+  ],
+  "m_gold": "2",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "e6e803dd277239e4680c18b162b2ff83",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    },
+    {
+      "m_assetReference": "cd74151639c2bae43a14d7e52961f465"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "1b3604c4818d44915aa937baed7169fd",
+  "m_portraitImage": "bf78a4574a23cb841b8e066e9c7c8e81,Indicator_DarkIronDwarf_Pose",
+  "m_defaultSkin": "12efa25c28c6a46538a86d9f074ee26d",
+  "m_collectionNameRef": "0e7d4bc017e34f249f3bc7ec52d96baf",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "27abf625c024e44dab45d2de69c69614",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "957510e2b9bc4de08bf93b20b51f4601",
+  "m_shortSummaryRef": "f5dfa89194ec4aafb306e8184f48f2b4",
+  "m_rewardStringRef": "70d533e830cf4d5b8bdfab806d7624ee",
+  "m_stats": "05b1ad060526abe42ba722c54032d3ce",
+  "m_traits": [
+    "96344aa7ac5b0f341a063c0d35e28109",
+    "dabf079a225beca449326f235fa4a75c",
+    "d8498d1bca67fc1408bcd0bd9beee6bb"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_DarkIronDwarf_MOS",
+  "m_equipPermission": "4fcabbdadf3a3441884cc610f8282024",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchaseEvent": "35513eab50328eb4aa2bda75a22c6ccc",
+  "m_deployMethod": "Back",
+  "m_availableTalents": [
+    "14113462a25ecea479d66e9675d3f895",
+    "bbaa119635e291d43996f67e97c6273a",
+    "121b7fc1ce92c0347835bdcb86884bec"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "121b7fc1ce92c0347835bdcb86884bec",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "96344aa7ac5b0f341a063c0d35e28109",
+        "dabf079a225beca449326f235fa4a75c",
+        "6641067d86863034ab04fe5a3d13349c",
+        "d8498d1bca67fc1408bcd0bd9beee6bb"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_DarkIronDwarf_Celebration",
+    "m_bankName": "DX_Unit_DarkIronDwarf"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "5709c8989210cdd41943f35f5ffd8b6b",
+  "name": "DarkIronMiner_Mini"
+}

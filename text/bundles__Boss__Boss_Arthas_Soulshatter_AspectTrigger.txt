@@ -1,0 +1,21 @@
+{
+  "$type": "Gryphon.Data.AspectTrigger, Assembly-CSharp",
+  "m_height": "50",
+  "m_radius": "300",
+  "m_checks": [
+    "156c6657cac35c84c8dbd84b1e360141",
+    "820280beaf013fb4cb6b1eaccb09e26f",
+    "2f0e43c325afcdf4daa87d02b6eef6b1"
+  ],
+  "m_layerMask": "Unit",
+  "m_onEntrance": [
+    "2f6ee0b0c56d2dc4db2881fa30a7be53"
+  ],
+  "m_onExit": [
+    "c35be2ee23be18f4182c0f275c63faec"
+  ],
+  "m_resetOnCapture": true,
+  "m_flags": "KeepOnMorph,KeepOnTransform",
+  "guid": "de978c51a84175e4282ee210866d7012",
+  "name": "Boss_Arthas_Soulshatter_AspectTrigger"
+}

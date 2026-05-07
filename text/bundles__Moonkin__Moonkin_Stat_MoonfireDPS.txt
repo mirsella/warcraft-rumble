@@ -1,0 +1,18 @@
+{
+  "$type": "Gryphon.Data.NumericDataSourceCombineAssetFields, Assembly-CSharp",
+  "m_combineData": {
+    "m_dataToCombine": [
+      {
+        "m_asset": "3316097b64342b34e9d59816dbe6ab1f",
+        "m_field": "m_amount"
+      },
+      {
+        "m_asset": "80097f10ffed1cb4e9878bdf606a1ac6",
+        "m_field": "m_totalAbilityTime"
+      }
+    ],
+    "m_operation": "Div"
+  },
+  "guid": "e120bc49bf45192459fec28a3150d6c8",
+  "name": "Moonkin_Stat_MoonfireDPS"
+}

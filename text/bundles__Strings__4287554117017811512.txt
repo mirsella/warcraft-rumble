@@ -1,0 +1,150 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "08c125d51d9ced548959a038782acb97"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "ab5a92521ae54376b213f0c1276b1123"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "1eedd953a7f64b2b9da9d0f787702635"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "f0b173e6406041499839192c3018b932"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "8860b7704ceb446ba61d3a04f16430d7"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "66ab0e4372f04f06a16e41b461f5508d"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "3352d32e6cc948378bbffb2134f15075"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "d2a1c50529a74e238a08e4e91cd64510"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "ced328d514134776bc6bbfc71c45367c"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "1eb3734ed3dc439e8c863810c7252e77"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "3c9a1547860a402989340fe7d983a7a0"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "66f5cdb8993548548060e1a427f67642"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "bd39578890ab47d3a61c9c368e34ce7e"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "777a567fab67428db06bbc5f94da2ebf"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Sunfire_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "05921a8103814d02b00185b7cd4fad71"
+    },
+    {
+      "ObjectName": "Sunfire_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "08d9077876ad44b189ab9a64dcf33529"
+    },
+    {
+      "ObjectName": "Sunfire_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "26968d51ffda4a5ea0324af756eda7a0"
+    },
+    {
+      "ObjectName": "Eclipse_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "6fa76ca4f8c342ca826d5c4facf738d4"
+    },
+    {
+      "ObjectName": "Moonfire_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "746ec6ae561945119ff6e18f73818ff8"
+    },
+    {
+      "ObjectName": "Moonfire_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "8babed8540754f5faccb33cc557f3044"
+    },
+    {
+      "ObjectName": "Moonfire_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "b74cf096734147ca8e660fa32e56522d"
+    },
+    {
+      "ObjectName": "Eclipse_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "c137ec68fdb0445eb0219581cb2a3f20"
+    },
+    {
+      "ObjectName": "Eclipse_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "d12625995b2c4c18916b5c4c9c566b33"
+    },
+    {
+      "ObjectName": "Moonfire_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "dff394c811424f6092957e44bae53918"
+    },
+    {
+      "ObjectName": "Eclipse_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "e0b0194fff924881bb3d41480cf411b0"
+    },
+    {
+      "ObjectName": "Sunfire_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "ed4aa0c452974924ae9ff0aa490605a0"
+    }
+  ],
+  "guid": "e3b544b825957554d80b09f5bc39f561",
+  "name": "Strings"
+}

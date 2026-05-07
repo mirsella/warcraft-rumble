@@ -1,0 +1,105 @@
+LensFlareScreenSpac Prefilter
+<noninit>
+unity_FogStart
+unity_FogEnd
+unity_FogDensity
+unity_FogColor
+Transparent
+RenderPipeline
+UniversalPipeline
+RenderType
+LensFlareScreenSpace Downsample
+LensFlareScreenSpace Upsample
+LensFlareScreenSpace Composition
+LensFlareScreenSpace Write to BloomTexture
+LIGHTMODE
+Forward
+RenderQueue
+STEREO_INSTANCING_ON
+UNITY_SINGLE_PASS_STEREO
+STEREO_MULTIVIEW_ON
+STEREO_CUBEMAP_RENDER_ON
+Hidden/Universal Render Pipeline/LensFlareScreenSpace
+$Globals@
+rMipBias,
+RTHandleScale,
+LensFlareScreenSpaceBloomMipTexture_TexelSizL
+Params48
+#ifdef VERTEX
+#version 300 es
+out highp vec2 vs_TEXCOORD0;
+vec4 u_xlat0;
+void main()
+.z = 1.0;
+i1 = int(u
+gl_VertexID) & 1u))2
+_u3 = .
+>> (1u & 
+Z0x1F)=
+ti5 = (-|
+a) + (-L
+Ax = `
+V.xy =
+gl_Posit
+Pyzz *
+q4(2.0, 
+return;
+#endif
+FRAGMENT#
+Qpreci
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1u
+TUNITY
+ uniform
+SUPPORTSh
+LOCATION
+(x) layout(loca
+wBINDING.
+pbinding-
+, std140)
+ mediump sampler2D
+4 SV_Target
+b0.5) :
+^==0.0%
+J.y +b
+eclamp(
+S2(0.5
+o75e-05i
+StreakTexv
+MipLevel
+I8.xxe
+?1.5u%S
+TintColorT
+,&%/K5
+K6_12_
+O0.0<$
+"0.B ]343, 
+gax(absh
+96046448e-08, 
+Tlog2(
+lessThan(Q
+while(true2
+O45>=;
+P46){b
+"E46)<1$
+kF$/35r
+* 0.7071067696
+72929022 +
+01894993
+57079637
+3.14159274 : -
+159154937 +S
+nResult
+UnityDisplayOrientationPreTransform,
+PGlobals1976523783
+vMipBias
+LensFlareScreenSpaceBloomMipTexture_TexelSizeL
+RTHandleScald
+GLSL.std.45
+vs_TEXCOORD*
+3838926988
+StreakTex
+2349801273
+940566617
+804162525
+jResult*O
+K.4%9&

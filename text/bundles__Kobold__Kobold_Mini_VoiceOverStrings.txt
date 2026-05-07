@@ -1,0 +1,106 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "39faa68191373874f934166219ce6e22"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "0a6c0953bdea4d60b9ec1df9078a1e3b"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "0089df5d02e14e0182121f6b1852d948"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "d5d1207ba5714d4d80721919eb6167e8"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "891b57d6c35d4700a6d06f8510fe8f3c"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "c10106a1a0a94271a209869c0fc3136a"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "20ef26b0425e4f6abbc30b40892dfd3d"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "61ca233f05e947e5bba623e06e8b498a"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "2de36f5f14b1458db139063967b4ec11"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "c63b71a7a4a146dabd70efe4ca3c163e"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "fab94a6177934dfc886da7c82f5a890c"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "f81f9e1cf97b43a28dcb622959c792a5"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "554f6b0af1454edbb4c251efa7378d26"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "4a3f6cbea0754b8bad6909c2937b71ed"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Kobold",
+      "Gender": "Male",
+      "AudioFileName": "DX_Kobold_Money_01_01.wav",
+      "ObjectName": "Kobold_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "1e480cc649f443659830b513c5e753da"
+    },
+    {
+      "Speaker": "Kobold",
+      "Gender": "Male",
+      "AudioFileName": "DX_Kobold_Ready_01.wav",
+      "ObjectName": "Kobold_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "739eade21dda49c086bcb5532bff729f"
+    },
+    {
+      "Speaker": "Kobold",
+      "Gender": "Male",
+      "AudioFileName": "DX_Kobold_Ready_02.wav",
+      "ObjectName": "Kobold_ReadyReactorUnit_Ally.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "c75b6bc577eb4192aa060a4cf2591af2"
+    },
+    {
+      "Speaker": "Kobold",
+      "Gender": "Male",
+      "AudioFileName": "DX_Kobold_Money_01_05.wav",
+      "ObjectName": "Kobold_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "d53958f111534d799e9ae2bc2b40b74a"
+    }
+  ],
+  "guid": "26641599c2386d442a68be8e7e638649",
+  "name": "Kobold_Mini_VoiceOverStrings"
+}

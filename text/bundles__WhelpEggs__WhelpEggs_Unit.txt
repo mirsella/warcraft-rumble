@@ -1,0 +1,40 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "cf9dd187242029040b5f20b784a62b37",
+    "4d4f6edc44c5d4a59be0802e2515d6f5",
+    "b7071031027428d4281fe5775cfa2d8a",
+    "d91f019764c78d84995f9d6f2d617522",
+    "bb018eaa903c66745bce9e0ec82e121a",
+    "f1b5f3172b0f81f4eb1e13070349326e",
+    "35fee549ad27e9749bd995405af6d133",
+    "8775896d44cefd64b83ca4d8a92e29ad"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "3e898a3569922a940a8108d974566bc4"
+  ],
+  "m_unitFlags": "Creature,Stationary,NonAggressive,DelayedSpawner",
+  "m_talents": [
+    {
+      "m_talent": "a7a172e4b6a83cd4d820946f6c11f4ea",
+      "m_aspects": [
+        "f2ed76c241236964fa92b225183c81b0"
+      ]
+    },
+    {
+      "m_talent": "c90b6a27c2f3851478130b4250db0437",
+      "m_aspects": [
+        "d1f72f0769db0ad469b72fa36f31eb12"
+      ]
+    }
+  ],
+  "guid": "b614f936a6be34c688fa220c8ae7228d",
+  "name": "WhelpEggs_Unit"
+}

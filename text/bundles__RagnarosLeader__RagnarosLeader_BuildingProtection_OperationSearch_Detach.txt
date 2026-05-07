@@ -1,0 +1,27 @@
+{
+  "$type": "Gryphon.Data.OperationSearch, Assembly-CSharp",
+  "m_locationSearch": "Caster",
+  "m_rings": [
+    {
+      "m_checks": [
+        "a218f94bbf7cd5c4ab44866a6af3e492",
+        "ed6ecca850785434bae3e3efc70f7f42",
+        "8ef168363f2f5914d990ac04b5905bb8"
+      ],
+      "m_operations": [
+        "0aa024243d6dd2d4083071414c5c3699",
+        "fef97edfe6fb36c46b1feda4ea613632",
+        "b653d79d335a54540a0c5192e2ccc216",
+        "5be89419dcd820245bf8e37b8af06a14"
+      ],
+      "m_worldLayerMask": "POI,Building",
+      "m_relativeHeight": "100",
+      "m_relativeRadius": "5"
+    }
+  ],
+  "m_maxTargets": 1,
+  "m_skipCleaveValidation": true,
+  "m_aquireUnacquirable": true,
+  "guid": "1a1709ffa03fe7544869ead5ad465b7c",
+  "name": "RagnarosLeader_BuildingProtection_OperationSearch_Detach"
+}

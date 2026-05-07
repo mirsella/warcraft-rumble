@@ -1,0 +1,275 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "WorldStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "9bafe52d2cf014063b41e1f5c35cb21e"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "e97a9e1f4cc843668416cc95c3537141"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "95521b1007d94a2184aa951fb90035e1"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "5620eeab459b4c9e8dcfe04886637daa"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "c9d6125fe60a41f3b04dc4ac8df56836"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "43c7b43b17314507a6f563cf327fa612"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "96a869b3c0b5411c86f52f545aabda03"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "cfa33ec979544934839e2ac6870377c8"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "10b96fb9a22c4648be7a6dbfd9fa1345"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "e8072e8abf1d40f38f748444e4ee1aff"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "9bf343f6209544888570bcd305872dce"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "558929a24d504bfa9a4ee9039a8b1159"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "f665e631d0a64e99b086a910f5940659"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "7bc8b6dfa01246b1a990ebaf7bd467a2"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "01_Hinterlands_WorldZone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "3e71d45d55a54761835c2278ed54627a"
+    },
+    {
+      "ObjectName": "04_Darkshore_WorldZone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "4ab681d6853f4c9784555eed77554e27"
+    },
+    {
+      "ObjectName": "EasternKingdoms_Continent.data",
+      "KeyFilter": "WorldContinent/Name",
+      "Context": "Name of the continent as seen in the world map",
+      "ContentCreatorComment": "",
+      "Id": "61f959325c5740a190def45c4109aed8"
+    },
+    {
+      "ObjectName": "15_Moonglade_WorldZone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "8979137669d0468cb52ed6fd2a7e42c6"
+    },
+    {
+      "ObjectName": "Kalimdor_Continent.data",
+      "KeyFilter": "WorldContinent/Name",
+      "Context": "Name of the continent as seen in the world map",
+      "ContentCreatorComment": "",
+      "Id": "d524ac0c76b7470aad85e961f41f3b30"
+    },
+    {
+      "ObjectName": "01_Elwynn_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "bef22c7a51394d0d8193fb9c99ae577a"
+    },
+    {
+      "ObjectName": "02_Westfall_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "b030726c0bd243fc9f3f8fb09d238291"
+    },
+    {
+      "ObjectName": "03_Duskwood_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "fbee9ae427ba410ea893536ecbb21a47"
+    },
+    {
+      "ObjectName": "04_Stranglethorn_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "d47c16b17e444c2da330d01401b9a640"
+    },
+    {
+      "ObjectName": "05_Barrens_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "944d691d115b429198adc9b9a8a8a08e"
+    },
+    {
+      "ObjectName": "06_Ashenvale_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "5d2aa3e8bb5641fc96c0261c311222b9"
+    },
+    {
+      "ObjectName": "07_ThousandNeedles_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "c3f6558d449b40e7aea29cc5e5135fb5"
+    },
+    {
+      "ObjectName": "08_Lordaeron_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "9fc63db2eb734ed8bb825bda4e1c2e06"
+    },
+    {
+      "ObjectName": "09_Ungoro_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "0d55a8a2e6a04546a5d3db35d99a3ce1"
+    },
+    {
+      "ObjectName": "10_Winterspring_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "f2679449afa54f678957e1bd5f7c1e36"
+    },
+    {
+      "ObjectName": "11_Plaguelands_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "d9159aaf45d04f999291500d3dce513d"
+    },
+    {
+      "ObjectName": "12_BlackrockMountain_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "39b8a81ca14d41c5946e3a0e391fc213"
+    },
+    {
+      "ObjectName": "13_DustwallowMarsh_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "1d331350bf074998af9556a55349797b"
+    },
+    {
+      "ObjectName": "01_Hinterlands_WorldZone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "zone name",
+      "Id": "4a28065455234ce7a4f8abb449da66f6"
+    },
+    {
+      "ObjectName": "14_Raids_NYI_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "72108454999543ebad629201c84e3308"
+    },
+    {
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "5ab6552df7284ffc865fe69284562319"
+    },
+    {
+      "ObjectName": "06_Darkshore_WorldZone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "7188ec1e6f92431aa5ba10874b760646"
+    },
+    {
+      "ObjectName": "15_PVP_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "fb21afa57d2348cf821a2cf1ccb87e13"
+    },
+    {
+      "ObjectName": "PvP_Reward.data",
+      "KeyFilter": "Reward/Name",
+      "Context": "The name to display when the user has acquired the reward.",
+      "ContentCreatorComment": "",
+      "Id": "fb3700ec75844469ac14d3e65f549842"
+    },
+    {
+      "ObjectName": "14_Blackfathom_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "aee4219d0f8049b4ba981aff08d8ff88"
+    },
+    {
+      "ObjectName": "14_Deadmines_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "4b086d9629a34fa39750bdf9753f27a0"
+    },
+    {
+      "ObjectName": "14_DireMaul_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "008acfd782aa438faf125927605f104a"
+    },
+    {
+      "ObjectName": "14_Raids_NYI_Zone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "91fc208067324c808319d2f7a23f558d"
+    },
+    {
+      "ObjectName": "99_Moonglade_WorldZone.data",
+      "KeyFilter": "WorldZone/Name",
+      "Context": "Name of the zone as seen in the world map and mission list",
+      "ContentCreatorComment": "",
+      "Id": "cea0cdddac88423ab966d793b6d64116"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/ActivityTrackerView/PipsAreaParent/ClaimRewardButtonView/AllRewardsClaimedParent/AllRewardsClaimedText",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "All rewards Claimed",
+      "Id": "d39d4f1669e34618bcd52b13e923a517"
+    }
+  ],
+  "guid": "b798857c4ccce40b288e169f7fd1f05e",
+  "name": "WorldStrings"
+}

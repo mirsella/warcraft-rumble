@@ -1,0 +1,27 @@
+{
+  "$type": "Gryphon.Data.AspectBlink, Assembly-CSharp",
+  "m_blinkProjection": {
+    "m_fixedDistance": "6"
+  },
+  "m_anyDamageType": "Physical,Magical,Siege",
+  "m_ignoreDamageCategories": "DamageOverTime",
+  "m_blinkCooldown": "8.0",
+  "m_blinkInterruptDuration": "0.5",
+  "m_blinkMissile": [
+    {
+      "m_assetReference": "f7fe9ac44f82e594a8b531caf9aaddc1"
+    }
+  ],
+  "m_blinkMissileYOffset": "2",
+  "m_checks": [
+    "99d50765eaa819d4aae803352876a351"
+  ],
+  "m_preBlinkOperation": [
+    "14a1955dfc7d39a4ca6cbd108b82f41c"
+  ],
+  "m_postBlinkOperation": [
+    "87d8ef3a7b9b8734895359d546714af0"
+  ],
+  "guid": "3ae163c08bb09874c902d33f62b671f2",
+  "name": "JainaLeader_TalentBlink_AspectBlink"
+}

@@ -1,0 +1,27 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.55",
+      "m_operations": [
+        "664fa76fe25d2ae488a450759fecc12f"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.2",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "9",
+  "m_animParamName": "AbilitySpearThrow",
+  "guid": "4c6a375afb74c6f4dac683e8fbc9e5c1",
+  "name": "DarkspearTroll_AbilitySpearThrow_AspectAbility"
+}

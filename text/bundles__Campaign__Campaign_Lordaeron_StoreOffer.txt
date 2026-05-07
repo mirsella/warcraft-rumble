@@ -1,0 +1,53 @@
+{
+  "$type": "Gryphon.Data.StoreOffer, Assembly-CSharp",
+  "m_costType": "RealMoney",
+  "m_product": {
+    "m_nonAbGroupValue": "6de5ae85b6735ab4ab3b6aac34ff9c4c",
+    "m_abGroupValues": [
+      {
+        "m_abGroup": "5530adc01977c044d97ae7dcd5236282",
+        "m_value": "6de5ae85b6735ab4ab3b6aac34ff9c4c"
+      },
+      {
+        "m_abGroup": "832d8bdeab99f41458d876bd1620e551",
+        "m_value": "ef1c10a308f76b7458b837b8da7886bc"
+      }
+    ]
+  },
+  "m_dynamicGrantType": "ActiveDungeonLicenses",
+  "m_chainOfferConfig": {
+    "m_delayAfterParentOffer": {}
+  },
+  "m_timing": "b0461f8052a36be45bc54ab7a2c25ccb",
+  "m_productionStatus": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_bannerImage": "f49a32e4ab0f2f4499019318b2ce80de,Store_Tex_ZoneBundleLordaeron",
+  "m_offerTitle": "ec55ad164fec4c9aa867040e38375cb3",
+  "m_toastText": "67e8fd312f5547168e84e11a3b2ebfdf",
+  "m_offerTitleColor": "1, 1, 1, 0.9019608",
+  "m_subtitleConfig": {
+    "m_subtitleColorConfig": {}
+  },
+  "m_descriptions": [
+    "ecaffb6552b5458bb037cd7ff1dd9816"
+  ],
+  "m_descriptionColorConfig": {},
+  "m_bestOfferBannerText": "ef91e94f47cd4966b8a3868c9e4049a3",
+  "m_bestOfferBannerUIGradient": "35ff355473eef044fb2fe8bc183a7979",
+  "m_backgroundConfig": {
+    "m_bgImageGlowColorConfig": {},
+    "m_bgShelfColorConfig": {},
+    "m_bgVfxConfig": {},
+    "m_doorOpeningConfig": {},
+    "m_doorOpeningBackConfig": {},
+    "m_limitedOfferFrameColor": "0.6431373, 0.2392157, 0.2705882, 1"
+  },
+  "m_offerPrefab": "297b3f346abb7c849bf7037839915c0b",
+  "m_bundleTemplatePrefab": "07f7800226bc94f4dbce2d4de88e3847",
+  "m_infoPopupAction": "739c0734fdf068b4badeb2c0c149a0d0",
+  "m_toastPopupModel": "155484225c54a4b23aef5a9febc717ab",
+  "m_purchaseButtonBehaviour": "DetailPopup_Purchase",
+  "m_limitedOfferDetailPopupDataModel": "9e39f6e3a5ca14740b0df917ef362340",
+  "m_complianceRegionFilter": {},
+  "guid": "4b67360cdbba61b4f9e8bcef938c94d9",
+  "name": "Campaign_Lordaeron_StoreOffer"
+}

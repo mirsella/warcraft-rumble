@@ -1,0 +1,69 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspectSkin": "c1f600a2dba764a4996259c3b4433e20",
+  "m_aspects": [
+    "91d6d9aa0079240dc99ae43024a5d9f4",
+    "fc21265de56584844b2c4046df237ada",
+    "3656979e0e86efc479aa5855cea803cd",
+    "501b7c1b05a534f96b798330ed9ef777",
+    "ee56f8908541846bead012a4c047b23a",
+    "a97147059b34c4401995596095f09b8e",
+    "878d32c23d85b89469424069a07acf6b",
+    "0913f2f2492b87141aecadc3f81594ec"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "0.748047, 2.360107, 0.697998",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "2718bc290564b4e38b26596b0beaeb91",
+    "49545380c1a99584592dae134dba2888",
+    "f5018ebeba4f545cebd5e52986ea6fd9",
+    "c285bb07e83dab54b83cb339a7bc2df3"
+  ],
+  "m_unitFlags": "Creature,FlyingUnit,SkinnableMini",
+  "m_talents": [
+    {
+      "m_talent": "7b5cacdfa38f8874eb80a5583924aca4",
+      "m_aspects": [
+        "44836158443ce6c4e82e172d8c671e32",
+        "dbce44e618464430799ab7d486363839"
+      ],
+      "m_reactors": [
+        "3c265961b19ce5c468873312a327375f"
+      ]
+    },
+    {
+      "m_talent": "8f9bd07f0178c1d46a071bcef041138b",
+      "m_aspects": [
+        "2c2f16c9089b46444bfb98a11aa783df"
+      ]
+    },
+    {
+      "m_aspects": [
+        "dbce44e618464430799ab7d486363839"
+      ]
+    },
+    {
+      "m_talent": "baab700ba9fd80940af5102a0c7754e7",
+      "m_aspects": [
+        "dbce44e618464430799ab7d486363839",
+        "180883cc762a8144bb0f44ddff37c24c",
+        "ada56a3f63ae61548b6ae33b201c4432"
+      ]
+    }
+  ],
+  "m_scriptLines": [
+    "186d723f0b874c099930309a2985eeb8"
+  ],
+  "guid": "4f567a0fb9d394e6e9d7a625c3371c35",
+  "name": "GryphonRider_Unit"
+}

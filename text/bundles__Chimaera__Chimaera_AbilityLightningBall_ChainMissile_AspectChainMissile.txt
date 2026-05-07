@@ -1,0 +1,28 @@
+{
+  "$type": "Gryphon.Data.AspectChainMissile, Assembly-CSharp",
+  "m_bounceCount": 20,
+  "m_initialSearchRings": [
+    {
+      "m_range": "5",
+      "m_height": "20",
+      "m_teamAlignment": "Enemy",
+      "m_worldLayer": "Unit,Building"
+    }
+  ],
+  "m_bounceSearchRings": [
+    {
+      "m_range": "3",
+      "m_height": "20",
+      "m_teamAlignment": "Enemy",
+      "m_worldLayer": "Unit"
+    }
+  ],
+  "m_maxSpeed": "60",
+  "m_pitchArc": "20",
+  "m_impactRange": "0.050049",
+  "m_impactOperations": [
+    "623fcfde1da344d49b59e667d5f8eedf"
+  ],
+  "guid": "e3c5f1321ac8ea143afb8d413d1e071f",
+  "name": "Chimaera_AbilityLightningBall_ChainMissile_AspectChainMissile"
+}

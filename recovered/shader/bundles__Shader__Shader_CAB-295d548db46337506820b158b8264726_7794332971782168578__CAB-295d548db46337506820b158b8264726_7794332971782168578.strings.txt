@@ -1,0 +1,1956 @@
+_MaterialColorMultiplier
+Material Color Multiplier
+_MaterialColor
+Material Color
+_AddBlendCount
+Additive-Blend Count
+Enum(1 Point,1, 2 Point,2)
+_AddBlend
+Additive-Blend 1
+_AddBlend2
+Additive-Blend 2
+_EmissiveTexPrimary
+Emissive Primary
+_EmissiveUVPrimary
+Enum(UV0,0, UV1,1, Projected UVs,2)
+_EmissiveSpeedPrimary
+Emissive Speed XY
+_EmissiveRotatePrimary
+Rotate
+Enum(Rot 0,0, Rot 90,1, Rot 180,2, Rot 270,3)
+_EmissiveColorMultPrimary
+Color Mult
+_EmissiveColorAddPrimary
+Color Add
+_EmissiveAlphaMultPrimary
+Alpha Mult
+_EmissiveAlphaAddPrimary
+Alpha Add
+_EmissiveWrapUPrimary
+Wrap U
+Enum(Use Texture Settings,0, Repeat,1, Clamp,2)
+_EmissiveWrapVPrimary
+Wrap V
+_EmissiveTexSecondary
+Emissive Secondary
+_EmissiveUVSecondary
+_EmissiveSpeedSecondary
+_EmissiveRotateSecondary
+_EmissiveColorMultSecondary
+_EmissiveColorAddSecondary
+_EmissiveAlphaMultSecondary
+_EmissiveAlphaAddSecondary
+_EmissiveWrapUSecondary
+_EmissiveWrapVSecondary
+_GradColorCount
+Gradient Color Count
+Enum(None,1, 2 Point,2, 3 Point,3, 4 Point,4, 5 Point,5)
+_MatColor1
+Grad Color 1
+_MatColor2
+Grad Color 2
+_MatColor3
+Grad Color 3
+_MatColor4
+Grad Color 4
+_MatColor5
+Grad Color 5
+_GradAlphaCount
+Gradient Alpha Count
+_MatAlpha1
+Grad Alpha 1
+_MatAlpha2
+Grad Alpha 2
+_MatAlpha3
+Grad Alpha 3
+_MatAlpha4
+Grad Alpha 4
+_MatAlpha5
+Grad Alpha 5
+_MaskTex
+_VfxMaskUV
+_MaskRotate
+_MaskSpeed
+Mask Speed XY
+_MaskColorMult
+Mask Color Mult
+_MaskColorAdd
+Mask Color Add
+_MaskAlphaMult
+Mask Alpha Mult
+_MaskAlphaAdd
+Mask Alpha Add
+_MaskWrapU
+_MaskWrapV
+_MaskDissolveMult
+Mask Dissolve Mult
+_MaskDissolveAdd
+Mask Dissolve Add
+_MaskGradientUV
+_MaskGradientRotate
+_MaskGradientColorMult
+Gradient Color Mult
+_MaskGradientColorAdd
+Gradient Color Add
+_MaskGradientAlphaMult
+Gradient Alpha Mult
+_MaskGradientAlphaAdd
+Gradient Alpha Add
+_MaskGradientDissolveMult
+Gradient Dissolve Mult
+_MaskGradientDissolveAdd
+Gradient Dissolve Add
+_MaterialDissolve
+Material Dissolve
+_DissolveThickness
+Dissolve Thickness
+_DissolveTex
+Dissolve
+_DissolveUV
+Dissolve UV
+_DissolveRotate
+_DissolveSpeed
+Dissolve Speed
+_DissolveColorMult
+Dissolve Color Mult
+_DissolveColorAdd
+Dissolve Color Add
+_DissolveAlphaMult
+Dissolve Alpha Mult
+_DissolveAlphaAdd
+Dissolve Alpha Add
+_DissolveWrapU
+_DissolveWrapV
+_FresnelColorMult
+Fresnel Color Mult
+_FresnelColorAdd
+Fresnel Color Add
+_FresnelAlphaMult
+Fresnel Alpha Mult
+_FresnelAlphaAdd
+Fresnel Alpha Add
+_UvProjAxisRX
+UV Projection Axis X
+_UvProjAxisRY
+UV Projection Axis Y
+_UvProjAxisRZ
+UV Projection Axis Z
+_UvProjAxisX
+Internal Projection X Axis
+_UvProjAxisY
+Internal Projection Y Axis
+_UvProjAxisZ
+Internal Projection Z Axis
+_UvProjAxisW
+Internal Projection W Axis
+_BaseColor
+Albedo Color
+_EmissiveMultiplier
+Emissive Multiplier
+_BlendMode
+Blend Mode
+_SrcBlend
+Src Blend
+_DestBlend
+Dest Blend
+_DrawInsideHoles
+Draw Inside Holes
+_BaseMap
+Albedo Texture
+_MetallicGlossMap
+Metallic Texture
+_BumpMap
+Normal map
+_BumpScale
+Normal Scale
+_TeamColorBrightness
+Team Color Brightness
+_ColorKey0
+Gradient Color Key 0
+_ColorKey1
+Gradient Color Key 1
+_ColorKey2
+Gradient Color Key 2
+_ColorKey3
+Gradient Color Key 3
+_ColorKey4
+Gradient Color Key 4
+_ColorKey5
+Gradient Color Key 5
+_ColorKey6
+Gradient Color Key 6
+_ColorKey7
+Gradient Color Key 7
+_TimeKey0
+Gradient Time Key 0
+_TimeKey1
+Gradient Time Key 1
+_TimeKey2
+Gradient Time Key 2
+_TimeKey3
+Gradient Time Key 3
+_TimeKey4
+Gradient Time Key 4
+_TimeKey5
+Gradient Time Key 5
+_TimeKey6
+Gradient Time Key 6
+_TimeKey7
+Gradient Time Key 7
+_WoundFlashDuration
+Wound Flash Duration
+_WoundFlashStrength
+Wound Flash Strength
+_WoundTime
+_SilhouetteAlpha
+Silhouette Alpha
+_SilhouetteDepth
+Silhouette Depth
+_SilhouetteGradient
+Silhouette Gradient
+_SilhouetteStencilComp
+Silhouette Stencil Comp
+_SilhouetteStencilPass
+Silhouette Stencil Pass
+_SilhouetteStencilValue
+Silhouette Stencil Value
+_SilhouetteZTest
+Silhouette ZTest
+_ScrollTexA
+Scrolling Texture A
+_ScrollTexB
+Scrolling Texture B
+_TexAUV
+Texture A UV Set
+_TexBUV
+Texture B UV Set
+_MaskUV
+Mask UV Set
+_ScrollSpeedAx
+Scroll Speed
+_ScrollSpeedAy
+_ScrollSpeedBx
+_ScrollSpeedBy
+_ScrollMask
+Scrolling Texture Mask
+_ScrollTexColor
+Scrolling Texture Color
+_ScrollTexMultiplier
+Scrolling Texture Multiplier
+_ReceiveShadows
+Receive Shadows
+ToggleUI
+_ShadowHeightOffset
+Shadow Height Offset
+_MainTex
+BaseMap
+_Color
+Base Color
+UnityPerDraw
+UnityPerMaterial
+_BaseMap_ST
+unity_LightData
+unity_LightIndices
+unity_ObjectToWorld
+unity_SHAb
+unity_SHAg
+unity_SHAr
+unity_SHBb
+unity_SHBg
+unity_SHBr
+unity_SHC
+unity_SpecCube0_HDR
+unity_WorldToObject
+unity_WorldTransformParams
+StandardLit
+<noninit>
+unity_FogStart
+unity_FogEnd
+unity_FogDensity
+unity_FogColor
+LIGHTMODE
+UniversalForward
+Geometry+200
+RenderPipeline
+UniversalPipeline
+RenderType
+AspectModel
+Silhouette
+ShadowCaster
+SHADOWCASTER
+DepthOnly
+STEREO_INSTANCING_ON
+UNITY_SINGLE_PASS_STEREO
+STEREO_MULTIVIEW_ON
+STEREO_CUBEMAP_RENDER_ON
+_VFX_FEATURES_ON
+_SCROLL_TEXTURES_ENABLED
+_MASK_ON
+_MASKGRADIENT_ON
+_DISSOLVE_ON
+_FRESNEL_ON
+_UVPROJAXIS_ON
+_EMISSIVE_PRIMARY_ON
+_EMISSIVE_SECONDARY_ON
+_GRADIENT_ON
+_EMISSIVE_PRIMARY_WRAP_ON
+_EMISSIVE_SECONDARY_WRAP_ON
+_MASK_WRAP_ON
+_DISSOLVE_WRAP_ON
+_MAIN_LIGHT_SHADOWS
+_ADDITIONAL_LIGHTS_VERTEX
+_ADDITIONAL_LIGHTS
+_ADDITIONAL_LIGHT_SHADOWS
+FOG_LINEAR
+FOG_EXP
+FOG_EXP2
+INSTANCING_ON
+_RECEIVE_SHADOWS_OFF
+_ALPHATEST_ON
+DIRECTIONAL
+LIGHTPROBE_SH
+SHADOWS_SHADOWMASK
+DYNAMICLIGHTMAP_ON
+LIGHTMAP_ON
+LIGHTMAP_SHADOW_MIXING
+DIRLIGHTMAP_COMBINED
+SHADOWS_SCREEN
+VERTEXLIGHT_ON
+SHADOWS_DEPTH
+SHADOWS_CUBE
+POINT_COOKIE
+DIRECTIONAL_COOKIE
+UNITY_HDR_ON
+EDITOR_VISUALIZATION-
+Gryphon/AspectModel
+Gryphon.Editor.AspectModelShaderGUI
+Diffuse
+$Globals
+rMipBias,
+MainLightPosition0
+_Color,
+osCount`
+tAttenuao
+SpotDir4
+WorldSpaceCameraPos0
+ShadowOffset0d
+oParams
+mapSize4
+OKey0d
+ingMultiplier4
+_Emissive0
+Oness0
+WoundFlashDur
+Strength0
+yPerMaterial
+_SpecCube0D
+etallicGloss%
+zTexture
+AddBlend
+ScrollTexA_STX
+OMask,
+SpeedAx
+fFresne
+_Alpha\
+oRotate
+TexPrimary4
+fSecondN
+$\6AGradA
+UvProjAxisX$
+VWrapU1
+ScrollTexA
+J'/Ax\(
+ADDITIONAL_LIGHTS
+_SHADOWS
+#ifdef VERTEX
+#version 310 es
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1
+TUNITY
+ uniform
+#endif%
+SUPPORTSh
+(x) layout(loc
+[ = x)/
+wBINDING.
+pbinding-
+, std140)
+4 hlslcc_mtx4x4
+MatrixVP[4].
+j[20];
+ObjectTok
+rUnusedX-
+LODFade;
+mediump f
+RenderingLayerd
+OData.
+Indices[2
+ProbesOcclu
+L_HDR2
+0_BoxMax-
+yDynamic.
+PreviousM
+Vectors
+RSprit1
+Props;
+PTexel
+DetailAlbedoS
+]float.
+oCutoff'
+`Smooth
+umpScaleS
+Ollax)
+learCoat
+oNormal5
+Surface
+treaming_Debug
+MipInfo
+in high
+in_COLOR0
+oNORMAL6
+{TANGENT
+EXCOORD
+y0) out 
+yu_xlat0
+void main()
+d(0.0, 
+Xxxx +K
+1.x = dot(<
+5, 1.17549435e-38.
+Eesqrd
+}.w>=0.0K
+) ? 1.0 : -1)
+M6_4)7
+return;
+FRAGMENT
+GL_EXT_shader_t
+#exten3
+ : enablev
+preci5
+Oint;M
+}ImmCB_0
+O[32][
+psampler
+OzcmpY
+qSV_Targ
+$0]?"V1.0,0
+%:b38 
+c*( =V
+lessThan(abs(
+%0gre=
+^Equalp
+O + -h
+gclamp(
+5, 6.10351562e-056
+P0.959
+R0.039
+O0.0<^8
+!ktxVec0
+$4,4 L25, 
+Wfloor
+!B0.07I
+#20.1)
+2p$G42 +
+s4081600
+o320032^
+_28.yx
+!*/22n
+o4.wwww5
+H38 +CJ
+_38 ||
+=!30VF
+31 * 6.0TG
+_log2(
+!/-1}?
+Ys/.zVA
+0001001
+|f`_loop_
+>> (2u &
+]0x1F)
+e118)],o
+Iu) :hj
+_yzx),5
+pi?4.0
+<< (2 & 
+_1.0==e
+/71|S6
+5Y?,35X?
+L *18X$
+CP65504
+_VFX_FEATURES_ON_
+AddBlend"
+S/.ygQ
+^07812
+e>3.yX
+?6.0TG
+k= 0u ;
+>> (2u & un
+_& 3u)
+-.49aQ
+z_/i4#
+AL_LIGHTS
+`SCROLL
+ZSTURESJ
+mVERTEX)
+.0]d{/.yN
+GL_EXT_shader_.5
+4 _ScrollTexA
+SpeedAx'
+X/.y?V
+pj>3.yX
+@>), H}
+|fQ_loop
+>> (2u & uF
+VRfractA
+`SK_ON
+`SCROLL0
+STURES
+mVERTEX
+GL_EXT_shader_
+/b8"LG
+l>3.yX
+t/.zVA
+|fQ_loop/
+>> (2u & ua
+RfractA
+FRESNEL_ON
+KMAIN*
+mVERTEXm
+.0]g}/.yN
+R/.yhP
+5j>3.yX
+>> (2u & u
+VFX_FEATURES_ON`
+^AlphaS
+If>3.yX
+fQ_loop
+(M>38)zT'38
+1ed/38
+/b8)MG
+XU..xnX
+i>3.yX
+>> (2u & ug
+VFX_FEATURES_ON\
+_Speedn
++12U*/15
+W F0] =
+40129846e-45
+rBitsToF
+W/.yhU
+OhQ_loop
+>> (2u & uo
+i) :*l
+Ifrac3
+@ + 4v
+Q?38)Z
+SKGRADIENT_ON
+mVERTEX-
+GL_EXT_shader_:.
+/b81MG
+`U..x.]
+Qn>3.yX
+>> (2u & uf
+DISSOLVE_ON
+KMAIN:
+SCROLL_TEXTURES_ENABLED
+rVFX_FEA
+#define HLSLCCM
+_UNIFORM_BUFFERS 1
+@LOCAP
+(x) layout(locat
+K= x)/
+vec3 _WorldSpaceCameraPos;$
+4 hlslcc_mtx4x4unity_MatrixVP[4].
+_MainLighth
+ToShadow[20];
+PerDraw {
+oParams]
+SpecCube0_HDR2
+_mapST'
+erBounds_
+SpriteColor(
+Material
+_BaseMap_
+TexelSize)
+@Emish
+Smoothness+
+Metallic)
+Strength
+learCoatMask.
+treaming_DebugTex
+GL_EXT_shader_texture_lod
+ImmCB_0[12
+2 _GlobalMipBiaY
+msCountw
+Attenuaj
+lSpotDil
+_Time;
+Offset0'
+OKey0"
+ingMultiplierJ
+FlashDur
+Dissolve*
+_Gloss?
+qSV_TargY
+*37#+/38M+
+*38M+)38Y
++128-/15
+:#$0]B(V1.0,0
+pBitsToF0
+,!b0z1
+,:b38 
+02( =V
+O0.0<*@
+#ktxVec0
+ L25, 
+v/.zVA
+Wh`_loop_
+>> (2u & Pd=1F)
+e118)],<
+i) :2l
+MInt(+
+@ + 4'
+Y?38)Z
+Fm/i0#
+EMISSIVE_PRIMARY_ON
+KMAIN2
+OVP[4Q
+?j?20]
+F0] =`X
+qF>4.yqF
+/b8+MG
+W20.9`
+078125)
+u>3.yX
+>> (2u & u2
+_SK_ONp
+VFX_FEATURES_ON
+_Speed
+^AlphaM
+^RotatB
+TexPrimary
+*38J)*38
+;1123+/15
+$!F0] =
+X/.yEV
+vj>3.yX
+=!30ZF
+?6.0XG
+JhQ_loop
+>> (2u & uP
+i) :6l
+?0.x9b
+KMAINB
+:3.zN,
+!F0] =K
+;R?4.x;R$
+/b8tSG
+8w[$16
+B0.033
+x>3.yX
+@>), )
+FhQ_loop
+IfracD
+EMISSIVE_SECONDARY_ON
+pFRESNEL
+KMAINF
+/b8QMG
+eh0078
+lt>3.yX
+^Rotat
+TexSecondary
+"F0] =
+Y/.y6W
+gk>3.yX
+Hv/.zZA
+ShQ_loop
+>> (2u & uA
+i) :.l
+`W>38)
+ok/i0#
+GRADIENT_ON
+:3.z{-
+F0] =-
+B0.03K
+s>3.yX
+FRESNEL_ONl
+VFX_FEATURES_ON1
+oAlpha1#
+Q_Grad
+fFresne'
+ F0] =Mu
+/b8BMG
+B0.03k
+h>3.yX
+@>), ^~
+|fQ_loopm
+_& 3u)r
+Ou) :{
+7x :/q
+[A0.45
+?N24))
+mVERTEX!
+.0]*(/.yN
+oRotate)$
+!F0] =
+.W+15!C
+TR?4.xTR$
+\/.y)Z
+/15lT(
+q>3.yX
+=K30))0?
+u/.zVA
+FhQ_loopp
+9[`?6.x#\
+Y`A0.45
+Pd- *c
+`SCROLLI"
+TURES_ENABLED
+u310 es
+cHLSLCCM
+sBUFFERS
+P, std5o
+.0]D(/.yN
+:3.z.7
+GL_EXT_shader_o9
+,/38>,
+:i38>,*38
++12D./15
+5$F0] =
+Y+15zE/.w5b
+/b5LT7
+?y;.26
+[s>3.yX
+>> (2u & uc
+LW?38)Z
+eA0.45
+!-2^!?3.0
+#endif
+UVPROJAXIS;
+VFX_FEATURE
+$310 es
+P, std
+FRAGMENT?
+*37n)/38
+ F0] =if
+tU+15gA/.w"^
+/b59P7
+Z/.yoX
++,u<.26
+Ho>3.yX
+=<30)$
+s/.zVA
+_& 3u):
+UVPROJAXISG
+mVERTEX5
+GL_EXT_shader_WC
+oRotate-%
+!F0] =X
+rBitsToF(U
+/b5{S7
+8*g$16
+B0.03@
+nx;.26
+r>3.yX
+_& 3u)G
+HLSLCC_ENABLE
+P, std!o
+.0]0(/.yN
+GL_EXT_shader_[9
+"F0] =5
+ S?4.x S$
+/b8YTG
+8nf$16
+/158U(
+0078^l
+=K30))4?
+$v/.zZA
+JhQ_loop@
+_& 3u)(
+2>6.x*g
+TdA0.45
+EMISSIVE_PRIMARY_ON(
+KMAINR
+NVFX_FEATURES_ON
+@LOCAL
+Dissolv
+int _Grad
+Nhick[
+^RotatI
+TexPrimaryQ
++/38G+
+:i38G+*38
++123-/15
+$#$0],(V1.0,0
+,!b0d1
+OLod(`,
+Fh`_loop_
+e118)],&
+fA0.45
+> /38d
+?N24))z
+_ADDId
+.0]Y(/.yN
+:3.zs7
+/b5bK7
+8K_$16
+Ms0078
+tj>3.yX
+^Speed%
+nRotate%
+*37&*/38P*
+:i38P**38#
+;112*,/15
+Y/.yPW
+k>3.yX
+u/.zZA
+>> (2u & u[
+Ifracg
+MInt(N
+@e%/38
+HY!.80
+`A0.45
+?N24))Z
+_ADDI@
+VFX_FEATURES_ON)!
+n?20]f
+.0]t(/.yN
+41*G5;
+*37^+/38
+;112q-/15
+b#F0] =
+/b5tS7
+8[g$16
+?W>38)
+?N24))H
+FRESNEL_ON8
+KMAINb
+VFX_FEATURES_ONE#
+#F0] =
+DT?4.xDT$
+/b8}UG
+/15\V(
+FhQ_loop`
+X?38))
+-42[h%38Wh
+?6.xYc
+gA0.45
+UVPROJAXIS_ON
+_u-208
+:3.z}9
+*37s*/38
+v!F0] =
+kX+15%D/.w
+XS?4.xXS$
+]/.y-[
+/15pU(
+d|0078
+FhQ_loopt
+_A0.45
+f](26=
+VERTEX
+310 es
+UvProjAxisX
+GL_EXT_shader_,:
+*37*+/38T+
+:i38T+*38#
+;112.-/15
+/b8CUG
+/15"V(
+4x0078Hm
+JhQ_loop*
+:3.zI8
+F/.wsc
+/b5hU7
+8Oi$16
+7zt>3.yX
+KMAINV
+UVPROJAXISL
+su-208
+/HbSecond{J
+*37++/38U+
+:i38U+*38
++12[-/15
+H"F0] =
+>T?4.x>T$
+/b8wUG
+/15VV(
+J}0078|m
+FhQ_loopZ
+Ifracq
+MInt(X
+R?38)Z
+9Ja?6.x
+HaA0.45
+?e- *c
+bSECOND
+KMAIN^
+P, stdSp
+OVP[45
+.0]s(/.yN
+GL_EXT_shader_B:
+FBPrimPH
+*372,/38\,
+:i38\,*38
+;112a./15
+R$F0] =
+/b5pT7
+8Gh$16
+sv/.zZA
+>> (2u & uW
+iA0.45
+?N24))M
+_ADDIR
+KMAINn
+ingLaye
+^0_BoxK
+RSpritU'
+WProps
+_utofff
+learCoatr(
+*374./38^.
+:i38^.*38
+;112c0/15
+T&F0] =
+8[j$16
+t0078#p
+v/.zZA
+qA0.45
+6AF/23N
+P, stdc
+atrixVP[4].
+yPerDraw {
+RSprit
+h),on-
+`SmoothJ
+treaming_DebugB:
+S high
+.0]|'/.yN
+:3.z=>
+K.w>=Y'
+GL_EXT_shader_';
+#F0] ={
+ty20.9
+9v/.zVA
+_& 3u)j
+-424g%380g
+9{f?6.xCb
+yfA0.45
+pj- *c
+at-208
+#F0] =+
+F/.w~c
+/b5mU7
+8Di$16
+>> (2u & uM
+WRAP_ON
+P, std{u
+=t?20]?
+.0]j(/.yN
+:3.z@=
+GL_EXT_shader_6:
+_WrapU$
+*37h)/38
+;112{+/15
+l!F0] =?
+8Xe$16
+B0.03'
+o0078 k
+!v/.zZA
+>> (2u & ue
+_& 3u)2
+switch(
+case 1:
+^break
+default:4
+tRECEIVE
+4 hlslcc_mtx4x4unity_MatrixVP[4];
+ObjectTo
+LightData.
+@Posi~
+F0] *9
+FRAGMENTQ
+qImmCB_0
+2 _GlobalMipBia
+Q_MainH
+OTimeI
+QGloss?
+SV_Target0
+V1.0,0
+^Equalo
+O + -e
+79, 6.10351562e-054
+5Gmin(
+KLod(7&
+)`_loop_
+M& 3u.
+U56)],!?
+@].wwT
+4i$/25
+'P65504
+C(^56 ||B(
+2>N84))
+W/b3K1F
+FOG_LINEAR<r??
+RT4ionHO
+Shadow[20
+5K9/.x%
+AOffs^f
+?28]Sw
+*38}'*38
+*42xz+42
+}r?115
+}/?116
+,/38!}
+/38!}x
+g?120(}
+?120*}$
++}D/42+}1
+,}'+12oy
+l?123Y
+?127?}
+!C0.07H
+<zwxKr
+O123)>
+ PY"!=
+VFX_FEATURES_ON0
+,*/.x%
+*38D(*38
+xh>3.yX
+>> (2u & uN
+/`/i4#
+STURESh
+mVERTEXG
+.0]h|/.yN
+/b54P7
+Z/.yjX
+Pm>3.yX
+@>), $
+9t/.zVA
+>> (2u & u&
+F-!-2x
+`SCROLLb
+GL_EXT_shader_z,
+/b8MNG
+ko>3.yX
+.0]k~/.yN
+GL_EXT_shader_b,
+*37b'/38
+/b5]J7
+B0.03q
+m>3.yX
+_& 3u)x
+<*/.x%
+GL_EXT_shader_-4
+F0] =ov
+V/.yCT
+)i>3.yX
+N18<0J
+Iu) :`j
+M>38)/U'38B
+-42A]%38=]
+K)!-2}
+mVERTEXK
+&//.x%
+/b8XOG
+W..xR[
+ul>3.yX
+>> (2u & uK
+VFX_FEATURES_ON-
+H*/.x%
+GL_EXT_shader_94
+oRotate<$
+*38f*)38Y
++121,/15
+ F0] =
+/b5eO7
+yl>3.yX
+>> (2u & uO
+@ + 4+
+eR?38)Z
+tf/i0#
+mVERTEXO
+:3.zL,
+F0] =s~
+&N?4.x&N$
+/b8`OG
+8*Y$16
+5q>3.yX
+`SCROLLt
+h*/.x%
+GL_EXT_shader_Y4
+oRotate@&
+,/38)-
+*38)-)38Y
+/b5hR7
+o>3.yX
+WhQ_loop
+Ck?20]
+_;/.x%
+F0] =@[
+/b8VOG
+1Y20.9@
+>> (2u & u]
+g>3.yX
+VFX_FEATURES_ONS
+P*/.x%
+GL_EXT_shader_A4
+*/38&+
+*38&+*38
+~!F0] =
+rBitsToF{
+/b5:P7
+Z/.ypX
+Vm>3.yX
+Uv/.zZA
+>> (2u & u0
+ TY"!=
+Ld?6.y
+ek+6)3
+VFX_FEATURES_ONo
+NVP[4a
+I8/.x%
+GL_EXT_shader_R0
+*37r+/38
++12w-/15
+!F0] =+
+fT?4.xfT$
+^/.y;\
+{>3.yX
+Gv/.zVA
+FhQ_loop,
+@ + 4@
+Jk%/38
+yl/i0#
+DSK_ON
+@LOCA8
+4 _Projec
+]Param!
+unity_Fog
+hlslcc_mtx4x4,
+_MainLight
+@Posi/
+i_xlat0
+Zclampf
+!v4(1.0,0
+%"6_@!
+&:b38 
+/#( =V
+'0greq
+4.0 + 2 
+e118)],
+d*/.x%
+GL_EXT_shader_U4
+c"F0] =
+rBitsToFt
+/b53Q7
+[/.yaY
+Gn>3.yX
+@>), ~
+|v/.zZA
+>> (2u & Ld=1F)
+$l/i0#
+NVP[4u
+GL_EXT_shader_}1
+/b8JOG
+B0.03+
+v>3.yX
+L*/.x%
+GL_EXT_shader_=4
+*37F*/38p*
+:i38p**38
++12v,/15
+ F0] =-x
+/b8mOG
+j>3.yX
+@>), :
+|fQ_loopM
+_& 3u)R
+9w\?6.x?X
+u\A0.45
+mVERTEX?
+.0]y(/.yN
+d:/.x%
+GL_EXT_shader_UD
+P"F0] =
+YY+15LE
+^/.yT\
+-s>3.yX
+aA0.45
+?N24))?
+_ADDIy
+`SCROLLX"
+:3.z}7
+GL_EXT_shader_@;
++12 0/15
+$F0] =
+G/.w`d
+/b5wV7
+8&j$16
+j{;.26
+X?38)Z
+f?6.xtb
+_AxisX
+*37J+/38t+
+:i38t+*38
++12z-/15
+ F0] =Ii
+C/.wM`
+/b5dR7
++Ww<.26
+7sq>3.yX
+>> (2u & u{
+mVERTEXS
+P"F0] =8
+rBitsToFSW
+/b8@WG
+8Ui$16
+B0.03 
+0078Eo
+t>3.yX
+FhQ_loop#
+_& 3u)'
+:3.zi7
+GL_EXT_shader_,;
+4g+G5;
+KU?4.xKU$
+_/.y ]
+/15cW(
+Xv/.zZA
+JhQ_loopk
+?N24)){
+P, std#t
+%s?20]F
+AC/.x%
+GL_EXT_shader_J;
+,/38#-
+:i38#-*38
+~#F0] =
+/b5XU7
+tr20.9
+7jt>3.yX
+Jv/.zVA
+?N24))/
+_ADDI\
+GL_EXT_shader_z;
+F0] =r
+/b8'OG
+8va$16
+C0.031{?1, 
+xu0078,g
+,/38,,
+:i38,,*38#
+u"F0] =
+/b5EQ7
+\/.y{Y
+an>3.yX
+>> (2u & Td=1F)
+@ + 4j
+Ae/, $
+b_(26=
+_ADDI<
+*37:-/38d-
+:i38d-*38#
+;112M//15
+/b8=WG
+;z0078Bo
+JhQ_loop$
+Ld?6.y=
+_ADDI8
+:3.z'9
+$$F0] =
+[+15<G/.w"d
+oV?4.xoV$
+`/.yD^
+7 u>3.yX
+Y?38))
+DhA0.45
+u"/38f
+ToShadow[208
+*37O,/38y,
+:i38y,*38
++12e./15
+&v4(1.0,0
+,C$,.xG
+-"6_x'
+-:b38 
+OLod(Z,
+h`A0.45
+BUFFERS 1
+.0]2)/.yN
+:3.zE7
+-/380-
+:i380-*38#
+9V?4.x9V$
+/b8rWG
+/15QX(
+B0.03p
+cz0078wo
+JhQ_loopY
+>> (2u & u9
+_& 3u){
+.0]O)/.yN
+j@/.x%
+GL_EXT_shader_X=
+/b81YG
+8~k$16
+B0.03v
+/|00786q
+>> (2u & u;
+_& 3u)}
+P, stduw
+wv-208
+.0]F)/.yN
+&JbSecondrL
+-/381-
+:i381-*38
++127//15
+|[+156G/.w
+iV?4.xiV$
+`/.y>^
+C0.03.
+,v/.zVA
+Ifrac&
+Me/, &
+TS?38)Z
+?N24))V
+:3.za8
+9@/.x%
+GBPrimKJ
+./388.
+:i388.*38
+;112=0/15
+/b89XG
+8vj$16
+t0078>p
+JhQ_loop 
+j?6.xof
+jA0.45
+!-26&?3.0
+_ADDIJ
+VFX_FEATURES_ONT2
+x<20]D
+ODraw@
+ingLaye<
+eProbes
+^0_Box
+WProps8
+eAlbedoS
+h(,on-
+treaming_Debug,7
+:3.z==
+0/38:0
+:i38:0*38
+;112?2/15
+&F0] =
+/b8IZG
+/15([(
+v0078Nr
+JhQ_loop0
+6n@.24:
+?N24))e
+P, std'
+sUnusedX
+EP/.x%
+*37{-/38
+$F0] =[
+[+15<G/.w
+8$j$16
+{20.9y
+)~0078
+mv/.zVA
+_& 3u)J
+]t,10>
+90g?6.x
+.gA0.45
+P, stdcv
+eu-208
+.0]M)/.yN
+:3.z#>
+/b82YG
+8ok$16
+u00787q
+>> (2u & ux
+P, std?v
+Au?20]w
+]E/.x%
+*37D+/38n+
+*38n+*38
+;112W-/15
+/b8FUG
+/15%V(
+q0078Km
+JhQ_loop-
+switch(x
+_OFFwt
+P, stdGt
+F0] =(
+?b26jJ
+/b5}J7
+Y(/79gJ"
+B0.03-
+I\]07812
+w?3.yU
+#)93&V
+8Mn/85
+8~JN84))j+
+~G.84r+
+i1?2.w
+-z1/ *$
+*33H#/34r#
+w3/34U
+wr?103
+w/?104
+m/34t6
+x'+11f
+!C0.07
+uk+ =1
+40816001
+o320032X
+O111)>
+7'N/72P
+.?115b
+'/08^a
+Rfract
+_SK_ON
+2l%/40}
+SK_ONf
+/38on7
+BMAIN"
+@LOCA(
+int _Vfx
+B"Wi0;
+:u34\&
+!V1.0,0
+%"6_K*
+@&!b0$+
+&:b34 
+bj'0gre`
+3, 6.10351562e-056
+Z112 =9
+w"ktxVec0
+$4,{ L25, 
+ B0.07I
+84 +#K
+_34 ||
+@>), f|
+=!18CF
+?6.0AG
+J30.1nS
+g`_loop_i
+>> (2u & 
+M& 3u/
+U72)],)
+#<,(-X
+7'N/72
+5gNP65504
+Wc..yq
+P << (p
+pqMInt(
+,06i /34uZ
+2"*/403
+GRADIENT_ONf
+`SCROLLp
+STURESR
+134]x=
+P << (
+'wMInt(+
+i]?78)
+]//08|
+/72J| 
+P/38on7
+VFX_FEATURES_ONA
+8@_Vfx
+mRotate
+IfracF
+qMInt(
+Hd/12u
+wG/12u
+ 8@_Vfx
+bSecond
+GRADIENT_ON,
+=Q_Grad
+:O-3.0R
+yG/11J
+_SK_ON\
+oRotate_
+xqMInt(
+ScrollTexAS
+QC/Ax'
+UVPROJAXI
+rBitsToFUQ
+DISSOLVE_ONp
+Dissolveu
+x]//08|
+Ifracz
+qMInt(N
+ni%/34
+?O-3.0U
+_SK_ONh
+BMAINZ
+@LOCAT
+fFresneQ
+mRotateJ
+6 $0]>%V1.0,0
+)!b0v.
+):b34 
+,/( =V
+*0gret
+?34)J>
+O0.0<&=
+]"ktxVec0
+2p$G38 +G3
+U72)],
+`c/.yy
+Ifrac-
+qMInt(+
+L11 *l
+WFO-3.0U
+UVPROJAXIf
+FoSecond
+BPRIM*
+_SK_ON,
+[?78).[
+case 1:TC
+#^break
+@RECE{
+2Tp/26_1
+uN/87=
+$w1/ *$
+2T4ion(O
+?[20|r
+5+9/.x%
+AOffs>f
+*33$%/34N%
+7*x*72u
+/03dyp/34dyr
+?104iy/?104jy9
+,/34my
+x ktxVec0
+Qq } &;
+Xflooru
+2!&/402
+SK_ON7
+/38$o7
+:@_Vfx{
+_Rotat2
+P << (%
+%rMInt(
+GRADIENT_ON7
+BMAIN2
+@LOCAH
+oRotate2%
+qSV_Targj
+$v4(1.0,0
+*"b0>)
+7+:b34 
+w'( =V
+,0grea
+yC7in(
+"ktxVec0
+2p$G38 +i3
+84 ++K
+U72)],\
+134]->
+wMInt(+
+^?78)d]
+^//08|
+!-2Nb?3.0
+>b72]}
+|@<8))X~/zw
+W/b7R{H
+?68)~z
+2\2/40u
+P/38$o7
+P << (U
+arMInt(
+5FxG/12U
+2R//40o
+VFX_FEATURES_ONs
+bSecondv
+YrMInt(
+?Q_Grad
+>;O-3.0R
+zG/11*
+2<1/40U
+_SK_ON@
+oRotateC
+-rMInt(
+ScrollTexA7
+LE/Ax'
+DISSOLVE_ONT
+DissolveY
+-^//08|
+Ifrac/
+rMInt(N
+#j%/34
+@O-3.0U
+_SK_ONH
+UVPROJAXIJ
+BMAINJ
+@LOCAX
+#v4(1.0,0
+,T!,.xG
++:b34 
++0grem
+?34){?
+OC7in(
+\"ktxVec0
+2r$%38Z
+=!18GF
+?6.0EG
+"J30.1rS
+U72)],4
+)72VO/25
+NP65504
+o + 3.0
+HoSecondv
+1p>/38m
+AWRAP{
+switch(a
+Q$^break
+@RECE[
+o_OFFwt
+3/26/J
+2@s/26G3
+}J,84k
+}J.84r+
+32/30j}
+z1/ *$
+rZBuffer,N
+_SilhouettX
+_Depth,
+Gradient
+/0.Xp&
+lARGET0k
+/b5N-9
+lOphadowHe
+"VOffselO
+/ywI)R
+FragCoord
+AdditionalLights
+pAttenua
+DPosii
+Shadows
+FadeParams
+Offset04
+mapSizeh
+GMain%
+rWorldToB
+PGlobals2332124567
+OKey0(
+EmissiveMultiplier0
+gMipBia
+ATeamW
+o_Time
+SpaceCameraPo
+WoundFlashDur{
+yPerDraw
+_MatrixVP
+dTextur0
+sBaseMap
+etallicGlossU
+SpecCube0
+p6080294
+_Blend(
+003040774
+`Scroll*
+502540873
+_FresnelAlphaAdd,
+291994856
+3291080997
+DissolveT
+TThick
+342975410$
+Primary
+w@4646
+663444309
+eSecond
+78962509
+880850214
+2473299424
+31966020
+UvProjAxisW
+1191253491
+700622484
+18767436
+912319216
+r7410063D!
+p3354111
+585805061
+978959321`C
+800973517
+?357<#
+4094254459
+27650362
+Xop4363838
+2578835993
+a962846'
+VWrapU
+507207257h
+r`996042
+20950387d
+p106468589
+.+/Ax@
+OxAUVd-
+59641356`
+100752556\S
+3044861958|
+989691044
+846767966
+509237777t
+50946643
+4047642649
+975023732
+q3012849
+3315360877 2
+a092161
+316834769HP
+17627555L
+R06405
+4213103095
+2086094451
+!27^}/32$4
+712445552
+16059662 n
+284024657
+4086454334
+3297512085h
+511918115D
+588728449
+735564394@
+028154464
+1757207561 %
+OTexAt
+2388111892h
+740457583@;
+521748527x
+145186862
+571952375<e
+2025585857p
+34801539
+646209590
+857614587P
+O1138t+
+409652694
+C01113
+079687954
+1741441531`K
+687870195L
+p3246120
+42387632060,
+98049630
+820638183
+Da595660
+3383933168
+991823625
+11725024
+D@0522
+3137602174
+157989713
+450923568
+207771163
+OxAUV\!
+2968494165
+20366794
+Es2406049
+153842078
+619635440
+318246411
+2508064556p
+56724236
+3089027670
+4243169544
+2152230729
+600018480
+995296684
+1501155850
+745617169
+242542795x
+200390834
+68832944T!
+977971214
+5812728
+Cq2814944LI
+069714956
+231617484l
+GLSL.std.45+
+vs_TEXCOORD6
+X #`Jy
+0@9AUj"
+.9nyl"8
+yp_SCROLL
+ENABLED
+rSK_ONx
+_VFX_FEATURES_ON-
+6Y01@"
+GRADIENT_ONx
+_DISSOLVE_ONT
+wp_SCROLL2
+TURES_ENABLEDp
+</%@("
+(t21C"
+6=$h_z6/
+_EMISSIVE_PRIMARY_ONt
+_SK_OND
+bSECONDf
+_FRESNEL
+GLSL.std.450
+vs_TEXCOORD8
+^$d H^
+'{ :;~
+0@9A-z"
+_FRESNEL_ON@
+_VFX_FEATURES_ONz
+_SK_ONd
+p_SCROLL@
+_UVPROJAXI
+SR-hSD
+_VFX_FEATURES_ON^
+>k6Q$h_"
+_SK_ON`
+,NecNr
+DISSOLVE_ON|
+bSECOND6
+PQ"h_"
+_UVPROJAXI:
+AWRAP#
+%K _3&
+(pA9#`
+_VFX_FEATURES_ON3
+Wzp_SCROLL
+ENABLEDL
+SCROLL_TEXTURES_ENABLEDL
+QCOORD8
+Y #`Jy
+;'(0;"
+^&@[N"
+lt :;~
+.9n9r"8
+_FRESNEL_ON<
+_VFX_FEATURES_ONM
+rSK_ON
+_DISSOLVE
+2xp_SCROLL
+_VFX_FEATURES_ONs
+_DISSOLVE_ONt
+%D.1@"
+_VFX_FEATURES_ONt
+_GRADIENT_ON\
+p_SCROLL
+ENABLEDl
+/r/^kF
+f^yhQcp
+DISSOLVE_ON,
+vs_TEXCOORD:
+;H 0;"
+.9nb{"8
+DISSOLVE_ON`
+DISSOLVE_ONl
+^&}_$h/
+i$h/8W$h /
+Wp_SCROLL
+\k/Xb\k /
+E\kp'#
+d&N\pn/
+_VFX_FEA
+4h/`[4h
+f@h/_e@h+
+GP@h9"K
+!}y1+"
+GRADIENT4
+_DISSOLVE_ONDh
+Up_SCROLL
+ENABLEDT
+^&rm`h/
+%%,?#,
+_EMISSIVE_PRIMARY_ON|y
+_SK_ON4h
+_VFX_FEATURES_ONxu
+^&@jHh/
+_DISSOLVE_ONHv
+8uv+2.
+XvbSECONDZv 
+l&N\dv/
+^&Ik\h/
+_GRADIENT_ON<w
+^&UhDh/
+_SK_ONXt
+bp_SCROLL
+{/,-S{
+{/&/S{
+?6=.9L
+ggt&N\
+08^{A9
+bSECOND*
+@|Y #,
+DISSOLVE_ON@
+! "1."
+_UVPROJAXI.~
+&[~D~/T
+_SK_ON<
+0(E}H9
+wARECE
+<w/(6<w+
+Zq4Y9bZq6
+'9Q`qWQ
+#K Zm2 
+ J 8mW 
+FOG_LINEARhA
+/q\PA+
+sKPA9"&
+%9cYG 
+_VFX_FEATURES_ONEl5`&P`
+Xp_SCROLL
+ENABLEDfoVc&qc
+_SK_ON(p
+_FRESNEL_ON8p
+iQf&!]
+BONgmE`&ra
+GRADIENTh
+VVp_SCROLL
+":zq`&En
+%%,?%,
+1Db1")
+./n/YD
+x+2/%x
+wbSECOND
+.Wn/YD
+uU`&(i
+cp_SCROLL
+ENABLEDX{
+zX{x'#
+f #`Jy
+0@9AdR"
+.9nmT"8
+_SK_ON8w
+{Fm&nn8w/
+%x8w9"/
+.>z/YD
+t|/Nrt|+
+?9Y 4}L
+8P}+29T
+2o~#L2
+,yARECE'
+9y*o3y
+9y&o#y&
+%K :4&
+dRD/()RD%
+PGlobals53399061E
+vMipBias,
+SilhouetteAlpha,
+7V_Time
+ZBufferParams 
+_Projectiono
+_MatrixV<G
+aCamera
+tTexture
+2348401037
+95|A#58
+V,G0v&
+?9@N&2
+:Wp!Sd
+869190087
+_LightDirx2
+4Uhadow)5
+oOffsetX
+426867775

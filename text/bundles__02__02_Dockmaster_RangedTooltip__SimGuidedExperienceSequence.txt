@@ -1,0 +1,32 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_keyToTrackProgress": "ab3e5f41167bc49f1b401520e8ae3332",
+  "m_abortOnGameEnd": true,
+  "m_gameEndSaveBehaviour": "MarkCompleteOnlyOnVictory",
+  "m_subExperiences": [
+    {
+      "m_subExperienceReference": "d138ac29f2d2a4cf7bbaecc09b54cd7e"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "1bd7afe82872e495e92ca7b7a07c37e3"
+    },
+    {
+      "m_subExperienceReference": "85e1aefb7c2db4b6291b3095c11a5405"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "aa869b5b81f91498e8a824a771f29eed"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "b5a9cf198150b4fbda345aa068fdeda5"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "GameplayStarted"
+  },
+  "guid": "c2f00493f4ec943559d0805c6fcead96",
+  "name": "02_Dockmaster_RangedTooltip__SimGuidedExperienceSequence"
+}

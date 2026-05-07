@@ -1,0 +1,157 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "CombatHUD_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "21ce7c65e5d094c48afe7fef4398ad0a"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "c4b239f27d24e4b4f82b8d285d2cfac2"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "20003887cf3dab046bcca3c975d24dc7"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "b12323d396f07b14ba595c18354bc761"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "e108cb36420f1564fa82a675d3a79485"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "5b267f66f8c2a0a408a19254c17c52c2"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "7f53a525a0d196243b16510ad6847c4e"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "fd903d077eef8fd46a5525be606f4306"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "0a07cd45531a29e41960cc71ba12d4c1"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "43c54329487ad9d4480cef39e488a5ae"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "8ed1af09f5e50af499e638961c8749d0"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "1369e2245b5ee734192a43f596b6f2ad"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "26d0975f34085b641b75f573f17d0658"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "508591e71cd740deb4feea69a38d3161"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/EmoteGroup/EmoteMenuButtonAnchor/EmoteSquelchButton/MutePlayerEmoteLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Emote Hud Mute All Player Emotes String",
+      "Id": "57b81f0d3e1048f19b101e4ac55f2824"
+    },
+    {
+      "KeyFilter": "Start",
+      "Context": "Mission/UI",
+      "ContentCreatorComment": "Start button text",
+      "Id": "fbace374868e43db9159851f48bbba07"
+    },
+    {
+      "KeyFilter": "Next",
+      "Context": "Mission/UI",
+      "ContentCreatorComment": "Next mini in tray",
+      "Id": "90a74f6761114a428907a8bb1a4f2cf5"
+    },
+    {
+      "KeyFilter": "Game Paused",
+      "Context": "Mission/UI",
+      "ContentCreatorComment": "Displayed when game is paused",
+      "Id": "18c0e49d2fe24d79b052dbb8b2dd16a1"
+    },
+    {
+      "ObjectName": "CombatHUDCanvas/DeviceAdapter/TouchWarningPanel",
+      "KeyFilter": "Mission/UI/WarningPanel",
+      "Context": "Warnings shown to the player in mission HUD for incorrect choices.",
+      "ContentCreatorComment": null,
+      "Id": "995716edc2564da6a0348eed12b8e4da"
+    },
+    {
+      "ObjectName": "CombatHUDCanvas/DeviceAdapter/TouchWarningPanel",
+      "KeyFilter": "Mission/UI/WarningPanel",
+      "Context": "Warnings shown to the player in mission HUD for incorrect choices.",
+      "ContentCreatorComment": "",
+      "Id": "a97ca63a33624c87899a400aaf4add02"
+    },
+    {
+      "ObjectName": "CombatHUDCanvas/DeviceAdapter/HUDTopAnchor/MissionStatusAnchor/MissionStatusGroup/PauseMenuAnchor/PauseMenuGroup/SurrenderButtonAnchor/SurrenderButtonGroup/Mask/Button/ButtonFace/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "ingame surrender button label",
+      "Id": "c77b37912a214ff1926bcc791ff22d1a"
+    },
+    {
+      "ObjectName": "CombatHUDCanvas/DeviceAdapter/HUDTopAnchor/MissionStatusAnchor/MissionStatusGroup/PauseMenuAnchor/PauseMenuGroup/RestartButtonAnchor/RestartButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Ingame restart button",
+      "Id": "c6dbdb7f88b44b06972d7923fb2c5875"
+    },
+    {
+      "ObjectName": "CombatHUDCanvas/DeviceAdapter/HUDTopAnchor/MissionStatusAnchor/MissionStatusGroup/PauseMenuAnchor/PauseMenuGroup/ExitButtonAnchor/ExitButtonGroup/Mask/Button/ButtonFace/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "ingame exit button label",
+      "Id": "f1a9b7943d844e88a1e9e8d309495ba0"
+    },
+    {
+      "ObjectName": "CombatHUDCanvas/DeviceAdapter/HUDTopAnchor/MissionStatusAnchor/MissionStatusGroup/PauseMenuAnchor/PauseMenuGroup/SettingsButtonAnchor/SettingsButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "ingame menu button label",
+      "Id": "f3f47d8f5bfa441492b87ab24549f589"
+    },
+    {
+      "KeyFilter": "30s Remaining!",
+      "Context": "Mission/UI/Overtime",
+      "ContentCreatorComment": "Overtime 30 seconds remaining",
+      "Id": "8e43bcf3bb8946549383e29817e5632d"
+    },
+    {
+      "KeyFilter": "Gold Income 2x!",
+      "Context": "Mission/UI/Overtime",
+      "ContentCreatorComment": "Overtime started message",
+      "Id": "e1fba06d6f1e47a59deb0949619fa5c9"
+    },
+    {
+      "KeyFilter": "Overtime!",
+      "Context": "Mission/UI/Overtime",
+      "ContentCreatorComment": "Overtime started message",
+      "Id": "94410ab102eb4606911759a97f06ea86"
+    },
+    {
+      "KeyFilter": "Gameplay Sim Tooltip Indicator Text",
+      "Context": "Text displayed on the tooltip indicator",
+      "ContentCreatorComment": "",
+      "Id": "d505d73213de44d3acb276db0971ba35"
+    }
+  ],
+  "guid": "c6beda6897f85954c994a4c6b01654a4",
+  "name": "CombatHUD_Strings"
+}

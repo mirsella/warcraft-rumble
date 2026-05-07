@@ -1,0 +1,136 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "3639dc74b1d03ea489a74a839f7db206"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "7ba74f0f64a24e739d79c5793bc9b5bb"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "fdd57069972e437eb571d280cb50c620"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "ab74e20523814f44b861efe551f5a7e2"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "71c57806de90449c9bfc311c7464cffc"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "8608c6352ab64e4ab4281c9cf8261724"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "301bbb2a419440e1a4fd63acf5b11012"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "39b523ea56ed440196817c878b7d5b9c"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "aecdd05d5d62428e900cb76bd319fda7"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "ff78600c11a04b2f9333914d80260233"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "c72d1616b88f4ec0be5f6d644880048a"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "ad8c75095ccf478ab659936fb80e7a8c"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "ea479eaf0579435dacd93c889f480cb6"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "64a7115a820441cfbcd510d4e5cdda3d"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "SylvanasLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "2277516be38d4734ada09306098d31f3"
+    },
+    {
+      "ObjectName": "SylvanasLeader_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "33ee27f2761b4422acd553cde318529f"
+    },
+    {
+      "ObjectName": "SylvanasLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": null,
+      "Id": "4e5212776ce349999626bd873db8f593"
+    },
+    {
+      "ObjectName": "SylvanasLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "51fb539222c9478995438344191cfb0b"
+    },
+    {
+      "ObjectName": "SylvanasLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "7bc0764a53fa4291a6ea0642c04b4328"
+    },
+    {
+      "ObjectName": "SylvanasLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "7c1ee76555284b69b8203202ff8e5b4f"
+    },
+    {
+      "ObjectName": "Sylvanas_Boss_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "Description for the boss version of Sylvanas when inspected mid-mission",
+      "Id": "94a9cd39cc4a42619539a80949741878"
+    },
+    {
+      "ObjectName": "SylvanasLeader_DefaultSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "",
+      "Id": "c93e5e72e2c04e90942df25a3691a634"
+    },
+    {
+      "ObjectName": "SylvanasLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "ebe603ce113f4000bd750bad7ccd56a8"
+    },
+    {
+      "ObjectName": "SylvanasLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "f18ef1dbdde94222afd48a8079a65a28"
+    }
+  ],
+  "guid": "8e9d28d9821c0dc49b18340a17d10469",
+  "name": "Strings"
+}

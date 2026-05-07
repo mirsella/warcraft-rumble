@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.3",
+      "m_operations": [
+        "73d2b2a73bbac9a49a52f25a3ed717bd"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_checks": [
+    "65666b4d7f33d2d43874585c2528d15a"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "10.0",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.5",
+  "m_animParamName": "AbilityTaunt",
+  "m_priority": 5,
+  "guid": "ca352d92a0d15dc428c0157508d80b72",
+  "name": "Mountaineer_Growl_AspectAbility"
+}

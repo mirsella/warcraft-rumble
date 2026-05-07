@@ -1,0 +1,20 @@
+{
+  "$type": "Gryphon.Data.CheckSearch, Assembly-CSharp",
+  "m_radiusInclusionRule": "IncludeTargetRadius",
+  "m_rings": [
+    {
+      "m_checks": [
+        "dc7474daf8f307c48924761647b12d40",
+        "80cabc120a59fe44aaf14131d2549c38"
+      ],
+      "m_worldLayerMask": "Unit",
+      "m_relativeHeight": "500",
+      "m_relativeRadius": "500",
+      "m_teamAlignment": "Ally"
+    }
+  ],
+  "m_value": 1,
+  "m_compare": "GreaterThanOrEqualTo",
+  "guid": "93b2830ec54ae904e9f23f1982901725",
+  "name": "AnubarakLeader_CarrionFeast_CanSpawn_CheckSearch"
+}

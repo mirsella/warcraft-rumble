@@ -1,0 +1,28 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.8",
+      "m_operations": [
+        "a82e29a810d502b4c8b2423772d56c63"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.7",
+  "m_totalAbilityTime": "2.5",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.800049",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityCleave",
+  "guid": "54f9debbc46eaff428031be65d24d8a5",
+  "name": "Abomination_AbilityMeleeCleave_AspectAbility"
+}

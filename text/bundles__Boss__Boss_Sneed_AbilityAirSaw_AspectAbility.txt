@@ -1,0 +1,64 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-10",
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.75",
+      "m_operations": [
+        "71e2dc7c84e1a864389fa5cdb21ba203"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "71e2dc7c84e1a864389fa5cdb21ba203"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "71e2dc7c84e1a864389fa5cdb21ba203"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "71e2dc7c84e1a864389fa5cdb21ba203"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "71e2dc7c84e1a864389fa5cdb21ba203"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "71e2dc7c84e1a864389fa5cdb21ba203"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "71e2dc7c84e1a864389fa5cdb21ba203"
+      ]
+    }
+  ],
+  "m_checks": [
+    "06f754a280234b742ad0b551834d037d"
+  ],
+  "m_periodSeconds": "3.0",
+  "m_totalAbilityTime": "3.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityAirStrike",
+  "guid": "66818eb1adb7d6543b87f0eb9a8b3743",
+  "name": "Boss_Sneed_AbilityAirSaw_AspectAbility"
+}

@@ -1,0 +1,101 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "db483631771201f4aa2bc4d458bb4542"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "b973d5835fb34ce8bf53586e838441cd"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "0cf2287c9d6f405a9c318da08a24daf8"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "ccad9fc9f9a94a9dade2ea0c7aa51d6f"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "b6a1c8250719430eac43bbe0a4a8fa48"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "f88d7ec95bec4d7886ae85070a1777ff"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "4c9de8993ac1453a939a755d31967108"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "1d242f992ae34889baa19f552e8f135e"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "a153fa60826842299eef80ac0093a3ae"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "4bbdaaa343d34b3e93131be5d9dbcd61"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "d818304af1f94f348f02f0993b57d5ea"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "d5f2642fc1fd45e385a417a218a839aa"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "4baff6a4248045e9b5d51ef34f4a1ec9"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "933ee0071337400c8f236f6cbfd5c311"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Blizzard_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "237dd923677342d499be56272695f515"
+    },
+    {
+      "ObjectName": "Blizzard_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "6ec8ffe8692c41098eabb5d8e2048dc9"
+    },
+    {
+      "ObjectName": "Blizzard_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "ebc919035e8248458c103b146bc076f2"
+    },
+    {
+      "ObjectName": "Blizzard_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "5220da064eb140338490b74e417332bc"
+    },
+    {
+      "ObjectName": "Blizzard_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "7fe73b0155ae42f0b798f941d69a770d"
+    }
+  ],
+  "guid": "30589fff2a2976848b4080596ae2c0f8",
+  "name": "Blizzard_Mini_MiniStrings"
+}

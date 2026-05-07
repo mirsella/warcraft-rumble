@@ -1,0 +1,136 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "b9bfad3c822350744b43d55d41762f71"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "5a43b77a09e44d33aa3c7e766791eadc"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "21480c0843504331803c49923ff2ab69"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "61a843c1cf0249fda52a375aaf914eb4"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "19912950af8d4248b5bbaf533f00e977"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "d25fce1b3c0a450b9d441f9f4d3db122"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "8f779ca690254faaa092af6acc63bc37"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "5b902fdbbbe84fe893f8bcf3f1094958"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "34b2b9f0a5aa446397406a7505f3e9b9"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "0de8b40c93f54cd1b4f4f48fbb4199b5"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "a0b2c56a3c0f4981aba2e5f17a03e28b"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "8693a1d69c544565a2cae63e8fa79343"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "4580ae0928904cff88793777a39203d4"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "728045c303aa4b96847dc7df164eac6b"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "WhelpEggs_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "31759a59a57e41828859c93f73d8ce0b"
+    },
+    {
+      "ObjectName": "EmeraldWhelpEggs_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "3952e152887a47a899f3d27cbbc945f0"
+    },
+    {
+      "ObjectName": "WhelpEggs_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "6783ee6c3dfa4914b7e323375efc09be"
+    },
+    {
+      "ObjectName": "WhelpEggs_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "83d4c2d2bc6b467e84b9b0d177666941"
+    },
+    {
+      "ObjectName": "WhelpEggs_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "5492d98808464edaa13374b25744665e"
+    },
+    {
+      "ObjectName": "WhelpEggs_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "ff968d322ac046448ed654e05d6f3696"
+    },
+    {
+      "ObjectName": "WhelpEggs_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "af994d598d8047bfb014b60e806a28c5"
+    },
+    {
+      "ObjectName": "WhelpEggs_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "50e69415aebf41b397ff276c2341678f"
+    },
+    {
+      "ObjectName": "Whelps_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "c89861ac9b6648b7a03b01cfa52182ed"
+    },
+    {
+      "ObjectName": "Whelps_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "e2ae54edb51346f5b197bac240afecd0"
+    }
+  ],
+  "guid": "92697583a9182744c9c485185dea620e",
+  "name": "WhelpEggs_Mini_MiniStrings"
+}

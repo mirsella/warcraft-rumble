@@ -1,0 +1,62 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspectSkin": "9127658b3e90b2f4b84c3fce651e71b8",
+  "m_aspects": [
+    "2975cd6f2f2f8f14fbb2762a35818713",
+    "8a60f3079b075458198cd7c11fb16ce5",
+    "64777cbcf4a214bf48676489c416c078",
+    "5c98be2de1f5942dfbfd32b96911063a",
+    "de74b5f4bcaa24cbab228c8dcd6163bf",
+    "63cda18dbffa246d0bff73158e2bdf36",
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "d87efae5baa53664b9a8aa433ca56495",
+    "4e7b247b45c549d46bc9ad95b0222bb7"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "-3, 5, 5",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "540c867ee6400344fbf9215690826ac1",
+    "35518f9500feeff4685287e4e7835e21",
+    "a3ca45ecee54be64caa25d6a83e401bb"
+  ],
+  "m_unitFlags": "Creature,SkinnableMini",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "bab9f4c4521dc4448a1c84ad7e3e5edf"
+      ]
+    },
+    {
+      "m_talent": "730496e62852ffd43afb1cf2d48f4dd3",
+      "m_aspects": [
+        "bab9f4c4521dc4448a1c84ad7e3e5edf"
+      ]
+    },
+    {
+      "m_talent": "2e789cb6d536c96429497a8697635296",
+      "m_aspects": [
+        "bab9f4c4521dc4448a1c84ad7e3e5edf"
+      ]
+    },
+    {
+      "m_talent": "a3bf7bdde8df2fe41b0680e839f7107a",
+      "m_aspects": [
+        "cb446b30f2faccd4f970ef851ed28239",
+        "590ca8921af54404cb2cceb0985381b1",
+        "3530a55dade94354d8390a71692a1ff2"
+      ]
+    }
+  ],
+  "guid": "bc9233d2a6d1640e088c755f73f429ee",
+  "name": "Flamewaker_Unit"
+}

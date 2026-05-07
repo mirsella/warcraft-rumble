@@ -1,0 +1,129 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "DruidOfClaw_Mini_MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "5a8bef8fdfefadb4e9fefcdf1c8aa2fc"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "b6b2abd941334e3e9a7920d933db32d1"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "a54ab16fb45641e4b39ddd0c2d582c36"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "c658e27e011947378298db1e96fb672e"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "2d7b20979fd24f148223b30570afdc7d"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "b0c2645e9e1d4dc79655ed9b36883b06"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "7193518952ea4701bebfffa3b5fb103e"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "742162c2c3e746f8aa97da074d0c3f5f"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "721280e89c194f028e81f72f8cc50a16"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "0bc01b7bddfd4735aeccb18d251d2d0e"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "85c1855d2f1744ba876d9b1e0a72c5cb"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "fc0ed10960fc436da4d29b55a0b1fe70"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "85b1604a81f649e7821782dc849fba63"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "0c111d6db98f42b89f37abaf6567df8c"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "DruidOfClaw_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "09055235e8b545af95ba548206507a80"
+    },
+    {
+      "ObjectName": "DruidOfClaw_BearForm_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "31f20471a1d24fbea59e737df738909d"
+    },
+    {
+      "ObjectName": "DruidOfClaw_BearForm_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": null,
+      "Id": "8277db8c71ae46c0808a7ec210c83d33"
+    },
+    {
+      "ObjectName": "DruidOfClaw_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "a0c0336264884dfab64a0b18f088dc88"
+    },
+    {
+      "ObjectName": "DruidOfClaw_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "aab6e1efee844ccaaa06acf0755eb0b0"
+    },
+    {
+      "ObjectName": "DruidOfClaw_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "ad6fe6baedbc419fb2d50d71224ee416"
+    },
+    {
+      "ObjectName": "DruidOfClaw_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "ba080110c8c6425fb3ae62fa659fbb32"
+    },
+    {
+      "ObjectName": "DruidOfClaw_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "bf9c9495b0b24cc78dd8bf5fc492a44e"
+    },
+    {
+      "ObjectName": "DruidOfClaw_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "ec870b1ab39148d488478d86df14bee7"
+    }
+  ],
+  "guid": "e68e001d17da45e4a9839a8de01ca46f",
+  "name": "DruidOfClaw_Mini_MiniStrings"
+}

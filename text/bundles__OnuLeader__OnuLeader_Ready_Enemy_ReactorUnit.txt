@@ -1,0 +1,15 @@
+{
+  "$type": "Gryphon.Data.ReactorUnit, Assembly-CSharp",
+  "m_onPlayedOverrideEvent": {
+    "m_eventName": "Play_Unit_Onu_Ready_Enemy",
+    "m_bankName": "Unit_Onu"
+  },
+  "m_requireTeamAlignment": true,
+  "m_alignmentRelativeToLocalArmy": "Enemy",
+  "m_wwiseEvent": {
+    "m_eventName": "Play_Unit_Onu_Ready_Enemy",
+    "m_bankName": "Unit_Onu"
+  },
+  "guid": "bfd4cefa224465b4a9322f7cb213373f",
+  "name": "OnuLeader_Ready_Enemy_ReactorUnit"
+}

@@ -1,0 +1,25 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Self",
+  "m_canAcquireSelf": true,
+  "m_acquirePriority": "LowestTurnAngle",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_phasePeriodSeconds": "1.2",
+      "m_animParamName": "AbilityMorph",
+      "m_endsWindup": false
+    }
+  ],
+  "m_isCombatAbility": false,
+  "m_rotateTowardsTarget": false,
+  "m_periodSeconds": "1.2",
+  "m_totalAbilityTime": "1.2",
+  "m_addIncomingDamageToTarget": false,
+  "m_animParamName": "AbilityMorph",
+  "m_requiresCharges": true,
+  "m_maximumCharges": 1,
+  "m_priority": 1,
+  "guid": "0ccd37aa616f4ff4bbe6c47cbe81ec6e",
+  "name": "DoomhammerLeader_Revealed_FX_AspectAbility"
+}

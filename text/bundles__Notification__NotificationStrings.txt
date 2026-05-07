@@ -1,0 +1,451 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "NotificationStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "286e76f723984c24cbaeffe4647cc913"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "79bf8affcbac473a995e9fedfcf5aae6"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "09d231f4db334054aa0f07da0f69104f"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "099bcda045ea4ccd94a0f9e90950ec53"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "894cd8420cb24606a8dbde821f3b3b1b"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "b6698cc36a904166951e110afebc94c1"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "66be35a87a34424abc7ac0e40a643ab1"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "2726f314540d416ab45bf56c678f4b20"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "d982d509fcb3407c9f7af6d8e0e88754"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "5d07171305c6415aadb5f8c9cb204875"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "d3383ac07e614c29b957084f32b2d5c7"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "196099660e524cdfabe1ff82a5677c83"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "dac6506a02f745d482a611081cd63cf3"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "acb5a9b149a043b0852e03c6b57bf842"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "FreeGold_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": null,
+      "Id": "015577fab79b44a2b9940ac9c09cac30"
+    },
+    {
+      "ObjectName": "FreeGift_Stage3_Notification.data",
+      "KeyFilter": "Notification/Title",
+      "Context": "The title of the notification",
+      "ContentCreatorComment": null,
+      "Id": "0636887d5a3643179e7c710bb4820cae"
+    },
+    {
+      "ObjectName": "FreeGift_Stage2_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": null,
+      "Id": "06d2fd25d5474745816d52fbcb4db306"
+    },
+    {
+      "ObjectName": "FreeGift_NotificationChannel.data",
+      "KeyFilter": "Notification/ChannelName",
+      "Context": "The name of the notification channel",
+      "ContentCreatorComment": "Free gift channel title in phone settings",
+      "Id": "0d2689abf2b14753b48db92d13a5e926"
+    },
+    {
+      "ObjectName": "Pvp_TowerSeason_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": null,
+      "Id": "0ea289ca58b34e3aac508a00b857ab8b"
+    },
+    {
+      "ObjectName": "Pvp_TowerSeason_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": "",
+      "Id": "0f656a0623e84354833a44aef591da25"
+    },
+    {
+      "ObjectName": "Surge_Notification.data",
+      "KeyFilter": "Notification/Title",
+      "Context": "The title of the notification",
+      "ContentCreatorComment": null,
+      "Id": "11aa13bd2fb140c29db12783756d69e1"
+    },
+    {
+      "ObjectName": "Pvp_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": null,
+      "Id": "13fed67ba2974015beb0393657a8fce2"
+    },
+    {
+      "ObjectName": "Surge_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": null,
+      "Id": "16a46c6959bc47af9508b9e03a42e7a1"
+    },
+    {
+      "ObjectName": "ActivityTracker_NotificationChannel.data",
+      "KeyFilter": "Notification/ChannelName",
+      "Context": "The name of the notification channel",
+      "ContentCreatorComment": "Activity Tracker channel title in phone settings",
+      "Id": "16b24b41f9c241e3b41ac607dca5c6a2"
+    },
+    {
+      "ObjectName": "FreeGold_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": null,
+      "Id": "2683b86982954b7285ecdf0833673283"
+    },
+    {
+      "ObjectName": "General_NotificationChannel.data",
+      "KeyFilter": "Notification/ChannelName",
+      "Context": "The name of the notification channel",
+      "ContentCreatorComment": "General channel title in phone settings",
+      "Id": "28566cb2fbf741fd979e702c70cdfd88"
+    },
+    {
+      "ObjectName": "Pvp_TowerSeason_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": null,
+      "Id": "3c58dd51550646499f2d4bc54b51ca30"
+    },
+    {
+      "ObjectName": "Downloading_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": null,
+      "Id": "3ca7f63418bb4db2abe493619415f0c4"
+    },
+    {
+      "ObjectName": "FreeGift_Stage0_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": "",
+      "Id": "441bf2706ec9499cb52e3532e58fd054"
+    },
+    {
+      "ObjectName": "Pvp_Enchant_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": "",
+      "Id": "5939f790de9c4e5a8bdbc24a4c50e0e2"
+    },
+    {
+      "ObjectName": "Season_NotificationChannel.data",
+      "KeyFilter": "Notification/ChannelName",
+      "Context": "The name of the notification channel",
+      "ContentCreatorComment": null,
+      "Id": "62f658d7da99428bbf078247c476d333"
+    },
+    {
+      "ObjectName": "Pvp_TowerSeason_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": "",
+      "Id": "644d9467d70f4cf498f1e5f365b56c48"
+    },
+    {
+      "ObjectName": "Test_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": null,
+      "Id": "6a311f4f20284c29b2c0ccc5d1c999af"
+    },
+    {
+      "ObjectName": "LegendaryQuest_Notification.data",
+      "KeyFilter": "Notification/Title",
+      "Context": "The title of the notification",
+      "ContentCreatorComment": null,
+      "Id": "6a420cce9cd74d30afe02d4aeeb1a689"
+    },
+    {
+      "ObjectName": "Season_Notification.data",
+      "KeyFilter": "Notification/Title",
+      "Context": "The title of the notification",
+      "ContentCreatorComment": null,
+      "Id": "6b64cc0816d742ea8564114df32cf20f"
+    },
+    {
+      "ObjectName": "FreeGift_Stage2_Notification.data",
+      "KeyFilter": "Notification/Title",
+      "Context": "The title of the notification",
+      "ContentCreatorComment": null,
+      "Id": "76b04e4eeeda4f3fa9e5e58e2b50eb93"
+    },
+    {
+      "ObjectName": "Surge_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": null,
+      "Id": "7d52f29c356345c0a9cb5309dfdbe209"
+    },
+    {
+      "ObjectName": "Surge_NotificationChannel.data",
+      "KeyFilter": "Notification/ChannelName",
+      "Context": "The name of the notification channel",
+      "ContentCreatorComment": "Arclight surge channel title in phone settings",
+      "Id": "7daf36c8b8df4b778d3869e95a786faf"
+    },
+    {
+      "ObjectName": "Pvp_Enchant_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": null,
+      "Id": "8ccedb450fca4d58bffb0fb9f12a388b"
+    },
+    {
+      "ObjectName": "FreeGift_Stage3_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": null,
+      "Id": "9091c587c0974cf3a57260326342dde1"
+    },
+    {
+      "ObjectName": "SystemPermission_InfoPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "91bc6582abb64098a348596ebc9f78c3"
+    },
+    {
+      "ObjectName": "SystemPermission_InfoPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "922853b984314891bbc92b5f8c0805d9"
+    },
+    {
+      "ObjectName": "Pvp_Notification.data",
+      "KeyFilter": "Notification/Title",
+      "Context": "The title of the notification",
+      "ContentCreatorComment": null,
+      "Id": "93e918b60edd40999bb2259c0decaef0"
+    },
+    {
+      "ObjectName": "Pvp_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": null,
+      "Id": "9cb7f5e7228f4a28824e22b6b15b5133"
+    },
+    {
+      "ObjectName": "SystemPermission_InfoPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "a11133def6a14e14b528c289b89cc065"
+    },
+    {
+      "ObjectName": "Dungeon_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": null,
+      "Id": "a1d9320360bd474981de2390fe097bb8"
+    },
+    {
+      "ObjectName": "Pvp_Enchant_Notification.data",
+      "KeyFilter": "Notification/Title",
+      "Context": "The title of the notification",
+      "ContentCreatorComment": "",
+      "Id": "a69759efd372413cb43de2265e122e4e"
+    },
+    {
+      "ObjectName": "Downloading_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": null,
+      "Id": "a8f67856aded43648347cae8f6e5f537"
+    },
+    {
+      "ObjectName": "Season_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": null,
+      "Id": "af6b141f0a5444a799cbed5108c088ae"
+    },
+    {
+      "ObjectName": "FreeGold_Notification.data",
+      "KeyFilter": "Notification/Title",
+      "Context": "The title of the notification",
+      "ContentCreatorComment": null,
+      "Id": "b7665407c0f44a7c8af3d3edf268e99a"
+    },
+    {
+      "ObjectName": "Pvp_Map_Notification.data",
+      "KeyFilter": "Notification/Title",
+      "Context": "The title of the notification",
+      "ContentCreatorComment": "",
+      "Id": "b76e94c3cae548929b8696b3942c351a"
+    },
+    {
+      "ObjectName": "LegendaryQuest_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": null,
+      "Id": "b7c484a8d5024fbca2a9cce073bd11da"
+    },
+    {
+      "ObjectName": "Dungeon_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": null,
+      "Id": "b82f991faeb24e69bdaad2bc9b3593a9"
+    },
+    {
+      "ObjectName": "FreeGift_Stage3_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": null,
+      "Id": "b8776d80a82b4d9e994063587cb4209b"
+    },
+    {
+      "ObjectName": "Dungeon_Notification.data",
+      "KeyFilter": "Notification/Title",
+      "Context": "The title of the notification",
+      "ContentCreatorComment": null,
+      "Id": "c08f0c61a0544bd5bc2465765fdda892"
+    },
+    {
+      "ObjectName": "FreeGift_Stage2_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": null,
+      "Id": "c4815d4720ab4266ab807d0b9c8fe099"
+    },
+    {
+      "ObjectName": "Test_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": null,
+      "Id": "c8dc419b68d949699c6da99bfb324540"
+    },
+    {
+      "ObjectName": "Pvp_Enchant_Notification.data",
+      "KeyFilter": "Notification/Title",
+      "Context": "The title of the notification",
+      "ContentCreatorComment": null,
+      "Id": "c9e0c01b5248486ba28fbc62f1c6ce57"
+    },
+    {
+      "ObjectName": "Season_NotificationChannel.data",
+      "KeyFilter": "Notification/ChannelDescriptionText",
+      "Context": "The notification channel description in phone settings",
+      "ContentCreatorComment": null,
+      "Id": "cca23f7204c5452e9247c646ddca0f9b"
+    },
+    {
+      "ObjectName": "Pvp_TowerSeason_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": null,
+      "Id": "d7c6e3bd9de34132bcf82991e13336b1"
+    },
+    {
+      "ObjectName": "Quest_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": null,
+      "Id": "e5463e342eaa449888c48e11c7810833"
+    },
+    {
+      "ObjectName": "Downloading_Notification.data",
+      "KeyFilter": "Notification/Title",
+      "Context": "The title of the notification",
+      "ContentCreatorComment": null,
+      "Id": "e92e53c901964b839449d6ba80841c29"
+    },
+    {
+      "ObjectName": "Pvp_TowerSeason_Notification.data",
+      "KeyFilter": "Notification/Title",
+      "Context": "The title of the notification",
+      "ContentCreatorComment": null,
+      "Id": "ec14885cf0504cc3b0641d5701af3764"
+    },
+    {
+      "ObjectName": "Test_Notification.data",
+      "KeyFilter": "Notification/Title",
+      "Context": "The title of the notification",
+      "ContentCreatorComment": "Test_Notification is only used for internal debugging.",
+      "Id": "f5e38b952f09408897ebc27539ec9a93"
+    },
+    {
+      "ObjectName": "Season_Notification.data",
+      "KeyFilter": "Notification/BodyText",
+      "Context": "The main body text of the notification",
+      "ContentCreatorComment": null,
+      "Id": "fa7f404890354985bf7cc267451904dc"
+    },
+    {
+      "ObjectName": "Pvp_Enchant_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": null,
+      "Id": "fd68ab29fe2b4a4da9dfe5bd1055be10"
+    },
+    {
+      "ObjectName": "Dungeon_NotificationChannel.data",
+      "KeyFilter": "Notification/ChannelName",
+      "Context": "The name of the notification channel",
+      "ContentCreatorComment": "Dungeon channel title in phone settings",
+      "Id": "fec7b70fc201490a953da97cee65db0b"
+    },
+    {
+      "ObjectName": "Pvp_Enchant_Notification.data",
+      "KeyFilter": "Notification/SettingsDescriptionText",
+      "Context": "The notification description in phone settings",
+      "ContentCreatorComment": "",
+      "Id": "ffa287cabeb644a785f175f8d0b57522"
+    },
+    {
+      "ObjectName": "Pvp_NotificationChannel.data",
+      "KeyFilter": "Notification/ChannelName",
+      "Context": "The name of the notification channel",
+      "ContentCreatorComment": "PVP channel title in phone settings",
+      "Id": "ffe4a3ee217945a0b9e6a1e4f6d32e83"
+    }
+  ],
+  "guid": "dab395e54acaf4c478c023b64478c4a2",
+  "name": "NotificationStrings"
+}

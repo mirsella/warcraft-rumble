@@ -1,0 +1,136 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "ArthasLeader_Mini_MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "de11164e4af508c4d9c835bf92834c19"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "a4fca1d97bcd491b8e623ae52456309d"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "0f2345c4429843a1a378951f034419bd"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "39f2513a1957454e9028307053975307"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "218107b9f415473e8af35bbaab502e08"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "4e4ca90b55064e978395bb7c76deba9f"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "4e8916cb87c848a49c4ec5e11df43b60"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "0d786311220a4e2188bb6f3d1e42389f"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "fec37afed8ac47e792f266d91085394f"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "794e45d8a5074a44a4a5bf77ffdbd6f9"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "2869dfe637ae4cef86913107f81d2d8b"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "28744331acb54e23b49842ba624ddd4b"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "4917649b40c740119e6564dbd9f15935"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "c27e2f5b5df940c780f08e898293573c"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "ArthasLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "2fa356d142ad4824aa6e164bf17fbdbf"
+    },
+    {
+      "ObjectName": "ArthasLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "381886b6636348359404b04cc43f7a7f"
+    },
+    {
+      "ObjectName": "ArthasLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": null,
+      "Id": "3b5864f36a524d79b987f4ff17e685a1"
+    },
+    {
+      "ObjectName": "Player_Arthas_ArmyBoard.data",
+      "KeyFilter": "ArmyBoard/BoardName",
+      "Context": "The name of the army board",
+      "ContentCreatorComment": null,
+      "Id": "425a68fac5774cb4b9d272b0b5b9f32a"
+    },
+    {
+      "ObjectName": "ArthasLeader_FrostRadius_StatData.data",
+      "KeyFilter": "Stat/Description",
+      "Context": "The display name of what the stat does or represents for a unit.",
+      "ContentCreatorComment": null,
+      "Id": "7295a3663e1e43a29295337e67d1cd41"
+    },
+    {
+      "ObjectName": "ArthasLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "77b9122c0f994552b6d31dfded02d8ad"
+    },
+    {
+      "ObjectName": "ArthasLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "a5ecfc51286d492ea062166a22e9f2ac"
+    },
+    {
+      "ObjectName": "ArthasLeader_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "ab478dc9545440f0b7f38956e2bffbab"
+    },
+    {
+      "ObjectName": "ArthasLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "cb2064bb62a0473b84473ba779294651"
+    },
+    {
+      "ObjectName": "ArthasLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "ec7bbad22557458a97385cb8218d5ddf"
+    }
+  ],
+  "guid": "7cd442699ef49d3409291fd5ad182a52",
+  "name": "ArthasLeader_Mini_MiniStrings"
+}

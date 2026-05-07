@@ -1,0 +1,541 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "LoadTipStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "22f5a42408938b246b4298d76da7517c"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "3ce836b755df49efb3aa0b6b2422c2c4"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "328a43e1f09d4e32bc96cc1616c6e082"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "dec3f014bff2447f9ce5a491e50f0770"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "738fb82b3fc14dbba06e42c254f351e4"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "5365a292ddff44ea8508b26104091dd8"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "c571423f5cb347d2a2b542db03bed944"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "ea1f10e6fa7e46bb835f31b9a1a6c974"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "aea3c714b3e544adaffe4d5cf74b687b"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "ad8c9ca3c6c14edfa94e114b1ac0870d"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "d9264762e2ef4db7ba1bc3382db60801"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "c2670c543f4d47f1b4f3f8d0bfae6935"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "4e952f9ff5be4fcab3afac3a5becdebe"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "de0ee5b4e7f0473f8cc2bdde2c3a00c7"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "McBroom_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "024e76d88f7c40658c325643f1974229"
+    },
+    {
+      "ObjectName": "DoubleDenyGold_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "02ada0040a7940db8ff3c7601ac462d9"
+    },
+    {
+      "ObjectName": "CycleTreasure_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "03882234c795428cb642f6a5ed46d72a"
+    },
+    {
+      "ObjectName": "MatchTraits_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "049e062d0783441b8bad1b2c83fb2cf1"
+    },
+    {
+      "ObjectName": "CounterPush_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "0ac4b5633dcd46febacc05e39226be84"
+    },
+    {
+      "ObjectName": "Hogger_LoadScreenTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "12b0f789c710402eb00c49c062225f1e"
+    },
+    {
+      "ObjectName": "NewUnitXP_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "19b374a78a5a4ce6bc9d38d2e1cac5cc"
+    },
+    {
+      "ObjectName": "EfficientPlays_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "1e5d2195194e4c7b8df5755d22cc7a76"
+    },
+    {
+      "ObjectName": "Goldtooth_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "2e9b972f0b7c48b2a39b77b44607f46e"
+    },
+    {
+      "ObjectName": "PVPQuestReroll_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "36fe027bc88d485ba05e01153bde0648"
+    },
+    {
+      "ObjectName": "Alpha_FourFingerTap_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "3a4677a7effe4f1cb038843f992963e8"
+    },
+    {
+      "ObjectName": "Princess_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "598e0345261e481b8a16fba977dfcca4"
+    },
+    {
+      "ObjectName": "FastPlayerLevel_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "877c660d6a1346e29ccd8f343cd58e3f"
+    },
+    {
+      "ObjectName": "TroopLevels_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "Leveling of your collection will help you defeat upcoming campaign matches. Instead of focusing on retrying missions over and over, try leveling up before trying again.",
+      "Id": "8879e988f0394bdf9ecbb6a2e354e23f"
+    },
+    {
+      "ObjectName": "BountiesForSpecific_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "When bounties are unlocked, the feature is intended to help players level up specific units so that they can better tackle and complete campaign missions.",
+      "Id": "aec771bcb0f84251a18aa9842137b4d0"
+    },
+    {
+      "ObjectName": "PushStrategy_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "We want to encourage players early on to learn how to stagger deploys with ranged units.",
+      "Id": "03096f3ba94843df854c2544b45dca11"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "Throwback to the infamous old WoW load screen tip.",
+      "Id": "f68eb3f4450f43be8940a5ebcd2e2ba8"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "Leveling of your collection will help you defeat upcoming campaign matches. Instead of focusing on retrying missions over and over, try leveling up before trying again.",
+      "Id": "ff41a25b7a244975bc49120b8d160a7e"
+    },
+    {
+      "ObjectName": "GoldValue_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "3cd53e4fae4143dfb8333a0bf96255d7"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "24906a55e2a049b78b85ecd89e57beb7"
+    },
+    {
+      "ObjectName": "DeployAnywhere_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "66923e18bfb84217a425543b1430db95"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "26f518a7afb64b18afe3826a8eecc481"
+    },
+    {
+      "ObjectName": "UnboundUnits_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "c09dcfb0a17547cea9ac80101293688b"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "a05b75a8a6414e30b67fcf0a5bd7b4ab"
+    },
+    {
+      "ObjectName": "AreaDamage_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "781cd696129a48a3b6b9e855e3e57feb"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "37eedcb84f264a8bbce8699f78c8ba23"
+    },
+    {
+      "ObjectName": "AISpells_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "2247d1cf53de4593bc77bc670ba847da"
+    },
+    {
+      "ObjectName": "Cluc_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "25b5275b83fd4f3fa8309aa61cae38ad"
+    },
+    {
+      "ObjectName": "DoubleTapEquip_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "b0364e91a9b84e2bb7458520e39ee23c"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "b215ad4f007f4ad88c525df2f477158d"
+    },
+    {
+      "ObjectName": "ElementalDamage_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "1b915fcf8836411a90abee1ace037964"
+    },
+    {
+      "ObjectName": "PerfectCounter_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "b89cffb079b0437186e0b88155d6ec4b"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "e26459afcc4d4a7cbd6e8d4c2bb088fc"
+    },
+    {
+      "ObjectName": "Armor_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "d3e708ea73db4f6192e80638c4666b8d"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "09f6617847ee4346be46bea27e2c04d1"
+    },
+    {
+      "ObjectName": "NavBarToggles_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "eea79cce0a224fb294176d800ede757c"
+    },
+    {
+      "ObjectName": "SiegeDamage_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "fdf19b4e004b4456bc6a211e41d6e2bd"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "Leveling of your collection will help you defeat upcoming campaign matches. Instead of focusing on retrying missions over and over, try leveling up before trying again.",
+      "Id": "003876f8521548b68efcabf0a911a130"
+    },
+    {
+      "ObjectName": "HighGround_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "7f4e63cc8e114ee78c9490e3a999e3ce"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "5bcccac6aea5469c9eabf4e330e26cd6"
+    },
+    {
+      "ObjectName": "EnemyArmyPersists_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "8dda435d63fa421e89b5068d8ffd78a5"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "2c4e1f32727640019d92c4a5788436cd"
+    },
+    {
+      "ObjectName": "DoubleTapEquip_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "2d64b18442f34f79b6f252846f24af96"
+    },
+    {
+      "ObjectName": "TowerChoice_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "3f1012f1a4cb448d87e24002a66e2104"
+    },
+    {
+      "ObjectName": "Cycle_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "69c05836edfd49ec949927a123e1de94"
+    },
+    {
+      "ObjectName": "Dockmaster_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "6d7470ac9d9d4a9993c77a7dbe79d9cf"
+    },
+    {
+      "ObjectName": "MorganTheCollector_LoadScreenTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "809bd6f70fa544b1a166b3faaea53a6d"
+    },
+    {
+      "ObjectName": "NavBarToggles_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "86151ed69152443e8c02b94126817985"
+    },
+    {
+      "ObjectName": "PlayerLevel_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "d1a3af90be774ed78d93f68054903c1d"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "988d00068e9c471186a382dc9908e023"
+    },
+    {
+      "ObjectName": "PlayerLevelXP_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "8e4afbb940f44075b31ef4f345f70a6e"
+    },
+    {
+      "ObjectName": "PlayAnyOrder_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "11f7adf7a34e4209bf3b055282685876"
+    },
+    {
+      "ObjectName": "BestTroop_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "8ba23820e68048f99f4a76aee8ac8a26"
+    },
+    {
+      "ObjectName": "MatchArmySlot_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "9cbd051369524a60b3bf8a120f6adea6"
+    },
+    {
+      "ObjectName": "UnboundKobolds_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "f50e2d5866774afa8fd8c005c32fd146"
+    },
+    {
+      "ObjectName": "SplitPush_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "0031d6f65c734f7cbb901065ef3151e2"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "We want to encourage players early on to learn how to stagger deploys with ranged units.",
+      "Id": "4e2d6c8f740d47b8bb457b369d55e2fd"
+    },
+    {
+      "ObjectName": "TougerLater_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "5bc222a807ab4088a6fc4bf69760533b"
+    },
+    {
+      "ObjectName": "ChooseLow_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "b63dd1cf199740eba5d78e16abaaf3c9"
+    },
+    {
+      "ObjectName": "FightNearTowers_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "b9dc0fd47ced4138962adf268aa6ac13"
+    },
+    {
+      "ObjectName": "HoldGold_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "cc47768637754f3cb914f4afe00ead18"
+    },
+    {
+      "ObjectName": "PilotStrategy_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "e4e468e38614479ab1c6ae4623506042"
+    },
+    {
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "31dec921372d4270aa63e7afaece18e0"
+    },
+    {
+      "ObjectName": "DoubleTap_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "7e4e053e0a1f4fefa5f1b96197b0e8e4"
+    },
+    {
+      "ObjectName": "zAlpha_FourFingerTap_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "816001154e894a938ce47ea8b375eee7"
+    },
+    {
+      "ObjectName": "MatchTrait_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "cbf2c1fff8a94e1b925cb92c3e9db167"
+    },
+    {
+      "ObjectName": "CollectAll_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": "",
+      "Id": "e2065c9bc059451e997d557ead752ab0"
+    },
+    {
+      "ObjectName": "zAlpha_FourFingerTap2_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "f22ea37d006e4b3a8cf568dcd5537afa"
+    },
+    {
+      "ObjectName": "MotherFang_LoadScreenTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "f5d471b165454384af24faa3ecf6a5f1"
+    },
+    {
+      "ObjectName": "Padfoot_LoadTip.data",
+      "KeyFilter": "LoadScreen/Tip",
+      "Context": "The string displayed during load that gives players tips on how to play Gryphon better.",
+      "ContentCreatorComment": null,
+      "Id": "f7fa9f56341d4efd9595b89bf06b145b"
+    }
+  ],
+  "guid": "f3dc1630272d16c429d0a26f0f58a655",
+  "name": "LoadTipStrings"
+}

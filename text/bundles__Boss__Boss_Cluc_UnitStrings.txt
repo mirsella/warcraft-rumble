@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Boss_Cluc_UnitStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "eafb91adc46734e078dba901c0f3e3c4"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "6946b3cf477e49fa8e800612bf8a447f"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "bb763acd8cc147f58c05a7f6537acb20"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "3c921c65d5744521a126d006684ddbb5"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "443d3d4f198b4cc794d2a0dc56fd9b40"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "761aae538503465b9875fb6950f1d09a"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "247081c71a5e4589a794639975fb06f6"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "8bb50c83b08d473682dc62e91530cd7c"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "aff2ba05233a47d0b8b19eb042690285"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "a58523bce4f640c792cb66cea2ecdcea"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "495d1a2f7b3d4ebd802364954d1eb551"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "1654eabf708a4bffa4faf0c525de87fe"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "cc25008bd1674305be79fbbae2e054b1"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "4790cdc9441a4f9a8dbcbea543591a21"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Boss_Cluc_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "6439720768c94838b94ee2e6f452d1d8"
+    },
+    {
+      "ObjectName": "Boss_Cluc_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "c283def4c0b34be6aeb5e1881294f19b"
+    }
+  ],
+  "guid": "cb4dcbf12f32a4ecc94cb86cc2271b34",
+  "name": "Boss_Cluc_UnitStrings"
+}

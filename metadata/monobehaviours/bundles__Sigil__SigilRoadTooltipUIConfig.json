@@ -1,0 +1,102 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "8fd5fc464e3ada744a2cc6d667b5a544"
+  ],
+  "name": "SigilRoadTooltipUIConfig",
+  "object_type": "MonoBehaviour",
+  "path_id": -3069405200680838367,
+  "typetree": {
+    "<PopupParentLocation>k__BackingField": {
+      "m_FileID": 0,
+      "m_PathID": -6410605180782284395
+    },
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 21,
+      "m_PathID": -6988736541686638132
+    },
+    "LibraryOverride": "a65540774396d3c4b87055c68d9dcb32",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "SigilRoadTooltipUIConfig",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 6510406803389086991
+    },
+    "m_blockForceClose": 1,
+    "m_bypassQueue": 1,
+    "m_disableDismissPopupOnTap": 1,
+    "m_disableFullScreenInputBlocker": 1,
+    "m_disableGlueScreenSelectorToggleFunctionality": 0,
+    "m_enforceUIStateModel": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_hideOverlaySocialBarVisibility": 0,
+    "m_isFocused": {
+      "value": 0
+    },
+    "m_isFullscreen": 0,
+    "m_isModal": 0,
+    "m_isRendering": {
+      "value": 1
+    },
+    "m_lockOverlaidSocialBar": 0,
+    "m_optOutOfRealtimeBlur": 1,
+    "m_optionalModules": [],
+    "m_overlayGlueScreenSelector": 0,
+    "m_overlaySocialBar": 1,
+    "m_permanentUIElement": 0,
+    "m_popupPrefab": {
+      "m_FileID": 0,
+      "m_PathID": 324814849166813849
+    },
+    "m_preload": 0,
+    "m_requiredConditionsToClose": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [],
+      "m_shouldCloseImmediatelyOnAllConditionsMet": 0
+    },
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": -232910772392222360
+          },
+          "m_shouldWaitUntilStateChange": 0
+        },
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": -3922649709105897548
+          },
+          "m_shouldWaitUntilStateChange": 0
+        },
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": -8542746633217591614
+          },
+          "m_shouldWaitUntilStateChange": 0
+        },
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": -2879348552191436293
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "m_useDynamicPresenter": 0,
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.43",
+      "m_operations": [
+        "7088316696feaa249aaf55ea4ddb9ee6"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.8",
+  "m_totalAbilityTime": "1.8",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.5",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilitySwordHit",
+  "m_priority": 1,
+  "guid": "552618888409a2e43923f7df10740e8a",
+  "name": "TirionLeader_AbilitySwordHit_AspectAbility"
+}

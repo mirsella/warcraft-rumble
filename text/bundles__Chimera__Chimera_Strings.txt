@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "UnitStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "e8f3a582c8e7b78419887d157f3526db"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "392027773dfa44eda328be474438f387"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "36b48a40a8ad4a168452c39ba4aa7e8c"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "c8eb8d3c172546e89074e61a38873455"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "fb5665cfb1a34d929dad0040375eaddd"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "d53fbf7fa21f4d508022daba0f3d8ec6"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "3cd1c15c0503465089ff5f0e93da000a"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "63159e92e1e0461c9bdabcd942c9b71f"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "1cf8e1557dcd4471b57db8e7351e414c"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "70a4b5ad998d4d3b9aee8d71505b700d"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "524d050431544c88b84d0b339d4e3910"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "cfe45b1e055245d68535afa25f109b15"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "389b4aa1b3b049ff9aa85205074b3401"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "40e24d0ed9c248bc890d75bac6cc5660"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Boss_Chimera_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "7c1eb87fa7144423b8e76335e8e8a580"
+    },
+    {
+      "ObjectName": "Boss_Chimera_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "f7c268ee247f47b0883340d55ae44283"
+    }
+  ],
+  "guid": "f9571f2000d404d459d2d6b78b9d8901",
+  "name": "Chimera_Strings"
+}

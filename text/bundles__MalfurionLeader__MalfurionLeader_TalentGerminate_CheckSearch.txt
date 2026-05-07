@@ -1,0 +1,19 @@
+{
+  "$type": "Gryphon.Data.CheckSearch, Assembly-CSharp",
+  "m_radiusInclusionRule": "IncludeTargetRadius",
+  "m_rings": [
+    {
+      "m_checks": [
+        "2c70641579081ca42b7eaa71d73c0632"
+      ],
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "1",
+      "m_relativeRadius": "4",
+      "m_teamAlignment": "Ally"
+    }
+  ],
+  "m_value": 1,
+  "m_compare": "GreaterThanOrEqualTo",
+  "guid": "a1d7a27532b64454aadbb2baafb42c9a",
+  "name": "MalfurionLeader_TalentGerminate_CheckSearch"
+}

@@ -1,0 +1,82 @@
+{
+  "asset_file": "CAB-10dfbc19d16f04f460f6ad2fdbde34c2",
+  "container_paths": [
+    "a81669b3e44cd96419917baeb60528bc"
+  ],
+  "name": "GridOverride_Scr_Mega_XpBoost_CurrencyVariantType",
+  "object_type": "MonoBehaviour",
+  "path_id": 6548282744399131562,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "GridOverride_Scr_Mega_XpBoost_CurrencyVariantType",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -4871870053439106594
+    },
+    "m_currencyString": {
+      "assetReference": {
+        "m_FileID": 2,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "152792b200474849aa13cb5720472195",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_currencyType": {
+      "assetReference": {
+        "m_FileID": 1,
+        "m_PathID": -1688663366885714142
+      },
+      "m_assetGuid": "5c0740da103c97b42b0cc30178d68884",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_numCurrencyToSpawn": 1,
+    "m_optionalBoosterEffect": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_optionalBoosterStartEffect": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_options": {
+      "m_showCurrencyLabels": 0,
+      "m_showPlayerTapEffect": 0
+    },
+    "m_spawnDuration": 0.5,
+    "m_specialType": 6,
+    "m_startEffect": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_uiEffectReference": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 1849442118748931260
+      },
+      "m_assetGuid": "fec1933c44329ff4abdea77f5f28a75c",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    }
+  }
+}

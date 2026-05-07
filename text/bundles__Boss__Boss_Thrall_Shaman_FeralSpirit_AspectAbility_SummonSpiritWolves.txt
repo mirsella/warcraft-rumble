@@ -1,0 +1,34 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Ally",
+  "m_canAcquireSelf": true,
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_acquireStealthed": true,
+  "m_ignoreTaunter": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestTurnAngle",
+  "m_acquireRadius": "1",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.0",
+      "m_operations": [
+        "6340dc7a84b1fbe429fad280dd578274"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1",
+  "m_retainTarget": false,
+  "m_async": true,
+  "m_requiresCharges": true,
+  "guid": "4b40522e2078c21409286cbff24af42a",
+  "name": "Boss_Thrall_Shaman_FeralSpirit_AspectAbility_SummonSpiritWolves"
+}

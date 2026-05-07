@@ -1,0 +1,105 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "a92c00473f8461c4285cf0b6e214d51b",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.3585381,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "3d18a984697a4ce4d93d4a33e2031b35"
+    }
+  ],
+  "m_gold": "2",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "d403c0626a8c34cb18ffb2aa23c36bfe",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_offset": "-1, 0"
+    },
+    {
+      "m_assetReference": "eba9455264da9eb4c894208e7edf0b6b",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_offset": "1, 0"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "a2ed2c1bd490944529f6049c420f87ee",
+  "m_portraitImage": "600fc67fca35a90459cc93ec48d1891b,Indicator_MurlocTidehunters_Pose",
+  "m_collectionNameRef": "a5a2367575eb4bc28748612e9a9fd6c9",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "5ccb2f5632e7c47d3846eead9eab9e13",
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "m_descriptionRef": "06c09a66b298491794b37b028927c713",
+  "m_shortSummaryRef": "8b4eaea1d5d44c8fb5e22cfd19079f6d",
+  "m_rewardStringRef": "fd5329bbdeae43b59f5540ed6c370abf",
+  "m_stats": "8bb36301241d34c5eb2a2542302dd24c",
+  "m_traits": [
+    "0b79d782d44f34249a3945f698feca15",
+    "d8498d1bca67fc1408bcd0bd9beee6bb"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_MurlocTideHunters_MOS",
+  "m_equipPermission": "e9ddd99cbb97c40acbbb442dd345b163",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchaseEvent": "a6b52ccbbf41e4fa98dd80f5ada2394a",
+  "m_deployMethod": "Back",
+  "m_availableTalents": [
+    "068d55e468df929479a63ccbec9a72cc",
+    "019da585a9c109f4ab44d8270c175543",
+    "4fbd7c7dff8c3554b943906a8bf6c269"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "4fbd7c7dff8c3554b943906a8bf6c269",
+      "m_deploys": [
+        {
+          "m_assetReference": "3d18a984697a4ce4d93d4a33e2031b35"
+        }
+      ],
+      "m_spawns": [
+        {
+          "m_assetReference": "d403c0626a8c34cb18ffb2aa23c36bfe",
+          "m_modifications": [
+            "0a4a90e466cf3c6408eefa5abf8fdff9",
+            "384026885ca1b3745a8f3d95894ef7e5"
+          ],
+          "m_offset": "-1, 0"
+        },
+        {
+          "m_assetReference": "d403c0626a8c34cb18ffb2aa23c36bfe",
+          "m_modifications": [
+            "0a4a90e466cf3c6408eefa5abf8fdff9",
+            "384026885ca1b3745a8f3d95894ef7e5"
+          ],
+          "m_offset": "1, 0"
+        },
+        {
+          "m_assetReference": "eba9455264da9eb4c894208e7edf0b6b",
+          "m_modifications": [
+            "0a4a90e466cf3c6408eefa5abf8fdff9",
+            "384026885ca1b3745a8f3d95894ef7e5"
+          ],
+          "m_offset": "0, -1"
+        }
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_MurlocTidehunters_Celebration",
+    "m_bankName": "DX_Unit_MurlocTidehunters"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "7b8e2425177bf46efb482030fc693d76",
+  "name": "MurlocTidehunters_Mini"
+}

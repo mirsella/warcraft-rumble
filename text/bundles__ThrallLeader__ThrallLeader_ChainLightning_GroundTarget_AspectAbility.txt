@@ -1,0 +1,41 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireStealthed": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.35",
+      "m_operations": [
+        "3e7de0d9ccabe014cb263d1c18652a74"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.6",
+      "m_operations": [
+        "a161110f3e5dd0d4988628334c0f66ac"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Hand_L"
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.7",
+  "m_totalAbilityTime": "1.7",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8",
+  "m_animParamName": "AbilityChainLightning",
+  "m_favorNewAbilities": true,
+  "m_priority": 1,
+  "m_maxStacks": 1,
+  "guid": "766818b4c7d8fb446903423b0cde014e",
+  "name": "ThrallLeader_ChainLightning_GroundTarget_AspectAbility"
+}

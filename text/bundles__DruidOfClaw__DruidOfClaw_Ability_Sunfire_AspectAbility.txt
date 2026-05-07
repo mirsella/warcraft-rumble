@@ -1,0 +1,28 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.45",
+      "m_operations": [
+        "e2ecd9ca4f5c9704687de0cb000b464b"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Hand_R"
+  ],
+  "m_periodSeconds": "1.2",
+  "m_totalAbilityTime": "2.3",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8",
+  "m_animParamName": "AbilitySunfire",
+  "m_priority": 2,
+  "guid": "3b463ac60e87f0e4f9ec81f9ce35f4bd",
+  "name": "DruidOfClaw_Ability_Sunfire_AspectAbility"
+}

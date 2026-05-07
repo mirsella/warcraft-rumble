@@ -1,0 +1,71 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "4f58f74726f662e4f8a6c93654874665",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.2826781,
+    "m_maximum": 1
+  },
+  "m_flags": "DeployAnywhere",
+  "m_deploys": [
+    {
+      "m_assetReference": "9fe9d47cb79fc47979805f78779ef5a5"
+    }
+  ],
+  "m_gold": "3",
+  "m_spawns": [
+    {
+      "m_assetReference": "a0aacf25340d84bc2a3d6d6faa9ffc55"
+    },
+    {
+      "m_assetReference": "b9b51fd0abb9b9d4bb65eb5cb1a9d625"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "27c24c99cf6e342fcab4504c82ad8998",
+  "m_portraitImage": "bc58c19d728598c40a31c14d4eecd4f7,Indicator_GnomishFlyingMachine_Pose",
+  "m_defaultSkin": "5046fb14d56f1334798d6c0d509b87b7",
+  "m_collectionNameRef": "693b984b5bcf436fabe69d561a4ed2c2",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "m_descriptionRef": "49d3e4c9c94f4c4a99e33f9807d421f4",
+  "m_shortSummaryRef": "f0af14de28014040b0d11879ad6f5875",
+  "m_rewardStringRef": "b6b4ca9961f4499a9c82002d2d8c9e26",
+  "m_stats": "61566ec34c27f4100957a6131396f126",
+  "m_traits": [
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "96344aa7ac5b0f341a063c0d35e28109"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_SAFEPilot",
+  "m_equipPermission": "359ca5cb9b2b644019490f5812f8ce39",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchaseEvent": "f38546477694e4e76b6a177a38e2a623",
+  "m_availableTalents": [
+    "a2d01d1d611528a4aab1bc2bd0ba24cb",
+    "e8c5f752edbd6884e8f1b47eed5bdd29",
+    "358758ff9762cd2458c60ece4e9399b2"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "e8c5f752edbd6884e8f1b47eed5bdd29",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "96344aa7ac5b0f341a063c0d35e28109",
+        "4d379d78eaf808d46b0363677c35c8bd"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_SAFE_Celebration",
+    "m_bankName": "DX_Unit_SAFE_Pilot"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "ff6780adbb31c4546bef2b035b67eeed",
+  "name": "S.A.F.E.PilotFlyingMachine_Mini"
+}

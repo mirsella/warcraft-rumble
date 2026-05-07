@@ -1,0 +1,80 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "46c37b2e4fe55684bbdac9bb0d7caf7a",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.06560197,
+    "m_maximum": 0.9999999
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "32a1f14bb6b6c7142a093f8cdf738ee9"
+    }
+  ],
+  "m_gold": "4",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "7000c7e0036827345817a64ade53c133",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "6363a4379e20042fc930e58c68a2c54d",
+  "m_isLeader": true,
+  "m_portraitImage": "dff671fdae646b744bf5121325c5d669,Portrait_Leader_Grommash",
+  "m_leaderSelectImage": "c12a239a62e79f1429a46e67cf26f94a,Indicator_Grommash_Pose",
+  "m_defaultSkin": "15f7a948c35894c44a0ed0cf7fc87432",
+  "m_collectionNameRef": "42a45dfc40a8471fbd7c6ca9cbacaa23",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "27abf625c024e44dab45d2de69c69614",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "8e0513003b8142a19feeb86516cba677",
+  "m_abilityDescriptionRef": "378daee7767a4fbd8ffc79a5d3eddcca",
+  "m_shortSummaryRef": "8bcd3092429949ea91808ce01e27e0ad",
+  "m_rewardStringRef": "f8977a4e60044301ada98a65511f9771",
+  "m_stats": "fbdebc0f6237c2b4fb057861d633832a",
+  "m_traits": [
+    "6190bce9bf4db024d9a3748ff119128e",
+    "24bff9bc8d84569418e3025ff9a8412a"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Grommash",
+  "m_equipPermission": "60f1b04a5e3e64efb8bde3334d605c19",
+  "m_purchaseGoldCostRef": "590f30630f3a74e73982f9c7913fdce3",
+  "m_wildcardPurchaseGoldCostRef": "e442ea9559a8b4365b9dca66794feb50",
+  "m_purchasePermission": "e9f268f56dca40c47b0c701364d9c0f8",
+  "m_purchaseEvent": "f845833cba812e242a3700d96f352284",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "60398a91729f94c4aa95819400292291",
+    "752a9c1c1c05d1d4cad80dd7a06339d8",
+    "46e01e01304172b42bd0010da3ca75d9"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "46e01e01304172b42bd0010da3ca75d9",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "6190bce9bf4db024d9a3748ff119128e",
+        "24bff9bc8d84569418e3025ff9a8412a",
+        "6641067d86863034ab04fe5a3d13349c"
+      ]
+    }
+  ],
+  "m_ownedRewards": [
+    "0513ff340e09482408d12fe84ea41994"
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_Grommash_Celebration",
+    "m_bankName": "DX_Unit_Grommash"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "ed5df580fad4c00449eb61a8c2b7520b",
+  "guid": "40d4a23bf629004429d702bc0f1d7cde",
+  "name": "GrommashLeader_Mini"
+}

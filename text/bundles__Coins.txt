@@ -1,0 +1,67 @@
+{
+  "$type": "Gryphon.Data.Currencies.RealMoneyCurrencyType, Assembly-CSharp",
+  "m_devCurrencyCodes": [
+    "XGG"
+  ],
+  "m_prodCurrencyCodes": [
+    "XGD",
+    "XGH"
+  ],
+  "m_displayName": "c92a8a0206ed464da4f1e98551e282f8",
+  "m_amountWithIconText": "a35d012c3de248ad8b033048c46d0735",
+  "m_rewardAmountWithIconText": "9ec7ea0f3c5a481da339971f91fb271b",
+  "m_ownedVsCostWithIconText": "cd8777ebff8444eaa983155ea8a51fdc",
+  "m_iconText": "f1d10795e9854f57afb100254085dc7f",
+  "m_storeRewardDescription": "29b9dd3f1c8347ab94b57b4c5922b7dd",
+  "m_infoPopupData": {
+    "m_infoPopupDescription": "bea8a02353b94e7ab49478690c86f1c0"
+  },
+  "m_dailyDropTitle": "aec2e59326604b1b9fba3570fd4b9a9a",
+  "m_rarityUpgradeCostTooltipTitle": "a6c0a84046b54b2285c95c4518e90f38",
+  "m_rarityUpgradeCostTooltipDescription": "c6142a33e7394c88a876100adf222c2f",
+  "m_currencyNameAndAmount": "d0618d18db664341935dae60de55bac9",
+  "m_icon": "2859ce45f35dab14d97e612727497fa2,Iconography_1",
+  "m_descriptionTokens": {
+    "m_currencyAmount": "coins",
+    "m_currencyTotal": "coins_total",
+    "m_bonusCurrencyBank": "coins_bank",
+    "m_recurringCurrency": "coins_recurring"
+  },
+  "m_dynamicVisuals": {
+    "m_visuals": [
+      {
+        "m_maxCurrencyValue": 100,
+        "m_sprite": "4219e07f09fdcda4d9878b5dd5921ac9,Store_Tex_Coin_00_BagSmall",
+        "m_variant": "b8661c700ab0a4714955510d70a3320a"
+      },
+      {
+        "m_maxCurrencyValue": 800,
+        "m_sprite": "1ec283d795c443e4293ad606dc56f534,Store_Tex_Coin_01_BagMedium",
+        "m_variant": "3496144b332b24a988617845bd35ba2d"
+      },
+      {
+        "m_maxCurrencyValue": 2000,
+        "m_sprite": "e7e71fc397a4fa84cbcef988d77f50f6,Store_Tex_Coin_03_BagLarge",
+        "m_variant": "f4ab6b0d8f140428f99fb0dd8b31a72c"
+      },
+      {
+        "m_maxCurrencyValue": 5000,
+        "m_sprite": "6a124730602680d40bd6960a461fac09,Store_Tex_Coin_04_BagLargeCoins",
+        "m_variant": "f4ab6b0d8f140428f99fb0dd8b31a72c"
+      },
+      {
+        "m_maxCurrencyValue": 10000,
+        "m_sprite": "4d5f60eff6f793e459414a1f810aa2be,Store_Tex_Coin_02_ChestSmall",
+        "m_variant": "f4ab6b0d8f140428f99fb0dd8b31a72c"
+      },
+      {
+        "m_maxCurrencyValue": 100000,
+        "m_sprite": "8ced8eb6acd757944872e8454b15545f,Store_Tex_Coin_05_ChestLarge",
+        "m_variant": "f4ab6b0d8f140428f99fb0dd8b31a72c"
+      }
+    ]
+  },
+  "guid": "e9c433015c337934c9890eb4e13ff3d3",
+  "name": "Coins",
+  "IsRealMoneyCurrency": true
+}

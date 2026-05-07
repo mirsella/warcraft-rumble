@@ -1,0 +1,86 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "4b94e8dc0be20d34b9eab90b6fd7752a"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "394ca38cd20e4ee693616085f71aeab9"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "fab11988bb104b749458642b81c4ab7c"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "08f7750c47c447ff93b72a6a2dbc9892"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "6476aec5e9d34c759539b2e993aa376e"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "d94f740c627f4962a34ac9526385ffe9"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "b8bd6377f9df4075bb86705efae596a3"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "922419373eb44c25860b0e96a849ed42"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "0832075c7c3f44068713c022e0725f53"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "2aa2ad2ae1464c76b35d84d1efdcb93f"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "defaa3bd4ca7454698a3572a0ff33106"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "fd571842f9854dd98f23d9d40d2be7bd"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "0e17c1ba19554ea28a57e2efc54e5dde"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "1ada85307f034a37828fbd0ae2577a37"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "AncientOfWar",
+      "Gender": "Male",
+      "AudioFileName": "DX_Ancient_of_War_Ready_02.wav",
+      "ObjectName": "NPC_AncientOfWar_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "1335e7320f1d465d96bf6c715cf4b839"
+    },
+    {
+      "Speaker": "AncientOfWar",
+      "Gender": "Male",
+      "AudioFileName": "DX_Ancient_of_War_Ready_Enemy_02.wav",
+      "ObjectName": "NPC_AncientOfWar_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "ad04750b894740618bad2e3328ea1419"
+    }
+  ],
+  "guid": "3b6e6ed75924a434a9e547f00ae67273",
+  "name": "AncientOfWar_VOStrings"
+}

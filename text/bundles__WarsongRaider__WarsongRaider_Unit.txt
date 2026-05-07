@@ -1,0 +1,63 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "e2feee18cfecb8943b0900a9a096be09",
+    "af6facd30ec045c43b7718bcdc6cc828",
+    "7ad56ff600cf9f146a3908b6d505fb95",
+    "adbdb4bad4b0fe445ba4fa0184dfd9e7",
+    "de0f9b66a7dbb4a4593b0cb1aa092c85",
+    "19e816c48dc185c458ad51680c590853",
+    "f082490ad6987b94b816538b1ce31686",
+    "a28d46c86ba887b4aaaa26cc7faa0d70"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "61d14131a77c88349ae4624985562b60",
+    "285d275979657c9469a641b954d60928",
+    "7ac9d63552cf39a4993846aa17228e16"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "c37bcdda068183d4681da9431476589b"
+      ]
+    },
+    {
+      "m_talent": "c423abc167856024cbd2a52e5222a2a8",
+      "m_aspects": [
+        "b16f8184702d4aa489b0bdb44774d540",
+        "ba81d199edbd80d4ea72186e51867f45"
+      ]
+    },
+    {
+      "m_talent": "fef2f1bd4c1f4e5448ddce89b582265a",
+      "m_aspects": [
+        "9565389a432ab434281a7867c026d84f"
+      ],
+      "m_reactors": [
+        "1d4da38358988d843ae3fb6094245c26"
+      ]
+    },
+    {
+      "m_talent": "4e48164af56b582438d7746fca8bbae2",
+      "m_aspects": [
+        "c37bcdda068183d4681da9431476589b"
+      ]
+    }
+  ],
+  "m_scriptLines": [
+    "c35eda856d934907b4e23435c04accad",
+    "b9cee02ec3784eb481f15d9e3dc93953",
+    "f5e07c64d12f4d4bb8bd026c331c3074"
+  ],
+  "guid": "b35ba7bc361e0dc40a9fcaeb911049cd",
+  "name": "WarsongRaider_Unit"
+}

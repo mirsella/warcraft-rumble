@@ -1,0 +1,82 @@
+{
+  "asset_file": "CAB-5062f8c112cf9ff7f38ba55a0ca77833",
+  "container_paths": [
+    "99b8d4a188f0448ce999c3463d6cdcbe"
+  ],
+  "name": "Coins_Mission",
+  "object_type": "MonoBehaviour",
+  "path_id": 7225925339459732026,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Coins_Mission",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -4871870053439106594
+    },
+    "m_currencyString": {
+      "assetReference": {
+        "m_FileID": 5,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "17a44bcf028549d684121a7af54d3ebd",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_currencyType": {
+      "assetReference": {
+        "m_FileID": 29,
+        "m_PathID": -3340536630912554454
+      },
+      "m_assetGuid": "e9c433015c337934c9890eb4e13ff3d3",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_numCurrencyToSpawn": 15,
+    "m_optionalBoosterEffect": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_optionalBoosterStartEffect": {
+      "assetReference": {
+        "m_FileID": 28,
+        "m_PathID": 2574540198141270153
+      },
+      "m_assetGuid": "317ce8a4d4b5f524c92188bcc77bf6b0",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_options": {
+      "m_showCurrencyLabels": 1,
+      "m_showPlayerTapEffect": 1
+    },
+    "m_spawnDuration": 0.5,
+    "m_specialType": 0,
+    "m_startEffect": {
+      "assetReference": {
+        "m_FileID": 28,
+        "m_PathID": -6133908713681982033
+      },
+      "m_assetGuid": "8690dd4de1f4b5f49a33daa9e8cd12fc",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_uiEffectReference": {
+      "assetReference": {
+        "m_FileID": 28,
+        "m_PathID": 83387365903581817
+      },
+      "m_assetGuid": "2f2226be31dd6734eaca42f29a95f5fe",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    }
+  }
+}

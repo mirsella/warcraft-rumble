@@ -1,0 +1,20 @@
+{
+  "$type": "Gryphon.Data.AspectTrigger, Assembly-CSharp",
+  "m_height": "20",
+  "m_radius": "350",
+  "m_teamAlignment": "Ally",
+  "m_checks": [
+    "bb03c6905b14040c49cd9f431b6da1bf"
+  ],
+  "m_acquireSource": true,
+  "m_acquireCaster": true,
+  "m_layerMask": "Unit",
+  "m_onEntrance": [
+    "19c8da87e683d2b4bb25de79858389e7"
+  ],
+  "m_onExit": [
+    "7d42a4fb72f33bd4d9124c3373cd1650"
+  ],
+  "guid": "333ba25291012be42883701f045b31c8",
+  "name": "RagnarosLeader_MoltenArmor_AspectTrigger"
+}

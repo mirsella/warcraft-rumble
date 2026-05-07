@@ -1,0 +1,13 @@
+{
+  "$type": "Gryphon.Data.CommerceLicense, Assembly-CSharp",
+  "m_grant": {
+    "$type": "Gryphon.Data.CurrencyGrant, Assembly-CSharp",
+    "m_currencyType": "0c6d981755f2d43f28921e60e9555871",
+    "m_currencyAmount": 500
+  },
+  "m_grantType": "Currency",
+  "m_dynamicCurrencySource": "SeasonalEventStoreOfferBonus",
+  "m_dependOnSeasonalEvent": true,
+  "guid": "e74cfb9ac8cc84e4d9ab5508a627df02",
+  "name": "Daily_GRIDXPModestEventTokenBonus_License"
+}

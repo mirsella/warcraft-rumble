@@ -1,0 +1,97 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "98dab6609a75753419ec9c116934fff1",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.1,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "9a6e030cd8f1a0743946c7f8edd83d19"
+    }
+  ],
+  "m_gold": "2",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "31b404cf86ba88e4ba299d2480985270",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "a2ed2c1bd490944529f6049c420f87ee",
+  "m_isLeader": true,
+  "m_portraitImage": "b1c8cdab260183d4ea7de1c4fc166dd1,Portrait_Leader_Charlga",
+  "m_leaderSelectImage": "d9e7f4fe7dbc32d4881605820174bda4,Indicator_Charlga_Pose",
+  "m_collectionNameRef": "5beff555fbeb41e3ad7106e705ae2cc5",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "27abf625c024e44dab45d2de69c69614",
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "m_descriptionRef": "f2f5136ebdd345ab865fb10bf793aa0a",
+  "m_abilityDescriptionRef": "f9dc3a7d806e4c189999130019275e9c",
+  "m_shortSummaryRef": "6955e630e4444c4b86b47e05b4b7256f",
+  "m_rewardStringRef": "1ca82065249940ad908df4aadbf8ed13",
+  "m_stats": "a4021c03fd7d42c49952dca89274c1bd",
+  "m_traits": [
+    "1c6d26d101af4574c9677a9dbf061335",
+    "ef2e2d7f8884ab143a348b9a4953037e",
+    "d8498d1bca67fc1408bcd0bd9beee6bb"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Charlga_MOS",
+  "m_equipPermission": "b8faff164783c4098a14090eb201c1bb",
+  "m_purchaseGoldCostRef": "590f30630f3a74e73982f9c7913fdce3",
+  "m_wildcardPurchaseGoldCostRef": "e442ea9559a8b4365b9dca66794feb50",
+  "m_purchasePermission": "e9f268f56dca40c47b0c701364d9c0f8",
+  "m_purchaseEvent": "5b14915a66d8746409565366b11580ca",
+  "m_availableTalents": [
+    "c9cfdd95e0f921248bf58e653d4b7dcc",
+    "4d61d5f1d696c1245830bee1312254b4",
+    "67da964eae8db274e8ef49d564f4118d"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "4d61d5f1d696c1245830bee1312254b4",
+      "m_overrideDeploysAndSpawns": false,
+      "m_deploys": [
+        {
+          "m_assetReference": "b4ec3ba536d0d124bbbe88bffa900c05"
+        }
+      ],
+      "m_overrideGold": true,
+      "m_gold": "1"
+    },
+    {
+      "m_talent": "67da964eae8db274e8ef49d564f4118d",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideArmyBuffs": true,
+      "m_armyBuffs": [
+        "c19a7dca0addd7d49b36e13e355fa238",
+        "3537be9c950a9e64d8928903163f1cb3"
+      ],
+      "m_traits": [
+        "1c6d26d101af4574c9677a9dbf061335",
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "ef2e2d7f8884ab143a348b9a4953037e"
+      ]
+    }
+  ],
+  "m_ownedRewards": [
+    "affe3bd7afcdece46a221fad6a902012"
+  ],
+  "m_armyBuffs": [
+    "3537be9c950a9e64d8928903163f1cb3"
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_Charlga_Celebration",
+    "m_bankName": "DX_Unit_Charlga"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "ed5df580fad4c00449eb61a8c2b7520b",
+  "guid": "cd2137bffb5084548a4b1a81f47c725f",
+  "name": "CharlgaLeader_Mini"
+}

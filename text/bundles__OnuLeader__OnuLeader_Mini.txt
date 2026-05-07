@@ -1,0 +1,99 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "e96fa73ae70725e488652fe0b28edb31",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.3151075,
+    "m_maximum": 0.9651076
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "fd5ca5d61444c1049933db4bfd87ffb3"
+    }
+  ],
+  "m_gold": "5",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "e7803490ae84bdc46a41f28ee9cbb7af",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "02d5cf81f23b6a9498da61ca8541056e",
+  "m_isLeader": true,
+  "m_portraitImage": "d3f27b6d476f24e4299d74d81c021d4f,Portrait_Leader_Onu",
+  "m_leaderSelectImage": "7ec351038841e724f9b903563d64d10c,Indicator_OnuLeader_Pose",
+  "m_collectionNameRef": "51bc1124fc3b41e9a54f5124c49ca307",
+  "m_wildcardNameRef": "6393cf6f3df048cc977b97d83a32d6c8",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "b85bb6bb64afc4566acfef0f06ba0654"
+  ],
+  "m_descriptionRef": "d73e2211e72b467bae153f7347681af1",
+  "m_abilityDescriptionRef": "b7da3477e0ac4f6f85801d78a077a3b9",
+  "m_shortSummaryRef": "0683c8fa3eed4b2fabe86163fac95bc7",
+  "m_rewardStringRef": "0cb1ac44202a423895761267d780d6c8",
+  "m_stats": "91a8340f5bcd55a45a8e5a05ace9f8db",
+  "m_traits": [
+    "b62dd2542f2bd0f4f809d4fcb6ba2853",
+    "6190bce9bf4db024d9a3748ff119128e",
+    "494cbb081e042e944b0e96bc3093d91a",
+    "e66fe3a41f3def249b0c325daf824291"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Onu",
+  "m_equipPermission": "83a8f40eb9932424da254fdab14cc600",
+  "m_purchaseGoldCostRef": "590f30630f3a74e73982f9c7913fdce3",
+  "m_wildcardPurchaseGoldCostRef": "e442ea9559a8b4365b9dca66794feb50",
+  "m_purchasePermission": "e9f268f56dca40c47b0c701364d9c0f8",
+  "m_purchaseEvent": "dceaacf95135a594cb701d18830ef027",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "13fe761a36558d44baa94515c727635f",
+    "49cdfb5a08adaad4e89fda8a1a98ddce",
+    "4ada236a87dd61d429d0fd0f3b6195fb"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "13fe761a36558d44baa94515c727635f",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideArmyBuffs": true,
+      "m_armyBuffs": [
+        "eb68c0de7962de049a4dbaefeb3c14ca",
+        "f898817c481331b48bfae1b0cd3cda6f"
+      ],
+      "m_overrideTraits": true,
+      "m_traits": [
+        "b62dd2542f2bd0f4f809d4fcb6ba2853",
+        "6190bce9bf4db024d9a3748ff119128e",
+        "bc3250b64554fc94f8aecb3da7aec320",
+        "494cbb081e042e944b0e96bc3093d91a",
+        "e66fe3a41f3def249b0c325daf824291"
+      ]
+    },
+    {
+      "m_talent": "4ada236a87dd61d429d0fd0f3b6195fb",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideArmyBuffs": true,
+      "m_armyBuffs": [
+        "eb68c0de7962de049a4dbaefeb3c14ca",
+        "537e344d06bc90e4dabb72ddcf48ead2"
+      ]
+    }
+  ],
+  "m_ownedRewards": [
+    "89ad5a79ceb39904b80f272b51f90c6f"
+  ],
+  "m_armyBuffs": [
+    "eb68c0de7962de049a4dbaefeb3c14ca"
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_Unit_Onu_Celebration",
+    "m_bankName": "Unit_Onu"
+  },
+  "m_progressionRarityTable": "ed5df580fad4c00449eb61a8c2b7520b",
+  "guid": "f09a667665628824ab1f3855d2398a84",
+  "name": "OnuLeader_Mini"
+}

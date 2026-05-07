@@ -1,0 +1,44 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Ally",
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-10",
+  "m_acquireStealthed": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestLifeNormalized",
+  "m_acquireRadius": "8",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.5",
+      "m_operations": [
+        "0c9b564111cf7244eb4b2c0154458871",
+        "529595af11a1c854dbbc45b2f7874ac9",
+        "9df42218bb3360f46852d6762e54b449",
+        "4306577d56780dd46a6cda43d77a5dd3"
+      ]
+    }
+  ],
+  "m_arc": "65",
+  "m_attachmentPoints": [
+    "Ref_Hand_R"
+  ],
+  "m_isCombatAbility": false,
+  "m_checks": [
+    "32dfb059482848b4b9ce3656488b0140",
+    "e48a498996cc68c4b9b9f8bc83b2496b"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "5.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8",
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityRenew",
+  "m_globalCooldown": "0.25",
+  "m_favorNewAbilities": true,
+  "m_priority": 4,
+  "guid": "d5ca1e82d6de1674eaec1de7f8c52b14",
+  "name": "Priestess_AbilityRenew_AspectAbility"
+}

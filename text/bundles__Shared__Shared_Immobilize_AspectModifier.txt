@@ -1,0 +1,15 @@
+{
+  "$type": "Gryphon.Data.AspectModifier, Assembly-CSharp",
+  "m_modifierList": [
+    {
+      "m_unifiedMultiplier": "-100",
+      "m_modType": "MovementSpeed"
+    },
+    {
+      "m_unifiedMultiplier": "-100",
+      "m_modType": "RotationSpeed"
+    }
+  ],
+  "guid": "209fd84173491d2489750712b17c395a",
+  "name": "Shared_Immobilize_AspectModifier"
+}

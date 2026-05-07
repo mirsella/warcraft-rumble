@@ -1,0 +1,46 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Self",
+  "m_canAcquireSelf": true,
+  "m_maximumAcquireHeight": "1",
+  "m_minimumAcquireHeight": "-1",
+  "m_ignoreTaunter": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "1",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operations": [
+        "4bb0090fd3d5eca458bd65022115769b"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.2",
+      "m_operations": [
+        "684ab94ad197a3b4cae87e99f9b51f51"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_checks": [
+    "eba6e4d97fae5524a8cf69ec46470608"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1",
+  "m_ignorePathing": true,
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityChainLightning",
+  "m_requiresCharges": true,
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 9,
+  "guid": "6f87801c3f1f390488deec624febb5d5",
+  "name": "Boss_Thrall_Shaman_AreaClearBolt_AspectAbility"
+}

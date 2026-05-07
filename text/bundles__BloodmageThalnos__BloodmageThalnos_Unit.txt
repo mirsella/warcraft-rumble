@@ -1,0 +1,60 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "b096ae3b199ff844ba873d5982129742",
+    "6ac0bd00a9acf2d43a19fc051f8e4290",
+    "4cc680da2b2421c43822d0d71eb88554",
+    "b4b8a8b68d8eaad4fb6c29909f2f78e5",
+    "94514d3a05b8ec6439ca036efdb0eb9e",
+    "6d3b3fcd58df4c54a94417627be06e70",
+    "9b7570a3d2f303b4da01b0155602b4ec",
+    "3453ea16df214f1448eb6f5a430a2756",
+    "0a4a90e466cf3c6408eefa5abf8fdff9",
+    "384026885ca1b3745a8f3d95894ef7e5",
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "33e05eae3c5b134458d664b137868766",
+    "6c784f0a6a7b1294f989f1139baadbee",
+    "ec2ee132261c7154a92c314c07e2d9fb"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "-0.300049, 2.5, 2",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "bd4ee878b7da28d4a96c4e068661fc3f",
+    "ab649b6652289f549af3af023d95c4a3",
+    "b6166d6392e83c140af3710d0e4b7bcd"
+  ],
+  "m_unitFlags": "Creature,Leader",
+  "m_talents": [
+    {
+      "m_talent": "aa625aeb4c49fce4184ab17aeca6f6e8",
+      "m_aspects": [
+        "951032647a8966749bb99a6ab3a9efe5"
+      ]
+    },
+    {
+      "m_talent": "2567e61746b2b7545ba053e42c62235a",
+      "m_aspects": [
+        "0d0964e3ea8d1c141b40fdef166d75dd"
+      ]
+    }
+  ],
+  "m_scriptLines": [
+    "4400909e2f7144d5aa0566564e43d84a",
+    "79f914e9456240aba13d30efb89d20fa",
+    "86c1871d5c2249e2b91f3522ffb8fd3f",
+    "97d9e7f1f4424c57816f10727af2fd3b",
+    "444b04da48834a90b9d4cc032603de58"
+  ],
+  "guid": "9be752de747ee524ba9f98e32fc286e3",
+  "name": "BloodmageThalnos_Unit"
+}

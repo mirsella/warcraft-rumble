@@ -1,0 +1,269 @@
+{
+  "asset_file": "CAB-10596abe3f0ceb1b6a2d071440dcc24a",
+  "container_paths": [
+    "e92b5e90851c8e54883d8212fa266b30"
+  ],
+  "name": "SigilRoadItem_WelderContract",
+  "object_type": "MonoBehaviour",
+  "path_id": -7043791421530134395,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "SigilRoadItem_WelderContract",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 6244205544174755609
+    },
+    "m_containerType": {
+      "m_path": "Gryphon.Client.UI.SkullRoad.SigilRoadWelderListItemData"
+    },
+    "m_fieldDefinitions": [
+      {
+        "m_fieldId": {
+          "m_idString": "886375cdaf2948aaafb354d3f6e5b72a"
+        },
+        "m_fieldType": {
+          "m_path": "System.String[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "SigilNumber_String",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "SigilNumber"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "ccdde8e02e2c4139a5e462135f1621ed"
+        },
+        "m_fieldType": {
+          "m_path": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "SigilRoad_State",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "SigilState"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "e5d26fcebd2749db88dc84e429ea49ec"
+        },
+        "m_fieldType": {
+          "m_path": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "SigilRoad_Position_String",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "SigilPosition"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "7b717ef5af094cf69f37b49af2fd3f6a"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "Sigil_Title",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "SigilTitle"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "2e6b18e0aa334bc0a13157ba0be6500a"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "Sigil_Description",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "SigilDescription"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "17d73e9295d74842bd1bb21d01b396f3"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.SpriteReference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "Sigil_Milestone_Sprite",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "SigilMilestoneSprite"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "46cf41525bac496081fc4c946d2a3844"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.SpriteReference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "Sigil_Design_Sprite",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "SigilDesignSprite"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "48b0fc39d7884bb0926c54734090ed40"
+        },
+        "m_fieldType": {
+          "m_path": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "Sigil_Design_Enabled_Bool",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "SigilDesignSpriteEnabled"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "d3b9074a2fe7469f8affe721a9c0e768"
+        },
+        "m_fieldType": {
+          "m_path": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+        },
+        "m_name": "Sigil_Progress_Float",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "ProgressBarFloat"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "50ce0cc9a3df4b3d98c168d1a2da3dcd"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Client.Glue.UI.SigilRoad.SigilRoadRewardData+SigilRoadReward, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "Sigil_Rewards",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "SigilRoadRewards.RewardData.(element)"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "53d1df1a5eda48f69e980fb5a43744f1"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "Sigil_Reward_Strings",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "SigilRoadRewards.RewardData.AmountStringReference"
+        }
+      },
+      {
+        "m_fieldId": {
+          "m_idString": "a05a850c034e4f30bd776fbcd89fe507"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Data.L10N.UserFacingString+Reference, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "Sigil_Reward_Amounts",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "SigilRoadRewards.RewardData.AmountStringReference"
+        }
+      }
+    ],
+    "m_objectDefinitions": [
+      {
+        "m_name": "ClaimRewardButton_One",
+        "m_objectId": {
+          "m_idString": "e6622afed3fa49a7ae836df7f17e069d"
+        },
+        "m_objectType": 1
+      },
+      {
+        "m_name": "ClaimRewardButton_Two",
+        "m_objectId": {
+          "m_idString": "6d84662c02bc4ad9b658419462274a16"
+        },
+        "m_objectType": 1
+      },
+      {
+        "m_name": "ClaimRewardButton_Three",
+        "m_objectId": {
+          "m_idString": "7faedad1a3054288be49a468a714f847"
+        },
+        "m_objectType": 1
+      }
+    ],
+    "m_signalDefinitions": [
+      {
+        "m_name": "ClaimReward_One",
+        "m_path": "",
+        "m_signalId": {
+          "m_idString": "24f462c833654bf3a624964843ca2589"
+        }
+      },
+      {
+        "m_name": "ClaimReward_Two",
+        "m_path": "",
+        "m_signalId": {
+          "m_idString": "cc95eb9cd7ee43c2969db23921f12a81"
+        }
+      },
+      {
+        "m_name": "ClaimReward_Three",
+        "m_path": "",
+        "m_signalId": {
+          "m_idString": "d91daf1f119e4b078cfb2d4eaf719799"
+        }
+      }
+    ],
+    "m_textDefinitions": [
+      {
+        "m_name": "locSigil_Number",
+        "m_textId": {
+          "m_idString": "7ba8f50b2b7b483b93353c8f7b9aff50"
+        },
+        "m_textValue": {
+          "assetReference": {
+            "m_FileID": 13,
+            "m_PathID": 6731509945952384801
+          },
+          "m_assetGuid": "2e3de40c6955464692bc0a560c125e06",
+          "m_dataType": 2,
+          "m_serializedVersion": 1
+        }
+      }
+    ]
+  }
+}

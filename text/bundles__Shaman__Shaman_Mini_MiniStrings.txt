@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "a4be2cd0ab9c1f84887f8800eefd782d"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "d6dfdaf9b4cf4645a4bb7b24f69c2844"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "627c2103882f4002b338dceed7762fe0"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "7642f03352f14cd3a6c06eac0450833c"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "4864b6c375f94f0ca3cbce970194c6ac"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "c81bad59a1f641ecbc61021320d19c6e"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "fc72e7c923164cb2a2a1963bf760c31e"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "ed409502d1ff405f8241ac5f691af584"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "70160c4ecf5949e0b066f1b46da6fcc3"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "85bd46acf10a4b2b8bb1c44d45b53013"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "d4ffd3e246f44de993ba878ccac8c8bf"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "b9e4b4be0ee34e369f6d0c75a464a59f"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "714b05b6c38e4a4e8e4f8d62c0b14969"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "7a75e5fd6dcb4b53acefa15c26bae35f"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Shaman_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "103d18a02ffc401d935887aa056b68b3"
+    },
+    {
+      "ObjectName": "Shaman_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "f736a08dc67343d4942a97e22f6e5090"
+    },
+    {
+      "ObjectName": "Shaman_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "f26deb3125ed4efcae7af4dc6ab5336f"
+    },
+    {
+      "ObjectName": "Shaman_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "e10b4e07be6d4d7e9a0ae11eb4157346"
+    },
+    {
+      "ObjectName": "Shaman_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "336f1b66b5e84916abfa5bcbcba1cab5"
+    },
+    {
+      "ObjectName": "Shaman_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "59378a5923874992865732f709290ecb"
+    },
+    {
+      "ObjectName": "Shaman_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "c80d529efb1549259324e55188e35c77"
+    }
+  ],
+  "guid": "5c7777f2f34a663439de526815020dcd",
+  "name": "Shaman_Mini_MiniStrings"
+}

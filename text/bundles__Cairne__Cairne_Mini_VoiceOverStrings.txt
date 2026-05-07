@@ -1,0 +1,136 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "a3491ee203ffdec4f81de91acc03af61"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "8f5162b2c9be473aaba8ea4762c3574c"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "568a9b54afa243e196afb780cb528d8b"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "49cc3305dd5d4c00bb01eb061e23a099"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "99e166564ca747e481d51f43611ffc95"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "be96760a9b334125a173adb84ea04a91"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "40f8a85f09df4ba7a1d01b6b3829273c"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "a58c42587646435cbb5c7adb8ec01959"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "1780d32518214cdcbdfa10623cd682dc"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "15d9a2d18d81402b874b995ec5a0e2e4"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "f41bb6a4e8bc4520a6864aaa387db395"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "2aef0f6a4eb64dcc9631ab4301a25415"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "33d003eb45954bf3ac29b3dec1869939"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "82df63850d124700bd843fcce23accbd"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Cairne Bloodhoof",
+      "Gender": "Male",
+      "AudioFileName": "DX_CairneBloodhoof_BossCaptureTower_01.wav",
+      "ObjectName": "Boss_Cairne_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "1fe3f034e379409ab358d9adf54bdb06"
+    },
+    {
+      "Speaker": "Cairne Bloodhoof",
+      "Gender": "Male",
+      "AudioFileName": "DX_CairneBloodhoof_PlayerWin_01.wav",
+      "ObjectName": "Boss_Cairne_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "41a42dd44b7b49f086600dd88d4302c7"
+    },
+    {
+      "Speaker": "Cairne Bloodhoof",
+      "Gender": "Male",
+      "AudioFileName": "DX_CairneBloodhoof_Ready_03.wav",
+      "ObjectName": "Boss_Cairne_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "48621a7f25294937a8598e9d1b4555ce"
+    },
+    {
+      "Speaker": "Cairne Bloodhoof",
+      "Gender": "Male",
+      "AudioFileName": "DX_CairneBloodhoof_Ready_02.wav",
+      "ObjectName": "Boss_Cairne_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "73b33e17b60748ed9a39060d90fa4831"
+    },
+    {
+      "Speaker": "Cairne Bloodhoof",
+      "Gender": "Male",
+      "AudioFileName": "DX_CairneBloodhoof_BossWin_01.wav",
+      "ObjectName": "Boss_Cairne_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "d86883cccb68431bb4a71b8725932e8d"
+    },
+    {
+      "Speaker": "Cairne Bloodhoof",
+      "Gender": "Male",
+      "AudioFileName": "DX_CairneBloodhoof_Ready_01.wav",
+      "ObjectName": "Cairne_Ready_ReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "Measured / Quiet power - Speak softly and carry a big totem",
+      "Id": "ea95c2efadee480f86fb19070ce224ee"
+    },
+    {
+      "Speaker": "Cairne Bloodhoof",
+      "Gender": "Male",
+      "AudioFileName": "DX_CairneBloodhoof_Intro_01.wav",
+      "ObjectName": "Boss_Cairne_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "f4ca33dea7f44f988f3fc3e46eca5615"
+    }
+  ],
+  "guid": "dae950076f0d1d5408e740095b1ddee7",
+  "name": "Cairne_Mini_VoiceOverStrings"
+}

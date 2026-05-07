@@ -1,0 +1,35 @@
+{
+  "asset_file": "CAB-54dda40c03651c0e0c7beb65986f784e",
+  "container_paths": [
+    "9b99fab3a996e0c48ba856aa6963d7d5"
+  ],
+  "name": "State",
+  "object_type": "MonoBehaviour",
+  "path_id": -5611305007080178299,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "State",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -299489672469837870
+    },
+    "m_isAnyState": 0,
+    "m_onEnterSequenceKey": "ArmyUnitSlotFlash",
+    "m_onExitSequenceKey": "",
+    "m_parentController": {
+      "m_FileID": 0,
+      "m_PathID": 7625808483008795415
+    },
+    "m_stateName": "ArmyUnitWidgetFlash",
+    "m_transitions": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 8925311620817044516
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+Camera Motion Vectors
+<noninit>
+unity_FogStart
+unity_FogEnd
+unity_FogDensity
+unity_FogColor
+STEREO_INSTANCING_ON
+UNITY_SINGLE_PASS_STEREO
+STEREO_MULTIVIEW_ON
+STEREO_CUBEMAP_RENDER_ON&
+_FOVEATED_RENDERING_NON_UNIFORM_RASTER
+Hidden/Universal Render Pipeline/CameraMotionVectors
+$Globals
+rMipBias,
+RTHandleScale,
+CameraDepthTexture_TexelSize
+unity_MatrixInvVP 
+PrevViewProj7
+NonJittered7
+#ifdef VERTEX
+#version 300 es
+out highp vec2 vs_TEXCOORD0;
+u_xlat0;
+int int_bitfieldInsert(
+bbase, !
+Soffse
+bits) {
+amask =
+R0) <<
+`returnW
+ase) & ~U
+void main()
+c.x =  K
+0, gl_VertexID, 1 &
+0x1F), 1)
+a0.xy =
+gl_Position(
+2.0, 2.0) +
+Hzw =I
+s#endif
+FRAGMENT
+Qpreci
+mfloat;
+#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1u
+TUNITY
+ uniform
+SUPPORTSh
+LOCATION
+(x) layout(loca|
+[ = x)/
+wBINDING.
+pbinding-
+, std140)
+hlslcc_mtx4x4
+sampler2DI
+amedium
+4 SV_Target
+0.5, 0.5
+^.x).xN
+P3.yyy@
+Vxxx +J
+_1].xyI
+elFetchy
+qgl_FragA
+UnityDisplayOrientationPreTransform,
+PGlobals2134840445
+_CameraDepthTexture_TexelSize
+NonJitteredViewProjMatrix(
+NPrev1
+oInvVP
+GLSL.std.450
+vs_TEXCOORD/

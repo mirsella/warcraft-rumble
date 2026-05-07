@@ -1,0 +1,79 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "129e59ca9b6300d42afa4d8be3f42ae2",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.3585381,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "f07293f1458fce148a08f3116db1c986"
+    }
+  ],
+  "m_gold": "4",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "e8153267f0253014986033358f592076",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "a2ed2c1bd490944529f6049c420f87ee",
+  "m_isLeader": true,
+  "m_portraitImage": "aa37a32f63fbb174e82d240260c0def7,Portrait_Leader_OldMurkEye",
+  "m_leaderSelectImage": "521d7d41e92342b4383273cb3375374b,Indicator_OldMurkEye_Pose",
+  "m_collectionNameRef": "68d2f6964f144747bf3713f39dc6a857",
+  "m_wildcardNameRef": "b3b939991e8c4f96b87f1f43d46f08d8",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "m_descriptionRef": "63b28dcc808f40a6853b3d550730bc2c",
+  "m_abilityDescriptionRef": "e99d72753cab4666b9dd4e4653048e94",
+  "m_shortSummaryRef": "c67a45b799724f39add191f404917306",
+  "m_rewardStringRef": "5db08609fa964217b518a434610242e3",
+  "m_stats": "3506313336274664888a9e3f15519e87",
+  "m_traits": [
+    "0b79d782d44f34249a3945f698feca15",
+    "d9069f90feff79d4b9db4604b4a88dcf"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_OldMurkeye_MOS",
+  "m_equipPermission": "a714c0d73cc20bd4b9ee441b45492f75",
+  "m_purchaseGoldCostRef": "590f30630f3a74e73982f9c7913fdce3",
+  "m_wildcardPurchaseGoldCostRef": "e442ea9559a8b4365b9dca66794feb50",
+  "m_purchasePermission": "e9f268f56dca40c47b0c701364d9c0f8",
+  "m_purchaseEvent": "add64048a28e7b94da71b558e1a2fe76",
+  "m_deployMethod": "Front",
+  "m_availableTalents": [
+    "cacc1e187311ded47910835ff9af1719",
+    "5d9b52af2637d414d9e4f893d0b6e8d3",
+    "8596fa52304cafa4baba8281e98c31d4"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "8596fa52304cafa4baba8281e98c31d4",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "0b79d782d44f34249a3945f698feca15",
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "3dda58bd89d2e424c8d0d49313183955"
+      ]
+    }
+  ],
+  "m_ownedRewards": [
+    "f4dbc775751397347a598e03478cc222"
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_MurlocTidehunters_Celebration",
+    "m_bankName": "DX_Unit_MurlocTidehunters"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "ed5df580fad4c00449eb61a8c2b7520b",
+  "guid": "38b48cc014562a64e81f807c966dc595",
+  "name": "OldMurkEyeLeader_Mini"
+}

@@ -1,0 +1,36 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Ally",
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-10",
+  "m_ignoreTaunter": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "SpecialPrototype",
+  "m_acquirePriority": "LowestTurnAngle",
+  "m_acquireRadius": "100",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.5",
+      "m_phasePeriodSeconds": "1.0",
+      "m_operations": [
+        "cfb6f268316e4f44a95f30c7c3639edb"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_rotateTowardsTarget": false,
+  "m_periodSeconds": "2.4",
+  "m_totalAbilityTime": "67.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_losWorldMask": "Bounds",
+  "m_lineOfSightRayHeight": "10",
+  "m_range": "100",
+  "m_ignorePathing": true,
+  "m_retainTarget": false,
+  "m_animParamName": "AbilitySummon",
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 5,
+  "guid": "d625efc2d2e797141b43eb867c8afaaf",
+  "name": "Boss_Ragnaros_Phase4_SummonSoF_AspectAbility"
+}

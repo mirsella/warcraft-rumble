@@ -1,0 +1,34 @@
+{
+  "$type": "Gryphon.Data.OperationSearch, Assembly-CSharp",
+  "m_radiusInclusionRule": "IncludeTargetRadius",
+  "m_rings": [
+    {
+      "m_checks": [
+        "d1a3c2664a44650488303e8d2e09e7f8"
+      ],
+      "m_operations": [
+        "d1ef17bac0b56884d92b1d6a2f7608d8"
+      ],
+      "m_worldLayerMask": "Building",
+      "m_relativeHeight": "18",
+      "m_relativeRadius": "100",
+      "m_teamAlignment": "Ally"
+    },
+    {
+      "m_checks": [
+        "63a80c3552da5e349a74bc5092cc9935"
+      ],
+      "m_operations": [
+        "f11a37b5efdfcfc4186a693e3271325f"
+      ],
+      "m_worldLayerMask": "POI",
+      "m_relativeHeight": "1",
+      "m_teamAlignment": "Ally"
+    }
+  ],
+  "m_checks": [
+    "a1d7a27532b64454aadbb2baafb42c9a"
+  ],
+  "guid": "a0bdaf1ee7b0e7e4b96ffaf77b0f29ce",
+  "name": "MalfurionLeader_TalentGerminate_Implant_OpSearch"
+}

@@ -1,0 +1,97 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.0",
+      "m_operations": [
+        "230d139a2eb751546900cbe18ece8dd6"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "230d139a2eb751546900cbe18ece8dd6"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "230d139a2eb751546900cbe18ece8dd6"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "230d139a2eb751546900cbe18ece8dd6"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "230d139a2eb751546900cbe18ece8dd6"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "230d139a2eb751546900cbe18ece8dd6"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.7",
+      "m_interruptionChecks": [
+        "4f5143d64d2e03a4bac301ce72d95a13"
+      ],
+      "m_operations": [
+        "230d139a2eb751546900cbe18ece8dd6"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "230d139a2eb751546900cbe18ece8dd6"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "230d139a2eb751546900cbe18ece8dd6"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "230d139a2eb751546900cbe18ece8dd6"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "230d139a2eb751546900cbe18ece8dd6"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_operations": [
+        "230d139a2eb751546900cbe18ece8dd6"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "3.0",
+  "m_totalAbilityTime": "3.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.600098",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilitySiegeHit",
+  "guid": "497068f636caca241b99ba0baa5e7b4e",
+  "name": "Boss_Sneed_AbilityMeleeSaw_AspectAbility"
+}

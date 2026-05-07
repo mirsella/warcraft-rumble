@@ -1,0 +1,33 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "64e651b888d214745aa484f96ae16c54"
+  ],
+  "name": "Raid_TooltipsSoundRegistry",
+  "object_type": "MonoBehaviour",
+  "path_id": -5746531812501539302,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Raid_TooltipsSoundRegistry",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -6649077126522831197
+    },
+    "m_onButtonClicked": {
+      "m_bankName": "UI_Glue",
+      "m_eventName": "Play_UI_GenericClick_Small"
+    },
+    "m_onHideEvent": {
+      "m_bankName": "UI_Glue",
+      "m_eventName": "Play_UI_Dungeon_Info_Hide"
+    },
+    "m_onShowEvent": {
+      "m_bankName": "UI_Glue",
+      "m_eventName": "Play_UI_Dungeon_Info_Show"
+    }
+  }
+}

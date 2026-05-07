@@ -1,0 +1,34 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Ally",
+  "m_canAcquireSelf": true,
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireStealthed": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Building",
+  "m_acquirePriority": "LowestLifeNormalized",
+  "m_acquireRadius": "1",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operations": [
+        "608c84a772abff84988f56c5e14bf8d8"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_rotateTowardsTarget": false,
+  "m_checks": [
+    "24c17b03b948e3d40a92e081a62b9ef5"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.0",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1",
+  "m_retainTarget": false,
+  "m_async": true,
+  "guid": "e093b7506902e934a87e55aa798dc70e",
+  "name": "HumanTowerGuard_AbilityHeal_AspectAbility"
+}

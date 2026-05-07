@@ -1,0 +1,38 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.45",
+      "m_operations": [
+        "207bc250040922b4bb83dfa1d96281d6"
+      ],
+      "m_animParamName": "AbilityRangedAttack"
+    },
+    {
+      "m_operationSeconds": "0.125",
+      "m_operations": [
+        "3316097b64342b34e9d59816dbe6ab1f"
+      ],
+      "m_animParamName": "AbilityRangedAttack"
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Hand_R",
+    "Ref_Hand_L"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "1.5",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8",
+  "m_animParamName": "AbilityRangedAttack",
+  "m_globalCooldown": "0.8",
+  "m_favorNewAbilities": true,
+  "guid": "80097f10ffed1cb4e9878bdf606a1ac6",
+  "name": "Moonkin_AbilitySingleTarget_AspectAbility"
+}

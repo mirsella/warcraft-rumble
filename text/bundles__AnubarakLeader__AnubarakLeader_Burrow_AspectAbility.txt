@@ -1,0 +1,56 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "12",
+  "m_minimumAcquireRadius": "4",
+  "m_phases": [
+    {
+      "m_phasePeriodSeconds": "0.7",
+      "m_operations": [
+        "a6332662e7be55440a8047e7c599c1a7"
+      ],
+      "m_animParamName": "AbilityBurrow_IsSubmerging"
+    },
+    {
+      "m_operations": [
+        "827897b1ffe48004788c50b872e11b2e"
+      ],
+      "m_animParamName": "AbilityBurrow_IsUnderground"
+    },
+    {
+      "m_phasePeriodSeconds": "0.9",
+      "m_operations": [
+        "89b3252ff01f42546844aaa94f6760b7",
+        "0f0ea53951b8b5442b979ecba108fe8d",
+        "31af58dd79630654daa6f0916c82faf2"
+      ],
+      "m_animParamName": "AbilityBurrow_IsEmerging"
+    }
+  ],
+  "m_arc": "180",
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.6",
+  "m_totalAbilityTime": "8.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "9.5",
+  "m_acquirePathLimit": "17.5",
+  "m_acquirePathConeOffset": "-6",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityBurrow",
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 1,
+  "m_stopOperations": [
+    "89b3252ff01f42546844aaa94f6760b7",
+    "0f0ea53951b8b5442b979ecba108fe8d"
+  ],
+  "guid": "1e671b43716ea93469e6025f361a1ccb",
+  "name": "AnubarakLeader_Burrow_AspectAbility"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.43",
+      "m_operations": [
+        "a4b018a54ed41af41b5ec409cd173e41"
+      ]
+    }
+  ],
+  "m_checks": [
+    "db4f7d5e9dbab4e4fbb6db0b9b12f660",
+    "e94490d5ef9d41245904c514deb6ece9"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "2.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "9",
+  "m_animParamName": "AbilityWandShieldDispel",
+  "m_priority": 2,
+  "guid": "75d553d8909510c4f876f48c75124a17",
+  "name": "NPC_Priestess_Heroic_AbilityWandShieldDispel_AspectAbility"
+}

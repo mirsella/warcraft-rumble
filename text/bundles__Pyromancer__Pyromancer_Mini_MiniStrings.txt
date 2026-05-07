@@ -1,0 +1,224 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "479c8d66b7aed274eb19066a0c5faf73"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "6f23c72e71584dd49f2e65e89048e463"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "6dd0abf692b640978bfb11826c0f903c"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "f3d571dcc3284de79c0ceaa332d9cac3"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "546572ea528642879a1cb8ee0db0cc78"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "81c203b727d24f0a9ed04d22d16c8aca"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "38f5e811662e40179231883325042338"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "ed980e233260443fae17e74af280c79f"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "154752ba2b9740268d338e3227090475"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "834e49b5b3504b2aad55c5d1c40d78bc"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "f50c1f05a87444828ea4bbd2a3316de9"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "165c1d85327d4c29928f9d9d12ca6690"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "b2fb626a40714b81b9f920c19a3705ee"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "79563e3954a849a3a39cea42a20ea361"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Pyromancer_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "425b9a2548b44235a068821e1cf7daf7"
+    },
+    {
+      "ObjectName": "Pyromancer_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "b6572395975c4727bab25f84c31ecac7"
+    },
+    {
+      "ObjectName": "Pyromancer_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "ca5b90c4da2e485e88bf4afea908b1fd"
+    },
+    {
+      "ObjectName": "Pyromancer_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "ec6012fcfd1e4b42b6d1165874b09098"
+    },
+    {
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "64ea1083e5874793af1f1a31f012025f"
+    },
+    {
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "636404798e40460fbfb4e23917e80c42"
+    },
+    {
+      "ObjectName": "Pyromancer_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "9bc030b345c34adcbcb3151d772318ef"
+    },
+    {
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c8ae2f6b0ee84447973eca35a2cebe63"
+    },
+    {
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "4b5ad363fa0349b9a732a4f0c5d2cf1d"
+    },
+    {
+      "ObjectName": "NightsongTD_FlameTower_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "ac49e060aa6e4931a389bf2096d945da"
+    },
+    {
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "e4356025aea644abb8c4d3adb54ad994"
+    },
+    {
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "6675d82ca47943e5939b4d24b46ba52a"
+    },
+    {
+      "ObjectName": "Pyromancer_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "be128ef27b7243f7b840391a3d51fb27"
+    },
+    {
+      "ObjectName": "Pyromancer_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "68b2c3d44b154eb393d0b94832786faf"
+    },
+    {
+      "ObjectName": "NightsongTD_FlameTower_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "cef907db1b5b4c22924cdf7c5c929632"
+    },
+    {
+      "ObjectName": "NightsongTD_FlameTower_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "3102414294424053a4b68307bed54b22"
+    },
+    {
+      "ObjectName": "NightsongTD_FlameTower_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "201b5b2b0a314c779d54c386178d5373"
+    },
+    {
+      "ObjectName": "Pyromancer_Pyroblast_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "96f912083ab84610a74f0088377f3b23"
+    },
+    {
+      "ObjectName": "Pyromancer_Pyroblast_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "b561b68e5852467dba600fc31bc785d6"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "3814e11097a846a5aa295857c5211337"
+    },
+    {
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "98cbe7718f474527a735cf0e6706586a"
+    },
+    {
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "75b65c1580e3448da4278a293a5af01f"
+    },
+    {
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "d0115d73ee1a49c1a60bc93dd21ada26"
+    },
+    {
+      "ObjectName": "NightsongTD_FlameTower_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "e974d25b149e4deca61fb33ab9c3c732"
+    }
+  ],
+  "guid": "8cad2630e66f2454a9cbe5e4ec577e34",
+  "name": "Pyromancer_Mini_MiniStrings"
+}

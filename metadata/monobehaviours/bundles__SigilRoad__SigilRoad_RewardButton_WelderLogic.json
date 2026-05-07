@@ -1,0 +1,81 @@
+{
+  "asset_file": "CAB-10596abe3f0ceb1b6a2d071440dcc24a",
+  "container_paths": [
+    "5635a611c8b49534f8b2b699ad60ad86"
+  ],
+  "name": "SigilRoad_RewardButton_WelderLogic",
+  "object_type": "MonoBehaviour",
+  "path_id": 6140415744043984830,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "SigilRoad_RewardButton_WelderLogic",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 5798056210155189106
+    },
+    "m_contractGroup": {
+      "m_contracts": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -7043791421530134395
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 7916567296813031657
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 1634354971587094291
+        }
+      ]
+    },
+    "m_functionGroups": [
+      {
+        "m_actions": [
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.UI.SkullRoad.SigilRoadPresenter'"
+            },
+            "m_functionType": "SetTooltipPos",
+            "m_parameterValues": [
+              "{'m_parameterId': 'x', 'm_parameterType': 'System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"d8a7e119521f4d2481bbe5a96d350bb9\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'y', 'm_parameterType': 'System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"660d1d0e5eb740c38b3701b1ff4e8457\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'height', 'm_parameterType': 'System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"a45873db2deb4ee1abcff443c809a1b2\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 2
+          },
+          {
+            "m_containerType": {
+              "m_path": "'Gryphon.Client.UI.SkullRoad.SigilRoadWelderListItemData'"
+            },
+            "m_functionType": "ClaimRewardButton",
+            "m_parameterValues": [
+              "{'m_parameterId': 'rewardClickedIndex', 'm_parameterType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 3, 'm_literalType': 'System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_value': '0', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'buttonX', 'm_parameterType': 'System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"d8a7e119521f4d2481bbe5a96d350bb9\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}",
+              "{'m_parameterId': 'buttonY', 'm_parameterType': 'System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089', 'm_source': 2, 'm_literalType': '', 'm_value': '\"660d1d0e5eb740c38b3701b1ff4e8457\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 2
+          }
+        ],
+        "m_conditions": [],
+        "m_events": [
+          {
+            "m_containerType": {
+              "m_path": "''"
+            },
+            "m_functionType": "Gryphon.Client.Framework.RumbleWeld.Functions.Events.WelderEventButtonClick, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "m_parameterValues": [
+              "{'m_parameterId': 'button', 'm_parameterType': 'Gryphon.Client.Framework.RumbleWeld.WelderUniqueId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'm_source': 1, 'm_literalType': '', 'm_value': '\"e6622afed3fa49a7ae836df7f17e069d\"', 'm_dynamicId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicParentId': {'m_idString': '00000000000000000000000000000000'}, 'm_dynamicSourceType': '', 'm_dynamicTargetType': '', 'm_dynamicFieldPathKey': ''}"
+            ],
+            "m_source": 1
+          }
+        ],
+        "m_name": "OnClaimRewardButtonClicked"
+      }
+    ]
+  }
+}

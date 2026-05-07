@@ -1,0 +1,31 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.6",
+      "m_operations": [
+        "33792b3da0fb200438a7c0191bc00a76"
+      ]
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604",
+    "0609fbae45c79894480819cc2818af9a",
+    "a218f94bbf7cd5c4ab44866a6af3e492"
+  ],
+  "m_periodSeconds": "1.4",
+  "m_totalAbilityTime": "1.5",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.5",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityAutumnsEdge",
+  "m_priority": 5,
+  "guid": "33cd2b89a7701814a9b5c2554cbc14a6",
+  "name": "HeadlessHorseman_Boss_AbilitySwordHit_AspectAbility"
+}

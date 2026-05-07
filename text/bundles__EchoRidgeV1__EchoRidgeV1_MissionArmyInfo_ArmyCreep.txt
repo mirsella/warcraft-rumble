@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.Missions.MissionArmyInfo, Assembly-CSharp",
+  "Reactors": [
+    "56fd02a1385428448934d8dd783928bb",
+    "5da6e180a48dcee44a89f0cf18085e7c",
+    "589dae7e279b3b14f90ae91997b9e7b4",
+    "af56acf046ebd76409d4d32c771b64dd",
+    "7ff3a1a276550984695d56cb76d3af3b",
+    "06523d68b48f9e945810edf67bf4171a",
+    "6d8f24dae2e7b45a0a22b395c83f1645"
+  ],
+  "UnitRotation": {
+    "x": "0",
+    "y": "1",
+    "z": "0",
+    "w": "0"
+  },
+  "Variants": [
+    {
+      "MissionVariant": "Campaign",
+      "HandSize": 0,
+      "AI": {
+        "DeployDelaySeconds": "1.0"
+      }
+    }
+  ],
+  "guid": "40ecb443782df244a83f073d9d7b00c2",
+  "name": "EchoRidgeV1_MissionArmyInfo_ArmyCreep"
+}

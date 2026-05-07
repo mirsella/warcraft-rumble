@@ -1,0 +1,21 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_keyToTrackProgress": "44bf98e8e251a440d9dbfff3059c185d",
+  "m_abortOnGameEnd": true,
+  "m_gameEndSaveBehaviour": "MarkCompleteOnlyOnVictory",
+  "m_subExperiences": [
+    {
+      "m_subExperienceReference": "66da2c53efb2f4720889a59f4db8849a"
+    },
+    {
+      "m_saveBehaviour": "SaveOnComplete",
+      "m_subExperienceReference": "b5a9cf198150b4fbda345aa068fdeda5"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "GameIntroCutscenePlayed"
+  },
+  "guid": "b825f4f7a8b43458686a2ec5858129fe",
+  "name": "MotherFang_Startup_Hint_SimGuidedExperienceSequence"
+}

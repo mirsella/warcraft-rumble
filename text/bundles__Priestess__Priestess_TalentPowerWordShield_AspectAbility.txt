@@ -1,0 +1,44 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Ally",
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-10",
+  "m_acquireStealthed": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestLifeCurrent",
+  "m_acquireRadius": "8",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.5",
+      "m_operations": [
+        "4d74f6ca70937724897d901c794ecc58",
+        "304c244d49bde214dbae2d13241cc390"
+      ]
+    }
+  ],
+  "m_arc": "65",
+  "m_attachmentPoints": [
+    "Ref_Hand_R"
+  ],
+  "m_isCombatAbility": false,
+  "m_checks": [
+    "32dfb059482848b4b9ce3656488b0140",
+    "28839830fef598c4e899fc42bfbbf76c",
+    "b78f7959b5113fa4695d95674fb9694c"
+  ],
+  "m_periodSeconds": "1.35",
+  "m_totalAbilityTime": "8.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8",
+  "m_retainTarget": false,
+  "m_animParamName": "TalentPowerWordShield",
+  "m_favorNewAbilities": true,
+  "m_initialCharges": 1,
+  "m_priority": 6,
+  "guid": "7820bf693225ba340b1b6720707e8a39",
+  "name": "Priestess_TalentPowerWordShield_AspectAbility"
+}

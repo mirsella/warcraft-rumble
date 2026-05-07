@@ -1,0 +1,120 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "34ead10d0f7ec2e4bab7ea1dc1144e40"
+  ],
+  "name": "Skulls_FTUE_UIDisplaySequence",
+  "object_type": "MonoBehaviour",
+  "path_id": 3480608437257060709,
+  "typetree": {
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Skulls_FTUE_UIDisplaySequence",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -5245919444507963373
+    },
+    "m_autoCompleteConditions": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": -2964864904134702533
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "m_background": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_bypassQueue": 0,
+    "m_clientProgressionTrackingModule": {
+      "<HasBeenCompleted>k__BackingField": 0,
+      "<PlayerProfileKey>k__BackingField": {
+        "assetReference": {
+          "m_FileID": 22,
+          "m_PathID": 5675593269907847126
+        },
+        "m_assetGuid": "a01e6d82b8d4d4644839a33040535e8c",
+        "m_dataType": 1,
+        "m_serializedVersion": 1
+      },
+      "<ShouldSavePartialProgress>k__BackingField": 1
+    },
+    "m_keysToMarkCompleted": [],
+    "m_localPrefKey": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_optionalModules": [
+      {
+        "rid": 0
+      }
+    ],
+    "m_trackedQueueables": [
+      {
+        "m_millisecondTimeout": 10000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 2455126727198872409
+        },
+        "m_saveBehavior": 0
+      },
+      {
+        "m_millisecondTimeout": 10000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 81837928925264705
+        },
+        "m_saveBehavior": 0
+      }
+    ],
+    "references": {
+      "RefIds": [
+        {
+          "data": {
+            "m_errorCodesToHandle": [
+              "{'m_FileID': 0, 'm_PathID': -53057261073852373}",
+              "{'m_FileID': 0, 'm_PathID': 3953706020373551331}"
+            ],
+            "m_errorCodesToIgnore": [],
+            "m_errorDisplaySequence": {
+              "m_FileID": "0",
+              "m_PathID": "-3668210855959671043"
+            },
+            "m_handleAllRpcErrors": 0,
+            "m_onAfterErrorDisplay": {
+              "m_PersistentCalls": "{'m_Calls': []}"
+            },
+            "m_onBeforeErrorDisplay": {
+              "m_PersistentCalls": "{'m_Calls': []}"
+            }
+          },
+          "rid": 0,
+          "type": {
+            "asm": "Assembly-CSharp",
+            "class": "TutorialErrorHandlerModule",
+            "ns": "Gryphon.Client.UI"
+          }
+        }
+      ],
+      "version": 2
+    }
+  }
+}

@@ -1,0 +1,1067 @@
+{
+  "Info": {
+    "Name": "GoldtoothV3",
+    "Guid": "0b94c2da13f155a4fa9448e49b590727"
+  },
+  "GlueInfoRef": "fd8ef77f9ed103a4ea85290fff3c1c0a",
+  "VictoryInfoRef": "a828e11198fc73b4cbdd83237559aae2",
+  "MissionSpecificTooltipIndicators": [
+    "0b0c69e166e4c1b4d9307d6857ab333f"
+  ],
+  "ClientAssetReferenceContainer": {
+    "DeployAreaPrefabAssetGuid": "6e80a8db65831466f8aa8187ba3289d4",
+    "DeployAreaPendingPrefabAssetGuid": "faf604947490347ceb8b9990d7348844",
+    "DeployAreaPositivePrefabAssetGuid": "37fc4a963448f4220b9c0ca27f17924b",
+    "DeployAreaMeshAssetGuids": [
+      "29ef853e3be0a6f4e87c186609dc6596",
+      "6a9d99c4afa619a40af0a37640a6875e",
+      "ea7dfa71597329646a10a417c7a984bd",
+      "ce41247556235b240aea184f825993d2",
+      "77639765a8cb6884989ddb8d3efe72a9"
+    ],
+    "DisableSilhouetteRendering": true,
+    "CameraSettingsAssetGuid": "e10a96576372a0645ba2378718e66741",
+    "RenderSettingsAssetGuid": "a40788a4998eb477c922c53cf25f32b0",
+    "ReactorSetGuids": [
+      "ab5ac70647483e848943fd4dec87b771",
+      "3782e4c529513504bbb1da562a30c85e",
+      "6c41869ae826ee94ab01b3790c71e9be"
+    ],
+    "SessionReactors": [
+      "ad3d717d35890d947bdb2abeccd05ce8"
+    ],
+    "IntroCutsceneDirectorAssetGuid": "e2284fe118bd32a459e01cb5de9dcdfc",
+    "MaxAspectRatio": 0.8
+  },
+  "Terrain": {
+    "AssetGuid": "fd75796f5f0a3b3449c09ea0892a38e7",
+    "Position": "-10, -0.350098, -10",
+    "Rotation": {
+      "x": "0",
+      "y": "0",
+      "z": "0",
+      "w": "1"
+    },
+    "Scale": "1, 1, 1",
+    "Name": "Terrain",
+    "Guid": "5b5197dd052c4ac3b99296e2e2ca3383"
+  },
+  "Navigation": {
+    "SettingsAssetGuid": "ce64c68f28b510241bafbb47d1c5ae9a",
+    "GeneratedNavGraphAssetGuid": "f447cb381a9bb0b4b900fe20f1849a74"
+  },
+  "Roads": [
+    {
+      "Goals": [
+        {
+          "Road": "3938ac3af1284ad2a48e1c81db98bb72"
+        },
+        {
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "3.5, 0, 14",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "5.5, 1, 1",
+      "Name": "[Left] [Vertical] Playerbase",
+      "Guid": "0b42f750c9bd4c15a53e83478b21d5f1",
+      "UIOrder": 6
+    },
+    {
+      "Goals": [
+        {
+          "Road": "502e2b35d126404589997dfe1253ad33"
+        },
+        {
+          "Road": "78ac1434d088473f8dbf51e7241c74fd",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "18.5, 0, 32.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "10, 1, 1",
+      "Name": "[Right] [Vertical] Tower",
+      "Guid": "31fca75eba1340eea9ba5c94b28ee8c0",
+      "UIOrder": 9
+    },
+    {
+      "Goals": [
+        {
+          "Road": "508f28fc32704b6db1178d6441f224e8"
+        },
+        {
+          "Road": "0b42f750c9bd4c15a53e83478b21d5f1",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "3.5, 0, 29",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "5, 1, 1",
+      "Name": "[Left] [Vertical] Lower",
+      "Guid": "3938ac3af1284ad2a48e1c81db98bb72",
+      "UIOrder": 5
+    },
+    {
+      "Goals": [
+        {},
+        {
+          "Road": "b39045fa5053459b867a3eab36fc3b66",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "20.5, 0, 65.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0.344971",
+        "z": "0",
+        "w": "0.938721"
+      },
+      "Scale": "3.5, 1, 1",
+      "Name": "[Left] [Vertical] KoboldMine",
+      "Guid": "3b062a13abc24bee97387eaab4fbc470"
+    },
+    {
+      "Goals": [
+        {
+          "Road": "b39045fa5053459b867a3eab36fc3b66"
+        },
+        {
+          "Road": "b92a4d05e0094176ac16c08f0b84bcbb",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "4, 0, 58",
+      "Rotation": {
+        "x": "0",
+        "y": "0.439209",
+        "z": "0",
+        "w": "0.898438"
+      },
+      "Scale": "5, 1, 1",
+      "Name": "[Left] [Vertical] Top",
+      "Guid": "414848541d1f4a73b8663000a971629e",
+      "UIOrder": 2
+    },
+    {
+      "Goals": [
+        {},
+        {
+          "Road": "502e2b35d126404589997dfe1253ad33",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "19.5, 0, 48.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "5, 1, 1",
+      "Name": "[Right] [Vertical] Bridge",
+      "Guid": "4afb1c89964145c6a82dd4630efef534",
+      "UIOrder": 7
+    },
+    {
+      "Goals": [
+        {
+          "Road": "4afb1c89964145c6a82dd4630efef534"
+        },
+        {
+          "Road": "31fca75eba1340eea9ba5c94b28ee8c0",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "18.5, 0, 41",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "8, 1, 1",
+      "Name": "[Right] [Vertical] Upper",
+      "Guid": "502e2b35d126404589997dfe1253ad33",
+      "UIOrder": 8
+    },
+    {
+      "Goals": [
+        {
+          "Road": "b92a4d05e0094176ac16c08f0b84bcbb"
+        },
+        {
+          "Road": "3938ac3af1284ad2a48e1c81db98bb72",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "4.5, 0, 42",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "5, 1, 1",
+      "Name": "[Left] [Vertical] Mid",
+      "Guid": "508f28fc32704b6db1178d6441f224e8",
+      "UIOrder": 4
+    },
+    {
+      "Goals": [
+        {
+          "Road": "31fca75eba1340eea9ba5c94b28ee8c0"
+        },
+        {
+          "Road": "bdfd134695334deda97d43640aa2b329",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "18.5, 0, 24.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "7, 1, 1",
+      "Name": "[Right] [Vertical] Lower",
+      "Guid": "78ac1434d088473f8dbf51e7241c74fd",
+      "UIOrder": 10
+    },
+    {
+      "Goals": [
+        {
+          "Road": "bdfd134695334deda97d43640aa2b329"
+        },
+        {
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "18.5, 0, 14",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "5.5, 1, 1",
+      "Name": "[Right] [Vertical] Playerbase",
+      "Guid": "94b714a0ce15492593007bb33e30fd19",
+      "UIOrder": 12
+    },
+    {
+      "Goals": [
+        {},
+        {
+          "Road": "414848541d1f4a73b8663000a971629e",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "10, 0, 59",
+      "Rotation": {
+        "x": "0",
+        "y": "0.707031",
+        "z": "0",
+        "w": "0.707031"
+      },
+      "Scale": "5, 1, 1",
+      "Name": "[Left] [Horizontal] Goldtooth",
+      "Guid": "b39045fa5053459b867a3eab36fc3b66",
+      "UIOrder": 1
+    },
+    {
+      "Goals": [
+        {
+          "Road": "414848541d1f4a73b8663000a971629e"
+        },
+        {
+          "Road": "508f28fc32704b6db1178d6441f224e8",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "2, 0, 50",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "5, 1, 1",
+      "Name": "[Left] [Vertical] Minecart",
+      "Guid": "b92a4d05e0094176ac16c08f0b84bcbb",
+      "UIOrder": 3
+    },
+    {
+      "Goals": [
+        {
+          "Road": "78ac1434d088473f8dbf51e7241c74fd"
+        },
+        {
+          "Road": "94b714a0ce15492593007bb33e30fd19",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "Position": "18.5, 0, 20",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "5.5, 1, 1",
+      "Name": "[Right] [Vertical] Playerbase",
+      "Guid": "bdfd134695334deda97d43640aa2b329",
+      "UIOrder": 11
+    }
+  ],
+  "PropSetScenes": [
+    {
+      "Name": "GoldtoothV3_PropSet_Base",
+      "AssetGuid": "ca1c618b14137af4881e23178dcf3c77",
+      "Enabled": true
+    }
+  ],
+  "Teams": [
+    {
+      "ReactorSets": [
+        "18a27f3fec4fc9f429180217fa1238c4"
+      ],
+      "Name": "TeamPlayer",
+      "Guid": "42b0b1bec7f14ac9bed6b9cc532454a3"
+    },
+    {
+      "Direction": "TowardsBottom",
+      "Name": "TeamEnemy",
+      "Guid": "6f1b97edf0f941aebdf2f87d38fca250",
+      "UIOrder": 2
+    },
+    {
+      "Name": "TeamCreep",
+      "Guid": "975028f3a9a14885a0eac9785fe9b188",
+      "UIOrder": 1
+    }
+  ],
+  "Armies": [
+    {
+      "EditorArmyColor": "0.169434, 0.139648, 1, 1",
+      "Team": "42b0b1bec7f14ac9bed6b9cc532454a3",
+      "MissionArmyInfo": "64bea60804ee18b45b495b790b1eb544",
+      "Name": "ArmyPlayer",
+      "Guid": "3b71d62610964488bad52a6f87dcf11b"
+    },
+    {
+      "EditorArmyColor": "1, 0, 0, 1",
+      "Team": "6f1b97edf0f941aebdf2f87d38fca250",
+      "MissionArmyInfo": "9828164efa835334aaf88b07662c119f",
+      "Name": "ArmyEnemy",
+      "Guid": "d8fe342ad7c1486fab72b3716b3f25d9",
+      "UIOrder": 1
+    },
+    {
+      "EditorArmyColor": "0.953369, 1, 0.154297, 1",
+      "Team": "975028f3a9a14885a0eac9785fe9b188",
+      "MissionArmyInfo": "8fd46f56073056e4b8f16c17bfdd330a",
+      "Name": "ArmyCreep",
+      "Guid": "e64763b789924050bf94ea37d271759b",
+      "UIOrder": 2
+    }
+  ],
+  "Units": [
+    {
+      "UnitAsset": "41fd95208f59b384dabfc54f7441af60",
+      "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+      "Spawns": [
+        {
+          "UnitAsset": "79e80af5b7f3148eabb610d6c4326b5d",
+          "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+          "Mini": "94212c43cb403489baeb96fcc2aa6d01",
+          "UnitModifications": [
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            },
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative"
+            }
+          ],
+          "Position": "21, 0, 66",
+          "Rotation": {
+            "x": "0",
+            "y": "-0.953613",
+            "z": "0",
+            "w": "0.300781"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn",
+          "Guid": "5e3b4d6126b6449db9279f6006b6e68e"
+        }
+      ],
+      "UnitModifications": [
+        {
+          "Aspect": "14fdedfaae512974d9d0ddad33b79dd0",
+          "EnabledIn": "Campaign,Event"
+        },
+        {
+          "Aspect": "07d871b6c60bd84418fcaa97cb89b97a",
+          "EnabledIn": "Surge,QuestSolo,QuestCooperative"
+        }
+      ],
+      "Position": "21, 0, 66",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "KoboldSpawner",
+      "Guid": "00a423493807494e87d51e10aca34648",
+      "UIOrder": 1
+    },
+    {
+      "UnitAsset": "79ab2ecdc395146c4a6a73249c5b0221",
+      "OwnerArmy": "3b71d62610964488bad52a6f87dcf11b",
+      "UnitModifications": [
+        {
+          "Aspect": "7578869172bc8ce4792b227cc54d4ea9",
+          "EnabledIn": "QuestCooperative"
+        }
+      ],
+      "Position": "11, 0, 6",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "HumanBarracks",
+      "Guid": "161536f41006409791b562046b980209",
+      "UIOrder": 7
+    },
+    {
+      "UnitAsset": "5500320d480454254839c9706cf254a0",
+      "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+      "UnitModifications": [
+        {
+          "Aspect": "4fe9904d7e9e14c438a2a15f969adc4d",
+          "EnabledIn": "QuestCooperative"
+        },
+        {
+          "Aspect": "c717fa117981d1e43a20dc0be778e52e",
+          "EnabledIn": "Surge,QuestSolo,QuestCooperative"
+        },
+        {
+          "Aspect": "2f153c0e237488345bb119ef1cb5342e",
+          "EnabledIn": "Surge,QuestSolo,QuestCooperative,Heroic,Event"
+        },
+        {
+          "Aspect": "05cef7b8281b5ff4f854707ff3a77895",
+          "EnabledIn": "Campaign"
+        },
+        {
+          "Aspect": "12bc0f2eba16f9b429c36d26cdb25032",
+          "EnabledIn": "Heroic"
+        }
+      ],
+      "Position": "18, 0, 60",
+      "Rotation": {
+        "x": "0",
+        "y": "-0.953613",
+        "z": "0",
+        "w": "0.300781"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "BOSS_Goldtooth",
+      "Guid": "2b8a4f88dd6943b9b3c0bb46c731c73b",
+      "UIOrder": 2
+    },
+    {
+      "UnitAsset": "ab43a8b5677376a48b3df01e0fe22f31",
+      "UnitModifications": [
+        {
+          "Aspect": "6c534823fcc2d794fa9d31d19d8d397c",
+          "EnabledIn": "Campaign,Event"
+        }
+      ],
+      "Position": "-0.5, 0, 32.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0.979004",
+        "z": "0",
+        "w": "0.203369"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "Gold Mine [Mid]",
+      "Guid": "2d5a731e253d4c4db9312780bbad930a",
+      "UIOrder": 5
+    },
+    {
+      "UnitAsset": "41fd95208f59b384dabfc54f7441af60",
+      "Spawns": [
+        {
+          "UnitAsset": "953152d30ba030f40b5b652686be0d56",
+          "Position": "-2, 0, 51.5",
+          "Rotation": {
+            "x": "0",
+            "y": "0.990234",
+            "z": "0",
+            "w": "0.138672"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn",
+          "Guid": "65ff86bf919a46a5b358e64d19395541"
+        }
+      ],
+      "UnitModifications": [
+        {
+          "Aspect": "440a3560c0214da45bc696a2e0683acc",
+          "EnabledIn": "Heroic,Event"
+        }
+      ],
+      "Position": "-2, 0, 51.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0.990234",
+        "z": "0",
+        "w": "0.138672"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "HeroicGoldMine",
+      "Guid": "6551acf146a547e9a11de7a79e867d17",
+      "UIOrder": 3
+    },
+    {
+      "UnitAsset": "41fd95208f59b384dabfc54f7441af60",
+      "Spawns": [
+        {
+          "UnitAsset": "cf1ac597a0315ec4984d809c6b6248d7",
+          "Position": "-2, 0, 56",
+          "Rotation": {
+            "x": "0",
+            "y": "0.991943",
+            "z": "0",
+            "w": "0.126953"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn",
+          "Guid": "c56b49c4badd4b58a7bce30e63e64f96"
+        }
+      ],
+      "UnitModifications": [
+        {
+          "Aspect": "440a3560c0214da45bc696a2e0683acc",
+          "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative,Event"
+        }
+      ],
+      "Position": "-2, 0, 56",
+      "Rotation": {
+        "x": "0",
+        "y": "0.991943",
+        "z": "0",
+        "w": "0.126953"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "GoldMine [Top]",
+      "Guid": "7c10ba3187154296aaf218d18dc2a7fa",
+      "UIOrder": 4
+    },
+    {
+      "UnitAsset": "e4dfd265cfc074cff945af8b033fb6ec",
+      "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+      "Position": "18.5, 0, 32.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "HumanTowerGuard",
+      "Guid": "a77cf7b638234c8588dcca6620273446",
+      "UIOrder": 6
+    },
+    {
+      "UnitAsset": "41fd95208f59b384dabfc54f7441af60",
+      "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+      "Spawns": [
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "a359cdf68daa2f942ae36ee039e12c9a",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative,Pvp"
+            }
+          ],
+          "Position": "22, 0, 26",
+          "Rotation": {
+            "x": "0",
+            "y": "0.988037",
+            "z": "0",
+            "w": "-0.154785"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "Unit",
+          "Guid": "c298a592087a4c3c9e7f2ee60cd36b68"
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "a359cdf68daa2f942ae36ee039e12c9a",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative,Pvp"
+            }
+          ],
+          "Position": "18.5, 0, 26",
+          "Rotation": {
+            "x": "0",
+            "y": "0.986084",
+            "z": "0",
+            "w": "-0.165527"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "Unit (6)",
+          "Guid": "fffa7553d7fe455cb3dcd41dff5e0944",
+          "UIOrder": 1
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "a359cdf68daa2f942ae36ee039e12c9a",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative,Pvp"
+            }
+          ],
+          "Position": "15.5, 0, 26",
+          "Rotation": {
+            "x": "0",
+            "y": "0.969238",
+            "z": "0",
+            "w": "0.246582"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "Unit",
+          "Guid": "7794c927373641da84996b1a7a22448f",
+          "UIOrder": 2
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "a359cdf68daa2f942ae36ee039e12c9a",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative,Pvp"
+            }
+          ],
+          "Position": "20, 0, 28",
+          "Rotation": {
+            "x": "0",
+            "y": "-0.997803",
+            "z": "0",
+            "w": "0.065918"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "Unit",
+          "Guid": "e66bb303a0294486883c7e4e236166ce",
+          "UIOrder": 3
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "a359cdf68daa2f942ae36ee039e12c9a",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative,Pvp"
+            }
+          ],
+          "Position": "18, 0, 27",
+          "Rotation": {
+            "x": "0",
+            "y": "0.998779",
+            "z": "0",
+            "w": "0.049561"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "Unit",
+          "Guid": "4d2ff62fb99046f9b38504f5d47aa449",
+          "UIOrder": 4
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "a359cdf68daa2f942ae36ee039e12c9a",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative,Pvp"
+            }
+          ],
+          "Position": "20, 0, 28",
+          "Rotation": {
+            "x": "0",
+            "y": "-0.999756",
+            "z": "0",
+            "w": "0.019775"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "Unit",
+          "Guid": "6b0151e0f97b4cd5927f356bc6c6a0bd",
+          "UIOrder": 5
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "a359cdf68daa2f942ae36ee039e12c9a",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative,Pvp"
+            }
+          ],
+          "Position": "18, 0, 29",
+          "Rotation": {
+            "x": "0",
+            "y": "0.999756",
+            "z": "0",
+            "w": "0.021973"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "Unit",
+          "Guid": "c8b024d4e9654a95a4e4e907940166ff",
+          "UIOrder": 6
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "a359cdf68daa2f942ae36ee039e12c9a",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative,Pvp"
+            }
+          ],
+          "Position": "15.5, 0, 28",
+          "Rotation": {
+            "x": "0",
+            "y": "1",
+            "z": "0",
+            "w": "-0.01001"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "Unit",
+          "Guid": "01efb022788146c0a3daa9220c2b740c",
+          "UIOrder": 7
+        },
+        {
+          "UnitAsset": "71f58ad757bba44f49bee237406ab27c",
+          "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+          "Mini": "af242a8c5fe2242dabfaab2a6e2174c2",
+          "UnitModifications": [
+            {
+              "Aspect": "a359cdf68daa2f942ae36ee039e12c9a",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative,Pvp"
+            }
+          ],
+          "Position": "19.5, 0, 27",
+          "Rotation": {
+            "x": "0",
+            "y": "-0.992188",
+            "z": "0",
+            "w": "0.124023"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "Unit",
+          "Guid": "a057ecaf6356482f8e4f5327e5b09d2d",
+          "UIOrder": 8
+        }
+      ],
+      "UnitModifications": [
+        {
+          "Aspect": "440a3560c0214da45bc696a2e0683acc",
+          "EnabledIn": "Campaign,Event"
+        }
+      ],
+      "Position": "16, 0, 31",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "Chickens",
+      "Guid": "aed9b2c766884d9bb4666aa2f426946a",
+      "UIOrder": 8
+    },
+    {
+      "UnitAsset": "41fd95208f59b384dabfc54f7441af60",
+      "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+      "Spawns": [
+        {
+          "UnitAsset": "680295a95fb1c41ebb1fc6e515f69faa",
+          "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+          "UnitModifications": [
+            {
+              "Aspect": "a359cdf68daa2f942ae36ee039e12c9a",
+              "EnabledIn": "Campaign,Surge,QuestSolo,QuestCooperative,Pvp,Raid,Heroic,Mythic"
+            }
+          ],
+          "Position": "20, 0, 55",
+          "Rotation": {
+            "x": "0",
+            "y": "1",
+            "z": "0",
+            "w": "0"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "GnollBrute",
+          "Guid": "2cba90dff4464d43bbab87371e90f528"
+        }
+      ],
+      "UnitModifications": [
+        {
+          "Aspect": "c5a02fda782de0d43a032b96a2c41a5d",
+          "EnabledIn": "Campaign,Event"
+        }
+      ],
+      "Position": "16, 0, 19",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "GnollBruteSpawner",
+      "Guid": "cc29bd4bbd874b37b4189de77d3955fe",
+      "UIOrder": 9
+    },
+    {
+      "UnitAsset": "41fd95208f59b384dabfc54f7441af60",
+      "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+      "Spawns": [
+        {
+          "UnitAsset": "bf3991a82338e834e98a9a755d76bf75",
+          "OwnerArmy": "d8fe342ad7c1486fab72b3716b3f25d9",
+          "UnitModifications": [
+            {
+              "Aspect": "0a4a90e466cf3c6408eefa5abf8fdff9",
+              "EnabledIn": "Heroic"
+            },
+            {
+              "Aspect": "384026885ca1b3745a8f3d95894ef7e5",
+              "EnabledIn": "Heroic"
+            },
+            {
+              "Aspect": "06e50da9f0fde9546be6867af5847ec8",
+              "EnabledIn": "Heroic"
+            }
+          ],
+          "Position": "21, 0, 66",
+          "Rotation": {
+            "x": "0",
+            "y": "-0.953613",
+            "z": "0",
+            "w": "0.300781"
+          },
+          "Scale": "1, 1, 1",
+          "Name": "UnitSpawn",
+          "Guid": "c0a28445c6134e61aaaeaec61fdea3b2"
+        }
+      ],
+      "UnitModifications": [
+        {
+          "Aspect": "1258f41174d8a2c4cade077f6087635a",
+          "EnabledIn": "Heroic,Event"
+        }
+      ],
+      "Position": "21, 0, 66",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "1, 1, 1",
+      "Name": "SwoleboldSpawner",
+      "Guid": "cd50c75adc7a42cba756560f611a1308"
+    }
+  ],
+  "DeployAreas": [
+    {
+      "Unit": "2b8a4f88dd6943b9b3c0bb46c731c73b",
+      "Goals": [
+        {
+          "Road": "4afb1c89964145c6a82dd4630efef534",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "TileMeshGUID": "6a9d99c4afa619a40af0a37640a6875e",
+      "TileMeshIndex": 1,
+      "Position": "21, 0, 55.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "3, 1, 3",
+      "Name": "[Goldtooth] [Right] Maindeploy",
+      "Guid": "14fa0e2c000244b1b4c677b8f05bf344",
+      "UIOrder": 1
+    },
+    {
+      "Unit": "a77cf7b638234c8588dcca6620273446",
+      "Goals": [
+        {
+          "Road": "502e2b35d126404589997dfe1253ad33"
+        },
+        {
+          "Road": "78ac1434d088473f8dbf51e7241c74fd",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "TileType": "AllRound",
+      "TileMeshGUID": "ea7dfa71597329646a10a417c7a984bd",
+      "TileMeshIndex": 2,
+      "Position": "18.5, 0, 32.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "10, 1, 14",
+      "Name": "[Guard Tower] [Right]",
+      "Guid": "b020cee74a4e40bb965d64a7efa248e1",
+      "UIOrder": 2
+    },
+    {
+      "Unit": "161536f41006409791b562046b980209",
+      "Goals": [
+        {
+          "Road": "bdfd134695334deda97d43640aa2b329"
+        },
+        {
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "TileType": "RightRound",
+      "TileMeshGUID": "77639765a8cb6884989ddb8d3efe72a9",
+      "TileMeshIndex": 4,
+      "Position": "17, 0, 6",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "12, 1, 14",
+      "Name": "[Playerbase] [Right] Maindeploy",
+      "Guid": "b7432c4a73eb4fc2b94652b4a715b9ca",
+      "UIOrder": 4
+    },
+    {
+      "Unit": "161536f41006409791b562046b980209",
+      "Goals": [
+        {
+          "Road": "0b42f750c9bd4c15a53e83478b21d5f1"
+        },
+        {
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "TileType": "LeftRound",
+      "TileMeshGUID": "ce41247556235b240aea184f825993d2",
+      "TileMeshIndex": 3,
+      "Position": "5, 0, 6",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "12, 1, 14",
+      "Name": "[Playerbase] [Left] Maindeploy",
+      "Guid": "d2cd9a2184d141c2831e284f40f833c2",
+      "UIOrder": 3
+    },
+    {
+      "Unit": "2b8a4f88dd6943b9b3c0bb46c731c73b",
+      "Goals": [
+        {
+          "Road": "b39045fa5053459b867a3eab36fc3b66",
+          "TeamDirection": "TowardsBottom"
+        }
+      ],
+      "TileMeshGUID": "29ef853e3be0a6f4e87c186609dc6596",
+      "Position": "12, 0, 62",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "3, 1, 3",
+      "Name": "[Goldtooth] [Left] Maindeploy",
+      "Guid": "e187320c9e754652896db390f3e5a772"
+    }
+  ],
+  "Unwalkables": [
+    {
+      "Position": "10, 4, 34",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "2, 8, 39",
+      "Name": "Unwalkable",
+      "Guid": "22496fb647194d9cb5ba08928c7ffe8f"
+    }
+  ],
+  "CameraBounds": [
+    {
+      "Position": "11.25, 0, 32.5",
+      "Rotation": {
+        "x": "0",
+        "y": "0",
+        "z": "0",
+        "w": "1"
+      },
+      "Scale": "34, 1, 87",
+      "Name": "CameraBound",
+      "Guid": "917b3ece37454e8eb4c14bf67e6ecd1a"
+    }
+  ],
+  "GuidedExperiences": [
+    "b0331ead68ba94628b77d576adef2855",
+    "4b129d7bbdb094fa59e88e69a1d94c04",
+    "4da34a4005fe74357adcc100f70c23ea"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "67fb9cb212e03c24c9b704f6b9a0f0b3"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "8ba6cf05236e4df4be41f603b4caa99e"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "ad0851edc1a74fb985da06f83f2a6653"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "b10946bab1db4cb180c4585298166019"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "d93e03799dff44aea3bf8d607de28d6a"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "e297b162f899434ea69a5f3267679113"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "dc824d5889da4c63bf84724c40cc8e4a"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "32833a3deb974a89836af6fd4846e35c"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "c04aa7a6d7b049458a7586836834097c"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "2b6bc67df175432ca0bced2c1d236fe4"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "bc288ba0f0654157bd5a29652874197d"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "0a86631f185249d2a37dace08a02b013"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "db833c4c51644f149047d23de3a301ff"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "92e9fd1efc724ea6a6a6582ebbfda5c8"
+    }
+  ],
+  "MetaData": [
+    {
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "303105f2c6e84d83b132914cafd7ce0d"
+    },
+    {
+      "ObjectName": "BaronRivendare_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "3597174c43184d55bff269f5790d74aa"
+    },
+    {
+      "ObjectName": "BaronRivendareLeader_DefaultSkin.data",
+      "KeyFilter": "Skin/Name",
+      "Context": "The name of this skin.",
+      "ContentCreatorComment": "",
+      "Id": "46ffa0cf17ff41528a92acd69e1e8a2d"
+    },
+    {
+      "ObjectName": "BaronRivendare_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "555f3cf27e7d43c48c730eb109c9a27f"
+    },
+    {
+      "ObjectName": "Boss_BaronRivendare_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "5f20459396a24cb8a08fd957646dd015"
+    },
+    {
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "ce32eb23888b4f2491fda388b21c4c99"
+    },
+    {
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "6f8fc37dea9b4298a485866dd13a6b3d"
+    },
+    {
+      "ObjectName": "BaronRivendareLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "858ff100e68b4fcc8befae18e982c703"
+    },
+    {
+      "ObjectName": "BaronRivendareLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": "",
+      "Id": "3826ae4e55f34543be8bbeaea92e4007"
+    },
+    {
+      "ObjectName": "Boss_BaronRivendare_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "744421bb28bc4687895981dfd03cfc1e"
+    },
+    {
+      "ObjectName": "BaronRivendareLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "8489257b526c427aa6fef5e43b1dd099"
+    },
+    {
+      "ObjectName": "BaronRivendareLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "4d9914acffb74e018dd4774c9eb86fda"
+    },
+    {
+      "ObjectName": "BaronRivendareLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c13f3d31eb6848a78de50346752720b7"
+    },
+    {
+      "ObjectName": "BaronRivendareLeader_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "ca4bd16eed25461fbf7b36253857c010"
+    }
+  ],
+  "guid": "b5c0df614a4664046a8373b1b4b09f63",
+  "name": "BaronRivendare_Mini_MiniStrings"
+}

@@ -1,0 +1,31 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.0",
+      "m_operations": [
+        "3a36f1b2782773841a5a7fbd5634c3be",
+        "67e62e527a50c4db3b339b25575e752c",
+        "4be543cde529a51459f532cce03aacdd"
+      ],
+      "m_animParamName": "Attack0"
+    }
+  ],
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "2.0",
+  "m_totalAbilityTime": "2.7",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.5",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "Attack0",
+  "guid": "ba87af027686e4a1688338242f5d2917",
+  "name": "MoltenGiant_MeleeAttack_AspectAbility"
+}

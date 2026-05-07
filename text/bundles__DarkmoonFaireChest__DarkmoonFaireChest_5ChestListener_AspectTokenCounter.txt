@@ -1,0 +1,26 @@
+{
+  "$type": "Gryphon.Data.AspectTokenCounter, Assembly-CSharp",
+  "m_tokenThresholds": [
+    {
+      "m_tokenOpList": [
+        "1862a11334b71ff43bb5fbc00bf8fe5c",
+        "d73e781c4c17d6d47be95d05cbe60ab9",
+        "b58a84c3c0b6ba34d822618e8aec27ae"
+      ],
+      "m_tokenThreshold": 4
+    }
+  ],
+  "m_tokenChangeEvents": [
+    {
+      "m_tokenChange": 1,
+      "m_operation": "dd84fd0e50675444d9e81b87c2497c19"
+    },
+    {
+      "m_tokenChange": -4,
+      "m_operation": "d73e781c4c17d6d47be95d05cbe60ab9"
+    }
+  ],
+  "m_initialTokenCount": 3,
+  "guid": "54b4dc3cd14cf73498189833ee634df7",
+  "name": "DarkmoonFaireChest_5ChestListener_AspectTokenCounter"
+}

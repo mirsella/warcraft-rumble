@@ -1,0 +1,80 @@
+{
+  "asset_file": "CAB-10596abe3f0ceb1b6a2d071440dcc24a",
+  "container_paths": [
+    "7ee1da6a31cc449e1bddd9bd47201119"
+  ],
+  "name": "SigilRoad_ScrollAll_UIModel",
+  "object_type": "MonoBehaviour",
+  "path_id": -3724413297381393120,
+  "typetree": {
+    "<BlockForceClose>k__BackingField": 1,
+    "<BlockGlueScreenSelector>k__BackingField": 0,
+    "<BypassQueue>k__BackingField": 0,
+    "<PermanentUIElement>k__BackingField": 0,
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 7,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "SigilRoad_ScrollAll_UIModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 2207878738630552671
+    },
+    "m_enforceUIStateModel": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_engageGlobalButtonLock": 0,
+    "m_optionalModules": [],
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": 5450753134395216378
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "m_scrollAnimationCurve": {
+      "m_Curve": [
+        {
+          "inSlope": 0.0,
+          "inWeight": 0.0,
+          "outSlope": 0.0,
+          "outWeight": 0.0,
+          "time": 0.0,
+          "value": 0.0,
+          "weightedMode": 0
+        },
+        {
+          "inSlope": 0.0,
+          "inWeight": 0.0,
+          "outSlope": 0.0,
+          "outWeight": 0.0,
+          "time": 1.0,
+          "value": 1.0,
+          "weightedMode": 0
+        }
+      ],
+      "m_PostInfinity": 2,
+      "m_PreInfinity": 2,
+      "m_RotationOrder": 4
+    },
+    "m_scrollDuration": 2.0,
+    "m_scrollPosition": 1,
+    "m_specificItemIndex": 0,
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

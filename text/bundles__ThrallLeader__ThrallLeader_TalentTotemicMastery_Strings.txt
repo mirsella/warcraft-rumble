@@ -1,0 +1,87 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Thrall_Talent_TotemicMastery_MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "41d8a6b2842cd7f45a5c06844d6df7a9"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "fc1cab18f3e9475986a88fbf437d5159"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "bfda6707995b47ce913c1929b81ef3bb"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "f4e3c47457964d5181d60674e46f3817"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "7a7e467141e04051b1da7943caf3f575"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "d204affc9c324087848c74bf7d6b1d45"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "ecc8c9b7012845b1a0ab43911f674638"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "5004e366d88a4b07ab78e942e3205165"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "d93c79842c894ad1bfe80cc4eccbb3e6"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "a3d3ad60d94443d49b0bcaaf6399314b"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "27ae14e12b51407d84bc46623556b516"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "6276e2bbcb1a4508820a5f76de1a6425"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "4fa403a7cad44797b42ff5a3e50e8d67"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "e0ae708583d941c5b50fd186c2d34814"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "ThrallLeader_Talent_1.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "51b424c66bde4071a448bb8740ca1653"
+    },
+    {
+      "ObjectName": "ThrallLeader_Talent_1.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "685e11eadadf4405bef0e8a58681762d"
+    },
+    {
+      "ObjectName": "ThrallLeader_Talent_1.data",
+      "KeyFilter": "Talent/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "85e5a79923504cd885273df4f89a0ea0"
+    }
+  ],
+  "guid": "6d4ba7a825b0fc340b4e17b241b5703c",
+  "name": "ThrallLeader_TalentTotemicMastery_Strings"
+}

@@ -1,0 +1,72 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "6c362bf440e77ea4998b2fa0dc54fa9a",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.3309582,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "79ab591ef4f9d4b44867da5aa900544c"
+    }
+  ],
+  "m_gold": "3",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "41aec9a5da738fc40818962973535af6",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "1b3604c4818d44915aa937baed7169fd",
+  "m_portraitImage": "ce54ab49cd02cf842a056619fe9e9ab4,Indicator_Pyromancer_Pose",
+  "m_collectionNameRef": "b6572395975c4727bab25f84c31ecac7",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "cda7602441a5c411e94afadd960baab6",
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "m_descriptionRef": "ec6012fcfd1e4b42b6d1165874b09098",
+  "m_shortSummaryRef": "425b9a2548b44235a068821e1cf7daf7",
+  "m_rewardStringRef": "9bc030b345c34adcbcb3151d772318ef",
+  "m_stats": "235bed63a3db61d4ab6c335f7f755413",
+  "m_traits": [
+    "d9069f90feff79d4b9db4604b4a88dcf",
+    "e66fe3a41f3def249b0c325daf824291"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_Pyromancer_MOS",
+  "m_equipPermission": "46bdef3e8f8d244308ac798cc7e962b1",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchaseEvent": "59d4596b790498848a2764afb6fd8892",
+  "m_deployMethod": "Back",
+  "m_availableTalents": [
+    "fcc5c64ae7d56af4886c6cba42a594c6",
+    "60e2a46328808bc41a62f09faf20e940",
+    "76c650e1ff4b0a34f920f24b565cadb7"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "76c650e1ff4b0a34f920f24b565cadb7",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "d9069f90feff79d4b9db4604b4a88dcf",
+        "e66fe3a41f3def249b0c325daf824291",
+        "4d379d78eaf808d46b0363677c35c8bd"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_BlackrockPyromancer_Celebration",
+    "m_bankName": "DX_Unit_Pyromancer"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "4d60f72627b7c36468f3107e40109845",
+  "name": "Pyromancer_Mini"
+}

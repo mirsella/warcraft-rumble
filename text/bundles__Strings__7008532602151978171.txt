@@ -1,0 +1,143 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "38d14fc61015d4d45b834991e79a3f79"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "069521d8f5004d7c820afb4462ca60b5"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "3d619be00e624f079ad5083574bd86dc"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "5b19d6d78eb94de3933f52cf690c27ca"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "0d9ec6b7712d45ac8e3e3399764606fe"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "4cce38bc05154c33af557da03d865ef8"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "d4b4daa36fe84687a1490ec2ee4fcfb1"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "54d70c4efe4e4adba6829f3510cf6223"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "74770e14877049139b1e85553a715681"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "a80f4d7dc8f8449faa8aff451d18657c"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "47c238c469b0409fb4f65e46b343e6b5"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "24b2fa2bd1d24fd48e7bc58baf0a99ea"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "b3fdd7a5b7aa40b38709d85b5ebb0d0c"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "f97161982ff540b587765dfff77fa5f9"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "OnuLeader_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display in areas like the Grid.",
+      "ContentCreatorComment": null,
+      "Id": "0683c8fa3eed4b2fabe86163fac95bc7"
+    },
+    {
+      "ObjectName": "OnuLeader_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": null,
+      "Id": "0cb1ac44202a423895761267d780d6c8"
+    },
+    {
+      "ObjectName": "OnuLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "126e949873214a7797c0e8e0034ebff9"
+    },
+    {
+      "ObjectName": "Boss_Onu_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "3ec773911b5a4d1a92a54f174a96eeab"
+    },
+    {
+      "ObjectName": "Boss_Onu_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "4775a215a45d46a5a27eb1523b70e60d"
+    },
+    {
+      "ObjectName": "OnuLeader_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": null,
+      "Id": "51bc1124fc3b41e9a54f5124c49ca307"
+    },
+    {
+      "ObjectName": "OnuLeader_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": null,
+      "Id": "6393cf6f3df048cc977b97d83a32d6c8"
+    },
+    {
+      "ObjectName": "Player_Onu_ArmyBoard.data",
+      "KeyFilter": "ArmyBoard/BoardName",
+      "Context": "The name of the army board",
+      "ContentCreatorComment": null,
+      "Id": "792d24e18a7541ff919f70bca554002c"
+    },
+    {
+      "ObjectName": "OnuLeader_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "930ec60aafa5495ebc500eafdee4b5b8"
+    },
+    {
+      "ObjectName": "OnuLeader_Mini.data",
+      "KeyFilter": "Mini/AbilityDescription",
+      "Context": "The leader ability description to display in the mini info display.",
+      "ContentCreatorComment": null,
+      "Id": "b7da3477e0ac4f6f85801d78a077a3b9"
+    },
+    {
+      "ObjectName": "OnuLeader_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": null,
+      "Id": "d73e2211e72b467bae153f7347681af1"
+    }
+  ],
+  "guid": "df2f79d6e80015a42be03058c5687925",
+  "name": "Strings"
+}

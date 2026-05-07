@@ -1,0 +1,82 @@
+{
+  "asset_file": "CAB-60cda573d0648cbe258dd7900accac9a",
+  "container_paths": [
+    "e1d022b99e2ec404b805e1ed7a1d20f0"
+  ],
+  "name": "EventIsland_Major_DeepLinkOpenScreen",
+  "object_type": "MonoBehaviour",
+  "path_id": 4059005179337119451,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "EventIsland_Major_DeepLinkOpenScreen",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -1300662333952649268
+    },
+    "m_activeGlueScreenType": 2,
+    "m_activeUIScreenGuid": "",
+    "m_eventArea": 0,
+    "m_eventIslandIds": [
+      {
+        "assetReference": {
+          "m_FileID": 3,
+          "m_PathID": 7108134620961090773
+        },
+        "m_assetGuid": "ab27c9860fd30444da65ef162e55e61b",
+        "m_dataType": 0,
+        "m_serializedVersion": 1
+      },
+      {
+        "assetReference": {
+          "m_FileID": 3,
+          "m_PathID": -7538209726128988777
+        },
+        "m_assetGuid": "29d5cd50a6bf02a4db8767d5e6a514b0",
+        "m_dataType": 0,
+        "m_serializedVersion": 1
+      },
+      {
+        "assetReference": {
+          "m_FileID": 3,
+          "m_PathID": -952428161443979575
+        },
+        "m_assetGuid": "abbe5a21bda90d14dbda10b80397a6d5",
+        "m_dataType": 0,
+        "m_serializedVersion": 1
+      }
+    ],
+    "m_keywords": [
+      "event",
+      "major"
+    ],
+    "m_requiredFeature": {
+      "assetReference": {
+        "m_FileID": 1,
+        "m_PathID": -5358343148782815632
+      },
+      "m_assetGuid": "a148d6b0d1d87674cab3fbd218daa96b",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_requiredPermission": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_screenParentFeature": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_seasonalEventScreen": 0,
+    "m_storeArea": 0,
+    "m_worldArea": 0
+  }
+}

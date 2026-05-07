@@ -1,0 +1,108 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "WelcomeScreen",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "9a9858869f12c44aca0d50028f7ca860"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "6fb9ac8069384aecb01ca3455df3efac"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "0ea2d446b09c4461938de526daf69c69"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "53ef73b0ec5d4800a1a881677c9342ec"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "1684ed3ddd9b4ce89e30108137b5fc57"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "a652c44bd3ca4c34926efe8298b1e3a2"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "e1d4d9bc9e8a41129913181cc4d8078f"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "e42ee38b6a3a4967b62bfe4d88e93024"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "ac1d14d47a95403cb924559ccd6d63af"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "12c8c59cfda84ae1b1eec88b7a1475d9"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "a00e64dcbcda430a9ad0755279b190e2"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "03a5ab25bf9844b9ae17bbee34217739"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "208954a51e734aeb8396cffd527c97b2"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "b5bbd41fa96743c2a37a386dcd2d95d3"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "StartupLoadingScreen/WelcomeScreen/AcceptButton/Button/ButtonLabel",
+      "KeyFilter": "ResourceLocalizedTmpText/m_stringRef",
+      "Context": "Welcome screen accept button",
+      "ContentCreatorComment": "",
+      "Id": "0f3aab784a7c4c08a9b06ecf735bb267"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/TechTestScreen/TitleText",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Technical Test screen title",
+      "Id": "2e92f2fead5d4dd5965b3f8da75ee070"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/TechTestScreen/Global_Button/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Technical Test screen CTA",
+      "Id": "671f90c58efb47798c2f6f0a3aa54e3a"
+    },
+    {
+      "ObjectName": "StartupLoadingScreen/WelcomeScreen/TitleText",
+      "KeyFilter": "ResourceLocalizedTmpText/m_stringRef",
+      "Context": "Welcome Screen Title",
+      "ContentCreatorComment": "",
+      "Id": "81c6bdcc163643178d877a92568dff94"
+    },
+    {
+      "ObjectName": "StartupLoadingScreen/WelcomeScreen/BodyText",
+      "KeyFilter": "ResourceLocalizedTmpText/m_stringRef",
+      "Context": "Welcome screen main text",
+      "ContentCreatorComment": "",
+      "Id": "a190c8ffa0e84e1fb66e5bc73283e9fc"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/TechTestScreen/BodyText",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Technical Test description",
+      "Id": "eebe1736ac654d78a2654592f09ae9c1"
+    }
+  ],
+  "guid": "20c899f873da2424582973a995a944ea",
+  "name": "WelcomeScreenStrings"
+}

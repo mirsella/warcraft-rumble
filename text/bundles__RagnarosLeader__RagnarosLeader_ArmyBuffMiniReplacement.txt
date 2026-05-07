@@ -1,0 +1,34 @@
+{
+  "$type": "Gryphon.Data.ArmyBuffMiniReplacement, Assembly-CSharp",
+  "m_miniReplacements": [
+    {
+      "m_useOriginalTalentIfNoTalentMappingMatches": true
+    },
+    {
+      "m_replacementMini": "4599b5c1cc93af541b75a99d3cc23a64",
+      "m_talentMappings": [
+        {
+          "m_talentToReplace": "3ce3e4ee5d77655428b6d18148040d9a",
+          "m_replacementTalent": "9dc8f713e25badb48ae0effdf19b3bb0"
+        },
+        {
+          "m_talentToReplace": "c19239d92dd67d948a9b41f6e89f9aa2",
+          "m_replacementTalent": "c788ddb680431ca41b46fbf957b434d0"
+        },
+        {
+          "m_talentToReplace": "1217400d396347e40a5ba4a180d3cebf",
+          "m_replacementTalent": "a2b790f706a4a1546afb43af511c6dee"
+        }
+      ],
+      "m_useOriginalTalentIfNoTalentMappingMatches": true
+    }
+  ],
+  "m_changeWhileInHand": false,
+  "m_miniReplacementKey": "e4867e55c6ee5c644af2a776b61b92ca",
+  "m_wholeArmy": false,
+  "m_mustBeLeader": true,
+  "m_requiredFamily": "1b3604c4818d44915aa937baed7169fd",
+  "m_requiredTrait": "672fd5e247c14c94a98a0bbfc4e522ea",
+  "guid": "d31d417d474977043949f7e2c4bcfa84",
+  "name": "RagnarosLeader_ArmyBuffMiniReplacement"
+}

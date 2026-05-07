@@ -1,0 +1,62 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "7099ec7317562ca4db7691403a547a25",
+    "bd2cb4d3e5166b3418b23109d81da1e7",
+    "23a3a21d04cef0a4697f5bf323703f87",
+    "a8b189e7b2b2aa4418b0496f460a7a01",
+    "75c5333f9c2bc5640bf15da4d79cfe71",
+    "a109fdc32853d044b9e7417af5798432",
+    "0e7a2e514d9f98c41a65aabb5995b774",
+    "0a4a90e466cf3c6408eefa5abf8fdff9",
+    "384026885ca1b3745a8f3d95894ef7e5",
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "0ef7a4f9ab1c85843b5483e741b46c43",
+    "d269908e6ee57cf46a80a52a0e0ec40f"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "b5bd504438cdd6a4f8ea71554afdf2f5",
+    "aac3651636fa0fc4ba9e52d2216c21da",
+    "f1776bb70c88bd24b8025c32824ac687"
+  ],
+  "m_unitFlags": "Creature,Leader",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "8628af7535c552949a748fe6991c31a4",
+        "d177c0d06e988254e8f764cb7c1e1e93"
+      ]
+    },
+    {
+      "m_talent": "21181fe41613e9d4897d01720478b840",
+      "m_aspects": [
+        "8628af7535c552949a748fe6991c31a4",
+        "c968de9cfd7b20d4c91af8815fe7d4ef"
+      ]
+    },
+    {
+      "m_talent": "3afbcbf64f518cf45a7da1cabd74fe5a",
+      "m_aspects": [
+        "a3399565c99f3d6459bd22e531679b0d",
+        "d177c0d06e988254e8f764cb7c1e1e93"
+      ]
+    },
+    {
+      "m_talent": "73ab7abaedf062c4ba3678fb4b0881a5",
+      "m_aspects": [
+        "8628af7535c552949a748fe6991c31a4",
+        "fa3c99d811d97964986cfd590b3c8d30",
+        "d177c0d06e988254e8f764cb7c1e1e93"
+      ]
+    }
+  ],
+  "guid": "ba0f39b19d1beb44fb42054406cf8601",
+  "name": "HoggerLeader_Unit"
+}

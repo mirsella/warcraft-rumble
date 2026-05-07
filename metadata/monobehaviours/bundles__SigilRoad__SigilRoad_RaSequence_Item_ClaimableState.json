@@ -1,0 +1,41 @@
+{
+  "asset_file": "CAB-10596abe3f0ceb1b6a2d071440dcc24a",
+  "container_paths": [
+    "02c91104cdfbc9440aa199cee74049c8"
+  ],
+  "name": "SigilRoad_RaSequence_Item_ClaimableState",
+  "object_type": "MonoBehaviour",
+  "path_id": 77248056820400864,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "SigilRoad_RaSequence_Item_ClaimableState",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 1705585135973706271
+    },
+    "m_sequencePairs": [
+      {
+        "m_baseReactiveAnimatorSequenceElement": {
+          "m_FileID": 0,
+          "m_PathID": -6199700450221292083
+        },
+        "m_delayInSeconds": {
+          "m_milliseconds": 0
+        }
+      },
+      {
+        "m_baseReactiveAnimatorSequenceElement": {
+          "m_FileID": 0,
+          "m_PathID": -7544050411692392524
+        },
+        "m_delayInSeconds": {
+          "m_milliseconds": 10
+        }
+      }
+    ]
+  }
+}

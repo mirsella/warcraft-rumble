@@ -1,0 +1,85 @@
+{
+  "$type": "Gryphon.Data.ArmyBuffMiniReplacement, Assembly-CSharp",
+  "m_requiredMini": "061e6e3ffd3b2b542bc6e6f495656e47",
+  "m_miniReplacements": [
+    {
+      "m_replacementMini": "0ea334a274ae50b41a485a6cb17f7e90",
+      "m_talentMappings": [
+        {
+          "m_talentToReplace": "c23983662dd5bb14da7d0665d120d17a",
+          "m_replacementTalent": "6f3eb3a9652d88344a1ba43035241e78"
+        },
+        {
+          "m_talentToReplace": "23a7f3c84145a6f4ea098e5dcd93ca85",
+          "m_replacementTalent": "c587f5d275f5e6d4c8ddc1204769db38"
+        },
+        {
+          "m_talentToReplace": "afdc814da278af04382bcf711971b66c",
+          "m_replacementTalent": "7248bd6ec0c734e43a58cbdc4369c9a3"
+        }
+      ],
+      "m_useOriginalTalentIfNoTalentMappingMatches": true
+    },
+    {
+      "m_replacementMini": "30cd251e4d57ec246beb964c8f2801a4",
+      "m_talentMappings": [
+        {
+          "m_talentToReplace": "c23983662dd5bb14da7d0665d120d17a",
+          "m_replacementTalent": "dd97cd3e5b7bf654196560f1d0efdf1c"
+        },
+        {
+          "m_talentToReplace": "23a7f3c84145a6f4ea098e5dcd93ca85",
+          "m_replacementTalent": "1a8d315a5129020489aa0980ad12bd24"
+        },
+        {
+          "m_talentToReplace": "afdc814da278af04382bcf711971b66c",
+          "m_replacementTalent": "7a931e29bdba0cb4abd625a9dd18d502"
+        }
+      ],
+      "m_useOriginalTalentIfNoTalentMappingMatches": true
+    },
+    {
+      "m_replacementMini": "a0476e36fdf57fa4188d35558aa220e6",
+      "m_talentMappings": [
+        {
+          "m_talentToReplace": "c23983662dd5bb14da7d0665d120d17a",
+          "m_replacementTalent": "556d59f0037caf146a19214791c8b00a"
+        },
+        {
+          "m_talentToReplace": "23a7f3c84145a6f4ea098e5dcd93ca85",
+          "m_replacementTalent": "e1f9db1a6ae0d43499b757a760942f2d"
+        },
+        {
+          "m_talentToReplace": "afdc814da278af04382bcf711971b66c",
+          "m_replacementTalent": "09886c5c5740e8c4eadb961bb366422d"
+        }
+      ],
+      "m_useOriginalTalentIfNoTalentMappingMatches": true
+    },
+    {
+      "m_replacementMini": "dfe8685857a2aa64b8574522d10ab40a",
+      "m_talentMappings": [
+        {
+          "m_talentToReplace": "c23983662dd5bb14da7d0665d120d17a",
+          "m_replacementTalent": "ae54d61172eaead4dae3f56ccfed62d7"
+        },
+        {
+          "m_talentToReplace": "23a7f3c84145a6f4ea098e5dcd93ca85",
+          "m_replacementTalent": "70c8589a25e7af1408beddb34c24c66f"
+        },
+        {
+          "m_talentToReplace": "afdc814da278af04382bcf711971b66c",
+          "m_replacementTalent": "85270d8ec9c3fa248a3228431fe5aabd"
+        }
+      ],
+      "m_useOriginalTalentIfNoTalentMappingMatches": true
+    }
+  ],
+  "m_loopReplacementList": true,
+  "m_miniReplacementKey": "cd67e6984bbd5b240ae0f27b4140ae20",
+  "m_wholeArmy": false,
+  "m_mustBeLeader": true,
+  "m_requiredFamily": "02d5cf81f23b6a9498da61ca8541056e",
+  "guid": "f65fa2a36eeb1fc4e91315c3cfb99112",
+  "name": "Ysera_ArmyBuffMiniReplacement"
+}

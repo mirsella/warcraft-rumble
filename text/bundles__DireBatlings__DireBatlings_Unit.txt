@@ -1,0 +1,42 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "bda1ce5f1dae4884d92f2777793e6e81",
+    "999d565f8c69113469237b47bfe67734",
+    "002dd4b59f0d2c54aa0f1197ed1a9c17",
+    "6c2b28477e2b3724db0eac81416f2b25",
+    "d63b73060ea25ec46981fe77fb847d44",
+    "b854601cf85f4844293afd4d43884c86",
+    "f12dd3ae9c1e3ec4383f2050846d92d5",
+    "ff52134b87a20c44fac039c5239cdc64",
+    "86e786ab6e71af44a829f1302f4612da"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Head",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "0a2628136f2873a49a05136b2265299a",
+    "9aecb9a0fc749b842aa34e2b72b00067",
+    "e108386d26a258649ad43a52f5cc2331"
+  ],
+  "m_unitFlags": "Creature,FlyingUnit",
+  "m_talents": [
+    {
+      "m_talent": "8f3b30b589743074c9305f54f4732d5e",
+      "m_aspects": [
+        "322951d3160850340969a139b6971796"
+      ]
+    }
+  ],
+  "guid": "9c2e3305fd96444408ce9023176bd3bd",
+  "name": "DireBatlings_Unit"
+}

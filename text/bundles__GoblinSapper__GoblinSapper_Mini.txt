@@ -1,0 +1,149 @@
+{
+  "$type": "Gryphon.Data.Mini, Assembly-CSharp",
+  "m_statue": "25ec9e49d6743f042bc47cb8b5c9f49e",
+  "m_statueIconProgressInset": {
+    "m_minimum": 0.3832002,
+    "m_maximum": 1
+  },
+  "m_deploys": [
+    {
+      "m_assetReference": "af8313100b95ba24bbcda6a5deab3cb3",
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "1.199951, 0"
+    },
+    {
+      "m_assetReference": "af8313100b95ba24bbcda6a5deab3cb3",
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "-1.199951, 0"
+    }
+  ],
+  "m_gold": "2",
+  "m_placementRange": "0.125",
+  "m_spawns": [
+    {
+      "m_assetReference": "011ad4aabcac54119b18989b7b11fb70",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "1.199951, 0"
+    },
+    {
+      "m_assetReference": "011ad4aabcac54119b18989b7b11fb70",
+      "m_modifications": [
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_lineCastToOffsetPos": true,
+      "m_offset": "-1.199951, 0"
+    }
+  ],
+  "m_status": "8bbdbb0b6dd9e9f48af6a136f5dfb710",
+  "m_family": "6363a4379e20042fc930e58c68a2c54d",
+  "m_portraitImage": "1a105efd1f605a44d810b913b0342514,Indicator_GoblinSapper_Pose",
+  "m_collectionNameRef": "271654bfa14149f08f2338a4c879eb92",
+  "m_wildcardNameRef": "5695b667d81942e582f4026e994370cd",
+  "m_balanceType": "5ccb2f5632e7c47d3846eead9eab9e13",
+  "m_balanceRoles": [
+    "4af47aeeae80db646ad58dd46ff26aa1"
+  ],
+  "m_descriptionRef": "844965918f574a229877ded9504f36f4",
+  "m_shortSummaryRef": "4756dabcf9934bcaa53cbba9ea0567c2",
+  "m_rewardStringRef": "dadf41f39c5b4018ab0062237ab1d036",
+  "m_stats": "8cf73835cca3f401b9e71b666c43e5e7",
+  "m_traits": [
+    "b0e2d536f329a2247afcfacbcbd7b2f0",
+    "d8498d1bca67fc1408bcd0bd9beee6bb"
+  ],
+  "m_unitPreviewVideoFilename": "Gryphon_MiniShorts_GoblinSappers",
+  "m_equipPermission": "5d526d34906564146b3e5313a21dbf59",
+  "m_purchaseGoldCostRef": "fd96d82ad611a4054abb20cec06af5f7",
+  "m_wildcardPurchaseGoldCostRef": "234a85e380b8f48518f9cb7e08933102",
+  "m_purchaseEvent": "b102e3363db8b4dc2864e10f0020605e",
+  "m_deployMethod": "Back",
+  "m_availableTalents": [
+    "dcba646f267128546971bae8cc517162",
+    "24d3360eab981b34c84727177f699fc5",
+    "0a26f7907f573084d800f6abbca90480"
+  ],
+  "m_talentOverrides": [
+    {
+      "m_talent": "dcba646f267128546971bae8cc517162",
+      "m_deploys": [
+        {
+          "m_assetReference": "af8313100b95ba24bbcda6a5deab3cb3",
+          "m_lineCastToOffsetPos": true,
+          "m_offset": "-1.199951, 0"
+        },
+        {
+          "m_assetReference": "af8313100b95ba24bbcda6a5deab3cb3",
+          "m_lineCastToOffsetPos": true,
+          "m_offset": "1.199951, 0"
+        },
+        {
+          "m_assetReference": "af8313100b95ba24bbcda6a5deab3cb3",
+          "m_lineCastToOffsetPos": true,
+          "m_offset": "0, -1.5"
+        }
+      ],
+      "m_spawns": [
+        {
+          "m_assetReference": "011ad4aabcac54119b18989b7b11fb70",
+          "m_modifications": [
+            "0a4a90e466cf3c6408eefa5abf8fdff9",
+            "384026885ca1b3745a8f3d95894ef7e5"
+          ],
+          "m_lineCastToOffsetPos": true,
+          "m_offset": "-1.199951, 0"
+        },
+        {
+          "m_assetReference": "011ad4aabcac54119b18989b7b11fb70",
+          "m_modifications": [
+            "0a4a90e466cf3c6408eefa5abf8fdff9",
+            "384026885ca1b3745a8f3d95894ef7e5"
+          ],
+          "m_lineCastToOffsetPos": true,
+          "m_offset": "1.199951, 0"
+        },
+        {
+          "m_assetReference": "011ad4aabcac54119b18989b7b11fb70",
+          "m_modifications": [
+            "0a4a90e466cf3c6408eefa5abf8fdff9",
+            "384026885ca1b3745a8f3d95894ef7e5"
+          ],
+          "m_lineCastToOffsetPos": true,
+          "m_offset": "0, -1.5"
+        }
+      ]
+    },
+    {
+      "m_talent": "24d3360eab981b34c84727177f699fc5",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "b0e2d536f329a2247afcfacbcbd7b2f0",
+        "d8498d1bca67fc1408bcd0bd9beee6bb",
+        "0b79d782d44f34249a3945f698feca15"
+      ]
+    },
+    {
+      "m_talent": "0a26f7907f573084d800f6abbca90480",
+      "m_overrideDeploysAndSpawns": false,
+      "m_overrideTraits": true,
+      "m_traits": [
+        "b0e2d536f329a2247afcfacbcbd7b2f0",
+        "d8498d1bca67fc1408bcd0bd9beee6bb",
+        "4d379d78eaf808d46b0363677c35c8bd"
+      ]
+    }
+  ],
+  "m_celebrationVoiceOver": {
+    "m_eventName": "Play_DX_Unit_GoblinSapper_Celebration",
+    "m_bankName": "DX_Unit_GobblinSapper"
+  },
+  "m_switchesHavePriority": false,
+  "m_progressionRarityTable": "bee97d03ffead634da6e5db2e8d533cf",
+  "guid": "3ab9188a7e18a406e92482956562a84e",
+  "name": "GoblinSapper_Mini"
+}

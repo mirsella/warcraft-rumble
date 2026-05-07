@@ -1,0 +1,13 @@
+{
+  "$type": "Gryphon.Data.AspectMovementAIRandomPatrol, Assembly-CSharp",
+  "m_waitDelay": "0.0",
+  "m_arrivalRange": "0.5",
+  "m_arrivalArcDegrees": "360",
+  "m_targetUnitReference": "01434cae4cf862d44b0a0595cd4bcc0e",
+  "m_arrivalOperations": [
+    "0b47e5b9108916c4d949dbbb596afba8"
+  ],
+  "m_flags": "PropagateToSpawns,RemoveOnOwnerChange",
+  "guid": "a011258e9414ff747b544f519f8f7256",
+  "name": "NPC_InitialWaypointRandomPathing_AspectMovementAIRandomPatrol2"
+}

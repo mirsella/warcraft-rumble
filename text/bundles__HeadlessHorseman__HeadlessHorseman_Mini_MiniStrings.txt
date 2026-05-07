@@ -1,0 +1,122 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "HeadlessHorseman_Mini_MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "5a895d7620e07434089bdafaf7b74c2f"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "8ede8be874074799989f051c85580bbf"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "427b101a507d46be85050398004463e3"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "53f704ab928642ebb4ce1557eeb2d04d"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "ec48dcb6aca3448bb67a1ea20550371c"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "66d1bede71584c2f91d9188e2a9d777d"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "ad73186278b34299ab5d32f08e8e43f2"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "3a6105e537a64fb28737d15eabe66f92"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "fa27789b27b64d92a3fe52cf639e64bc"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "9a1aefa7f68e46968ff9f6c8f79de669"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "5fb519d23b6d453bbeefe1a1c24ed71e"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "0f7bd211ec964816b53f16d56eae54dd"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "d6116aecd08f4812a0f3350630880fb1"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "2696fff09368489f9cdd37c4e4d69393"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "HeadlessHorseman_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "1355e8fc45344f13ab7df25b50c457e5"
+    },
+    {
+      "ObjectName": "HeadlessHorseman_Boss_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "1e0d99a41483456bb96105b14c8a40dd"
+    },
+    {
+      "ObjectName": "HeadlessHorseman_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "29d9abfc3f364c25bdee382b0e110265"
+    },
+    {
+      "ObjectName": "HeadlessHorseman_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "2a038b093c364d92a242a2eb6e9fb6fc"
+    },
+    {
+      "ObjectName": "HeadlessHorseman_Boss_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "90be544f6e0f46f6b5edaa46ece19795"
+    },
+    {
+      "ObjectName": "HeadlessHorseman_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "9ce02338101c45af878932c8ec354c89"
+    },
+    {
+      "ObjectName": "HeadlessHorseman_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "bfdb983f5f8d44e897943fb0ddaef57b"
+    },
+    {
+      "ObjectName": "HeadlessHorseman_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c5bf84013b1c4b848a15bbf7f65507e1"
+    }
+  ],
+  "guid": "7a2c281d08fc9394683cbc6bc89271b7",
+  "name": "HeadlessHorseman_Mini_MiniStrings"
+}

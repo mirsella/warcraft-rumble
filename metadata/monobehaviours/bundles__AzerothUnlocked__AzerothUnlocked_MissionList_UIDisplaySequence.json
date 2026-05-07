@@ -1,0 +1,135 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "d9e495c1c1fb34f2fb89ca726e7e16b6"
+  ],
+  "name": "AzerothUnlocked_MissionList_UIDisplaySequence",
+  "object_type": "MonoBehaviour",
+  "path_id": -1925952417160984403,
+  "typetree": {
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "AzerothUnlocked_MissionList_UIDisplaySequence",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -5245919444507963373
+    },
+    "m_autoCompleteConditions": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": -2198729213469813698
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "m_background": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_bypassQueue": 0,
+    "m_clientProgressionTrackingModule": {
+      "<HasBeenCompleted>k__BackingField": 0,
+      "<PlayerProfileKey>k__BackingField": {
+        "assetReference": {
+          "m_FileID": 22,
+          "m_PathID": 1471373961155096526
+        },
+        "m_assetGuid": "709ef84beeb3f4cec96efebb892df6c1",
+        "m_dataType": 1,
+        "m_serializedVersion": 1
+      },
+      "<ShouldSavePartialProgress>k__BackingField": 1
+    },
+    "m_keysToMarkCompleted": [
+      {
+        "assetReference": {
+          "m_FileID": 22,
+          "m_PathID": 1471373961155096526
+        },
+        "m_assetGuid": "709ef84beeb3f4cec96efebb892df6c1",
+        "m_dataType": 0,
+        "m_serializedVersion": 1
+      }
+    ],
+    "m_localPrefKey": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_optionalModules": [
+      {
+        "rid": 0
+      }
+    ],
+    "m_trackedQueueables": [
+      {
+        "m_millisecondTimeout": 15000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 3691249406094886163
+        },
+        "m_saveBehavior": 0
+      },
+      {
+        "m_millisecondTimeout": 15000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 2448586688707554354
+        },
+        "m_saveBehavior": 0
+      },
+      {
+        "m_millisecondTimeout": 15000,
+        "m_queueable": {
+          "m_FileID": 0,
+          "m_PathID": 3825007111570012645
+        },
+        "m_saveBehavior": 1
+      }
+    ],
+    "references": {
+      "RefIds": [
+        {
+          "data": {
+            "m_errorCodesToHandle": [],
+            "m_errorCodesToIgnore": [],
+            "m_errorDisplaySequence": {
+              "m_FileID": "0",
+              "m_PathID": "-3668210855959671043"
+            },
+            "m_handleAllRpcErrors": 0,
+            "m_onAfterErrorDisplay": {
+              "m_PersistentCalls": "{'m_Calls': []}"
+            },
+            "m_onBeforeErrorDisplay": {
+              "m_PersistentCalls": "{'m_Calls': []}"
+            }
+          },
+          "rid": 0,
+          "type": {
+            "asm": "Assembly-CSharp",
+            "class": "TutorialErrorHandlerModule",
+            "ns": "Gryphon.Client.UI"
+          }
+        }
+      ],
+      "version": 2
+    }
+  }
+}

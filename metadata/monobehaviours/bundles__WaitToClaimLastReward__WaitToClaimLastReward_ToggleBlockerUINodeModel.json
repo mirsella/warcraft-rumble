@@ -1,0 +1,52 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "22c1cd46eeee449399979057d920e38d"
+  ],
+  "name": "WaitToClaimLastReward_ToggleBlockerUINodeModel",
+  "object_type": "MonoBehaviour",
+  "path_id": -3449577453926116225,
+  "typetree": {
+    "<BlockForceClose>k__BackingField": 1,
+    "<BlockGlueScreenSelector>k__BackingField": 0,
+    "<BypassQueue>k__BackingField": 1,
+    "<PermanentUIElement>k__BackingField": 0,
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "WaitToClaimLastReward_ToggleBlockerUINodeModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -8354142432292112260
+    },
+    "m_enforceUIStateModel": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_engageGlobalButtonLock": 0,
+    "m_optionalModules": [],
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": 1385725853714631835
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

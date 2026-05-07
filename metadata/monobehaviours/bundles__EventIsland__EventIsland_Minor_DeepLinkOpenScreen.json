@@ -1,0 +1,73 @@
+{
+  "asset_file": "CAB-60cda573d0648cbe258dd7900accac9a",
+  "container_paths": [
+    "63c2e158bfa9b40a4abd24a388b44103"
+  ],
+  "name": "EventIsland_Minor_DeepLinkOpenScreen",
+  "object_type": "MonoBehaviour",
+  "path_id": 3252476719355076680,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "EventIsland_Minor_DeepLinkOpenScreen",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -1300662333952649268
+    },
+    "m_activeGlueScreenType": 2,
+    "m_activeUIScreenGuid": "",
+    "m_eventArea": 0,
+    "m_eventIslandIds": [
+      {
+        "assetReference": {
+          "m_FileID": 3,
+          "m_PathID": 2708600457155992047
+        },
+        "m_assetGuid": "e12002e44b41c7148aa7331702de0bb9",
+        "m_dataType": 0,
+        "m_serializedVersion": 1
+      },
+      {
+        "assetReference": {
+          "m_FileID": 3,
+          "m_PathID": 772510937391456467
+        },
+        "m_assetGuid": "2b5c140d7328684429c3377ad4927ae3",
+        "m_dataType": 0,
+        "m_serializedVersion": 1
+      }
+    ],
+    "m_keywords": [
+      "event",
+      "minor"
+    ],
+    "m_requiredFeature": {
+      "assetReference": {
+        "m_FileID": 1,
+        "m_PathID": -5358343148782815632
+      },
+      "m_assetGuid": "a148d6b0d1d87674cab3fbd218daa96b",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_requiredPermission": {
+      "assetReference": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_assetGuid": "",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_screenParentFeature": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_seasonalEventScreen": 0,
+    "m_storeArea": 0,
+    "m_worldArea": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "647a6e86de4e97d4980783587c26f724",
+    "6cedd36a2d2ae1e4388ce254f48e29bc",
+    "9fd4d18a70a48d1419e6e753d0f6e33b",
+    "9743e1418adef6241bff898f5b0434eb",
+    "b1817734a5e1f1e4ebc5212b9bd10dba",
+    "59b5cbeafe9d32744887d8e637f31577",
+    "962b321bf949e402a8e3101f583d00bd",
+    "be3efa534c79ecd4892adaa370c77041",
+    "55385b9ddd8633a4dacd1c2c371ed24c",
+    "5c1952a681c534f2da07ef656f2893eb",
+    "6a0b1e02d11db824193e1e22357802fe",
+    "bc75fa7a9cc72b4478a598411b938640",
+    "9a1334398c82f9e439217a9759c5ddde",
+    "2e24548669c47ba408b00aeba9870490",
+    "3e7d1d98fefb996488179aa6942d223d"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 3, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "2, 4.5, 4.5",
+      "m_rotation": "0.239258, -0.203369, -0.05127, -0.947998"
+    }
+  ],
+  "m_reactors": [
+    "011da0fe5b8fbf94b947f374b77dc5fa"
+  ],
+  "m_unitFlags": "Creature,Boss",
+  "guid": "7821f8e84551bef44b9f9241b9daedc3",
+  "name": "Boss_Charlga_Unit"
+}

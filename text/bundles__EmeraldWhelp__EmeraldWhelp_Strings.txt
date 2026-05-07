@@ -1,0 +1,171 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "EmeraldWhelp_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "9f58c8c6f8ae98b468ea91ac3988ae70"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "a82ed968a44d4dbe95238ffdea300491"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "1f82d9b0017d47ee829628040d7d219b"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "2af7c229454c4c9db55cb3b2ee9c9e80"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "8217ebd1501f47899abb38a10d7eb5de"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "ebc96ddc59f5405ab0981c92dcd21681"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "69570fdcce634b209e3dc029fedcb677"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "0ddff938ef914a199ea91b78fc70c462"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "bf00be5f29694cf981081d585da92870"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "516d01d033e9465f9fb6f3c3ca7b5a06"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "98b24dfbba54424f9b57732f25c91cbe"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "88ee305131414fb1886bdbacc36787eb"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "7bf091ab2f3f4738a545b3d488dace71"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "f90874045f584d84bacf02b7467f4437"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "EmeraldWhelp_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "0421172fc6874a9cba3e89b6514e4a2a"
+    },
+    {
+      "ObjectName": "EmeraldWhelp_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display in areas like the Grid.",
+      "ContentCreatorComment": "",
+      "Id": "0ab34d5c992540629b92b6ef9ddb7fa7"
+    },
+    {
+      "ObjectName": "EmeraldWhelp_RecurringDream_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display in areas like the Grid.",
+      "ContentCreatorComment": "",
+      "Id": "0df424fbb2b849828904f854cecbb9d3"
+    },
+    {
+      "ObjectName": "EmeraldWhelp_RecurringDream_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "",
+      "Id": "1b4be2f98f0944bcae471139beeb430e"
+    },
+    {
+      "ObjectName": "EmeraldWhelp_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "2499d3cd27db4db593f6f12bf36164ba"
+    },
+    {
+      "ObjectName": "EmeraldWhelp_Mini.data",
+      "KeyFilter": "Mini/WildcardName",
+      "Context": "The name to display in the collection/glue screens when displayed as a wildcard.",
+      "ContentCreatorComment": "",
+      "Id": "321ecc7c3ff84f3087fed17025986d01"
+    },
+    {
+      "ObjectName": "EmeraldWhelpEggs_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "47a8aacb319e41a28fa5b23537732275"
+    },
+    {
+      "ObjectName": "EmeraldWhelp_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "5cb4b83396e14208b568bef8b985efc5"
+    },
+    {
+      "ObjectName": "EmeraldWhelp_RecurringDream_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "64d3893ec6db48bb976ae18789f0f906"
+    },
+    {
+      "ObjectName": "EmeraldWhelp_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "857cd99cf8ee4d14ab8d7664977cbec9"
+    },
+    {
+      "ObjectName": "EmeraldWhelp_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "a7f62e9207de499ba4d91169bc9d7615"
+    },
+    {
+      "ObjectName": "EmeraldWhelp_RecurringDream_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "bfb7f949fcc84c88a3c0b2805a226117"
+    },
+    {
+      "ObjectName": "EmeraldWhelp_RecurringDream_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "cca53d8ee9154ea5b3827429e4fee470"
+    },
+    {
+      "ObjectName": "EmeraldWhelpEggs_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "ec64ef4f6750405bac05c8bff91bc8aa"
+    },
+    {
+      "ObjectName": "EmeraldWhelp_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "",
+      "Id": "f591d12935294e219ffa3ea4cdd6e082"
+    }
+  ],
+  "guid": "af99f505fb9073a439f91fad7af774a1",
+  "name": "EmeraldWhelp_Strings"
+}

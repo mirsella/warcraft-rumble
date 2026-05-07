@@ -1,0 +1,108 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "8103abdc6eaa4284a967d2c9bef1d853"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "daa0fde947ac4d57966bb7220ca685ba"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "f8c5d1140d4348a69d41951f2891531a"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "cee6489ae55347b59bdebbbea175de2a"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "4c92e09f4a6740d8910f560391e8d55c"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "90bf49295ad54baf8ae9f2c77da9a37a"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "6a837db4e95d44198884c87fc34e75ef"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "be3754ede5374ea8834f92fab29293e1"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "090efb083a354aeaa192c6312f7c24c0"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "999281b293d84f34bba6438db2d2c3d3"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "697f32e56c554017a568267aaa3c4e9e"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "44eb1f5f872348bba6e896de0d94e59a"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "2b6617e7ba7b4ccea41f7908142a5b64"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "3650b6473806434da5111dbed0b501f8"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "WitchingTree_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "2634c23cfad64e589f9375e401478c7a"
+    },
+    {
+      "ObjectName": "WitchingTree_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "2ea155da2b6f4afa82f0186257d18fd4"
+    },
+    {
+      "ObjectName": "WitchingTree_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "4ad9e749ccb34ff8bf5dbe00975c6c30"
+    },
+    {
+      "ObjectName": "WitchingTree_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "74c9d8371d654ac7a0a2f36709ae65ac"
+    },
+    {
+      "ObjectName": "WitchingTree_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "d6dbf106cdfd42b788b8c4842f59e609"
+    },
+    {
+      "ObjectName": "WitchingTree_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "e21746a735034ab5b2d6e0251989b048"
+    }
+  ],
+  "guid": "4ee87183a0106874283ed1349e31a4f7",
+  "name": "Strings"
+}

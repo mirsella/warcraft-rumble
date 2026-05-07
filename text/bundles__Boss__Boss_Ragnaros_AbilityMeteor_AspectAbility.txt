@@ -1,0 +1,49 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-10",
+  "m_ignoreTaunter": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,POI,Building",
+  "m_acquirePriority": "HighestLifeNormalized",
+  "m_acquireRadius": "30",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_onlyInterruptIfAnotherTargetInRange": true,
+  "m_phases": [
+    {
+      "m_operations": [
+        "11a63b64c92cf7546b977d47956ee084"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.5",
+      "m_operations": [
+        "3b8677e2d42805645b4e182f8040df3b"
+      ]
+    },
+    {
+      "m_operations": [
+        "8ecb09e155f2ed34cb1812dcc07037a6"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_rotateTowardsTarget": false,
+  "m_checks": [
+    "2288fcd9889dc4220ba6d14e602a3c70"
+  ],
+  "m_warmupSeconds": "5.0",
+  "m_periodSeconds": "3.0",
+  "m_totalAbilityTime": "10.0",
+  "m_lifeNormalizedLimit": "9999",
+  "m_lineOfSightRayHeight": "12",
+  "m_range": "30",
+  "m_ignorePathing": true,
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityMeteor",
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 3,
+  "guid": "05860c2b3ded9b848924411d9c69f6d9",
+  "name": "Boss_Ragnaros_AbilityMeteor_AspectAbility"
+}

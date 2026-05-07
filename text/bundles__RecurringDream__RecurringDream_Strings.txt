@@ -1,0 +1,136 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "RecurringDream_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "4a602059c62fef945822d049977bb083"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "2b8b238a55ee422d8efb5175030c3e30"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "a4c6c246185b4ba08807683fc02c8cf9"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "c106eefc31da4ca7a7151dd511841d3e"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "7793381e2c1a4815a769b9f7c0a65928"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "95bef15d10804abfb374664883fed3fd"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "ae70fe3d97c24163a6fcd87ea2eab3bb"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "d62c2cfb99154b30a3f7bb2e11622bd9"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "0b7b83dc6fad4692aa67a83de435b931"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "72d7719752564b3fadc4eb69ed75fbb9"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "06d1b206161549f7ae838d73c9860227"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "2ab3608a5b0d4b70915b8364adb5eed1"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "4af8223952414db8bc216c8a17c2355b"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "d4cc40988e9c419396fff4037fed8770"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Ysera_TalentRecurringDream.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": null,
+      "Id": "0f90f1379a6e49c69f1a253d2c6cc311"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream_Hibernate.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": null,
+      "Id": "4040b955d4b144918fae49988ab69ec9"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "49f2fe989a824fb1b6ede8018785cbf8"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream_Whelps.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": null,
+      "Id": "564f416234474884b6a72cc3812bd134"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream_Hibernate.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "64216fe6c0cd4296bbcf92c1d27377dc"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream_Innervate.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": null,
+      "Id": "8f63c28377954da9b1c8c7d762a3d005"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream_Drake.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": null,
+      "Id": "a4ffc41e653c4d909d0aa2c2fae5b882"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream_Whelps.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "b8debfec8ca24eadb48a110216973975"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream_Innervate.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "ddf58d33f15241158afbb7fd2127f0e4"
+    },
+    {
+      "ObjectName": "Ysera_TalentRecurringDream_Drake.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": null,
+      "Id": "e7ced027a1ba4fa1ae42acf05170ac2f"
+    }
+  ],
+  "guid": "74473703a6677a040809e3165f007971",
+  "name": "RecurringDream_Strings"
+}

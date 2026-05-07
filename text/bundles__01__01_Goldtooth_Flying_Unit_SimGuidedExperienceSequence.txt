@@ -1,0 +1,27 @@
+{
+  "$type": "Gryphon.Data.SimGuidedExperienceSequence, Assembly-CSharp",
+  "m_subExperiences": [
+    {
+      "m_subExperienceReference": "4a22ad5af88e0b24b82e43ab2f41c4ea"
+    },
+    {
+      "m_subExperienceReference": "cb09b1fa5d0deeb4b9c94ae5a01aada0"
+    },
+    {
+      "m_subExperienceReference": "88e132589153c441cb456aa66ba7eba4"
+    },
+    {
+      "m_subExperienceReference": "449c021840f7d484c9c8eba6f4a471c2"
+    },
+    {
+      "m_subExperienceReference": "15fb4000b0e5f2946b118dfd5b6f51fd"
+    }
+  ],
+  "m_enabledIn": "Campaign",
+  "m_trigger": {
+    "m_trigger": "PlayerHasSpecificUnitAvailableToPlay",
+    "m_unitCheck": "1ccddad1cb65744afa22e0e97f394cc2"
+  },
+  "guid": "2242412f77cf63443a6acd1de1095b8e",
+  "name": "01_Goldtooth_Flying_Unit_SimGuidedExperienceSequence"
+}

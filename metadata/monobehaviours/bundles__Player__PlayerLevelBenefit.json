@@ -1,0 +1,220 @@
+{
+  "asset_file": "CAB-70833c11679f0d1454ce8c565bb3d517",
+  "container_paths": [
+    "65a8c76fdf11248878ca6c23ecbf15e1"
+  ],
+  "name": "PlayerLevelBenefit",
+  "object_type": "MonoBehaviour",
+  "path_id": 3059671044692645156,
+  "typetree": {
+    "m_Enabled": 0,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "PlayerLevelBenefit",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -3618322235830260640
+    },
+    "m_benefitsCount": 9,
+    "m_bounties": {
+      "assetReference": {
+        "m_FileID": 7,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "818e5fa7e44a496a8b4972cd70306aec",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_bountyIcon": {
+      "m_FileID": 28,
+      "m_PathID": -2408636252848435622
+    },
+    "m_bountyRewardTable": {
+      "assetReference": {
+        "m_FileID": 49,
+        "m_PathID": -1903761983775026561
+      },
+      "m_assetGuid": "b569d69f7e7224e09813cdcce6c48f92",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_majorTome": {
+      "assetReference": {
+        "m_FileID": 7,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "bb553752b75e44a98b2fce0eb5bb5b6e",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_majorTomeIcon": {
+      "m_FileID": 51,
+      "m_PathID": -1021614958598854712
+    },
+    "m_majorTomeRewardTable": {
+      "assetReference": {
+        "m_FileID": 49,
+        "m_PathID": -324453902571636600
+      },
+      "m_assetGuid": "52c3bd214098e4fe58a8c12e35079d64",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_majorXP": {
+      "assetReference": {
+        "m_FileID": 7,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "9a9a7abaf9194619a8799784d32fd9f8",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_majorXPIcon": {
+      "m_FileID": 51,
+      "m_PathID": -3701273225589577763
+    },
+    "m_majorXPRewardTable": {
+      "assetReference": {
+        "m_FileID": 49,
+        "m_PathID": -2653295766990330774
+      },
+      "m_assetGuid": "5bc23ef6d13b54661ace6076c64f66a5",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_megaTome": {
+      "assetReference": {
+        "m_FileID": 7,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "4ff5e3f3ea274472a2a9ed7f6d15ba1a",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_megaTomeIcon": {
+      "m_FileID": 51,
+      "m_PathID": -1021614958598854712
+    },
+    "m_megaTomeRewardTable": {
+      "assetReference": {
+        "m_FileID": 49,
+        "m_PathID": 2048124836104328597
+      },
+      "m_assetGuid": "1af69241fe42046ebb542854ffb0e17e",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_megaXP": {
+      "assetReference": {
+        "m_FileID": 7,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "89f7de53a37c4258aac61c06018f9e99",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_megaXPIcon": {
+      "m_FileID": 51,
+      "m_PathID": -3701273225589577763
+    },
+    "m_megaXPRewardTable": {
+      "assetReference": {
+        "m_FileID": 49,
+        "m_PathID": -3182138355379325095
+      },
+      "m_assetGuid": "2f3c00b35f9d045a1a3ea306586134ea",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_modestXP": {
+      "assetReference": {
+        "m_FileID": 7,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "4505961d02044a8bad26a90b0f4ca03e",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_modestXPIcon": {
+      "m_FileID": 51,
+      "m_PathID": -3701273225589577763
+    },
+    "m_modestXPRewardTable": {
+      "assetReference": {
+        "m_FileID": 49,
+        "m_PathID": 1151446637281423158
+      },
+      "m_assetGuid": "e4d91cfeddf404e0c87ce56b9240abdf",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_mythicTome": {
+      "assetReference": {
+        "m_FileID": 7,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "a27d6061f05c4f2daeca6b372d2ce82e",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_mythicTomeIcon": {
+      "m_FileID": 51,
+      "m_PathID": -1021614958598854712
+    },
+    "m_mythicTomeRewardTable": {
+      "assetReference": {
+        "m_FileID": 49,
+        "m_PathID": 2048124836104328597
+      },
+      "m_assetGuid": "1af69241fe42046ebb542854ffb0e17e",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_newPurchaseUnitBonusXp": {
+      "assetReference": {
+        "m_FileID": 50,
+        "m_PathID": -3841179768821007922
+      },
+      "m_assetGuid": "8f97c4f4bf8027f4f833a0d96783080b",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_newUnitBonus": {
+      "assetReference": {
+        "m_FileID": 7,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "fb9d41d063b44b999d127eb2c84f3e2d",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    },
+    "m_newUnitIcon": {
+      "m_FileID": 10,
+      "m_PathID": 3567191443125122466
+    },
+    "m_questIcon": {
+      "m_FileID": 51,
+      "m_PathID": -1021614958598854712
+    },
+    "m_questTomeRewardTable": {
+      "assetReference": {
+        "m_FileID": 49,
+        "m_PathID": 7082790361616318403
+      },
+      "m_assetGuid": "1b721d11f80ae413a973a721be82f680",
+      "m_dataType": 1,
+      "m_serializedVersion": 1
+    },
+    "m_questTomes": {
+      "assetReference": {
+        "m_FileID": 7,
+        "m_PathID": -8495916282742771679
+      },
+      "m_assetGuid": "6d0d1eb936194a0da15f66cf7a64bd54",
+      "m_dataType": 2,
+      "m_serializedVersion": 1
+    }
+  }
+}

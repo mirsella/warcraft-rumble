@@ -1,0 +1,53 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "52bdae946c30863419ca79a4d610a9e1",
+    "f300601de18144f5da5ec241330de71c",
+    "250c4a13e865c4457afbb5c2575a5cbe",
+    "e4f283ee898ca014a9d12592b3f29abd",
+    "07f471e2a06d34f89983240938ea6bd0",
+    "1edfd5d39daef45e3924cec9f79ece56",
+    "6af7fd16e17e641c58e772d0c77cc968",
+    "345f51f39c7433940baffe83df9c2b25",
+    "172bc91393dde9548bacc5eda68758d4",
+    "85de33ee307404d63856b61e3265f776",
+    "cc4d1c3723691ba40b3a939381db12d7"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Hand_L",
+      "m_position": "-0.379883, 2.824951, 1.320068",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "-1.5, 1.25, 1.688965",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "7a819c2b82ca246f69d2ea979a9cc9ac",
+    "42a35b6e6f8bb40e8b02f1dc58891de5",
+    "21744d297211d43beb171e0283dec84d",
+    "a957d59a1aef3184dbb9002080857728"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_talent": "43f65a5f961a7464782f11700d1e5fa1",
+      "m_aspects": [
+        "b4414bef34aa698429fe091a575aa376"
+      ]
+    }
+  ],
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "guid": "74497da6a8b7f4641916f9db3cd21fc0",
+  "name": "MountaineerDwarf_Unit"
+}

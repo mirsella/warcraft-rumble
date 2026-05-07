@@ -1,0 +1,34 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "9",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_acquireStealthed": true,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "10.5",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.6",
+      "m_operations": [
+        "cde615307dc08f04986776c6f83ffd98"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Hand_R"
+  ],
+  "m_checks": [
+    "f9a426fb9ee03a64f9d941530380aa6e"
+  ],
+  "m_periodSeconds": "1.6",
+  "m_totalAbilityTime": "1.8",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "2.199951",
+  "m_animParamName": "AbilityMelee",
+  "m_globalCooldown": "0.6",
+  "m_favorNewAbilities": true,
+  "m_priority": 1,
+  "guid": "a169bd9f40a2af44ea9457be103f12b0",
+  "name": "Boss_Thrall_Shaman_AbilityChop_AspectAbility"
+}

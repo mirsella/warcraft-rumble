@@ -1,0 +1,49 @@
+{
+  "$type": "Gryphon.Data.ArmyBuffMiniReplacement, Assembly-CSharp",
+  "m_requiredMini": "0c2fb278cb6e7944a8f420f7fd7ae890",
+  "m_miniReplacements": [
+    {
+      "m_replacementMini": "94deec638ffd165409f586393353f7c0",
+      "m_talentMappings": [
+        {
+          "m_talentToReplace": "67b0f0cfdd9a6af47bde11b581438e99",
+          "m_replacementTalent": "88c8dcceb9017224689667853edd842d"
+        },
+        {
+          "m_talentToReplace": "7ef98c8d9740b564691c482e60f5a098",
+          "m_replacementTalent": "2c76ce94310abb647b6239f1f1ec9a6a"
+        },
+        {
+          "m_talentToReplace": "7b4f3e9b9c884fe4384f74ad1e9c40b3",
+          "m_replacementTalent": "18ada1a5f09781547bf6fe8309615350"
+        }
+      ],
+      "m_useOriginalTalentIfNoTalentMappingMatches": true
+    },
+    {
+      "m_replacementMini": "7718a986267579b42a302b6401072f0e",
+      "m_talentMappings": [
+        {
+          "m_talentToReplace": "67b0f0cfdd9a6af47bde11b581438e99",
+          "m_replacementTalent": "5d6d1877ff3cdab4ea01e4429ee54bb7"
+        },
+        {
+          "m_talentToReplace": "7ef98c8d9740b564691c482e60f5a098",
+          "m_replacementTalent": "3cfe2d1bd482089409492f58282eb69b"
+        },
+        {
+          "m_talentToReplace": "7b4f3e9b9c884fe4384f74ad1e9c40b3",
+          "m_replacementTalent": "be26269018be6964c95ec64199b1b3e3"
+        }
+      ],
+      "m_useOriginalTalentIfNoTalentMappingMatches": true
+    }
+  ],
+  "m_loopReplacementList": true,
+  "m_miniReplacementKey": "3f5953730e8a6e84db6105df47fc601f",
+  "m_wholeArmy": false,
+  "m_requiredFamily": "02d5cf81f23b6a9498da61ca8541056e",
+  "m_requiredTrait": "72661979dd2f41b49941107d40d6daa5",
+  "guid": "dfd693c2587c7e04297b656add8ab0ac",
+  "name": "Eclipse_ArmyBuffMiniReplacement"
+}

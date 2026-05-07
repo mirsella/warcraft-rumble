@@ -1,0 +1,65 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "d1c1fa61646f3694c83778ec9e859250",
+    "926fea8695cae374abc8134d8958d88d",
+    "e8a437e9fd853244ba7f115772168ce8",
+    "832beafe04b77c347beef39a5a5d5999",
+    "93566e26a0ff72c4a995ecb91c30f590",
+    "477da876b3d5aeb439249206b7e9d8b4",
+    "e751fe0636b452c45bdb9d52793c5e6a",
+    "60d398f33339a43c0ad0ee7a7d57db7d",
+    "5455892554eb74e48b9b685d68a7ad5c",
+    "6d44e5ddb00ecca4cab319978beecdf4"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Hand_L",
+      "m_position": "-0.5, 2, 1.5",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_R",
+      "m_position": "0.5, 2, 1.5",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "11612bb18cf6cdd46828d992a2680319",
+    "8497a2d7438e6984c9420e3596ab24fb",
+    "5aadc5f9dba93454fb2282fe843de92d"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_talent": "55337a04fac73064d954a8b520de0a16",
+      "m_aspects": [
+        "46625d6e9f12c7b4b8a29e04b131f189",
+        "d1b9839b5661d2746a6ea496d2373a38"
+      ]
+    },
+    {
+      "m_talent": "25c1387183e1276428345a2aeb68d210",
+      "m_aspects": [
+        "f3c77eda94e47e44b8e8d10f2147acff",
+        "ada56a3f63ae61548b6ae33b201c4432"
+      ]
+    },
+    {
+      "m_aspects": [
+        "ada56a3f63ae61548b6ae33b201c4432"
+      ]
+    }
+  ],
+  "m_scriptLines": [
+    "015bbce3f2a446659175c8b9d0dcbb05",
+    "b37f71191bb148a7b4e00927f2592be7"
+  ],
+  "guid": "d1d462725d1f8d04980fa8b2e55a2481",
+  "name": "Firehammer_Unit"
+}

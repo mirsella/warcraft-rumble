@@ -1,0 +1,28 @@
+{
+  "$type": "Gryphon.Data.AspectChainMissile, Assembly-CSharp",
+  "m_bounceCount": 20,
+  "m_initialSearchRings": [
+    {
+      "m_range": "5",
+      "m_height": "20",
+      "m_teamAlignment": "Enemy",
+      "m_worldLayer": "Unit,Building"
+    }
+  ],
+  "m_bounceSearchRings": [
+    {
+      "m_range": "3",
+      "m_height": "20",
+      "m_teamAlignment": "Enemy",
+      "m_worldLayer": "Unit"
+    }
+  ],
+  "m_maxSpeed": "60",
+  "m_pitchArc": "20",
+  "m_impactRange": "0.050049",
+  "m_impactOperations": [
+    "4e82f9a71fc8f344c980f4cdafb5d0c9"
+  ],
+  "guid": "c226477d9ba21234b91afaeb245fe893",
+  "name": "ChainLightning_ThrallVariant_Missile_AspectChainMissile"
+}

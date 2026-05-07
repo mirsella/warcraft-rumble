@@ -1,0 +1,34 @@
+{
+  "$type": "Gryphon.Data.OperationSpawn, Assembly-CSharp",
+  "m_locationSpawn": "Caster",
+  "m_ignoreLocationRotation": true,
+  "m_useTeamDirection": true,
+  "m_projectionData": {},
+  "m_locationArmyInherit": "Source",
+  "m_locationParent": "Source",
+  "m_spawns": [
+    {
+      "m_assetReference": "dba7faa1fcfab4173aa1d962b13b0abc",
+      "m_modifications": [
+        "05fe4eaece8e65f4b9b6e7093a3da350",
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ]
+    },
+    {
+      "m_assetReference": "dba7faa1fcfab4173aa1d962b13b0abc",
+      "m_modifications": [
+        "05fe4eaece8e65f4b9b6e7093a3da350",
+        "0a4a90e466cf3c6408eefa5abf8fdff9",
+        "384026885ca1b3745a8f3d95894ef7e5"
+      ],
+      "m_offset": "1, 0"
+    }
+  ],
+  "m_checks": [
+    "820db47886461db4a93b95c772851d5f",
+    "4b52d2d77e77c8b4bb73fd6668d664a2"
+  ],
+  "guid": "bc3453c0f76d0e54db007b63cce19eb0",
+  "name": "Vultures_AbilityBiteHit_OperationSpawn"
+}

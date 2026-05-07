@@ -1,0 +1,37 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "9",
+  "m_minimumAcquireHeight": "-6",
+  "m_ignoreTaunter": true,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestTurnAngle",
+  "m_acquireRadius": "12.5",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.65",
+      "m_operations": [
+        "5ab143a27fb42b7458464b4ba0240c0d"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.35",
+      "m_phasePeriodSeconds": "1.5",
+      "m_operations": [
+        "22be8655780543d4ab6a92268f8e25c4"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_rotateTowardsTarget": false,
+  "m_periodSeconds": "2.4",
+  "m_totalAbilityTime": "20.0",
+  "m_losWorldMask": "Bounds",
+  "m_range": "12.5",
+  "m_ignorePathing": true,
+  "m_animParamName": "AbilityWrath",
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 2,
+  "guid": "ea1f1950e72037647bc6a174d1983934",
+  "name": "Boss_Ragnaros_AbilityWrath_AspectAbility"
+}

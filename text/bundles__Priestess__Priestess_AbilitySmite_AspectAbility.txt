@@ -1,0 +1,29 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.53",
+      "m_operations": [
+        "09b04f6953e053e4180158ced50b8e09"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Hand_L"
+  ],
+  "m_periodSeconds": "2.35",
+  "m_totalAbilityTime": "2.35",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8",
+  "m_animParamName": "AbilitySmite",
+  "m_favorNewAbilities": true,
+  "m_priority": 1,
+  "guid": "9c33b4f3011393a4282182220f4c1c56",
+  "name": "Priestess_AbilitySmite_AspectAbility"
+}

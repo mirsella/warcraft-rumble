@@ -1,0 +1,32 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Self",
+  "m_canAcquireSelf": true,
+  "m_maximumAcquireHeight": "12",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "3",
+  "m_phases": [
+    {
+      "m_operations": [
+        "e165d04e2e6357f488838174b34dc78a"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_rotateTowardsTarget": false,
+  "m_periodSeconds": "0.1",
+  "m_totalAbilityTime": "0.1",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "3",
+  "m_requiresCharges": true,
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 1,
+  "m_maxStacks": 1,
+  "guid": "48a0e35f7cc393f4a960f461c9c78a39",
+  "name": "HumanBarracksStarter_AbilityIncomeIncrease_AspectAbility"
+}

@@ -1,0 +1,38 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Ally",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireStealthed": true,
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestLifeNormalized",
+  "m_acquireRadius": "8.5",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.45",
+      "m_operations": [
+        "96f5d6a8ce0e41e408ebd0757c7c20ca"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_attachmentPoints": [
+    "Ref_Hand_L"
+  ],
+  "m_isCombatAbility": false,
+  "m_checks": [
+    "32dfb059482848b4b9ce3656488b0140"
+  ],
+  "m_periodSeconds": "1.5",
+  "m_totalAbilityTime": "4.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "8.5",
+  "m_retainTarget": false,
+  "m_animParamName": "Heal",
+  "m_priority": 2,
+  "guid": "9ca4108ef2a5b674296c428cec3c0de9",
+  "name": "Shaman_AbilityChainHeal_AspectAbility"
+}

@@ -1,0 +1,20 @@
+{
+  "$type": "Gryphon.Data.AspectModifier, Assembly-CSharp",
+  "m_modifierList": [
+    {
+      "m_additiveMultiplier": "0.350098"
+    },
+    {
+      "m_additiveMultiplier": "0.350098",
+      "m_modType": "MovementSpeed"
+    },
+    {
+      "m_additiveMultiplier": "0.350098",
+      "m_modType": "RotationSpeed"
+    }
+  ],
+  "m_initialDuration": "500.0",
+  "m_maxStacks": 3,
+  "guid": "38c4be933e43a1e40bce79ec265f5079",
+  "name": "HoggerLeader_AspectModifier_Relentless"
+}

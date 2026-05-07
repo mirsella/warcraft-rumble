@@ -1,0 +1,34 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Ally",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "9",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.5",
+      "m_operations": [
+        "2326421ccaa113549896e1930a442323"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_checks": [
+    "f07e8edc1888b854aaa752401bf8f0e5",
+    "855e5e5f205da9442bccc8293c4910cb"
+  ],
+  "m_periodSeconds": "1.4",
+  "m_totalAbilityTime": "10.0",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "9",
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityDeathPact",
+  "m_priority": 2,
+  "guid": "45536b4d0babdfe4681775d21e8b04d9",
+  "name": "BaronRivendareLeader_AbilityDeathPact_AspectAbility"
+}

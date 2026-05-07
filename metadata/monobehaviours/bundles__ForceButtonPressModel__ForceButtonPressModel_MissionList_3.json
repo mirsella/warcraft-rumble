@@ -1,0 +1,72 @@
+{
+  "asset_file": "CAB-46d44cbcfc119cb68e6ff5b167384b70",
+  "container_paths": [
+    "c4f2fe016fa0d484780ea4ccda0dc2f2"
+  ],
+  "name": "ForceButtonPressModel_MissionList_3",
+  "object_type": "MonoBehaviour",
+  "path_id": -7609443776717413549,
+  "typetree": {
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 24,
+      "m_PathID": -7091797278799882997
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "ForceButtonPressModel_MissionList_3",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 7772123839514144043
+    },
+    "m_configurations": [
+      {
+        "<EffectPrefab>k__BackingField": {
+          "m_FileID": 7,
+          "m_PathID": -1679581037983724686
+        },
+        "<PopupDataModel>k__BackingField": {
+          "m_FileID": 25,
+          "m_PathID": 6278722005261605417
+        },
+        "<ReparentAndCenter>k__BackingField": 0,
+        "<SoftRefPopupDataModelGuid>k__BackingField": "",
+        "m_parentFeature": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "<EffectPrefab>k__BackingField": {
+          "m_FileID": 7,
+          "m_PathID": -1679581037983724686
+        },
+        "<PopupDataModel>k__BackingField": {
+          "m_FileID": 7,
+          "m_PathID": 5757248689151721212
+        },
+        "<ReparentAndCenter>k__BackingField": 0,
+        "<SoftRefPopupDataModelGuid>k__BackingField": "",
+        "m_parentFeature": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    ],
+    "m_drawEffectsWaitTime": 0.20000000298023224,
+    "m_forceButtonPressWaitTime": 0.0,
+    "m_optionalModules": [],
+    "m_parentLocation": {
+      "m_FileID": 7,
+      "m_PathID": 1749755451336079182
+    },
+    "m_resumeWaitTime": 0.0,
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

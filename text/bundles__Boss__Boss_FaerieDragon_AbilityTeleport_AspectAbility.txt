@@ -1,0 +1,50 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_acquireAlignment": "Self",
+  "m_canAcquireSelf": true,
+  "m_maximumAcquireHeight": "1",
+  "m_minimumAcquireHeight": "-1",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "1",
+  "m_ignoreTargetsPredictedToDie": false,
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.9",
+      "m_operations": [
+        "8a0acd4cf90fd404eb0036a8e531913a"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.3",
+      "m_operations": [
+        "b027c0a307784e94ba3acb3847d83f47"
+      ],
+      "m_animParamName": "AbilityTeleport"
+    },
+    {
+      "m_operationSeconds": "0.05",
+      "m_operations": [
+        "6707e01b7da3233428b25a433d992d16",
+        "367505a8ed29bba4ea7c4a6924ebeaa7"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_isCombatAbility": false,
+  "m_rotateTowardsTarget": false,
+  "m_periodSeconds": "3.3",
+  "m_totalAbilityTime": "12.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_range": "1",
+  "m_ignorePathing": true,
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityTeleport",
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 2,
+  "guid": "db5c642721cffed46846b1735d6f098c",
+  "name": "Boss_FaerieDragon_AbilityTeleport_AspectAbility"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "Gryphon.Data.CheckSearch, Assembly-CSharp",
+  "m_locationSearch": "Caster",
+  "m_radiusInclusionRule": "None",
+  "m_rings": [
+    {
+      "m_arc": "190",
+      "m_offsetArc": "-90",
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "20",
+      "m_relativeRadius": "15",
+      "m_teamAlignment": "Enemy"
+    }
+  ],
+  "m_value": 1,
+  "m_compare": "GreaterThanOrEqualTo",
+  "guid": "bafc5a310e164d44f87b9d8fb68bd833",
+  "name": "Boss_Ragnaros_AbilityMeleeSweepRightSulfuras_CheckSearch"
+}

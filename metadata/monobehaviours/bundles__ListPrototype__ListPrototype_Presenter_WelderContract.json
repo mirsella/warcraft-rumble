@@ -1,0 +1,52 @@
+{
+  "asset_file": "CAB-b80005ccdce42f13d137e10cea85ab42",
+  "container_paths": [
+    "6c93cc6481bcf447da2e9745ca490e25"
+  ],
+  "name": "ListPrototype_Presenter_WelderContract",
+  "object_type": "MonoBehaviour",
+  "path_id": -3104348233621878705,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "ListPrototype_Presenter_WelderContract",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 6244205544174755609
+    },
+    "m_containerType": {
+      "m_path": "Gryphon.Client.Framework.RumbleWeld.Prototype.WelderListPrototypePresenter"
+    },
+    "m_fieldDefinitions": [
+      {
+        "m_fieldId": {
+          "m_idString": "7637e7c2a98249f79c85a5d3bff4dc2d"
+        },
+        "m_fieldType": {
+          "m_path": "Gryphon.Client.Framework.RumbleWeld.WelderListItemDataShell, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+        },
+        "m_name": "ListItemDataShell",
+        "m_path": {
+          "m_containerType": {
+            "m_path": ""
+          },
+          "m_path": "ListItemDataShell"
+        }
+      }
+    ],
+    "m_objectDefinitions": [
+      {
+        "m_name": "AddWhiteButton",
+        "m_objectId": {
+          "m_idString": "ca081c2307704e46b4b99d5e79cbdc93"
+        },
+        "m_objectType": 1
+      }
+    ],
+    "m_signalDefinitions": [],
+    "m_textDefinitions": []
+  }
+}

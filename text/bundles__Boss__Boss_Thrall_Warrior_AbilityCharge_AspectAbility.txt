@@ -1,0 +1,35 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "HighestLifeMaximum",
+  "m_acquireRadius": "12.5",
+  "m_minimumAcquireRadius": "3",
+  "m_phases": [
+    {
+      "m_operations": [
+        "fc40c78679a04704ba410939d24576bd"
+      ]
+    }
+  ],
+  "m_arc": "180",
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "0.5",
+  "m_totalAbilityTime": "15.0",
+  "m_addIncomingDamageToTarget": false,
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "12.5",
+  "m_acquirePathLimit": "15",
+  "m_acquirePathConeOffset": "-6",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityCharge",
+  "m_initialCharges": 1,
+  "m_priority": 5,
+  "guid": "bfce2b08a8071e54e8e060c79e010076",
+  "name": "Boss_Thrall_Warrior_AbilityCharge_AspectAbility"
+}

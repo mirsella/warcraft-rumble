@@ -1,0 +1,1333 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "IGM_Strings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "64b783fac2e8b594e9fbc9fee251d34c"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "514f50739bb244ec9f4f4d6872f80804"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "63a297dcfa87469faa63958d3545180e"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "0c6b0c2bf45f4b1485611f5cafff44b0"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "e73228e60c5d4dd0b0fdcb900df8a978"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "7e5a6b6efe7b4b8e9e34326aa2daa028"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "4c206d2b44884180a516f3f9bf9c9c90"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "3bac96fd2c994248ad0e6bd6e02358fb"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "a040decb339c46b39557646144601669"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "b52ca83bf2174f1f9572ed15f94a31b4"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "40e11b41d95d4ceeb0a9905c2fa06287"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "0d0fc2a6cf0d42dabffa70fcd9bdcf68"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "23abbb0843e1442095ef0ac24bd2c7fd"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "83925000694941378877bdd1926b42c8"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "IGM_Fab_Template_Var_Horde",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Next Button String",
+      "Id": "0259353036884c4283cb17d301730557"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "02d5011e2c574432a310d1f0d85ba32e"
+    },
+    {
+      "ObjectName": "IGM_Template_InfoPopupDataModel",
+      "KeyFilter": "UI/TutorialPopups",
+      "Context": "Info popup title",
+      "ContentCreatorComment": "",
+      "Id": "0a079bdc135b42d4a575d28e8ad90160"
+    },
+    {
+      "ObjectName": "IGM_Anniversary_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "01fbae58c3784bce83d659175a3c41e2"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek1_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key for Week 1 of Hallows Event",
+      "Id": "034290d14e6d4553a91dcfe43dcfe770"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek1_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Title for Week 1 of Hallows Event",
+      "Id": "03dc201338594cd2a8557a5e3fd00ed7"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek3_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Title for Week 3 of Hallows Event",
+      "Id": "0764c9e4bebe4c9e992a5ba45f3c9f1f"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "0b66c0d620314583b7159e4dd53dac19"
+    },
+    {
+      "ObjectName": "IGM_Anniversary_3_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key 3 for Annivrsary IGM",
+      "Id": "0c5ec358659d4f87b2837b1575660b18"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/IGM_Fab_Survey/DialogAnchor/DialogGroup/OptionsPanel/PlayButton/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "0cd8511376624de2b5255dcc67a102f5"
+    },
+    {
+      "ObjectName": "IGM_Horde_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "10685226b178428987f404e25d4ac3ee"
+    },
+    {
+      "ObjectName": "IGM_MoltenCore_Entry.data",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "0f022868eee34913b4a6e313098e56dc"
+    },
+    {
+      "ObjectName": "IGM_Loadouts_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Let's Rumble Button",
+      "Id": "11ae0afbd9514d39b5076abc5244dcaf"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek3_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "3rd Week Eyecatch Text",
+      "Id": "1279f8497847404596439e74048b115e"
+    },
+    {
+      "ObjectName": "IGM_Season8_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key for Season 8 In Game Message",
+      "Id": "1314823f63c74afcaae9ea0cdc815073"
+    },
+    {
+      "ObjectName": "IGM_Loadouts_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "13f94c01c84f40f2b0eb689dc382b62b"
+    },
+    {
+      "ObjectName": "IGM_Loadouts_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "14492198cf224001806c0b5f170f7716"
+    },
+    {
+      "ObjectName": "IGM_Fab_Sylvanas2",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Button for Hallows Event",
+      "Id": "145875ae7d3144e5bdeae1fd21b6284a"
+    },
+    {
+      "ObjectName": "IGM_Anniversary_4_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key 4 for Annivrsary IGM",
+      "Id": "15169e987eea4d65be923422127324a2"
+    },
+    {
+      "ObjectName": "IGM_ArthasWind_Entry.data",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Button for Hallows Event",
+      "Id": "1594fca05cb3493cbd248bdc74947c45"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek3_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "3rd Week Long Description",
+      "Id": "16c80b66b27444ce9a116dfc8c9de27c"
+    },
+    {
+      "ObjectName": "IGM_MoltenCore_Entry.data",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "1c7bbf3d19ae4462874172cbabe03dc3"
+    },
+    {
+      "ObjectName": "IGM_PreGadgetBonanza_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "",
+      "Id": "1c804feff1bc43b8bf74766b00e0b0f8"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek3v2_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key for Week 3 of Hallows Event",
+      "Id": "1d53451637f1484ea0d42290b85edb6b"
+    },
+    {
+      "ObjectName": "IGM_Fab_FakeArthas",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Button for Hallows Event",
+      "Id": "1fcf9660717144ae8f4838e288f01133"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek1_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "231acb7714e2437ab24c90c5fd3e2c3d"
+    },
+    {
+      "ObjectName": "IGM_Pilgrims_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "244bd562a3c04781956fc1c6cb74a7ac"
+    },
+    {
+      "ObjectName": "IGM_PreGadgetBonanza_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "2450065bd6774b1abd1b3552371b0dfe"
+    },
+    {
+      "ObjectName": "IGM_Template_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "2642d8f983aa4d5a9c662f85d7541cb7"
+    },
+    {
+      "ObjectName": "IGM_ArthasWind_Entry.data",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "26ca163b4d6048afba04497c800210ba"
+    },
+    {
+      "ObjectName": "IGM_GadgetBonanza_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "26d9d52b09d44407a68b523776f52578"
+    },
+    {
+      "ObjectName": "IGM_Priestess_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "28c4c998b49c48d0afe942933751aa05"
+    },
+    {
+      "ObjectName": "IGM_Anniversary_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key 1 for Annivrsary IGM",
+      "Id": "2ac3248d96dc4ba7ac39c9ff5a085c94"
+    },
+    {
+      "ObjectName": "IGM_Priestess_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "2b20625acc9242f489dd1a19f9fdbaaa"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/IGM_Fab_Template_Var_Loadouts/DialogAnchor/DialogGroup/IGMDisplayGroup/IGM_Fab_Template_Display_Var_VisualInfo_2/IGMImage/Label1_05",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Loadout IGM Cancel",
+      "Id": "2c88119ee1604cebabaab478d9fc8c8d"
+    },
+    {
+      "ObjectName": "IGM_WindsOfChange_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "2d9765ae608b4314b174892331bcb601"
+    },
+    {
+      "ObjectName": "IGM_RaidMatch_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "2f39b91794164047a77588a3d0cdfa7c"
+    },
+    {
+      "ObjectName": "IGM_UnitEvents_Mountaineer_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "IGM Descriptive text for Mountaineer",
+      "Id": "2c48941392d44396b3f0007f6ab61491"
+    },
+    {
+      "ObjectName": "IGM_ArthasWind_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "2c8183bafb504a279efc387196b19e1f"
+    },
+    {
+      "ObjectName": "IGM_Arthas_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "2daf155fdd6a4baf96c052378db7b7a3"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/IGM_Fab_Template_Var_Loadouts/DialogAnchor/DialogGroup/IGMDisplayGroup/IGM_Fab_Template_Display_Var_VisualInfo_2/IGMImage/Label1",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Loadout IGM Page 2 Text 1",
+      "Id": "2c846c79ed3e42e8a842a8902f212314"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek2_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "2fa044c023584adeb3a2f0cdbdeb36a7"
+    },
+    {
+      "ObjectName": "IGM_MoltenCore_Entry.data",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "30523373bfcf4208a7beebb116ce4597"
+    },
+    {
+      "ObjectName": "IGM_Arthas_Key.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "",
+      "Id": "33a97f7e57b54ccc96cf72fd35819eb4"
+    },
+    {
+      "ObjectName": "IGM_Loadouts_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "328e120e7529477391e06f70d92a686b"
+    },
+    {
+      "ObjectName": "IGM_Mountaineer_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "355ac291a14a4c7ba02968b67a8eb08a"
+    },
+    {
+      "ObjectName": "IGM_WindsOfChange_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "37b70d1f5913414698f67c26d0fe4328"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "38654f78599d4ca8872a0f200f5248b8"
+    },
+    {
+      "ObjectName": "IGM_Fab_Anniversary2",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Button at end of IGM",
+      "Id": "3a28e20298584bf5858b2763caadb4ce"
+    },
+    {
+      "ObjectName": "IGM_Horde_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "3bc92739cf8f4e7ab2925c0e0ad3b8f3"
+    },
+    {
+      "ObjectName": "IGM_Survey_Entry.data",
+      "KeyFilter": "UI/Popups",
+      "Context": "IGM Popup Label",
+      "ContentCreatorComment": null,
+      "Id": "3f9312cc349e42239329fd2e86693709"
+    },
+    {
+      "ObjectName": "IGM_Sylvanas_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "3faeb6abd1904f2fbab697ac14527c78"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek1_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "407fc1d0ba5f488bb5cbe7dd20ad41b2"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek1_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "418ea719d1444a269a36f12df928f039"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek2_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "2nd Week Long Description",
+      "Id": "423b3ea099824ee69abb4b780af4ff5c"
+    },
+    {
+      "ObjectName": "IGM_Horde_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "423e083350fb4baebaf8cad930b4095c"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek1_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Button for Hallows Event",
+      "Id": "43182de9e47049c9a5f0459bbc28f621"
+    },
+    {
+      "ObjectName": "IGM_PvpRevamp_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "451120d03f2345f1bb87852522bac284"
+    },
+    {
+      "ObjectName": "IGM_ArthasWind_Entry.data",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "453e1a6890894b92be4c9ef1c7c7dc15"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "467d87a438144ca9afb6a8ca64443bd8"
+    },
+    {
+      "ObjectName": "IGM_Priestess_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "469af17d3b9d4760a91e8c3e8a66a4fe"
+    },
+    {
+      "ObjectName": "IGM_WindsOfChange_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "478bbf52a01c4831ace24ec913cac2e3"
+    },
+    {
+      "ObjectName": "IGM_RaidMatch_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "487b7626b319445181c74e4d983e6c94"
+    },
+    {
+      "ObjectName": "IGM_UnitEvents_Mountaineer_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "IGM Sub title for Mountaineer",
+      "Id": "46bd4c461e0a4edeae0d829da1cf9f42"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "4a305115c9714d02adf8aeca84bb70cb"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek1_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "1st Week Eyecatch Text",
+      "Id": "4ac3305e42e5421cb1926e9205a02b20"
+    },
+    {
+      "ObjectName": "IGM_PvpRevamp_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "4e25f723d26b459c8235f25d14a001df"
+    },
+    {
+      "ObjectName": "IGM_Season8_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "The second bubble text for season ending In Game Message",
+      "Id": "4e95c334ec134efc9bce3e47bc6fe425"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek2_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "4f07e305366149448bc85590832e6675"
+    },
+    {
+      "ObjectName": "IGM_Sylvanas_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "5264215ed7e048a5be3292231f97ec1f"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek2_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "536d817dd8c94151ba468bcbe76e161a"
+    },
+    {
+      "ObjectName": "IGM_Braze_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "674975a23b7342e7abf49302fc86054c"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek1_UIDisplaySequence_PlayerProfileKeyv2.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key for Week 1 of Hallows Event version 2",
+      "Id": "4f8b2d025754461e92b1b29ae5486328"
+    },
+    {
+      "ObjectName": "IGM_Survey_Entry.data",
+      "KeyFilter": "UI/Popups",
+      "Context": "IGM Popup Label",
+      "ContentCreatorComment": "NA",
+      "Id": "563860b5a5e447a89385e4f55c1a60ac"
+    },
+    {
+      "ObjectName": "IGM_Mountaineer_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "56e20f3fcdd34b6eba0669a0dd8a273e"
+    },
+    {
+      "ObjectName": "IGM_Pilgrims_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "57e06917b6f04d2eb03a52fc1b64403f"
+    },
+    {
+      "ObjectName": "IGM_GadgetBonanza_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "5a5372f2416b4719af51438fb3818cf4"
+    },
+    {
+      "ObjectName": "IGM_Horde_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "5bf98a70ddbe430db1e22054b9486775"
+    },
+    {
+      "ObjectName": "IGM_RaidMatch_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "5e98ce743e4f4324b43bd90d54a62e7c"
+    },
+    {
+      "ObjectName": "IGM_Horde_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "61275fd00ba442a388446a3f8d42bb75"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/IGM_Fab_Template_Var_Loadouts/DialogAnchor/DialogGroup/IGMDisplayGroup/IGM_Fab_Template_Display_Var_VisualInfo_2/IGMImage/Label1_04",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Loadout IGM Mini description",
+      "Id": "642fe148db7c44369a18b847d98de9bf"
+    },
+    {
+      "ObjectName": "IGM_MoltenCore_Entry.data",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "67a9dad869a3401782cbd3e2265e7a85"
+    },
+    {
+      "ObjectName": "IGM_ArthasWind_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "682b95ba3a824acbbf364e6eef613579"
+    },
+    {
+      "ObjectName": "IGM_GadgetBonanza_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "6a5ec2f0a95d4b59b93c4ca798931ded"
+    },
+    {
+      "ObjectName": "IGM_Arthas_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "6db1bf6dd454463f9d18187e19fe472c"
+    },
+    {
+      "ObjectName": "IGM_Template_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "6f60d9c3a0b64ed289648a2de94ef4a0"
+    },
+    {
+      "ObjectName": "IGM_RaidMatch_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "72f4177c54014e6c883dfc4e1d4a2aba"
+    },
+    {
+      "ObjectName": "IGM_Braze_InfoPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "761e8b6c97c34b1c9cf6150ebf27fd41"
+    },
+    {
+      "ObjectName": "IGM_GadgetBonanza_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": null,
+      "Id": "7290515c26884de698256bf08974ffeb"
+    },
+    {
+      "ObjectName": "IGM_Sylvanas_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "7394c4c292c74c3c92f284f92b32d17c"
+    },
+    {
+      "ObjectName": "IGM_WindsOfChange_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "757a8b877afe45939dfbc74289b6140b"
+    },
+    {
+      "ObjectName": "IGM_Sylvanas_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "77636fb56979453c84a315f9b3aa4973"
+    },
+    {
+      "ObjectName": "IGM_PvpRevamp_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "78ccf6c923264bd9852a5d8ab31ecf0f"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/IGM_Fab_Template_Var_Loadouts/DialogAnchor/DialogGroup/IGMDisplayGroup/IGM_Fab_Template_Display_Var_VisualInfo_2/IGMImage/Label1_03",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Loadout IGM Import Loadout",
+      "Id": "7a13271c6d7b4550a6db0e11975b3d16"
+    },
+    {
+      "ObjectName": "IGM_Patches_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "7ad0e4803b1946dc9d2d51fdc4507ed7"
+    },
+    {
+      "ObjectName": "IGM_Template_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "7aeea3f53a88444abfafb87034e02c82"
+    },
+    {
+      "ObjectName": "IGM_Anniversary_2_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key 2 for Annivrsary IGM",
+      "Id": "7cedfbb29eef409ea7f48f61cb57d008"
+    },
+    {
+      "ObjectName": "IGM_ArthasWind_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "7dad1b39c59746328b2b2cd2a31aec23"
+    },
+    {
+      "ObjectName": "IGM_Priestess_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "7f191401dd094bbd991a67bb1856e36f"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/IGM_Fab_Template_Var_Loadouts/DialogAnchor/DialogGroup/IGMDisplayGroup/IGM_Fab_Template_Display_Var_VisualInfo_2/IGMImage/Label1",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Loadout IGM Copy",
+      "Id": "7f7b2df7515c4ec2a450116a916083bd"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/IGM_Fab_Template_Base/DialogAnchor/DialogGroup/OptionsPanel/PlayButton_01/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Next Button String",
+      "Id": "7fe904e755f84fc39fda41387a6de601"
+    },
+    {
+      "ObjectName": "IGM_GadgetBonanza_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile key for gadget bonanza launch IGM",
+      "Id": "82060198fa074f32bc633448ecb7db5c"
+    },
+    {
+      "ObjectName": "IGM_Priestess_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "8341469d5b4041619999594c4270dfef"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/IGM_Fab_Template_Var_Loadouts/DialogAnchor/DialogGroup/IGMDisplayGroup/IGM_Fab_Template_Display_Var_VisualInfo_2/IGMImage/Label1_01",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Loadout IGM Page 2 Import",
+      "Id": "8437abd5a5394ec0bae3b63da752b908"
+    },
+    {
+      "ObjectName": "IGM_Mountaineer_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "IGM Title",
+      "Id": "8495802d8b754136823f95f3d4c8213e"
+    },
+    {
+      "ObjectName": "IGM_Patches_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "8919ade336054f019c3e6d6df2be3492"
+    },
+    {
+      "ObjectName": "IGM_Season8_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "The first bubble text for season ending In Game Message",
+      "Id": "8966a926e7f542208e5157325b7eb147"
+    },
+    {
+      "ObjectName": "IGM_Priestess_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "8a2c78ad1d4b4ab5bd59f9f3f7173a53"
+    },
+    {
+      "ObjectName": "IGM_GadgetBonanza_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "8cfcd35f7d364055b958b7074053e1ea"
+    },
+    {
+      "ObjectName": "IGM_Anniversary_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key for Week 1 of Hallows Event",
+      "Id": "8c3ae5e46e114741bdf9b25f1af860ae"
+    },
+    {
+      "ObjectName": "IGM_Survey_Entry.data",
+      "KeyFilter": "UI/Popups",
+      "Context": "IGM Popup Label",
+      "ContentCreatorComment": null,
+      "Id": "90051dd94e3d426cbee57dd61a69bda7"
+    },
+    {
+      "ObjectName": "IGM_GadgetBonanza_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "91223c2559954dd9bd6d7dd2e077b519"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "94dfdfd8ff444eee8cdd2af5bd834dad"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek2_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "95c5f551b0aa47baba929dda75584e0e"
+    },
+    {
+      "ObjectName": "IGM_Sylvanas_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "975319ef386f48639fbd43d4fb6b3d5d"
+    },
+    {
+      "ObjectName": "IGM_ArthasWind_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "98cc0378b90749e5b72c649a57e3c4ed"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek3_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "99ce7925536543c88af0040e2db0e31b"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek3_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key for Week 3 of Hallows Event",
+      "Id": "99d3b240d8024e6fa17cd33f356a4b5e"
+    },
+    {
+      "ObjectName": "IGM_Pilgrims_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "9a342e5b483041a7a5a2acecd8097c4d"
+    },
+    {
+      "ObjectName": "IGM_Fab_FakeArthas",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Button for Hallows Event",
+      "Id": "9c8fe4951e3e42f79d41ec0bf0ef5c92"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "9f719f6ef1aa4e569b9979656c9cf448"
+    },
+    {
+      "ObjectName": "IGM_Loadouts_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "a17a1feb6a6545ed8acc2c04ea40d384"
+    },
+    {
+      "ObjectName": "IGM_ArthasWind_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "a3304ccfe14e404abdabb821897475d6"
+    },
+    {
+      "ObjectName": "IGM_Mountaineer_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "a4d991c78bc74809b87f4bc9a2543d8f"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "a55bdf5d08224cdeb5215c648b2143a5"
+    },
+    {
+      "ObjectName": "IGM_Arthas_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "a796f1f313144f19984e6fe281a478b0"
+    },
+    {
+      "ObjectName": "IGM_Pilgrims_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "aa21ce0f5e3f42a4af1424955e064cf5"
+    },
+    {
+      "ObjectName": "IGM_ArthasWind_Entry.data",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "aa4ea0f3a23e48e69788ba7ef948ed67"
+    },
+    {
+      "ObjectName": "IGM_Pilgrims_1_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key 1 for Annivrsary IGM",
+      "Id": "aa916f93e12e4388bd2c3cebe6571ea3"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek3_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "aaa319e3086c4d8897c214f0acc4f1ce"
+    },
+    {
+      "ObjectName": "IGM_ArthasWind_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "aaf7da31d46348f4a26dd3bbfca78357"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek1_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "1st Week Long Description",
+      "Id": "ab06201b0e894b2783267893ebd6e0cb"
+    },
+    {
+      "ObjectName": "IGM_Survey_Entry.data",
+      "KeyFilter": "UI/Popups",
+      "Context": "IGM Popup Label",
+      "ContentCreatorComment": null,
+      "Id": "af0234e6377142968d0f163c62c8dc70"
+    },
+    {
+      "ObjectName": "IGM_Sylvanas_UIDisplaySequence_PlayerProfileKeyv2.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key for Week 1 of Hallows Event version 2",
+      "Id": "af366b89e83b44489f1649018247776d"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek2_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "b0f92841dbe94aa4a5e31cef12826ccf"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/IGM_Fab_Template_Var_Loadouts/DialogAnchor/DialogGroup/IGMDisplayGroup/IGM_Fab_Template_Display_Var_VisualInfo_2/IGMImage/Label1_06",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Loadout IGM Confirm",
+      "Id": "b1fe0fab4f8d4c5bbfdd30daa2c2cb86"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/IGM_Fab_Template_Var_Loadouts/DialogAnchor/DialogGroup/IGMDisplayGroup/IGM_Fab_Template_Display_Var_VisualInfo_2/IGMImage/Label1_02",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Loadout IGM Army Upgrade",
+      "Id": "b31697c4a9a449829d787fa7fd1ee74e"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/IGM_Fab_Template_Var_Loadouts/DialogAnchor/DialogGroup/IGMDisplayGroup/IGM_Fab_Template_Display_Var_VisualInfo_2/IGMImage/Label1_01",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Loadout IGM Import",
+      "Id": "b491bc9706f943beaf3cd0d2448623a7"
+    },
+    {
+      "ObjectName": "IGM_Loadouts_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "b5da8095b0ba4e06a418afb7f05896ad"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "b61ed3b0b50d4e07b79652cab504dc40"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "b8a36e78d0fc4edcbef48b36a0e4b222"
+    },
+    {
+      "ObjectName": "IGM_PvpRevamp_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "bb1a657f7c3a450ab758bf3981e32004"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "bf791314e7c24d5490427542bc108700"
+    },
+    {
+      "ObjectName": "IGM_Loadouts_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "bfb0ead79dd9404cb975b249782b2ee2"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek2_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "bfb96fc603854dfc9a0a98afd7154ee6"
+    },
+    {
+      "ObjectName": "IGM_Horde_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "c0adeec029544542b95d90ff11fe0fc8"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek3_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "c47243c870954d92bb0a6fdd62c29c3e"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek2_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "c5b0bc9395bd463d8e6c657841039898"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "c70d203f2f7147ef883d0d983332a955"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek3_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "c8364813042e4b30a19c5d7c52e9af44"
+    },
+    {
+      "ObjectName": "IGM_PreGadgetBonanza_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile key for pre gadget bonanaza IGM",
+      "Id": "c9cd4791f03c4bcabeeedb12148e6be0"
+    },
+    {
+      "ObjectName": "IGM_Sylvanas_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "ca1cd29804344a2aa8fa58effa5f5b2e"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek1_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Hallow's Event Title",
+      "Id": "cc6da8644c8f4d4c8dfd4b11bd291950"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek3_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key for Week 1 of Hallows Event",
+      "Id": "cf34ce875d5a4ffba02d9be59dcc300d"
+    },
+    {
+      "ObjectName": "IGM_PreGadgetBonanza_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "d15f580148e14babb21f106d9f639222"
+    },
+    {
+      "ObjectName": "IGM_Loadouts_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "d297f5541c17488f8085e61b8ce6699f"
+    },
+    {
+      "ObjectName": "IGM_Loadouts_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "d3d696c60e3c4878b451b9db00ef9cf5"
+    },
+    {
+      "ObjectName": "IGM_Anniversary_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "d419e499200b4d73861523c9195c2149"
+    },
+    {
+      "ObjectName": "IGM_Anniversary_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "d5c11834a9d14ab48c9a85ac2b45dc99"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "d62e76c97fa1439a89d0cc5403d3f03d"
+    },
+    {
+      "ObjectName": "IGM_PvpRevamp_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "d7e36f7cccfb465c8730c0bc41b90d6f"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek2_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key for Week 2 of Hallows Event",
+      "Id": "dc2fe5eced744dc5a87b913885d7e5cf"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek2_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "Title for Week 2 of Hallows Event",
+      "Id": "de1979375275453a857510965906b876"
+    },
+    {
+      "ObjectName": "IGM_ArthasWind_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup Labels",
+      "ContentCreatorComment": "",
+      "Id": "dedef7609fd04ef49d55260d968dcf34"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "IronForgeHeader1",
+      "Id": "def32c35970e40539dd1da363890816b"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek2_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "2nd Week Eyecatch Text",
+      "Id": "df32cae1bf3842478762e4a3015a98aa"
+    },
+    {
+      "ObjectName": "IGM_IronForge_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "e1a9fc73ef5d4592b79ff154678f02b3"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek2v2_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key for Week 2 of Hallows Event",
+      "Id": "e4687a6989754956a3bd3cbb1d4cab19"
+    },
+    {
+      "ObjectName": "IGM_PvpRevamp_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "e9cdcd8ccb9b4f3a8410ca9ae24ec9a4"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek2_UIDisplaySequence_PlayerProfileKey.data",
+      "KeyFilter": "Profile/Key/Name",
+      "Context": "The name to display in when describing the profile field.",
+      "ContentCreatorComment": "Profile Key for Week 1 of Hallows Event",
+      "Id": "ebd6c7e49e0f4c54b1221a347b91fb5c"
+    },
+    {
+      "ObjectName": "IGM_Priestess_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "ee55865c83d64eb88386ea3f09999ba8"
+    },
+    {
+      "ObjectName": "IGM_ArthasWind_Entry.data",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "f2204fdbc52b4c78b73c787ea565edad"
+    },
+    {
+      "ObjectName": "IGM_Priestess_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "f526857810a14eb2887335331b21bae9"
+    },
+    {
+      "ObjectName": "IGM_Loadouts_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "f6764b2c0bff486c92e21a2d5062573a"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek1_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "f74786015a8a4865b933d5a462990341"
+    },
+    {
+      "ObjectName": "IGM_Anniversary_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "f95fb5bbfb2744fcbefc80a0e09584f8"
+    },
+    {
+      "ObjectName": "IGM_Anniversary_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "faa341e1ae304923a06ddcea0127b535"
+    },
+    {
+      "ObjectName": "IGM_GadgetBonanza_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "fb12148a76dd429289ca0a5cd99b572a"
+    },
+    {
+      "ObjectName": "IGM_Arthas_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "fc22bc79b6784930a0dbd5d947c4dac3"
+    },
+    {
+      "ObjectName": "IGM_Horde_Entry.data",
+      "KeyFilter": "IgmEntryData/data",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "fe2c74d6fb5b42898587c985bce6ce1d"
+    },
+    {
+      "ObjectName": "IGM_HallowsWeek1_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "ffe9664b7b0349669c8f201c054c3822"
+    }
+  ],
+  "guid": "e66814516c5f72541a99642e58a7aecb",
+  "name": "IGM_Strings"
+}

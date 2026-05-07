@@ -1,0 +1,157 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "5e2d8faaaaf928941a652ed12b01b2ba"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "ace609553da947468dd61a7714aa9f01"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "4a04d77c24954a14b2384acd8f898820"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "5075852ccf404dc2ba8ee6b9b14b948c"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "9d7ac4ea1232406197fee4d23ec744a8"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "69e536deda5d49cd993e9ca82617f127"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "35e3180be62546f78890350e310608ee"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "e6d095618e3e4093ad88240e3ece5576"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "304620eed53649d1863f00f492e96836"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "2a8cc4e83c60474583f1eda4d8d53ea2"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "13c6e6ce451147f990f5daf4fdef2a62"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "53d2eb2569d84001bdd126b79d468e0c"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "672bcdd1887a4449811efac5a42a5081"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "e702b2395fc940f2a755eef0588632a3"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "PlagueBomber_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "1f3b89701d1743069bd77a28dfd02414"
+    },
+    {
+      "ObjectName": "PlagueBomber_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "46dcc8c8c7254b46875b4b3f2bd07ebf"
+    },
+    {
+      "ObjectName": "PlagueBomber_Mini.data",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "526e65dd8fae479b829a182bc59feb53"
+    },
+    {
+      "ObjectName": "PlagueFarmer_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "52daf3b2e9a445e5a3c3bf0f278ce70e"
+    },
+    {
+      "ObjectName": "PlagueBomber_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "626286bf47054124962470f8a2ce20d0"
+    },
+    {
+      "ObjectName": "PlagueFarmer_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "855961e4bc9f460a8520f9e5ce4871d0"
+    },
+    {
+      "ObjectName": "PlagueFarmer_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "d10399aa405645578438fa440f762993"
+    },
+    {
+      "ObjectName": "PlagueFarmer_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "c688fc1ec23b48f8af3ac8bb3bb627a3"
+    },
+    {
+      "ObjectName": "PlagueFarmer_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "d5b1fd01e71b44d086f60e540513516a"
+    },
+    {
+      "ObjectName": "PlagueFarmer_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "4345349816f24154816f577c705c40e6"
+    },
+    {
+      "ObjectName": "PlagueBomber_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "dc3c0946fc4249e7b56faadde54b92f6"
+    },
+    {
+      "ObjectName": "PlagueBomber_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "ddc3222634014510ad34052c19fdc660"
+    },
+    {
+      "ObjectName": "PlagueFarmer_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "fe90832b66864772bf4184ba2cb135a0"
+    }
+  ],
+  "guid": "e61b08853b8ab6b40b6b0cebc07b8d53",
+  "name": "PlagueFarmer_Mini_MiniStrings"
+}

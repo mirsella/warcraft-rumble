@@ -1,0 +1,61 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "4",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.15",
+      "m_phasePeriodSeconds": "0.3",
+      "m_operations": [
+        "fa4f536b403e3e64182faf910e909bbc"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_phasePeriodSeconds": "0.3",
+      "m_operations": [
+        "fa4f536b403e3e64182faf910e909bbc"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.1",
+      "m_phasePeriodSeconds": "0.3",
+      "m_operations": [
+        "fa4f536b403e3e64182faf910e909bbc"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.08",
+      "m_phasePeriodSeconds": "0.3",
+      "m_operations": [
+        "fa4f536b403e3e64182faf910e909bbc"
+      ]
+    },
+    {
+      "m_operationSeconds": "0.15",
+      "m_phasePeriodSeconds": "0.6",
+      "m_operations": [
+        "fa4f536b403e3e64182faf910e909bbc"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_rotateTowardsTarget": false,
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604",
+    "05261f1a3c6f85f499c159da0465a4fc"
+  ],
+  "m_periodSeconds": "3.0",
+  "m_totalAbilityTime": "6.5",
+  "m_losWorldMask": "Bounds",
+  "m_range": "3",
+  "m_disableCloseEnoughPathingSearch": true,
+  "m_animParamName": "AbilityBlademaster",
+  "m_favorNewAbilities": true,
+  "m_priority": 1,
+  "guid": "4034bfe96907bbd43b0ecfb64f99d203",
+  "name": "GrommashLeader_TalentBladestorm_AspectAbility"
+}

@@ -1,0 +1,19 @@
+{
+  "$type": "Gryphon.Data.CheckSearch, Assembly-CSharp",
+  "m_locationSearch": "Caster",
+  "m_radiusInclusionRule": "None",
+  "m_rings": [
+    {
+      "m_arc": "160",
+      "m_offsetArc": "90",
+      "m_worldLayerMask": "Unit,Building",
+      "m_relativeHeight": "20",
+      "m_relativeRadius": "15",
+      "m_teamAlignment": "Enemy"
+    }
+  ],
+  "m_value": 1,
+  "m_compare": "GreaterThanOrEqualTo",
+  "guid": "081f4a239885a2f4994c8acf997fa0de",
+  "name": "Boss_Ragnaros_AbilityMeleeSweepLeftFist_CheckSearch"
+}

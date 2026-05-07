@@ -1,0 +1,171 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "7517c77f5ad9e9b4289ee20d0e524944"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "1fc7b4925c0e4635ab88f52076132fc9"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "bb24f47be77d4667a93364f30fe3ae06"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "438fdb369e5946cd8aad584bf80f158a"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "a5bda22bfcb742d2b1590b5ccc1a9b45"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "389ec09ec5164a7bb6393061f7ec7c08"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "43bae3e5a8a94bc697810c8d4a3928f5"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "819fed23b63f4084821ea482d1132ae0"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "920420bb1d08463fb00a838f5078373b"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "1e07119b515846fdaad4532c6e975d0b"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "fdf70a7a5abd41d7bebccae88d45730f"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "710a0dd107c94a08a1caa0b661dddf11"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "5f0aa1a8fdaa40edbb71313cf247586b"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "00482fefee0a46bf8e9a006dcb2023db"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Necromancer_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "3ea31ee383e5410d84e801bea9ea49e4"
+    },
+    {
+      "ObjectName": "Necromancer_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "74778ae563b0486e8146d9b02a9053e9"
+    },
+    {
+      "ObjectName": "Necromancer_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "98d55739509f40fb84f9e56f9274741d"
+    },
+    {
+      "ObjectName": "Necromancer_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "11addf0285dc4f77808a9b532f81f437"
+    },
+    {
+      "ObjectName": "NecromancerTutorial_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "c05261419cfd43ecb2713861da75aea3"
+    },
+    {
+      "ObjectName": "NecromancerTutorial_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "55c20ac9e21d408a828b81e89afb6891"
+    },
+    {
+      "ObjectName": "Necromancer_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "4edb72b45846435eaed52a2424cf9c5f"
+    },
+    {
+      "ObjectName": "Necromancer_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "e882437764aa4021b30be11e142e9d89"
+    },
+    {
+      "ObjectName": "Necromancer_JeweledSkulls_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "387405cdeaf9437589a29942aaf6fe22"
+    },
+    {
+      "ObjectName": "Necromancer_BreathoftheDying_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "7df9a3572cf14f8fbc6e9e363c286289"
+    },
+    {
+      "ObjectName": "Necromancer_ArmyoftheDead_Talent.data",
+      "KeyFilter": "Talent/Description",
+      "Context": "The description of what this talent does.",
+      "ContentCreatorComment": "",
+      "Id": "c32e28430e92467b98ac617db44a62f3"
+    },
+    {
+      "ObjectName": "Necromancer_ArmyoftheDead_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "461b73c438b24173b0817ede5bfbb5e9"
+    },
+    {
+      "ObjectName": "Necromancer_BreathoftheDying_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "49b6b67b113448e2831c53c01fb4b9a9"
+    },
+    {
+      "ObjectName": "Necromancer_JeweledSkulls_Talent.data",
+      "KeyFilter": "Talent/Name",
+      "Context": "The name of this talent.",
+      "ContentCreatorComment": "",
+      "Id": "bd74c92111d04ad285c5a5e632288cad"
+    },
+    {
+      "ObjectName": "Necromancer_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "f0f51083917d4c18a303a63e17d57ce7"
+    }
+  ],
+  "guid": "0d933b32a2d3604498ddb0b65b9edf4c",
+  "name": "Necromancer_Mini_MiniStrings"
+}

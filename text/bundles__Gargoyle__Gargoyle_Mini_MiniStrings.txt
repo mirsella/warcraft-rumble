@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "f8feadfd14efdef47bf562ae3726e7f1"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "1a71ad38078b408dab9e0ea1cfedfb4d"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "bef336f6fcee401e997a1f7f38e3345c"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "053ae066b25e4ec890728b64691af9be"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "3e3ce890a28b4c628ac2337acb105869"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "56824404bb26427fb142e7cb701181e0"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "a071c69b37d44612bc0652c038e85c2b"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "5bc5417cc15740fe995a4d50f365ff9d"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "b38b2e521a554ebebfc080c7a9bdcf14"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "b59906e873874f57bcfc81898d2d1fe0"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "7792b70377a8452db62a3fe75d6bf972"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "05fceeac5d7c4c3ab50f6a56cc3450e1"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "13918ce05b7c4126be4c5fb01a7389af"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "78ca5d8e823a45609e542fbf9836c14d"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Gargoyle_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "323fb321f09040d4b8bcad6758714965"
+    },
+    {
+      "ObjectName": "Gargoyle_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "48ead19b8b9c44a3b50a73fdbb2f57c2"
+    },
+    {
+      "ObjectName": "Gargoyle_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "2eb1e783d22c4f9a8c666c2cb05957a0"
+    },
+    {
+      "ObjectName": "Gargoyle_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "2f4145f76bfa4cd48b494f290a1395e9"
+    },
+    {
+      "ObjectName": "Gargoyle_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "6ca75080d79d49d4900837b9381577dc"
+    },
+    {
+      "ObjectName": "Gargoyle_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "8289f03d67ca4e6eb6c3294ed753c821"
+    },
+    {
+      "ObjectName": "Gargoyle_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "b3313e60f19647a1b8fc79cd9b2b5138"
+    }
+  ],
+  "guid": "4b037a2dab2d21b4aa1e2e4861bf26a6",
+  "name": "Gargoyle_Mini_MiniStrings"
+}

@@ -1,0 +1,76 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "3e26dbbf68d6b404588d5b41d76e00c8"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "b0383c24fd494e658d7eb91d689793e4"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "686553118cef4401a856d7dbdf6a418f"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "922dc65308cb4ea29141a8ca8ac96b41"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "71a158cec6e24b7fa268867a52c781a4"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "8e33352131cf492a89d396fc1483668d"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "13fac10d842140c692de2fa54e97206c"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "a98e7c8da9364c6eb3fd369cd7bd7619"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "5ca67f9ddc154a22a0e63f13081d8a49"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "85b69d452efe4e6b8a1f55975807280f"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "11fb7a83548045588bce2d0cf011a009"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "589ff9afe82d493099617ac6912ed593"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "0f53f034b7074ad0a4afe5b14b850b99"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "30f588607ced4b6298c3587a27f59865"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Darkspear Troll",
+      "Gender": "Male",
+      "AudioFileName": "DX_DarkspearTroll_Ready_01.wav",
+      "ObjectName": "DarkspearTroll_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "Standard warcraft troll",
+      "Id": "fa00b24e372d4538915b41666a623501"
+    }
+  ],
+  "guid": "ee317a3f8ce43764aa565fc4a31fc083",
+  "name": "DarkspearTroll_Mini_VoiceOverStrings"
+}

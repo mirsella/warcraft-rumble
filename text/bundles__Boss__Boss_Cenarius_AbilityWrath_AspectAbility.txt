@@ -1,0 +1,31 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "5",
+  "m_minimumAcquireHeight": "-5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "10",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.8",
+      "m_operations": [
+        "eb09c4e16ad0f4c48932d2ac7eda6688"
+      ]
+    }
+  ],
+  "m_attachmentPoints": [
+    "Ref_Weapon"
+  ],
+  "m_checks": [
+    "06f754a280234b742ad0b551834d037d"
+  ],
+  "m_periodSeconds": "1.3",
+  "m_totalAbilityTime": "1.4",
+  "m_lifeNormalizedLimit": "524287.999756",
+  "m_losWorldMask": "Bounds",
+  "m_range": "7.5",
+  "m_animParamName": "AbilityWrath",
+  "m_priority": 1,
+  "guid": "cab5bb5f00c9c384698a6bbaa72e4441",
+  "name": "Boss_Cenarius_AbilityWrath_AspectAbility"
+}

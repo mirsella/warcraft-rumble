@@ -1,0 +1,962 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "Shared_TraitStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "5c6b8aa438864f549be101e32f421dbf"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "d386021aa7ef40408c3b970ef5b6c31b"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "f3e8ddcaaa644de88b92b52e3fdef199"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "9034ad3bc91b4b4ba024197dabec2108"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "341023e1360742c9b7dcd7c4b5ead7b7"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "492a621687e548148164c9f3d1b2f981"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "930b56761ecf425ba794cbd89594963f"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "77fbbfaee05d4e53821a652135f731b4"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "d499fec3bd1c418ea63ba7042d7756cd"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "989c88bbdb7d4a89bb79cd905d1c8490"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "adb3eb272cb4409bb68bd823ef1f2f0e"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "db30e456d509439fb459c7e646db1824"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "8ffcfea99d134122803f7a098a43bbef"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "f664ad9c41364a8c8ccb525be3928586"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Resistant_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "00220e260b5e42c39447b1ffb5fa80f4"
+    },
+    {
+      "ObjectName": "Revive_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "02fc774d19d148e19badb17a7d479edb"
+    },
+    {
+      "ObjectName": "Unstoppable_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "0514b6a9ee0543dc95081ae34261531e"
+    },
+    {
+      "ObjectName": "Siege_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "05f0566747e54246b99d1923f10d9010"
+    },
+    {
+      "ObjectName": "Bombard_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "0965eba6366f468a8cbcb51f54ea13ee"
+    },
+    {
+      "ObjectName": "Rebirth_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "09e2b93bc05d47b791bbedf8dc381777"
+    },
+    {
+      "ObjectName": "Living_Seeds_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "0be205615f194f009b3cbc6c530cc8e7"
+    },
+    {
+      "ObjectName": "Mobile_Deploy_Zone_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "0c9b0f31537344789de8cc8a0551c609"
+    },
+    {
+      "ObjectName": "Stealth_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "0e188b4d4d0f44ddb2cc2bc19924840f"
+    },
+    {
+      "ObjectName": "Healer_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "0f4b189c4bd142b49cb9c0086daff3bf"
+    },
+    {
+      "ObjectName": "Unstoppable_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "0fb4bb032cf3448a8e7a4fa2a8fe0042"
+    },
+    {
+      "ObjectName": "Windrunner_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "100d6b6045e34959a5e57a15308d354f"
+    },
+    {
+      "ObjectName": "SeedsOfProtection_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "10c29ef9f6534b0b8fddea46e85f9249"
+    },
+    {
+      "ObjectName": "AttackRoot_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "130bdf5eb3254bb6a33e6e546f94c198"
+    },
+    {
+      "ObjectName": "Mobile_Deploy_Zone_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "14058c09169745b59959f14223f6f4ad"
+    },
+    {
+      "ObjectName": "Miner_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "1426efa23926425d9ac0c5f6b442ecf6"
+    },
+    {
+      "ObjectName": "AttackStun_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "16a32d323d464c39b590c9b7fd309cd7"
+    },
+    {
+      "ObjectName": "PctDamage_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "17a2940372d54b7fa45e901a1e97d834"
+    },
+    {
+      "ObjectName": "Leader_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "19a765b3a42b4f50a048f4fcb4e64bf4"
+    },
+    {
+      "ObjectName": "RemorselessWinter_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "1b478761a9b349af9c9578c48caf12e1"
+    },
+    {
+      "ObjectName": "Resistant_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "1bc6a9152fe746b39f681355814ea848"
+    },
+    {
+      "ObjectName": "Shapeshift_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": null,
+      "Id": "1bebacdcdcf643cfa89fa870c99e6f2f"
+    },
+    {
+      "ObjectName": "Haunt_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": null,
+      "Id": "1c14e5fa7c964bff9f1bf96e40064268"
+    },
+    {
+      "ObjectName": "Tank_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "1c402c4fe3cf47129d9de4082601d30c"
+    },
+    {
+      "ObjectName": "SeedsOfProtection_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "1c9d2479f4dc4c138ff8bf597643b720"
+    },
+    {
+      "ObjectName": "CheapShot_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "1dab152cd8344648b2730f28484f97f3"
+    },
+    {
+      "ObjectName": "SingleTarget_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "1e3c4ce3318640ab83a673cd7c3db1f5"
+    },
+    {
+      "ObjectName": "Armored_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "208134c8b9d74e07bb82b42eed282398"
+    },
+    {
+      "ObjectName": "Rebirth_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "22b2524538ed4eeda7813d01bd26832c"
+    },
+    {
+      "ObjectName": "Charge_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "23795dd4e7ce48ee8094ae79d8e075d8"
+    },
+    {
+      "ObjectName": "Brambles_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "24c0321dcdd243ecb82ce797b1bd8aae"
+    },
+    {
+      "ObjectName": "Detect_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "2e9903f04e144e7091d8a328dcaca608"
+    },
+    {
+      "ObjectName": "Poisonous_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "2ea5d38b8a694d0b96ea33cf120c9b8d"
+    },
+    {
+      "ObjectName": "EmeraldDream_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "2f761b32441f400db4a7e8ef8cef0230"
+    },
+    {
+      "ObjectName": "Possession_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "321e6730aa2840c0a6844e56f09dd06e"
+    },
+    {
+      "ObjectName": "Miner_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "3594cc43453e4e80b19876dfd0fe3ea6"
+    },
+    {
+      "ObjectName": "Possession_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "35c980c595be45758e829aaf9758dde3"
+    },
+    {
+      "ObjectName": "Burn_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "3681414536dc4428bc1d4f553c79f64c"
+    },
+    {
+      "ObjectName": "Longshot_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "371827df618f495292997549fcbe4390"
+    },
+    {
+      "ObjectName": "Detect_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "38531c4aaaf640d9bc48e95ce3e9e013"
+    },
+    {
+      "ObjectName": "Armored_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "3ac62f3f66fe4e34ade963a60342fcde"
+    },
+    {
+      "ObjectName": "Revive_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "3cc10832fa0145a39e2a0c87f784c569"
+    },
+    {
+      "ObjectName": "EmeraldDream_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "3f17b9a317064e858bd27980ca8a0459"
+    },
+    {
+      "ObjectName": "DeployStun_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "419dd475684a4b0ead8273edba1257f3"
+    },
+    {
+      "ObjectName": "Bloodlust_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "454ce646088d4d57a47aa362f6ddbcc6"
+    },
+    {
+      "ObjectName": "Unbound_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "483ad1a9b44d47058ac7f06fbb41b828"
+    },
+    {
+      "ObjectName": "Braze_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "48aa60bbb61842ffb2b059b77d2dc224"
+    },
+    {
+      "ObjectName": "Siege_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "48ef7743e7294f538eec3f0c8ec3d1fd"
+    },
+    {
+      "ObjectName": "Cannibalize_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "4bcb4bd57f0a4aaaabba01ad8d43d789"
+    },
+    {
+      "ObjectName": "Makgora_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "4dfe8d12c2e54c7e8df388f3ba4b085f"
+    },
+    {
+      "ObjectName": "Surge_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "5058431eaf3d4507b4e416105a618d4b"
+    },
+    {
+      "ObjectName": "Vulnerable_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "510b2419f37849afbf0537350d3e4b98"
+    },
+    {
+      "ObjectName": "Structure_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "58a8df3b121b4939b87529e28fc4793a"
+    },
+    {
+      "ObjectName": "Healer_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "5bce66edde7841da8b7fdd5a49fb1eda"
+    },
+    {
+      "ObjectName": "Cycle_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "612d2ad2bdfb418bbb5678bc175473df"
+    },
+    {
+      "ObjectName": "Slow_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "6214ea10abea41d8b154240b3bdecfca"
+    },
+    {
+      "ObjectName": "Bloodlust_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "6302dafc414844a785126c355839f703"
+    },
+    {
+      "ObjectName": "ArmyOfTheDead_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "630c4096cf2f477483a0b5eb62856621"
+    },
+    {
+      "ObjectName": "Lichborne_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "668d5d6463604b0b82a06c13249b85d7"
+    },
+    {
+      "ObjectName": "Structure_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "67561fd5aa1842d58a49cd7e9d6a34f2"
+    },
+    {
+      "ObjectName": "Tank_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "67aa0d7022bd443da00a7895bb0a06a7"
+    },
+    {
+      "ObjectName": "Blink_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "6a35e362a51a42b3800a75d8b7dc1458"
+    },
+    {
+      "ObjectName": "Elemental_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "704d81af371743eaa912b33438453134"
+    },
+    {
+      "ObjectName": "Charge_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "74353bf39c7146c08ff41005d340072a"
+    },
+    {
+      "ObjectName": "Summoner_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "746be06e7dd24b0586ee3879321b5fd2"
+    },
+    {
+      "ObjectName": "Nullify_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "74ad2434f0234560a5ad088008d45f64"
+    },
+    {
+      "ObjectName": "Lifesteal_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "75ac82a1e6f54a71bc1cd435f83d55cd"
+    },
+    {
+      "ObjectName": "Dismounts_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "77111ecec3a243b8b3824ca6ad5a18a7"
+    },
+    {
+      "ObjectName": "PctDamage_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "7737792c4d4d4a07bfabaeebd2416800"
+    },
+    {
+      "ObjectName": "Bloodthirst_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "77c2c7ca80b443c5beec4a2fbdf6c21d"
+    },
+    {
+      "ObjectName": "BlastWave_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "789f45f3396840f4bb0e0f2b87b19d63"
+    },
+    {
+      "ObjectName": "HealSquadmate_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "79a422c98bf64d5ba23b0e6cc1918178"
+    },
+    {
+      "ObjectName": "Lifesteal_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "7a1f6c469cf446ffbd841f6212f8771c"
+    },
+    {
+      "ObjectName": "Vulnerable_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "7ab022ec88924ed98fa536fb6e73cd66"
+    },
+    {
+      "ObjectName": "Summoner_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "7b7f4886dc064160aff07765f0a9e0f0"
+    },
+    {
+      "ObjectName": "HealSquadmate_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "7f68f03dd9a94e10bac470a748e179d3"
+    },
+    {
+      "ObjectName": "Cannibalize_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "80f591e28ce94a27af9087caa682fb4e"
+    },
+    {
+      "ObjectName": "Frost_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "8179c376dde94342a67a6b8e9c509dba"
+    },
+    {
+      "ObjectName": "Fast_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "81d4a379068547d8846b65506d0649a7"
+    },
+    {
+      "ObjectName": "Makgora_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "8260e916d8f741f5b1f92f559f9a4f81"
+    },
+    {
+      "ObjectName": "CheapShot_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "836a90386768488b9ced11067ed9340a"
+    },
+    {
+      "ObjectName": "Hook_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": null,
+      "Id": "842cda56b2be42ad8581249fa054a6b3"
+    },
+    {
+      "ObjectName": "Cycle_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "84d141086e7f44a1b39cd215c86d4dd9"
+    },
+    {
+      "ObjectName": "Stealth_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "8658629ad8a54ff18dbefd0c8cb70d87"
+    },
+    {
+      "ObjectName": "Bloodthirst_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "8699fca273d9496e97ed892aa4a1e453"
+    },
+    {
+      "ObjectName": "AttackRoot_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "8e5e686d83d4402eb5750e4ee612b91a"
+    },
+    {
+      "ObjectName": "DeployStun_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "8f62d896efbe4f47af36e4eb1e2c67d7"
+    },
+    {
+      "ObjectName": "Tranquility_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "92c5294b1aaa4c1083d9c887da66c261"
+    },
+    {
+      "ObjectName": "Longshot_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "9733decd45ec4460912adb0fdd35b13e"
+    },
+    {
+      "ObjectName": "Surge_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "97ebea1b9b0b4a10acbe27c104f16fcd"
+    },
+    {
+      "ObjectName": "Braze_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "99ae50ccf6cf4cc1840cbd834dc383c5"
+    },
+    {
+      "ObjectName": "Frost_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "9bc595c55d524881b8d826aa38b82a15"
+    },
+    {
+      "ObjectName": "Shapeshift_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "a0ea8cf1c36d48799ffae9e92f70ba70"
+    },
+    {
+      "ObjectName": "RecurringDream_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "a420307434184a5da47812bce5eed550"
+    },
+    {
+      "ObjectName": "Carrion_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "a4ca7df35bed45fca9a58a55dc1a341f"
+    },
+    {
+      "ObjectName": "Bombard_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "a60ca3d531014b058171eff82045068c"
+    },
+    {
+      "ObjectName": "Carrion_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "a775208aab984b7fa660d1331a9f1118"
+    },
+    {
+      "ObjectName": "Dismounts_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "aba3f422cb0f4db7a737e348037f83ae"
+    },
+    {
+      "ObjectName": "AttackStun_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "af727cb33a94434b851a5012ba7fd168"
+    },
+    {
+      "ObjectName": "Living_Seeds_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "b008c26e5be0447d919e5eb8bb77d920"
+    },
+    {
+      "ObjectName": "Blink_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "b29aa111ecae45cf85814d67669ecac5"
+    },
+    {
+      "ObjectName": "ArmyOfTheDead_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "b6b86e13d1cc414a8546e6da2d6dfceb"
+    },
+    {
+      "ObjectName": "Haunt_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": null,
+      "Id": "b7d3f9b9f2b44850b272e88108c0baf2"
+    },
+    {
+      "ObjectName": "Fast_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "b7e5cca4d0a447b08dfaaec8838a7409"
+    },
+    {
+      "ObjectName": "Fury_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "c315c92e9c3e4928a0a9b1aa56d04f0b"
+    },
+    {
+      "ObjectName": "Burn_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "c4a7f4ca761844128e42b91296035e02"
+    },
+    {
+      "ObjectName": "Ambush_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "cb15295ec664462e8d82633d1507bfe6"
+    },
+    {
+      "ObjectName": "Windrunner_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "cb180fd206864b03b4384575728ce06f"
+    },
+    {
+      "ObjectName": "Hook_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": null,
+      "Id": "cc0078b6915e44b28a5dd49f85668598"
+    },
+    {
+      "ObjectName": "Ambush_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "d027670763d94c3683305f81c0b71492"
+    },
+    {
+      "ObjectName": "Unbound_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "d0fde1f3f1804f919debfac200ae0876"
+    },
+    {
+      "ObjectName": "Fury_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "d49f7523d7fd4adeb7b41bb36ec35310"
+    },
+    {
+      "ObjectName": "Leader_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "d51cd913cdc5462d85604c3746e4c0dc"
+    },
+    {
+      "ObjectName": "RecurringDream_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "db64243c5ef84a18ba0de0926687ecf5"
+    },
+    {
+      "ObjectName": "Brambles_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "de474c3badfa4b658dd39fb0d508c6a1"
+    },
+    {
+      "ObjectName": "Poisonous_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "e054b0a3afb7476b9ce087a42c0d7d05"
+    },
+    {
+      "ObjectName": "Elemental_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "e1fe473dd4bd4f0d88ee90162a6be6ab"
+    },
+    {
+      "ObjectName": "Hatching_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "e643f46f3eab4ef598a3d3cd0fbe95a3"
+    },
+    {
+      "ObjectName": "FieryWeapon_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "e9f4c7c9ffa14a65b02ae44fd6cca338"
+    },
+    {
+      "ObjectName": "BlastWave_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "eeb6e153c57142029f4e5cd413566c14"
+    },
+    {
+      "ObjectName": "Nullify_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "ebe91cbcb2ad45a68fea938c78a45b47"
+    },
+    {
+      "ObjectName": "Lichborne_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "ed14d4e099074ff9a4ef4bea71547bf6"
+    },
+    {
+      "ObjectName": "SingleTarget_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "f44856f3eef14fc08f4fe68146bfdabf"
+    },
+    {
+      "ObjectName": "Tranquility_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "f44d2373ec184ac798ed2f8b5547860e"
+    },
+    {
+      "ObjectName": "RemorselessWinter_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "f8a275b543b94c10838436c26fdfc4d5"
+    },
+    {
+      "ObjectName": "Slow_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "f9162501ae8949148b4f3d656196984f"
+    },
+    {
+      "ObjectName": "FieryWeapon_Trait.data",
+      "KeyFilter": "Trait/Name",
+      "Context": "The quick name/keyword shown in collection view.",
+      "ContentCreatorComment": "",
+      "Id": "f99725938c0a416d9f488799cd069365"
+    },
+    {
+      "ObjectName": "Hatching_Trait.data",
+      "KeyFilter": "Trait/Description",
+      "Context": "The description of what the keyword actually does.",
+      "ContentCreatorComment": "",
+      "Id": "fd78acf7ec4c4ec49381db6b8c8a3cbc"
+    }
+  ],
+  "guid": "5250cc3bd16153a429e21bb76a03ab15",
+  "name": "Shared_TraitStrings"
+}

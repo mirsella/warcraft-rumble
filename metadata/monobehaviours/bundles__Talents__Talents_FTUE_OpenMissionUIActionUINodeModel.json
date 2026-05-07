@@ -1,0 +1,52 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "18d5ecdc7f62c47a788400df45694d0e"
+  ],
+  "name": "Talents_FTUE_OpenMissionUIActionUINodeModel",
+  "object_type": "MonoBehaviour",
+  "path_id": 7438524108820467010,
+  "typetree": {
+    "<BlockForceClose>k__BackingField": 1,
+    "<BlockGlueScreenSelector>k__BackingField": 0,
+    "<BypassQueue>k__BackingField": 0,
+    "<PermanentUIElement>k__BackingField": 0,
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 3,
+      "m_PathID": 1490663720018557002
+    },
+    "LibraryOverride": "",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "Talents_FTUE_OpenMissionUIActionUINodeModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 7215078899757756302
+    },
+    "m_enforceUIStateModel": {
+      "m_FileID": 0,
+      "m_PathID": -1419467097244068801
+    },
+    "m_engageGlobalButtonLock": 1,
+    "m_optionalModules": [],
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": 3760395713036625499
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

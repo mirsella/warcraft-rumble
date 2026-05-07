@@ -1,0 +1,21 @@
+{
+  "$type": "Gryphon.Data.AspectMissile, Assembly-CSharp",
+  "m_impactProjectionData": {},
+  "m_ballisticHeight": "5",
+  "m_pitchArc": "150",
+  "m_fixedTravelTime": true,
+  "m_fixedTravelTimeDuration": "1.0",
+  "m_bounce": {
+    "m_favorNewUnits": false
+  },
+  "m_retarget": {},
+  "m_impactOperations": [
+    "cbf40534a61dca94eb756d00b2f15e59",
+    "efabf707bd5786947a8ca2c2f99b7d41",
+    "a4e0ebfd8150c244fa7f8fde146aeb7e",
+    "272651b14e0bf4b1fa7204210206ca4b"
+  ],
+  "m_addIncomingDamageToTarget": false,
+  "guid": "97d2c3b19e5e02e42972b1f3fae39591",
+  "name": "RagnarosLeader_PuddleMissile_AspectMissile"
+}

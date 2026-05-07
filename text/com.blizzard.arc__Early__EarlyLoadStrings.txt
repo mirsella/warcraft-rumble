@@ -1,0 +1,1130 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "EarlyLoadStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "7fda90a418b597847b9b61f700e30fe2"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "5e194060544746d1a316944d2c74e442"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "fd0046e13dcb4253b42f2cca6278a032"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "f49dcfb56079458989f6be623a872e47"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "36b81a5e0a654476bffef6210bb1a1e2"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "68e7277942ec4d059440725ce17512f4"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "d33564588a5f435788e2ef669906d408"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "45ebbb419363441fb17314d024876190"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "0c442dcc11ab41c39b5bac7152fb4605"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "501d6635339644a18a91bcbd23223574"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "f92d29f57a184816b2412323a68352c6"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "71e3ee3e76ee4791928384d63d653009"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "90edeeddee1f4bdabe8bed48727d8c67"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "fd869900d35c47ec8842b8a7ecda834a"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AssetsSizeHardWarningPopup/DialogAnchor/DialogGroup/OptionsPanel/Mask/Option2ButtonGroup/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Call to action to inform the player to continue/proceed",
+      "Id": "00f15280c4f146b5897fd70cac84ddb6"
+    },
+    {
+      "ObjectName": "UserFacingErrorsConfig",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Cancel Button Label",
+      "ContentCreatorComment": "",
+      "Id": "031643cf379f4851bb2d1991c5b0f6d8"
+    },
+    {
+      "ObjectName": "AuthenticationFailureUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "0baddb2bf1ba486eb329b8c0cf56dac6"
+    },
+    {
+      "ObjectName": "UserFacingErrorButton_RefreshCredentials",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Text shown on the button.",
+      "ContentCreatorComment": "Refresh Credentials Button Text",
+      "Id": "0bf23cd44c3e41d7851ddd9ec60bae0c"
+    },
+    {
+      "ObjectName": "RpcConnectionDisconnectedKick_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "0d289e34b2f540259a088555bc48921f"
+    },
+    {
+      "ObjectName": "UserFacingErrorButton_CopyBacktraceSession",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Text shown on the button.",
+      "ContentCreatorComment": "Dev only - not seen by real players",
+      "Id": "182ffef42e10426c948193cc847fcc89"
+    },
+    {
+      "ObjectName": "Data",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "19352c50465141b5a31389b329c12e91"
+    },
+    {
+      "ObjectName": "UserFacingErrorsConfig",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Ok Button Label",
+      "ContentCreatorComment": "",
+      "Id": "1b12d8eec0ef48d981182c130886959a"
+    },
+    {
+      "ObjectName": "Data",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "1b2c4442e49949a6b7f01e3ef6d746a1"
+    },
+    {
+      "ObjectName": "InitialSceneLoader",
+      "KeyFilter": "UI/RejoinGameTitle",
+      "Context": "Rejoin Game?",
+      "ContentCreatorComment": "",
+      "Id": "1d75df7023c9498f8d5018c9620891f5"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/DefaultLoadingScreen",
+      "KeyFilter": "LoadScreenInstance/m_sessionQueuePositionString",
+      "Context": "Battle Net Session Position Text",
+      "ContentCreatorComment": "",
+      "Id": "1e2070d9fe804ef9922142e3106dd013"
+    },
+    {
+      "ObjectName": "RpcInitialConnectionError_UserFacingError 1",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "1e510cf2834340848a3367b3f1805ef9"
+    },
+    {
+      "ObjectName": "RpcConnectionDisconnected_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "1f7de1ad91484e5a8436a9860bcb13db"
+    },
+    {
+      "ObjectName": "RpcConnectionDisconnectedAccountLoggedInElsewhere_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "1fbc4b2d948e4338a5dc2891ba13e783"
+    },
+    {
+      "ObjectName": "UserFacingErrorsConfig",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Reconnect Button Label",
+      "ContentCreatorComment": "",
+      "Id": "21a77957adc2463e9ce0bdcd5a1d9048"
+    },
+    {
+      "ObjectName": "TimeFormatData.data",
+      "KeyFilter": "TimeFormat/HoursHighest",
+      "Context": "The time to display when hours is the highest value. Should have 2 parameters.",
+      "ContentCreatorComment": "",
+      "Id": "21e85b9f513743578954ac87ded6d4b1"
+    },
+    {
+      "ObjectName": "TactOutOfSpace_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "245298b1cd814564b821641b33df3c80"
+    },
+    {
+      "ObjectName": "GenericUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "25bd316fbfb5469ba208ce8ce1dcd221"
+    },
+    {
+      "ObjectName": "UserFacingErrorsConfig",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Default Title",
+      "ContentCreatorComment": "",
+      "Id": "2612a56d4d8c4c0a86f2c8ee6c052a9c"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AssetsSizeHardWarningPopup/DialogAnchor/DialogGroup/DownloadPermissionAnchor/OnlyWifiButton/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "2ce052bc534d451d90ced70a47fac7eb"
+    },
+    {
+      "ObjectName": "AdHocBundleLoadError-GRY107433",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "2dc30367217d406f9b59568fd1db4eb4"
+    },
+    {
+      "ObjectName": "InternetConnectionError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "2edacc49261445a4a2bb75b541e455b1"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AssetsSizeHardWarningPopup/DialogAnchor/DialogGroup/BodyLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "body text in warning popup",
+      "Id": "2f712f41ea774be3870b8c1ec09b756f"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AssetsSizeHardWarningPopup/DialogAnchor/DialogGroup/DownloadPermissionAnchor/NeverAskButton/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "2f960fa2ccc24585a1404298495f8355"
+    },
+    {
+      "ObjectName": "StartupLoadingScreen/DefaultLoadingScreen",
+      "KeyFilter": "LoadScreenInstance/m_queueTimeString",
+      "Context": "Battle Net queue wait time",
+      "ContentCreatorComment": "",
+      "Id": "31c226710ef440a6a484b2c53d3f3771"
+    },
+    {
+      "ObjectName": "RpcConnectionDisconnected_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "32dc4062356f4dd2b27238ceba9eec51"
+    },
+    {
+      "ObjectName": "AdHocBundleLoadError-GRY107433",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "Dev only - not seen by real players",
+      "Id": "33550cdb3e224cc9952c56a221a8c6bb"
+    },
+    {
+      "ObjectName": "TimeFormatData.data",
+      "KeyFilter": "TimeFormat/DaysOnly",
+      "Context": "The time to display when days is the only value. Should have 1 parameters.",
+      "ContentCreatorComment": "",
+      "Id": "336636a488a246ecb350a562d9e89d5d"
+    },
+    {
+      "ObjectName": "AssetUpdate_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "3371b26515e846c28d95f3e53f548472"
+    },
+    {
+      "ObjectName": "InitialSceneLoader",
+      "KeyFilter": "UI/RejoinNo",
+      "Context": "No",
+      "ContentCreatorComment": "",
+      "Id": "370b65a2b885485f9596837fea42b259"
+    },
+    {
+      "ObjectName": "Data",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "37682fc0885446329886cc8f6c4ebf1c"
+    },
+    {
+      "ObjectName": "InternetConnectionError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "379ec197406d4e3db3f4bb45831faaa8"
+    },
+    {
+      "ObjectName": "UserFacingErrorButton_ReturnToLogin",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Text shown on the button.",
+      "ContentCreatorComment": "Return To Login Button Text",
+      "Id": "38c2833998d948fbb5bc8e10f90e4a1d"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/DefaultLoadingScreen",
+      "KeyFilter": "LoadScreenInstance/m_timeFormatString",
+      "Context": "Time abbreviations for a day, hour, minute timer",
+      "ContentCreatorComment": "",
+      "Id": "399e1523fd494fcf9dce28c2a5f4db24"
+    },
+    {
+      "ObjectName": "GenericUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "3a086af689d94578b8e4b3f825089ccb"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/DefaultLoadingScreen",
+      "KeyFilter": "LoadScreenInstance/m_assetDownloadingString",
+      "Context": "Downloading assets message in the loading screen",
+      "ContentCreatorComment": "",
+      "Id": "3a495f91535e4efbb3ede98a39d1c3c3"
+    },
+    {
+      "ObjectName": "NoAccountName_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "No account name description",
+      "Id": "3cfdbf7d80a34f94873121417329985e"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/DefaultLoadingScreen",
+      "KeyFilter": "LoadScreenInstance/m_queuePositionString",
+      "Context": "Battle Net Queue Position Text",
+      "ContentCreatorComment": "",
+      "Id": "3d9855a3909b47e3be1ce111285fe0af"
+    },
+    {
+      "ObjectName": "TimeFormatData.data",
+      "KeyFilter": "TimeFormat/DaysHighest",
+      "Context": "The time to display when days is the highest value. Should have 2 parameters.",
+      "ContentCreatorComment": "",
+      "Id": "3e0056e082de4736984fac68be636479"
+    },
+    {
+      "ObjectName": "TactOutOfSpace_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "4125555592884ca6814c97a0e92e2ad2"
+    },
+    {
+      "ObjectName": "TimeFormatData.data",
+      "KeyFilter": "TimeFormat/MinutesHighest",
+      "Context": "The time to display when minutes is the highest value. Should have 2 parameters.",
+      "ContentCreatorComment": "",
+      "Id": "41d792bc4f104096b8046202489576cf"
+    },
+    {
+      "ObjectName": "RumbleGameAccountNotFound_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "4266b9068b124d74883c933689f9adfb"
+    },
+    {
+      "ObjectName": "BattlenetNoAccountError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "BNet No Account Description",
+      "Id": "4729997a41ef4ae1b2b331feb18a4924"
+    },
+    {
+      "ObjectName": "Canvas (Environment)/DefaultLoadingScreen",
+      "KeyFilter": "LoadScreenInstance/m_loadingString",
+      "Context": "Default Loading Message",
+      "ContentCreatorComment": "",
+      "Id": "4dce369d9d6646dc8576c43c9d727bd0"
+    },
+    {
+      "ObjectName": "ReplayFail_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "43582cae8d764001a56ff5c6d608d700"
+    },
+    {
+      "ObjectName": "RpcConnectionDowngradedVersion_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "4690a36a71ec47858f4576b6f2e514d8"
+    },
+    {
+      "ObjectName": "TimeFormatData.data",
+      "KeyFilter": "TimeFormat/SecondsOnly",
+      "Context": "The time to display when seconds is the only value. Should have 1 parameters.",
+      "ContentCreatorComment": "",
+      "Id": "4929e95795514d929c80629abbea01fd"
+    },
+    {
+      "ObjectName": "UserFacingErrorButton_Ok",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Text shown on the button.",
+      "ContentCreatorComment": "Ok Button Text",
+      "Id": "4a02dc5e54244898b3a7db0e56f2ff4f"
+    },
+    {
+      "ObjectName": "RpcInitialConnectionErrorUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "4d323b30f9cd44d9aafaf40ae2308bfa"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AssetsSizeSoftWarningPopup/DialogAnchor/DialogGroup/Header/TitleLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "4fdc28a1701c4a2abddf93116eec0b55"
+    },
+    {
+      "ObjectName": "TactReinstall_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "50d8ba00a86d4e63a47198462f9ed18b"
+    },
+    {
+      "ObjectName": "CutsceneCanvas/DeviceAdapter/SkipIntroAnchor/SkipIntroGroup/TextMeshPro Text",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "520869aecc1445548e415394af6566c3"
+    },
+    {
+      "ObjectName": "UserFacingErrorsConfig",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Support Button Label",
+      "ContentCreatorComment": "",
+      "Id": "52457c8f07d04d2e9649229604fa6ee0"
+    },
+    {
+      "ObjectName": "ConnectionForbiddenUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "53f39dbd98eb4fdbb83c25be17357717"
+    },
+    {
+      "ObjectName": "SessionRejected_AuthenticationFailure_PreLoginUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "ServerRejected-AuthenticationFailure Title",
+      "Id": "593af4b518ae4aeebed6af8256c2a34a"
+    },
+    {
+      "ObjectName": "AdHocBundleLoadError-GRY107433",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "Dev Only - Not seen by real players",
+      "Id": "5b01e77fd3a34e6aa0c771d12ed60229"
+    },
+    {
+      "ObjectName": "CutsceneCanvas/DeviceAdapter/SkipIntroAnchor/SkipIntroGroup/TextMeshPro Text",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "5bd65ac02539436dbedb93ad0fb47dd1"
+    },
+    {
+      "ObjectName": "TactInitError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "5e42f1e079b244518f6e9d25b0dbad64"
+    },
+    {
+      "ObjectName": "NoServerSelected_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "No Server Selected Title",
+      "Id": "64cdfcff0d014b9e997d7040e16f938c"
+    },
+    {
+      "ObjectName": "LoadingScreen/Scaler/ClickToFadeButton/Text (TMP)",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "66cc69e819db4ca4b17b9b27d023b794"
+    },
+    {
+      "ObjectName": "FrontLoginTicketExpired_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "6714b6c470fb45628c3a860da0baa34d"
+    },
+    {
+      "ObjectName": "BattlenetAuthenticationError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "BNet Authentication Error Description",
+      "Id": "6aa2733080c34cc9b80d2183772a6277"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AssetsSizeHardWarningPopup/DialogAnchor/DialogGroup/SecondaryBodyLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Asking for download permission selection",
+      "Id": "6c5b16ac00e04ba398b11f5058dd063c"
+    },
+    {
+      "ObjectName": "UserFacingErrorsConfig",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Refresh Credentials Button Label",
+      "ContentCreatorComment": null,
+      "Id": "6efc6a19523a41fc8d38c0722ab4ee8a"
+    },
+    {
+      "ObjectName": "Data",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "6e63c8151b514368aae6fe5345944365"
+    },
+    {
+      "ObjectName": "LoadingIndicator/Canvas/Content/Text",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "711ef73e051b4b038100efaf5e9cc97c"
+    },
+    {
+      "ObjectName": "InvalidAssetVersionUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "716c89fefc9b4b70a407b08b83222a39"
+    },
+    {
+      "ObjectName": "TactConnection_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "75910d22278d41c6be2e616b6b21186e"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AssetsSizeHardWarningPopup/DialogAnchor/DialogGroup/Header/TitleLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Title in download permission popup",
+      "Id": "75ee3a02e02c4cf89204ff378a550b67"
+    },
+    {
+      "ObjectName": "CinematicOverlay",
+      "KeyFilter": "CinematicDownloadBar/m_assetDownloadingPercentString",
+      "Context": "Downloading assets message for the download bar in cinematic overlay",
+      "ContentCreatorComment": "",
+      "Id": "7666656f401c43ceb000e1d1de10bb19"
+    },
+    {
+      "ObjectName": "InitialSceneLoader",
+      "KeyFilter": "UI/RejoinYes",
+      "Context": "Yes",
+      "ContentCreatorComment": "",
+      "Id": "76849f8d06e74b0484d59857de859f7f"
+    },
+    {
+      "ObjectName": "UserFacingErrorsConfig",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Go to Login Screen Button Label",
+      "ContentCreatorComment": null,
+      "Id": "76aa960b33904851874db4ac62ed2d48"
+    },
+    {
+      "ObjectName": "FrontLoginError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "78d9a58b1c964e82b02bb6356501b53e"
+    },
+    {
+      "ObjectName": "ConnectionError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "Connection Error Title",
+      "Id": "7b10cb1292ef425c8c230e26aba31090"
+    },
+    {
+      "ObjectName": "UserFacingErrorsConfig",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Retry Button Label",
+      "ContentCreatorComment": "",
+      "Id": "7daf5adacf554edfa39c1b844d2e692b"
+    },
+    {
+      "ObjectName": "ReplayFail_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "855e60a7e87c4b89972f8cd81fe28032"
+    },
+    {
+      "ObjectName": "ConnectionError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "Connection Error Description",
+      "Id": "8d4e382051bf4ff496b60b61ec01cc60"
+    },
+    {
+      "ObjectName": "InvalidBinaryVersionUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "8f3d0f611e834195950c51d10a694b56"
+    },
+    {
+      "ObjectName": "DefaultLoadingScreen",
+      "KeyFilter": "LoadScreenInstance/m_assetDownloadingPercentString",
+      "Context": "Downloading assets message with percent only",
+      "ContentCreatorComment": "",
+      "Id": "97f275e268164f4781ac35e62f6a80a3"
+    },
+    {
+      "ObjectName": "AssetSizeHardWarning_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "AssetSizeHardWarningDescription",
+      "Id": "9d427e69b3364abaa2997f5d4aa58940"
+    },
+    {
+      "ObjectName": "UserFacingErrorsConfig",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Refresh Credentials Button Label",
+      "ContentCreatorComment": null,
+      "Id": "a49fef68b3ba46cebf0afcc19aa8daf2"
+    },
+    {
+      "ObjectName": "GenericUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "af090849b922469da8642c9c8d48b006"
+    },
+    {
+      "ObjectName": "TactConnection_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "83d1eaf6026d463b9533161769cd4cdc"
+    },
+    {
+      "ObjectName": "ConnectionForbiddenUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "8b32c2a091cd4b7dab4a3e6c875985a7"
+    },
+    {
+      "ObjectName": "UserFacingErrorButton_CopyBacktraceSession",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Text shown on the button.",
+      "ContentCreatorComment": "Dev Builds Only - Not seen by real players",
+      "Id": "8b897bbea2764734a0b791d918f32047"
+    },
+    {
+      "ObjectName": "TactDiskFull_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "8f723fa160a149a18e141b64025be3d6"
+    },
+    {
+      "ObjectName": "TactInitError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "TactInitError Title",
+      "Id": "982e177a4f4a4374874b45f432718b72"
+    },
+    {
+      "ObjectName": "TactRepairError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "9a29533ab87b420c960b1331f321116c"
+    },
+    {
+      "ObjectName": "TactDiskFull_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "TactDiskFull Description",
+      "Id": "9a81811d71da40c6b6d2f026174ffeac"
+    },
+    {
+      "ObjectName": "RpcConnectionDisconnectedKick_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "9b5181b3ddba492f9d4cbaefe15bf6b3"
+    },
+    {
+      "ObjectName": "AdHocBundleLoadError-GRY107433",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "9ceac79cdff5455fa132b3764aaf8eb7"
+    },
+    {
+      "ObjectName": "UserFacingErrorButtonUpdateGame",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Text shown on the button.",
+      "ContentCreatorComment": "",
+      "Id": "9ec96d7a8c864e56aa735d9043769bc4"
+    },
+    {
+      "ObjectName": "UnexpectedSoftRestart",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "Only shown in internal development builds",
+      "Id": "a3046e823508478b863991c451ae2fcb"
+    },
+    {
+      "ObjectName": "TactReinstall_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "a4b8e0437c054066a21c1446b185f791"
+    },
+    {
+      "ObjectName": "FrontLoginError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "a5c46c6fffd64dd0b4a98d78256df093"
+    },
+    {
+      "ObjectName": "InitialSceneLoader",
+      "KeyFilter": "UI/RejoinGameMessage",
+      "Context": "You have a game in progress, would you like to resume it?",
+      "ContentCreatorComment": "",
+      "Id": "a5de7dba3e5b4a99a59013fbcd50a504"
+    },
+    {
+      "ObjectName": "RpcInitialConnectionError_UserFacingError 1",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "aae1269104d945c283b99f585e54f442"
+    },
+    {
+      "ObjectName": "UserFacingErrorButton_Retry",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Text shown on the button.",
+      "ContentCreatorComment": "Retry Button Text",
+      "Id": "ae6dd5b832b24513a2265f6ba0851b29"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AssetsSizeSoftWarningPopup/DialogAnchor/DialogGroup/BodyLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": null,
+      "Id": "b0164b9f8f9142cf985a0b939f729b06"
+    },
+    {
+      "ObjectName": "ClientConnectionUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "b0de056f15454c3bb74972c2d88c39a4"
+    },
+    {
+      "ObjectName": "UserFacingErrorButton_Quit",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Text shown on the button.",
+      "ContentCreatorComment": "Quit Button Text",
+      "Id": "b2590c636a854a84ba914d5e3cacf96a"
+    },
+    {
+      "ObjectName": "RumbleGameAccountNotFound_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "b46016f1f6334144974b279b5f88fb72"
+    },
+    {
+      "ObjectName": "ClientConnectionUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "b57b205dad61482d96fc5054840a6fdd"
+    },
+    {
+      "ObjectName": "UserFacingErrorButton_Reconnect",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Text shown on the button.",
+      "ContentCreatorComment": "Reconnect Button Text",
+      "Id": "b5e7bba2338d4a1d959a1dd666dea48f"
+    },
+    {
+      "ObjectName": "TimeFormatData.data",
+      "KeyFilter": "TimeFormat/MinutesOnly",
+      "Context": "The time to display when minutes is the only value. Should have 1 parameters.",
+      "ContentCreatorComment": "",
+      "Id": "b70fe4a104c941028907637c5b2a638c"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/NameChangedPopup/DialogAnchor/DialogGroup/Shared_Fab_Header_Base/Bottom/Wrapper/Inset/Text_Title",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Title",
+      "Id": "b78262ffc4274f91bccfc27ad0f6df29"
+    },
+    {
+      "ObjectName": "LoginSequenceFailedUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "bb2d5f82dc96431a831b0ce9359692dd"
+    },
+    {
+      "ObjectName": "NoAccountName_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "No Account Name Title",
+      "Id": "be37b057094d40e4bb42e7a3e31547ac"
+    },
+    {
+      "ObjectName": "InvalidBinaryVersionUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "c21f667135bd4aadb2794abe462ceb34"
+    },
+    {
+      "ObjectName": "GameConnectionUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "c5a404236b86420485da3079f5beeebc"
+    },
+    {
+      "ObjectName": "UserFacingErrorButton_Support",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Text shown on the button.",
+      "ContentCreatorComment": "Support Button Text",
+      "Id": "ccb84d803e8e45a891337f49c0870f54"
+    },
+    {
+      "ObjectName": "BattlenetAuthenticatedAccountNotFound_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "cf7638e6e0994617b7214db746f0d919"
+    },
+    {
+      "ObjectName": "GameConnectionUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "d5e382a4f3594edc9fc8aa8e2dcd561b"
+    },
+    {
+      "ObjectName": "TactReinstall_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "c27723fea581430caf27760a6232512e"
+    },
+    {
+      "ObjectName": "BattlenetAuthenticatedAccountNotFound_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "e06c230135c1427f93d1bda74d542ddd"
+    },
+    {
+      "ObjectName": "NoServerSelected_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "No Server Selected Description",
+      "Id": "e2f1d40114174127afedc70de85895a8"
+    },
+    {
+      "ObjectName": "UserFacingErrorsConfig",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Change Account Button Label",
+      "ContentCreatorComment": "",
+      "Id": "e7745d0dc5d14e9d8c38c92d5525d531"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AssetsSizeHardWarningPopup/DialogAnchor/DialogGroup/BodyLabel",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Explicative text informing the player that they must download extra data to proceed and play.",
+      "Id": "f03c83d3a72645888ef932dedef8b375"
+    },
+    {
+      "ObjectName": "CinematicSkipper/HoldToSkipGroup/Text",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "",
+      "Id": "f1dd79c6a5c84dbbb7f6673382122066"
+    },
+    {
+      "ObjectName": "TactConnection_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": "",
+      "Id": "f7548124d41b46d5a1b8263acda1fe0d"
+    },
+    {
+      "ObjectName": "TactOutOfSpace_GenericPopupDataModel",
+      "KeyFilter": "UI/Popups",
+      "Context": "Popup labels",
+      "ContentCreatorComment": null,
+      "Id": "fb132dfb14a84322871de160dacfe8ad"
+    },
+    {
+      "ObjectName": "UserFacingErrorsConfig",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Quit Button Label",
+      "ContentCreatorComment": "",
+      "Id": "ffb31e67bbbe4777a8bc4604e912720a"
+    },
+    {
+      "ObjectName": "RpcClientConfig",
+      "KeyFilter": "Rpc/ConnectionFailure",
+      "Context": "Warnings shown to the player when player connection failed.",
+      "ContentCreatorComment": null,
+      "Id": "43d0f44dbc244790baf78350c43749f2"
+    },
+    {
+      "ObjectName": "RpcClientConfig",
+      "KeyFilter": "Rpc/ForbiddenConnection",
+      "Context": "Warnings shown to the player when player connection is forbidden.",
+      "ContentCreatorComment": null,
+      "Id": "4587082f69f84eebb5f1d74ef07ff44b"
+    },
+    {
+      "ObjectName": "RpcClientConfig",
+      "KeyFilter": "Rpc/InvalidVersion",
+      "Context": "Warnings shown to the player when client version is invalid.",
+      "ContentCreatorComment": null,
+      "Id": "53a8ce86c6a647ddb7158d8421ad9346"
+    },
+    {
+      "ObjectName": "RpcClientConfig",
+      "KeyFilter": "Rpc/LoggedInElsewhere",
+      "Context": "Warnings shown to the player when player's account logged in elsewhere.",
+      "ContentCreatorComment": null,
+      "Id": "5ca576e22d354f789670653c64259c2c"
+    },
+    {
+      "ObjectName": "RpcClientConfig",
+      "KeyFilter": "Rpc/LoginSequenceFailed",
+      "Context": "Warnings shown to the player when login sequence failed.",
+      "ContentCreatorComment": null,
+      "Id": "5dd82c5ed12e4ee0b41d70bcde682134"
+    },
+    {
+      "ObjectName": "RpcClientConfig",
+      "KeyFilter": "Rpc/AuthenticationFailure",
+      "Context": "Warnings shown to the player when authentication failure.",
+      "ContentCreatorComment": "",
+      "Id": "8d16eaac86c542ddb5c4ec5f2cee1f58"
+    },
+    {
+      "ObjectName": "RpcClientConfig",
+      "KeyFilter": "Rpc/DowngradedVersion",
+      "Context": "Warnings shown to the player when player should downgrade client version.",
+      "ContentCreatorComment": null,
+      "Id": "ae17ad132ba84edc8e3db463a51574e2"
+    },
+    {
+      "ObjectName": "RpcClientConfig",
+      "KeyFilter": "Rpc/ClosedKick",
+      "Context": "Warnings shown to the player when server kicks player out.",
+      "ContentCreatorComment": null,
+      "Id": "b780205a7daf4a91b42fb04fa2da80e4"
+    },
+    {
+      "ObjectName": "RpcInitialConnectionError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "b82a3b4a08d14137889e19c5fc2f3c21"
+    },
+    {
+      "ObjectName": "RestartMissionFail_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "c083f76e50ad4c1a86c9793806e1979a"
+    },
+    {
+      "ObjectName": "AuthenticationFailureUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "c3e2259b1420446192ed750fd1a0451b"
+    },
+    {
+      "ObjectName": "UserFacingErrorsConfig",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Go to Login Screen Button Label",
+      "ContentCreatorComment": null,
+      "Id": "cfb873ad7233412f82d42fa0e26b603e"
+    },
+    {
+      "ObjectName": "FrontLoginTicketExpired_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "d064ca27988d428b8b7d740cb609cd96"
+    },
+    {
+      "ObjectName": "RestartMissionFail_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "d0a2fdcbc0d1401ba54d1651bfff0d07"
+    },
+    {
+      "ObjectName": "RpcConnectionDisconnectedAccountLoggedInElsewhere_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "d951414b5d544cddbe8ee6c4cc59b2aa"
+    },
+    {
+      "ObjectName": "LoginSequenceFailed_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "da590d8175ad494ea90b2ed8d17229e3"
+    },
+    {
+      "ObjectName": "UnexpectedSoftRestart",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "Only shown in internal development builds",
+      "Id": "e1df7c60c64c446083840a70474870bf"
+    },
+    {
+      "ObjectName": "DowngradedVersionUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "e44fcbeefe7d481e8d33e648432f271d"
+    },
+    {
+      "ObjectName": "InvalidAssetVersionUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "e819096d38144d4f9dbebe022f320703"
+    },
+    {
+      "ObjectName": "BattlenetAuthenticationError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "BNet Authenticaion Error Title",
+      "Id": "e8f8ae36741a40d0be9867effb340b57"
+    },
+    {
+      "ObjectName": "SessionRejected_AuthenticationFailure_PreLoginUserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "ee78087c08a54576acd0a038ff4710bb"
+    },
+    {
+      "ObjectName": "TactConnectionError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "eedbc2c84b6e4dd4bb4d4905f2cfd65d"
+    },
+    {
+      "ObjectName": "TactRepairError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": "TactRepair Description",
+      "Id": "f0f567f1b4c2471ca6f60c28e8441e4f"
+    },
+    {
+      "ObjectName": "TimeFormatData.data",
+      "KeyFilter": "TimeFormat/HoursOnly",
+      "Context": "The time to display when hours is the only value. Should have 1 parameters.",
+      "ContentCreatorComment": "",
+      "Id": "f3a180c87ec64a08ab3089c4e2dba816"
+    },
+    {
+      "ObjectName": "BattlenetNoAccountError_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "BNet No Account Title",
+      "Id": "f589b060212e47808164aa5edbb37520"
+    },
+    {
+      "ObjectName": "CantRetrieveAccount_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "",
+      "Id": "f850c85643c84b3b94bf22e65a4ab25b"
+    },
+    {
+      "ObjectName": "Canvases (Environment)/ScreenCanvas (Environment)/AssetsSizeHardWarningPopup/DialogAnchor/DialogGroup/OptionsPanel/Mask/Option1ButtonGroup/ButtonGroup/Mask/Button/Label",
+      "KeyFilter": "LocalizationResponder/StringReference",
+      "Context": "The string shown.",
+      "ContentCreatorComment": "Call to action telling the player to exit the game.",
+      "Id": "f8d7acd6aaf84629847b7bd573e1ed8c"
+    },
+    {
+      "ObjectName": "RpcConnectionDisconnected_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "f929723bc5804e58af6c7cf2523204ca"
+    },
+    {
+      "ObjectName": "CantRetrieveAccount_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Description shown in error popups.",
+      "ContentCreatorComment": null,
+      "Id": "fe3193f42cd04ef1bbc621d7b59e80dc"
+    },
+    {
+      "ObjectName": "AssetSizeHardWarning_UserFacingError",
+      "KeyFilter": "UI/ErrorPopups",
+      "Context": "Title shown in error popups.",
+      "ContentCreatorComment": "Download Required",
+      "Id": "fec81f1718fd4e478b5c5f647866f33b"
+    }
+  ],
+  "guid": "a61e0ff72c7103145bcb14e4c80d23ac",
+  "name": "EarlyLoadStrings"
+}

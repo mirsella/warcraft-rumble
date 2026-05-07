@@ -1,0 +1,68 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "52bdae946c30863419ca79a4d610a9e1",
+    "a171ca9f5604042ed965993e591e685d",
+    "6f6db6c593fc6468487ac238cbb669ab",
+    "56477a57f505f464488f022fb45b4499",
+    "9c817d8f9f71448d5a68adf5a3595ff9",
+    "5aa76c9a7a7a34c1187386a3b8decacc",
+    "1ae95b0ef92ddbf4dbef384dd5234fc5",
+    "82c6a1b989dae5e498cca47853b253d7",
+    "067bda75837008c48866bc00fe0d6368"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Weapon",
+      "m_position": "0.626953, 1.600098, 1.600098",
+      "m_rotation": "0, 0.069824, 0, -0.997559"
+    },
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "26048061022bb44b69fbb775c806005e",
+    "136fd58108bc74fc0aaad3abe85f850d",
+    "fc4f91e054ca88d45855baccac3e08e2"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_aspects": [
+        "96b5710a7419642e4a813e54eb24c509"
+      ]
+    },
+    {
+      "m_talent": "4fbd7c7dff8c3554b943906a8bf6c269",
+      "m_aspects": [
+        "96b5710a7419642e4a813e54eb24c509"
+      ]
+    },
+    {
+      "m_talent": "068d55e468df929479a63ccbec9a72cc",
+      "m_aspects": [
+        "96b5710a7419642e4a813e54eb24c509",
+        "14069514f57c9924b9fd66d2ec7cc59b"
+      ]
+    },
+    {
+      "m_talent": "019da585a9c109f4ab44d8270c175543",
+      "m_aspects": [
+        "423c97648f7e5934181ec63108d51a83"
+      ]
+    }
+  ],
+  "m_traits": [
+    "0b79d782d44f34249a3945f698feca15",
+    "d8498d1bca67fc1408bcd0bd9beee6bb"
+  ],
+  "m_balanceType": "5ccb2f5632e7c47d3846eead9eab9e13",
+  "m_balanceRoles": [
+    "4638aa8e5624947f58c2f751e65d05f2"
+  ],
+  "guid": "eba9455264da9eb4c894208e7edf0b6b",
+  "name": "MurlocTidehuntersBlue_Unit"
+}

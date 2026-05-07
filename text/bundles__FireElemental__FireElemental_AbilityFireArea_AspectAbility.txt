@@ -1,0 +1,28 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.6",
+      "m_phasePeriodSeconds": "1.2",
+      "m_operations": [
+        "8cdf8fb1cb6e0439c9afd120514b66b0"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_checks": [
+    "4b5d8b01916b2424991cf2ee549a2604"
+  ],
+  "m_periodSeconds": "1.2",
+  "m_totalAbilityTime": "1.8",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.5",
+  "m_animParamName": "AbilityFireArea",
+  "guid": "ca12e7e5fb11a483cb236d12d275a0dc",
+  "name": "FireElemental_AbilityFireArea_AspectAbility"
+}

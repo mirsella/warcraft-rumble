@@ -1,0 +1,32 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "10",
+  "m_minimumAcquireHeight": "-10",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "10",
+  "m_phases": [
+    {
+      "m_operationSeconds": "1.1",
+      "m_phasePeriodSeconds": "1.3",
+      "m_operations": [
+        "4a76277908ad0284e84ce6be0a572044",
+        "af397ed1f7ffd09428b2de1834c6618b"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_rotateTowardsTarget": false,
+  "m_periodSeconds": "2.6",
+  "m_totalAbilityTime": "10.0",
+  "m_losWorldMask": "Bounds",
+  "m_range": "5",
+  "m_ignorePathing": true,
+  "m_retainTarget": false,
+  "m_animParamName": "AbilityFlamestrike",
+  "m_useAttackSpeedModifier": false,
+  "m_priority": 2,
+  "guid": "e265d328e4fd2c242aaed63e90763917",
+  "name": "Boss_Drakkisath_AbilityFlamestrike_AspectAbility"
+}

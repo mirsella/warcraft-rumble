@@ -1,0 +1,115 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "MiniStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "4651f597f7dfe3f41b6070d2d468dde6"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "6396a1afdc3a471e910abdc292dcb695"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "2017bb4739aa480b95a343add0f9a79b"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "f7bb6d993849407bbc1250fb38ebc826"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "a9ae9946e6a548ea8f695471940e5c67"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "e3ac1b936255417c80a4874ab82476ff"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "83042b8106fa48f0bcf8b02eda4b2100"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "8a889248eb0646309882db3e15bb7012"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "40a95a8a6b2944feac2c9c03b6149c18"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "bb98b9aa3d4546b1bbbad2f1ad9ea0bb"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "0a4bdf05d3be476a91fe7969d6845fc5"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "bd0a611a056a462f8199f9b5f40fa3c8"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "6d1ef1e43833496fb7f8b05c562247b8"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "b3f89837bacc4b9a932430fab5bb3d0c"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "DarkIronMiner_Mini.data",
+      "KeyFilter": "Mini/CollectionName",
+      "Context": "The name to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "0e7d4bc017e34f249f3bc7ec52d96baf"
+    },
+    {
+      "ObjectName": "DarkIronMiner_Mini",
+      "KeyFilter": "Mini/RewardString",
+      "Context": "The short description to display when describing this as a reward in a sentence.",
+      "ContentCreatorComment": "Default value batch populated by an Editor script",
+      "Id": "70d533e830cf4d5b8bdfab806d7624ee"
+    },
+    {
+      "ObjectName": "DarkIronMiner_Mini.data",
+      "KeyFilter": "Mini/DeployName",
+      "Context": "The name to display when the mini is moved over the world.",
+      "ContentCreatorComment": "",
+      "Id": "db48578830b94f7aba511d86ef09c15a"
+    },
+    {
+      "ObjectName": "DarkIronMiner_Mini.data",
+      "KeyFilter": "Mini/Description",
+      "Context": "The description to display in the collection/glue screens.",
+      "ContentCreatorComment": "",
+      "Id": "957510e2b9bc4de08bf93b20b51f4601"
+    },
+    {
+      "ObjectName": "DarkIronMiner_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "0850715bae384c61998083e693d7c83c"
+    },
+    {
+      "ObjectName": "DarkIronMiner_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "58c7a4795fe54eeeaf7b1d6066eebcdb"
+    },
+    {
+      "ObjectName": "DarkIronMiner_Mini.data",
+      "KeyFilter": "Mini/RewardDescription",
+      "Context": "The short description to display when describing this as a reward.",
+      "ContentCreatorComment": "",
+      "Id": "f5dfa89194ec4aafb306e8184f48f2b4"
+    }
+  ],
+  "guid": "44b2b3fc30edb6a48b854578616b9f2d",
+  "name": "DarkIronMiner_Mini_MiniStrings"
+}

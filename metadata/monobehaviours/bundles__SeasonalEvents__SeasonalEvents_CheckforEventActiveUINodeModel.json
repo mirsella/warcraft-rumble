@@ -1,0 +1,52 @@
+{
+  "asset_file": "CAB-c7434f6bd97eab4d6706e006dd35bd25",
+  "container_paths": [
+    "558eb618234098a4e9fa37a969d2da4d"
+  ],
+  "name": "SeasonalEvents_CheckforEventActiveUINodeModel",
+  "object_type": "MonoBehaviour",
+  "path_id": 2354712674247999315,
+  "typetree": {
+    "<BlockForceClose>k__BackingField": 1,
+    "<BlockGlueScreenSelector>k__BackingField": 0,
+    "<BypassQueue>k__BackingField": 0,
+    "<PermanentUIElement>k__BackingField": 0,
+    "<UIScreen>k__BackingField": {
+      "m_FileID": 21,
+      "m_PathID": -6988736541686638132
+    },
+    "LibraryOverride": "a1eb427bd78410449b23ddf0498e8ff3",
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "SeasonalEvents_CheckforEventActiveUINodeModel",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 7215078899757756302
+    },
+    "m_enforceUIStateModel": {
+      "m_FileID": 0,
+      "m_PathID": 1871085717253445773
+    },
+    "m_engageGlobalButtonLock": 0,
+    "m_optionalModules": [],
+    "m_requiredConditionsToDisplay": {
+      "m_anyCondition": 0,
+      "m_conditionEvaluators": [
+        {
+          "m_conditionEvaluator": {
+            "m_FileID": 0,
+            "m_PathID": -968907636577265659
+          },
+          "m_shouldWaitUntilStateChange": 0
+        }
+      ]
+    },
+    "references": {
+      "RefIds": [],
+      "version": 2
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "d095074b37e6768449a35b0d2b6e6156"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "0eb01e6159f147b0ba5f35c639f3ae5b"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "04d7fd7134ab43d4bc676a5cf9bb4b66"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "6735168b67514391a8023a60843e1967"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "44dad5a75ca244628538d113eac64d69"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "2399e0b38f85471080fb67fcc5b0524c"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "c8ef87c9a287435fb85304807727ec38"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "13654294e6df4981ab770ad19a04f0be"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "c1a37941b4694fc89f0838216e5f346c"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "4c82ead7c4834324b38c62541131ab1b"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "7d2e2a3cf59b4619baca71489524c44f"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "5609c849348546089e831601d2b358bb"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "76cf1e5db35044a1a46c536b693062f3"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "7e84386c5f6d486ab84664a59114c200"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Tirion Fordring",
+      "Gender": "Male",
+      "AudioFileName": "DX_TirionFordring_Ready_01.wav",
+      "ObjectName": "Tirion_ReadyReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "Proud, optimistic, bright",
+      "Id": "0aa32ee44c494b41a7d56ea55377de3c"
+    },
+    {
+      "Speaker": "Tirion Fordring",
+      "Gender": "Male",
+      "AudioFileName": "DX_TirionFordring_BossWin_01.wav",
+      "ObjectName": "Boss_Tirion_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "13ecf61f2cce468f9e31aae959c82af7"
+    },
+    {
+      "Speaker": "Tirion Fordring",
+      "Gender": "Male",
+      "AudioFileName": "DX_TirionFordring_BossCaptureTower_01.wav",
+      "ObjectName": "Boss_Tirion_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "1a0e0961c2154b78a8ee397c8d0aaca2"
+    },
+    {
+      "Speaker": "Tirion Fordring",
+      "Gender": "Male",
+      "AudioFileName": "DX_TirionFordring_PlayerWin_01.wav",
+      "ObjectName": "Boss_Tirion_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "274c9e3f020b438bbc3a95eb0e0a99d8"
+    },
+    {
+      "Speaker": "Tirion Fordring",
+      "Gender": "Male",
+      "AudioFileName": "DX_TirionFordring_Intro_01.wav",
+      "ObjectName": "Boss_Tirion_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "c4e42a301aeb4468baf4a9c2a9906eb3"
+    }
+  ],
+  "guid": "1876da631a7de334e9c42259409aef24",
+  "name": "Tirion_Mini_VoiceOverStrings"
+}

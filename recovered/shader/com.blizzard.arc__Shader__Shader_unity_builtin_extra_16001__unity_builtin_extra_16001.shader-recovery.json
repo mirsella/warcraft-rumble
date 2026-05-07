@@ -1,0 +1,49 @@
+{
+  "chunk_count": 2,
+  "chunks": [
+    {
+      "actual_compressed_size": 3057,
+      "actual_decompressed_size": 44964,
+      "chunk_index": 0,
+      "compressed_size": 3057,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 44964,
+      "offset": 0,
+      "parsed_subprogram_count": 20,
+      "platform": 9,
+      "platform_index": 0,
+      "platform_label": "gles3",
+      "program_parser_padding_bytes": 0,
+      "program_text": "recovered/shader/com.blizzard.arc__Shader__Shader_unity_builtin_extra_16001__unity_builtin_extra_16001.recovered_chunks/platform0_gles3_chunk0000.programs.txt"
+    },
+    {
+      "actual_compressed_size": 7804,
+      "actual_decompressed_size": 32740,
+      "chunk_index": 0,
+      "compressed_size": 7804,
+      "decompressed_binary_omitted": true,
+      "decompressed_size": 32740,
+      "offset": 3057,
+      "parsed_subprogram_count": 30,
+      "platform": 18,
+      "platform_index": 1,
+      "platform_label": "vulkan",
+      "program_parser_padding_bytes": 64,
+      "program_text": "recovered/shader/com.blizzard.arc__Shader__Shader_unity_builtin_extra_16001__unity_builtin_extra_16001.recovered_chunks/platform1_vulkan_chunk0000.programs.txt"
+    }
+  ],
+  "compressed_blob_size": 10861,
+  "decoded_string_count": 237,
+  "decoded_strings": "recovered/shader/com.blizzard.arc__Shader__Shader_unity_builtin_extra_16001__unity_builtin_extra_16001.decoded-strings.txt",
+  "decompressed_total_size": 77704,
+  "original_error": "error: unpack_from requires a buffer of at least 32744 bytes for unpacking 4 bytes at offset 32740 (actual buffer size is 32740)",
+  "program_text_chunk_count": 2,
+  "raw_omission_reason": "shader binary payload omitted from public dump",
+  "raw_omitted": true,
+  "raw_size": 29568,
+  "shader_binary_omission_reason": "raw and decompressed compiled shader binaries are intentionally omitted from the public dump",
+  "shader_binary_omitted": true,
+  "string_count": 107,
+  "strings": "recovered/shader/com.blizzard.arc__Shader__Shader_unity_builtin_extra_16001__unity_builtin_extra_16001.strings.txt",
+  "typetree": "recovered/shader/com.blizzard.arc__Shader__Shader_unity_builtin_extra_16001__unity_builtin_extra_16001.typetree.json"
+}

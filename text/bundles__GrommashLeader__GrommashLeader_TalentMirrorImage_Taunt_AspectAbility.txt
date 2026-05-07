@@ -1,0 +1,30 @@
+{
+  "$type": "Gryphon.Data.AspectAbility, Assembly-CSharp",
+  "m_maximumAcquireHeight": "3.5",
+  "m_minimumAcquireHeight": "-3.5",
+  "m_acquireTargetsInCooldown": false,
+  "m_abilityAcquisition": "Unit,Building",
+  "m_acquirePriority": "LowestDistance",
+  "m_acquireRadius": "8",
+  "m_phases": [
+    {
+      "m_operationSeconds": "0.3",
+      "m_operations": [
+        "d5199f562d5b61948b3194d183112320",
+        "97ee535d645e7444786ab403568e69e8"
+      ]
+    }
+  ],
+  "m_arc": "360",
+  "m_checks": [
+    "65666b4d7f33d2d43874585c2528d15a"
+  ],
+  "m_periodSeconds": "1.0",
+  "m_totalAbilityTime": "10.0",
+  "m_losWorldMask": "Bounds",
+  "m_range": "1.5",
+  "m_animParamName": "AbilityTaunt",
+  "m_priority": 5,
+  "guid": "481af52f74420a24abf4365a4e074ff3",
+  "name": "GrommashLeader_TalentMirrorImage_Taunt_AspectAbility"
+}

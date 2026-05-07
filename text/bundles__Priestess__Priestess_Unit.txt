@@ -1,0 +1,54 @@
+{
+  "$type": "Gryphon.Data.Unit, Assembly-CSharp",
+  "m_aspects": [
+    "61fc04afd68d72f45a75459c9256a9a8",
+    "0a78b2dcd44264048b2e7aba9b8c7173",
+    "ef1774dab8d0b28458c21489059be427",
+    "706243dfc3ec30c4d9160051cacec41b",
+    "373051569db6f454c9d99aeb44ca4270",
+    "f0c73f03848931744bedd194c2dac0d9",
+    "d1fbe2f615fd7554eab6a9ad0dc34e3c",
+    "8f10285af4e2f564781577084e04d844",
+    "9c33b4f3011393a4282182220f4c1c56",
+    "ca1f60329491c2d4f8989f4f53683987",
+    "d5ca1e82d6de1674eaec1de7f8c52b14"
+  ],
+  "m_attachmentPoints": [
+    {
+      "m_attachmentPoint": "Ref_Missile_Target",
+      "m_position": "0, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_L",
+      "m_position": "-1, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    },
+    {
+      "m_attachmentPoint": "Ref_Hand_R",
+      "m_position": "1, 1, 0",
+      "m_rotation": "0, 0, 0, 1"
+    }
+  ],
+  "m_reactors": [
+    "09f840623d8e47d43aa47e7388540e18",
+    "18d731a5f3090e3479ed5df5d744765a"
+  ],
+  "m_unitFlags": "Creature",
+  "m_talents": [
+    {
+      "m_talent": "5a4d146823b28c3409e7ecb26c15ee12",
+      "m_aspects": [
+        "7820bf693225ba340b1b6720707e8a39"
+      ]
+    },
+    {
+      "m_talent": "9000900350f771d42b91661ab33b85cf",
+      "m_aspects": [
+        "6e167a691016e7543a286b56a43f745a"
+      ]
+    }
+  ],
+  "guid": "88b69144364dfdc4c8cb4505de050f68",
+  "name": "Priestess_Unit"
+}

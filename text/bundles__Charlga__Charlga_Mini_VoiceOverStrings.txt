@@ -1,0 +1,106 @@
+{
+  "$type": "Gryphon.Data.L10N.VoiceOverStringTable, Assembly-CSharp",
+  "LocToolTableName": "VoiceOverStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "d1b1793c898da304d96674830ab85e2e"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "efd0603ca88d415cb7ed9526ba144d26"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "6f5423eded5641c8a682a757126873fb"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "7ebb67f693be4f23a4e8d5191d4fb4c6"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "535675ea61db42f2ab1a106f4661f733"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "b0a516bf9bd1409992a2a1f5a3e58d85"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "cfc38bc01d784adbb07c2fb329c00d82"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "82cdb2ca7c464c489d786a162bfd73c8"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "bf2c0711f3d14c7cac3a303102524d28"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "a9b27138e1d74dee8656f3e29f8a85fd"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "513f13da0df84694966f1e400e412239"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "430a04fc33d446059b948b316c7f1514"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "6a4658efd2d1450981ad577c84ea3d54"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "6be9d7b85b1c48f3b5f3d6d54679cffc"
+    }
+  ],
+  "MetaData": [
+    {
+      "Speaker": "Charlga Razorflank",
+      "Gender": "Female",
+      "AudioFileName": "DX_CharlgaRazorflank_Intro_01.wav",
+      "ObjectName": "Charlga_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "1896fca729044a2cb1f5aac7a22f43e6"
+    },
+    {
+      "Speaker": "Charlga Razorflank",
+      "Gender": "Female",
+      "AudioFileName": "DX_CharlgaRazorflank_Ready_01.wav",
+      "ObjectName": "Charlga_ReadyReactorUnit.data",
+      "KeyFilter": "GenericReactor/Subtitle",
+      "Context": "The string shown when subtitles are turned on.",
+      "ContentCreatorComment": "",
+      "Id": "277024ea44fb43b1b70777202d21faa9"
+    },
+    {
+      "Speaker": "Charlga Razorflank",
+      "Gender": "Female",
+      "AudioFileName": "DX_CharlgaRazorflank_BossWin_01.wav",
+      "ObjectName": "Charlga_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "82ee571a643947fdafd0eef57a076f89"
+    },
+    {
+      "Speaker": "Charlga Razorflank",
+      "Gender": "Female",
+      "AudioFileName": "DX_CharlgaRazorflank_BossCaptureTower_01.wav",
+      "ObjectName": "Charlga_Unit.data",
+      "KeyFilter": "Unit/ScriptLines",
+      "Context": "Script lines that need to go in for LocTool but don't have a spot to hookup in-game.",
+      "ContentCreatorComment": "",
+      "Id": "8c202cc198c84db0a14b8daf1cff1412"
+    }
+  ],
+  "guid": "adec17b26f939984fac74743b770b9c1",
+  "name": "Charlga_Mini_VoiceOverStrings"
+}

@@ -1,0 +1,54 @@
+{
+  "asset_file": "CAB-7b5afd484358dbc88d6e83b9233a0c62",
+  "container_paths": [
+    "b97f4f2526a6aab4e895c31113b9bada"
+  ],
+  "name": "LockedCameraSettings",
+  "object_type": "MonoBehaviour",
+  "path_id": -5457364940013454933,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "LockedCameraSettings",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": 4153138707493191991
+    },
+    "m_boundSettings": {
+      "m_elasticity": 0.10000000149011612,
+      "m_maxOutOfBoundDistance": 3.0
+    },
+    "m_dragSettings": {
+      "m_movesHorizontally": 0,
+      "m_movesVertically": 0,
+      "m_scrollWheelEnabled": 0,
+      "m_scrollWheelSpeed": 400.0
+    },
+    "m_driftSettings": {
+      "m_agleFromAxisForDrift": 40.0,
+      "m_decelerationDelaySec": 0.0,
+      "m_decelerationPerSecSquared": 20.0,
+      "m_minDriftBeginSpeed": 10.0
+    },
+    "m_panSettings": {
+      "m_edgePanHeight": 0.10000000149011612,
+      "m_edgePanSpeed": 30.0,
+      "m_edgePanWidth": 0.10000000149011612,
+      "m_keyboardPanEnabled": 0,
+      "m_keyboardPanSpeed": 45.0
+    },
+    "m_zoomSettings": {
+      "m_autoUnzoomDelay": 0.009999999776482582,
+      "m_autoUnzoomSpeed": 10.0,
+      "m_defaultZoom": 0.0,
+      "m_doAutoUnzoom": 1,
+      "m_isEnabled": 0,
+      "m_maximumZoom": 1.0,
+      "m_minimumZoom": -0.0,
+      "m_zoomToTargetZoomValueSpeed": 1.0
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "$type": "Gryphon.Data.L10N.UserFacingStringTable, Assembly-CSharp",
+  "LocToolTableName": "UnitStrings",
+  "Locales": [
+    {
+      "LocaleId": "enUS",
+      "LocalizedTable": "3678c77baebbc804d8d5bd6cc5c5e353"
+    },
+    {
+      "LocaleId": "deDE",
+      "LocalizedTable": "def4dee8658c4f0c9be9371728bf38ac"
+    },
+    {
+      "LocaleId": "esES",
+      "LocalizedTable": "5ac397df668c400cbde51aba39789daf"
+    },
+    {
+      "LocaleId": "frFR",
+      "LocalizedTable": "29defe6574024481882f1e486e86dc15"
+    },
+    {
+      "LocaleId": "itIT",
+      "LocalizedTable": "9b800a4b5e2d44fc8cd068cd1db87034"
+    },
+    {
+      "LocaleId": "koKR",
+      "LocalizedTable": "3446668c763543c49803d8a0d51e9a2a"
+    },
+    {
+      "LocaleId": "ptBR",
+      "LocalizedTable": "807ca621aa7146a5a6ce3e28a1edb7fe"
+    },
+    {
+      "LocaleId": "ruRU",
+      "LocalizedTable": "21e2828ed2014e089022034af0f6192e"
+    },
+    {
+      "LocaleId": "zhCN",
+      "LocalizedTable": "b68b89fcde664864a55758ac13331928"
+    },
+    {
+      "LocaleId": "zhTW",
+      "LocalizedTable": "2c55ca0e664f456694b51bc817636037"
+    },
+    {
+      "LocaleId": "esMX",
+      "LocalizedTable": "b7170fddd65f4e05b3a6c8750cc3ff96"
+    },
+    {
+      "LocaleId": "plPL",
+      "LocalizedTable": "ab72ad2254b040a4bf66169b32f9a849"
+    },
+    {
+      "LocaleId": "jaJP",
+      "LocalizedTable": "8c7cf866afef45fb9c79f7ba9b3db211"
+    },
+    {
+      "LocaleId": "trTR",
+      "LocalizedTable": "66cda04b998b49e4a60e95a5693bf2c6"
+    }
+  ],
+  "MetaData": [
+    {
+      "ObjectName": "Grommash_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "01613cee9ac84cc784b5e0d0ef0ff0ca"
+    },
+    {
+      "ObjectName": "Grommash_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "46f0950fb2dd429ca5c2eba51f8d0fb2"
+    },
+    {
+      "ObjectName": "Boss_Grommash_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Title",
+      "Context": "The title to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "e351936860cb4cfca13a32b547a44028"
+    },
+    {
+      "ObjectName": "Boss_Grommash_AspectTooltip.data",
+      "KeyFilter": "Aspect/Tooltip/Description",
+      "Context": "The description to display in the tooltip.",
+      "ContentCreatorComment": "",
+      "Id": "b2815a8635054a788c64a1e5ee54461e"
+    }
+  ],
+  "guid": "baca6b89461c1b74ca28880f24bc694b",
+  "name": "Boss_Grommash_UnitStrings"
+}

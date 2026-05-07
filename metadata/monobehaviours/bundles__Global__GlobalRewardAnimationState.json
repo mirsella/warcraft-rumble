@@ -1,0 +1,58 @@
+{
+  "asset_file": "CAB-5c2dcf7b47f9db01acdd49f6dea3804f",
+  "container_paths": [
+    "66582021f3c41409d9eac9e11aa15f0a"
+  ],
+  "name": "GlobalRewardAnimationState",
+  "object_type": "MonoBehaviour",
+  "path_id": 9022276435292738049,
+  "typetree": {
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_Name": "GlobalRewardAnimationState",
+    "m_Script": {
+      "m_FileID": 0,
+      "m_PathID": -7251664395922954045
+    },
+    "m_animations": [
+      {
+        "m_animationStateName": "Unearned",
+        "m_animationType": 0,
+        "m_delaySeconds": 0.0,
+        "m_durationSeconds": 0.0,
+        "m_name": "RewardUnearned"
+      },
+      {
+        "m_animationStateName": "Earned",
+        "m_animationType": 0,
+        "m_delaySeconds": 0.0,
+        "m_durationSeconds": 0.0,
+        "m_name": "RewardEarned"
+      },
+      {
+        "m_animationStateName": "Claimed",
+        "m_animationType": 0,
+        "m_delaySeconds": 0.0,
+        "m_durationSeconds": 0.0,
+        "m_name": "RewardClaimed"
+      },
+      {
+        "m_animationStateName": "EarnedIdle",
+        "m_animationType": 0,
+        "m_delaySeconds": 0.0,
+        "m_durationSeconds": 0.0,
+        "m_name": "RewardEarnedIdle"
+      },
+      {
+        "m_animationStateName": "RewardUnearnedSeasonHighlight",
+        "m_animationType": 0,
+        "m_delaySeconds": 0.0,
+        "m_durationSeconds": 0.0,
+        "m_name": "RewardUnearnedSeasonHighlight"
+      }
+    ]
+  }
+}
