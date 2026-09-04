@@ -14,7 +14,8 @@ This dump was extracted from an APKPure XAPK bundle and its nested Android split
 
 - `models/`: flat OBJ mesh exports
 - `previews/models/`: MP4 turntable previews for mesh exports
-- `sprites/`, `textures/`, `audio/`, `text/`, `materials/`, `fonts/`, `shaders/`: decoded Unity assets
+- `sprites/`, `textures/`, `text/`, `materials/`, `fonts/`, `shaders/`: decoded Unity assets
+- `audio/`: decoded Unity audio plus `2453` Wwise streams converted to WAV under `audio/wwise/`
 - `metadata/`: animation, animator, atlas, prefab, MonoBehaviour, avatar, cubemap, and typetree JSON
 - `raw/`: useful non-Unity Android media/config assets copied from split APKs
 - `recovered/`: second-pass exports for objects UnityPy could not normally decode
